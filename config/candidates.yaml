@@ -1,0 +1,41 @@
+candidates:
+  - slug: "lula"
+    name: "Luiz Inácio Lula da Silva"
+    ballot_name: "Lula"
+    party: "Partido dos Trabalhadores"
+    party_acronym: "PT"
+    number: 13
+    pdf_filename: "lula.pdf"
+    source_url: "https://divulgacandcontas.tse.jus.br"
+    aliases:
+      - "Lula"
+      - "Luiz Inácio"
+      - "Lula da Silva"
+      - "Presidente Lula"
+
+  - slug: "flavio-bolsonaro"
+    name: "Flávio Nantes Bolsonaro"
+    ballot_name: "Flávio Bolsonaro"
+    party: "Partido Liberal"
+    party_acronym: "PL"
+    number: 22
+    pdf_filename: "flavio-bolsonaro.pdf"
+    source_url: "https://divulgacandcontas.tse.jus.br"
+    aliases:
+      - "Flávio Bolsonaro"
+      - "Flávio"
+      - "Bolsonaro"
+      - "Senador Flávio Bolsonaro"
+
+  - slug: "zema"
+    name: "Romeu Zema Neto"
+    ballot_name: "Romeu Zema"
+    party: "Novo"
+    party_acronym: "NOVO"
+    number: 30
+    pdf_filename: "zema.pdf"
+    source_url: "https://divulgacandcontas.tse.jus.br"
+    aliases:
+      - "Zema"
+      - "Romeu Zema"
+      - "Governador Zema"
