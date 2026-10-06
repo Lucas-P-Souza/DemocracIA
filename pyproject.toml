@@ -1,0 +1,59 @@
+[project]
+name = "democracia"
+version = "0.1.0"
+description = "Verifiable RAG engine over 2026 Brazilian presidential government plans"
+readme = "README.md"
+authors = [
+    { name = "Lucas Souza", email = "lucas@example.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.9",
+    "numpy>=2.5.3",
+    "ollama>=0.6.3",
+    "pandas>=3.0.6",
+    "pydantic>=2.13.5",
+    "pydantic-settings>=2.15.0",
+    "pymupdf>=1.28.2",
+    "pymupdf4llm>=1.28.2",
+    "pyyaml>=6.0.3",
+    "rank-bm25>=0.2.2",
+    "rapidfuzz>=3.14.6",
+    "rich>=15.0.0",
+    "scikit-learn>=1.9.1",
+    "sentence-transformers>=6.1.0",
+    "streamlit>=1.65.0",
+    "torch>=2.14.1",
+    "tqdm>=4.70.1",
+    "transformers>=5.18.0",
+    "typer>=0.27.2",
+]
+
+[project.scripts]
+democracia = "democracia:main"
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "mypy>=2.4.0",
+    "pre-commit>=4.6.2",
+    "pytest>=9.1.1",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.16.10",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["B008"]
+
+[tool.mypy]
+ignore_missing_imports = true
