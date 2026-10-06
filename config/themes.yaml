@@ -1,0 +1,80 @@
+themes:
+  - id: health
+    name: Saúde
+    description: Políticas públicas de saúde, Sistema Único de Saúde (SUS), hospitais, atenção primária, vacinação e profissionais de saúde.
+    keywords: [sus, hospital, médico, saúde, vacina, ubs, atendimento, medicamento]
+
+  - id: education
+    name: Educação
+    description: Educação básica, ensino médio, universidades, creches, valorização de professores, alfabetização e ensino técnico.
+    keywords: [escola, universidade, professor, ensino, creche, educação, alfabetização, enem]
+
+  - id: public_security
+    name: Segurança Pública
+    description: Forças policiais, prevenção e combate ao crime organizado, sistema prisional, controle de fronteiras e redução da violência.
+    keywords: [polícia, crime, segurança, presídio, violência, fronteira, facção, armamento]
+
+  - id: economy_employment
+    name: Economia e Emprego
+    description: Geração de empregos, crescimento econômico, controle da inflação, indústria, comércio, empreendedorismo e crédito.
+    keywords: [economia, emprego, inflação, indústria, comércio, crédito, juros, salário]
+
+  - id: taxes_fiscal
+    name: Tributos e Política Fiscal
+    description: Reforma tributária, equilíbrio das contas públicas, dívida pública, responsabilidade fiscal, impostos e privatizações.
+    keywords: [imposto, tributo, fiscal, dívida, orçamento, gasto público, estatal, privatização]
+
+  - id: environment_climate
+    name: Meio Ambiente e Clima
+    description: Mudanças climáticas, combate ao desmatamento, preservação da Amazônia, transição energética e desenvolvimento sustentável.
+    keywords: [meio ambiente, clima, desmatamento, amazônia, sustentável, energia limpa, carbono, floresta]
+
+  - id: infrastructure_transport
+    name: Infraestrutura e Transporte
+    description: Rodovias, ferrovias, portos, aeroportos, mobilidade urbana, logística e obras de infraestrutura energética e de comunicações.
+    keywords: [infraestrutura, rodovia, ferrovia, porto, aeroporto, transporte, logística, obras]
+
+  - id: housing_sanitation
+    name: Habitação e Saneamento
+    description: Moradia popular, regularização fundiária urbana, planejamento urbano, abastecimento de água, coleta e tratamento de esgoto.
+    keywords: [habitação, moradia, saneamento, água, esgoto, minha casa minha vida, urbanismo]
+
+  - id: social_assistance_poverty
+    name: Assistência Social e Combate à Pobreza
+    description: Programas de transferência de renda, combate à fome, erradicação da pobreza e proteção a famílias em vulnerabilidade social.
+    keywords: [bolsa família, pobreza, fome, assistência social, vulnerabilidade, renda, benefício]
+
+  - id: science_technology_innovation
+    name: Ciência, Tecnologia e Inovação
+    description: Pesquisa científica, transformação digital, inteligência artificial, inclusão digital, conectividade e apoio a startups.
+    keywords: [ciência, tecnologia, inovação, digital, internet, inteligência artificial, pesquisa]
+
+  - id: culture_sports
+    name: Cultura e Esporte
+    description: Fomento à produção cultural, patrimônio histórico, economia criativa, incentivo ao esporte de base e de alto rendimento e lazer.
+    keywords: [cultura, arte, esporte, lazer, patrimônio, audiovisual, atleta]
+
+  - id: foreign_policy_defense
+    name: Política Externa e Defesa
+    description: Relações internacionais, diplomacia, comércio exterior, soberania nacional e modernização das Forças Armadas.
+    keywords: [política externa, diplomacia, defesa, forças armadas, soberania, comércio exterior]
+
+  - id: human_rights_minorities
+    name: Direitos Humanos e Minorias
+    description: Promoção da igualdade, combate ao racismo e à violência contra a mulher, direitos de povos indígenas e pessoas com deficiência.
+    keywords: [direitos humanos, mulher, igualdade, racismo, indígena, inclusão, deficiência]
+
+  - id: agriculture_agrarian
+    name: Agricultura e Questão Agrária
+    description: Agronegócio, agricultura familiar, crédito rural, segurança alimentar, assistência técnica e regularização fundiária rural.
+    keywords: [agricultura, agronegócio, safra, produtor rural, agricultura familiar, campo, pecuária]
+
+  - id: political_institutional_reform
+    name: Reforma Política e Institucional
+    description: Reforma administrativa, combate à corrupção, transparência governamental, digitalização de serviços públicos e gestão de estado.
+    keywords: [reforma administrativa, corrupção, transparência, gestão pública, servidor, estado]
+
+  - id: others
+    name: Outros
+    description: Temas gerais, diagnósticos históricos ou propostas que não se enquadram nas categorias temáticas anteriores.
+    keywords: [geral, introdução, apresentação]
