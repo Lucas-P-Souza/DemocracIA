@@ -1,0 +1,80 @@
+from typing import Literal
+
+from pydantic import BaseModel
+
+
+class Candidate(BaseModel):
+    slug: str
+    name: str
+    ballot_name: str | None = None
+    party: str
+    party_acronym: str
+    number: int | None = None
+    pdf_filename: str
+    source_url: str | None = None
+    aliases: list[str] = []
+
+
+class PageText(BaseModel):
+    candidate: str
+    page_number: int
+    markdown: str
+    extraction_method: Literal["layout", "ocr"]
+    char_count: int
+
+
+class Block(BaseModel):
+    candidate: str
+    page_number: int
+    section_path: str
+    block_type: Literal["paragraph", "list", "table"]
+    text: str
+
+
+class Chunk(BaseModel):
+    chunk_id: str
+    candidate: str
+    party: str
+    start_page: int
+    end_page: int
+    section_path: str
+    chunk_type: Literal["text", "table", "list"]
+    text: str
+    embedding_text: str = ""
+    token_count: int
+    theme: str | None = None
+    theme_score: float | None = None
+    is_proposal: bool | None = None
+    proposal_score: float | None = None
+
+
+class RetrievedChunk(BaseModel):
+    chunk: Chunk
+    dense_score: float | None = None
+    bm25_score: float | None = None
+    rrf_score: float | None = None
+    rerank_score: float | None = None
+
+
+class Citation(BaseModel):
+    chunk_id: str
+    literal_excerpt: str
+
+
+class Statement(BaseModel):
+    text: str
+    citations: list[Citation]
+
+
+class GeneratedAnswer(BaseModel):
+    no_base: bool
+    statements: list[Statement]
+
+
+class Answer(BaseModel):
+    question: str
+    abstain: bool
+    abstain_reason: str | None = None
+    verified_statements: list[Statement] = []
+    discarded_statements_count: int = 0
+    sources: list[RetrievedChunk] = []

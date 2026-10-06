@@ -1,0 +1,48 @@
+from pathlib import Path
+from typing import Literal
+
+from pydantic_settings import BaseSettings, SettingsConfigDict
+
+PROJECT_ROOT = Path(__file__).parent.parent.parent
+
+
+class Settings(BaseSettings):
+    embed_model: str = "BAAI/bge-m3"
+    rerank_model: str = "BAAI/bge-reranker-v2-m3"
+    llm_provider: str = "ollama"
+    llm_model: str = "qwen2.5:7b-instruct"
+    ollama_num_ctx: int = 4096
+    chunk_target_tokens: int = 380
+    chunk_max_tokens: int = 512
+    chunk_overlap_ratio: float = 0.12
+    retrieve_k_per_candidate: int = 30
+    rerank_top_k_per_candidate: int = 5
+    rrf_k: int = 60
+    gate_threshold: float = 0.25
+    seed: int = 42
+
+    device_policy: Literal["sequential", "cpu_retrieval"] = "sequential"
+    llm_provider_by_component: dict[str, str] = {}
+    gemini_model: str = "gemini-1.5-flash"
+    gemini_daily_budget: int = 1500
+
+    model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8")
+
+    @property
+    def data_dir(self) -> Path:
+        return PROJECT_ROOT / "data"
+
+    @property
+    def raw_dir(self) -> Path:
+        return self.data_dir / "raw"
+
+    @property
+    def processed_dir(self) -> Path:
+        return self.data_dir / "processed"
+
+    @property
+    def index_dir(self) -> Path:
+        return self.data_dir / "index"
+
+
+settings = Settings()
