@@ -1,0 +1,66 @@
+from democracia.ingestion.structure import structure_pages
+from democracia.schemas import PageText
+
+
+def test_structure_markdown_headers() -> None:
+    md = """# Main Title
+This is a paragraph.
+
+## Subtitle
+- Item 1
+- Item 2
+
+| Column 1 | Column 2 |
+| -------- | -------- |
+| Value 1  | Value 2  |
+"""
+    pages = [
+        PageText(
+            candidate="test",
+            page_number=1,
+            markdown=md,
+            extraction_method="layout",
+            char_count=100,
+        )
+    ]
+    blocks = structure_pages(pages)
+
+    assert len(blocks) == 3
+    assert blocks[0].block_type == "paragraph"
+    assert blocks[0].section_path == "Main Title"
+    assert "This is a paragraph" in blocks[0].text
+
+    assert blocks[1].block_type == "list"
+    assert blocks[1].section_path == "Main Title > Subtitle"
+    assert "- Item 1" in blocks[1].text
+
+    assert blocks[2].block_type == "table"
+    assert blocks[2].section_path == "Main Title > Subtitle"
+    assert "| Column 1" in blocks[2].text
+
+
+def test_heuristic_headers() -> None:
+    md = """
+THIS IS A HEURISTIC TITLE
+Text right below.
+
+Another Heuristic Title:
+More text.
+"""
+    pages = [
+        PageText(
+            candidate="test",
+            page_number=1,
+            markdown=md,
+            extraction_method="layout",
+            char_count=100,
+        )
+    ]
+    blocks = structure_pages(pages)
+
+    assert len(blocks) == 2
+    assert blocks[0].section_path == "THIS IS A HEURISTIC TITLE"
+    assert "Text right below." in blocks[0].text
+
+    assert blocks[1].section_path == "Another Heuristic Title"
+    assert "More text." in blocks[1].text
