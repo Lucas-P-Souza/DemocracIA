@@ -12,13 +12,13 @@ class Settings(BaseSettings):
     llm_provider: str = "ollama"
     llm_model: str = "qwen2.5:7b-instruct"
     ollama_num_ctx: int = 4096
-    chunk_target_tokens: int = 380
-    chunk_max_tokens: int = 512
+    chunk_target_tokens: int = 500
+    chunk_max_tokens: int = 600
     chunk_overlap_ratio: float = 0.12
     retrieve_k_per_candidate: int = 30
     rerank_top_k_per_candidate: int = 5
     rrf_k: int = 60
-    gate_threshold: float = 0.25
+    gate_threshold: float = 0.05
     seed: int = 42
 
     device_policy: Literal["sequential", "cpu_retrieval"] = "sequential"

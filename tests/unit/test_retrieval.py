@@ -1,0 +1,246 @@
+from unittest.mock import patch
+
+import pytest
+
+from democracia.retrieval.gate import passes_gate
+from democracia.retrieval.hybrid import retrieve
+from democracia.settings import settings
+
+
+def _make_chunk_payload(chunk_id: str, candidate: str = "cand_a") -> dict:
+    return {
+        "id": chunk_id,
+        "text": f"Sample proposal text for chunk {chunk_id}",
+        "metadata": {
+            "candidate": candidate,
+            "party": "Party Alpha",
+            "start_page": 1,
+            "end_page": 2,
+            "section_path": "Education / Primary",
+            "chunk_type": "text",
+            "token_count": 50,
+            "theme": "education",
+            "theme_score": 0.88,
+            "is_proposal": True,
+            "proposal_score": 0.92,
+        },
+    }
+
+
+@patch("democracia.retrieval.hybrid.get_chunks_by_ids")
+@patch("democracia.retrieval.hybrid.query_bm25")
+@patch("democracia.retrieval.hybrid.query_dense")
+def test_retrieve_rrf_scoring_and_ranking_order(
+    mock_query_dense, mock_query_bm25, mock_get_chunks
+) -> None:
+    candidate = "cand_a"
+
+    mock_query_dense.return_value = [
+        {"id": "doc_dense_top", "score": 0.95},
+        {"id": "doc_both", "score": 0.85},
+        {"id": "doc_dense_only", "score": 0.70},
+    ]
+    mock_query_bm25.return_value = [
+        {"id": "doc_both", "score": 25.0},
+        {"id": "doc_bm25_only", "score": 18.0},
+        {"id": "doc_dense_top", "score": 10.0},
+    ]
+    mock_get_chunks.side_effect = lambda ids: [_make_chunk_payload(cid, candidate) for cid in ids]
+
+    results = retrieve(
+        query_text="educação e saúde",
+        query_embedding=[0.1, 0.2, 0.3],
+        candidates=[candidate],
+        k=10,
+        use_dense=True,
+        use_bm25=True,
+    )
+
+    assert candidate in results
+    candidate_results = results[candidate]
+
+    expected_order = ["doc_both", "doc_dense_top", "doc_bm25_only", "doc_dense_only"]
+    retrieved_ids = [r.chunk.chunk_id for r in candidate_results]
+    assert retrieved_ids == expected_order
+
+    rrf_k = settings.rrf_k
+
+    assert candidate_results[0].rrf_score == pytest.approx(1.0 / (rrf_k + 2) + 1.0 / (rrf_k + 1))
+    assert candidate_results[0].dense_score == 0.85
+    assert candidate_results[0].bm25_score == 25.0
+    assert candidate_results[0].rerank_score is None
+
+    assert candidate_results[1].rrf_score == pytest.approx(1.0 / (rrf_k + 1) + 1.0 / (rrf_k + 3))
+    assert candidate_results[1].dense_score == 0.95
+    assert candidate_results[1].bm25_score == 10.0
+
+    assert candidate_results[2].rrf_score == pytest.approx(1.0 / (rrf_k + 2))
+    assert candidate_results[2].dense_score is None
+    assert candidate_results[2].bm25_score == 18.0
+
+    assert candidate_results[3].rrf_score == pytest.approx(1.0 / (rrf_k + 3))
+    assert candidate_results[3].dense_score == 0.70
+    assert candidate_results[3].bm25_score is None
+
+
+@patch("democracia.retrieval.hybrid.get_chunks_by_ids")
+@patch("democracia.retrieval.hybrid.query_bm25")
+@patch("democracia.retrieval.hybrid.query_dense")
+def test_retrieve_dense_only(mock_query_dense, mock_query_bm25, mock_get_chunks) -> None:
+    candidate = "cand_a"
+    mock_query_dense.return_value = [
+        {"id": "doc_1", "score": 0.90},
+        {"id": "doc_2", "score": 0.80},
+    ]
+    mock_get_chunks.side_effect = lambda ids: [_make_chunk_payload(cid, candidate) for cid in ids]
+
+    results = retrieve(
+        query_text="teste",
+        query_embedding=[0.1],
+        candidates=[candidate],
+        k=10,
+        use_dense=True,
+        use_bm25=False,
+    )
+
+    mock_query_bm25.assert_not_called()
+    assert len(results[candidate]) == 2
+    assert results[candidate][0].chunk.chunk_id == "doc_1"
+    assert results[candidate][0].bm25_score is None
+    assert results[candidate][0].dense_score == 0.90
+    assert results[candidate][0].rrf_score == pytest.approx(1.0 / (settings.rrf_k + 1))
+
+
+@patch("democracia.retrieval.hybrid.get_chunks_by_ids")
+@patch("democracia.retrieval.hybrid.query_bm25")
+@patch("democracia.retrieval.hybrid.query_dense")
+def test_retrieve_bm25_only(mock_query_dense, mock_query_bm25, mock_get_chunks) -> None:
+    candidate = "cand_a"
+    mock_query_bm25.return_value = [
+        {"id": "doc_1", "score": 15.0},
+        {"id": "doc_2", "score": 8.0},
+    ]
+    mock_get_chunks.side_effect = lambda ids: [_make_chunk_payload(cid, candidate) for cid in ids]
+
+    results = retrieve(
+        query_text="teste",
+        query_embedding=[0.1],
+        candidates=[candidate],
+        k=10,
+        use_dense=False,
+        use_bm25=True,
+    )
+
+    mock_query_dense.assert_not_called()
+    assert len(results[candidate]) == 2
+    assert results[candidate][0].chunk.chunk_id == "doc_1"
+    assert results[candidate][0].dense_score is None
+    assert results[candidate][0].bm25_score == 15.0
+    assert results[candidate][0].rrf_score == pytest.approx(1.0 / (settings.rrf_k + 1))
+
+
+@patch("democracia.retrieval.hybrid.get_chunks_by_ids")
+@patch("democracia.retrieval.hybrid.query_bm25")
+@patch("democracia.retrieval.hybrid.query_dense")
+def test_retrieve_empty_results(mock_query_dense, mock_query_bm25, mock_get_chunks) -> None:
+    mock_query_dense.return_value = []
+    mock_query_bm25.return_value = []
+
+    results = retrieve(
+        query_text="consulta vazia",
+        query_embedding=[0.1],
+        candidates=["cand_empty"],
+        k=10,
+    )
+
+    mock_get_chunks.assert_not_called()
+    assert results == {"cand_empty": []}
+
+
+@patch("democracia.retrieval.hybrid.get_chunks_by_ids")
+@patch("democracia.retrieval.hybrid.query_bm25")
+@patch("democracia.retrieval.hybrid.query_dense")
+def test_retrieve_top_k_cutoff(mock_query_dense, mock_query_bm25, mock_get_chunks) -> None:
+    candidate = "cand_a"
+    mock_query_dense.return_value = [
+        {"id": f"doc_{i}", "score": 1.0 - (i * 0.1)} for i in range(1, 6)
+    ]
+    mock_query_bm25.return_value = []
+    mock_get_chunks.side_effect = lambda ids: [_make_chunk_payload(cid, candidate) for cid in ids]
+
+    results = retrieve(
+        query_text="teste cutoff",
+        query_embedding=[0.1],
+        candidates=[candidate],
+        k=2,
+    )
+
+    assert len(results[candidate]) == 2
+    assert results[candidate][0].chunk.chunk_id == "doc_1"
+    assert results[candidate][1].chunk.chunk_id == "doc_2"
+
+
+@patch("democracia.retrieval.hybrid.get_chunks_by_ids")
+@patch("democracia.retrieval.hybrid.query_bm25")
+@patch("democracia.retrieval.hybrid.query_dense")
+def test_retrieve_multiple_candidates(mock_query_dense, mock_query_bm25, mock_get_chunks) -> None:
+    candidates = ["cand_1", "cand_2"]
+
+    mock_query_dense.side_effect = lambda emb, candidate, k: [
+        {"id": f"{candidate}_doc_dense", "score": 0.9}
+    ]
+    mock_query_bm25.side_effect = lambda query, candidate, k: [
+        {"id": f"{candidate}_doc_bm25", "score": 12.0}
+    ]
+    mock_get_chunks.side_effect = lambda ids: [
+        _make_chunk_payload(cid, candidate=cid.split("_")[0]) for cid in ids
+    ]
+
+    results = retrieve(
+        query_text="proposta",
+        query_embedding=[0.1],
+        candidates=candidates,
+        k=5,
+    )
+
+    assert set(results.keys()) == set(candidates)
+    assert len(results["cand_1"]) == 2
+    assert len(results["cand_2"]) == 2
+    assert {r.chunk.chunk_id for r in results["cand_1"]} == {
+        "cand_1_doc_dense",
+        "cand_1_doc_bm25",
+    }
+    assert {r.chunk.chunk_id for r in results["cand_2"]} == {
+        "cand_2_doc_dense",
+        "cand_2_doc_bm25",
+    }
+
+
+def test_passes_gate_score_above_threshold() -> None:
+    assert passes_gate(best_rerank_score=0.85, threshold=0.5) is True
+
+
+def test_passes_gate_score_exactly_equal_threshold() -> None:
+    assert passes_gate(best_rerank_score=0.5, threshold=0.5) is True
+
+
+def test_passes_gate_score_below_threshold() -> None:
+    assert passes_gate(best_rerank_score=0.499, threshold=0.5) is False
+
+
+def test_passes_gate_none_score() -> None:
+    assert passes_gate(best_rerank_score=None, threshold=0.5) is False
+    assert passes_gate(best_rerank_score=None, threshold=0.0) is False
+    assert passes_gate(best_rerank_score=None, threshold=-1.0) is False
+
+
+def test_passes_gate_negative_scores() -> None:
+    assert passes_gate(best_rerank_score=-0.2, threshold=-0.5) is True
+    assert passes_gate(best_rerank_score=-0.5, threshold=-0.5) is True
+    assert passes_gate(best_rerank_score=-0.6, threshold=-0.5) is False
+
+
+def test_passes_gate_zero_threshold() -> None:
+    assert passes_gate(best_rerank_score=0.0, threshold=0.0) is True
+    assert passes_gate(best_rerank_score=0.001, threshold=0.0) is True
+    assert passes_gate(best_rerank_score=-0.001, threshold=0.0) is False

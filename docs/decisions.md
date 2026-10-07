@@ -1,8 +1,16 @@
-# Architecture Decision Log (ADRs)
+# Architecture Decision Records (ADRs)
 
-## ADR-001: Hybrid PDF Extraction with PyMuPDF4LLM and Selective OCR Fallback
-- **Date:** 2026-10-06
-- **Status:** Accepted
-- **Context:** Candidate government plans registered with the TSE vary significantly in layout quality, ranging from clean digital text to multi-column layouts, embedded tables, and scanned pages.
-- **Decision:** Use `pymupdf4llm` as the primary layout-aware extractor (`to_markdown(page_chunks=True)`), falling back to `pymupdf` raw text extraction when a page yields fewer than 80 characters, and invoking `pytesseract` (`por`, 300 DPI) only when digital extraction fails to reach the 80-character threshold.
-- **Consequences:** Preserves Markdown heading hierarchy and table structure on digital pages while avoiding slow full-document OCR on clean PDFs.
+## ADR-001: Layout-Aware PDF Extraction with PyMuPDF4LLM and OCR Fallback
+- **Context:** Candidate government plans vary widely in layout (multi-column pages, embedded tables, and occasional scanned graphics).
+- **Decision:** Use `pymupdf4llm.to_markdown(..., page_chunks=True)` as the primary extractor, preserving 1-indexed page numbers and Markdown table syntax. When a page yields fewer than 200 characters, trigger a page-level Tesseract OCR fallback (`language="por"`) without aborting the pipeline if OCR is unavailable.
+- **Consequences:** Fast extraction across all initial candidates with preserved table structure and page-level provenance required for citation verification.
+
+## ADR-002: Structural Chunking and Contextual Embedding Prefixes
+- **Context:** Fixed-window character splitting breaks Markdown tables and separates list items from their section headings, degrading retrieval precision on policy proposals.
+- **Decision:** Segment pages into typed blocks (`paragraph`, `list`, `table`) while tracking the Markdown heading stack (`section_path`). Keep tables intact (splitting oversized tables across rows while repeating the header), group same-section paragraphs up to `chunk_target_tokens`, and prepend `[Candidate | Section Path]` to `embedding_text`.
+- **Consequences:** Chunks retain structural coherence and disambiguate candidate/topic context during dense retrieval.
+
+## ADR-003: Per-Candidate Hybrid Retrieval (ChromaDB + BM25) with Cross-Encoder Reranking
+- **Context:** Government plans differ in document length and vocabulary density. Global top-k retrieval over-represents longer plans, while dense-only search can miss exact acronyms or program names (e.g., SUS, PAC, CAIXA).
+- **Decision:** Execute dense search (`BAAI/bge-m3` on ChromaDB) and lexical search (`BM25Okapi` over normalized Portuguese tokens) independently per candidate (`k=30`), fuse rankings via Reciprocal Rank Fusion (`rrf_k=60`), and rerank the top candidates with `BAAI/bge-reranker-v2-m3` (`top_k=5`, `gate_threshold=0.05`).
+- **Consequences:** Guarantees balanced candidate representation and high precision on both semantic paraphrases and exact policy acronyms while fitting within a 6 GB VRAM budget via explicit model unloading.
