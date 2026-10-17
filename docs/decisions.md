@@ -14,3 +14,9 @@
 - **Context:** Government plans differ in document length and vocabulary density. Global top-k retrieval over-represents longer plans, while dense-only search can miss exact acronyms or program names (e.g., SUS, PAC, CAIXA).
 - **Decision:** Execute dense search (`BAAI/bge-m3` on ChromaDB) and lexical search (`BM25Okapi` over normalized Portuguese tokens) independently per candidate (`k=30`), fuse rankings via Reciprocal Rank Fusion (`rrf_k=60`), and rerank the top candidates with `BAAI/bge-reranker-v2-m3` (`top_k=5`, `gate_threshold=0.05`).
 - **Consequences:** Guarantees balanced candidate representation and high precision on both semantic paraphrases and exact policy acronyms while fitting within a 6 GB VRAM budget via explicit model unloading.
+
+## ADR-004: Verifiable Citation Guardrails and LLM Provider Abstraction
+- **Context:** LLM hallucinations on electoral proposals carry reputational and informational risk. Users need certainty that any generated claim is backed directly by the candidate's official document.
+- **Decision:** Enforce structured output via Pydantic (`GeneratedAnswer`), requiring each statement to attach one or more citations with `chunk_id` and `literal_excerpt`. A programmatic post-generation verification step (`verify_answer`) normalizes excerpts via `textutils.normalize` and validates that each excerpt exists in the referenced chunk (exact substring match or `rapidfuzz.fuzz.partial_ratio >= 92.0`). Any unbacked statement is pruned, and the system abstains if zero verified statements remain or if candidate chunks fail the cross-encoder relevance gate. LLM calls are abstracted through `LLMClient` with local Ollama as default and cached Gemini as reference.
+- **Consequences:** Guarantees zero unverified claims reach the end user while maintaining predictable latency and auditability.
+
