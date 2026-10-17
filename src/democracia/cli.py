@@ -152,9 +152,15 @@ def ask(
 
 
 @app.command()
-def classify() -> None:
-    """Aplica o classificador de tema a todos os chunks."""
-    console.print("[yellow]Classificação não implementada ainda.[/yellow]")
+def classify(
+    slug: str | None = typer.Option(None, help="Slug do candidato (opcional)"),
+) -> None:
+    """Aplica o classificador de tema e propostas a todos os chunks."""
+    from democracia.classify.apply import apply_classification
+
+    console.print("[bold blue]Executando classificação temática e de propostas...[/bold blue]")
+    count = apply_classification(candidate_slug=slug)
+    console.print(f"[green]Classificação concluída com sucesso para {count} chunks.[/green]")
 
 
 @app.command()
@@ -163,7 +169,12 @@ def build_comparisons(
     force: bool = False,
 ) -> None:
     """Constrói os resumos comparativos offline."""
-    console.print("[yellow]Build comparisons não implementado ainda.[/yellow]")
+    from democracia.comparator.build import build_comparisons as run_build
+
+    console.print("[bold blue]Construindo comparações temáticas offline...[/bold blue]")
+    generated = run_build(theme_id=theme, force=force)
+    for tid, path in generated.items():
+        console.print(f"[green]Tema '{tid}' processado com sucesso: {path}[/green]")
 
 
 @app.command()
