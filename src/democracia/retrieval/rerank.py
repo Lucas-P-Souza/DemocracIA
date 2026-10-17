@@ -4,13 +4,24 @@ import torch
 from sentence_transformers import CrossEncoder
 
 from democracia.schemas import RetrievedChunk
+from democracia.settings import settings
+
+
+def _resolve_device(device: str | None) -> str:
+    if device is not None:
+        if device == "cuda" and not torch.cuda.is_available():
+            return "cpu"
+        return device
+    if settings.device_policy == "cpu_retrieval" or not torch.cuda.is_available():
+        return "cpu"
+    return "cuda"
 
 
 class Reranker:
-    def __init__(self, model_name: str, device: str = "cuda", fp16: bool = True) -> None:
+    def __init__(self, model_name: str, device: str | None = None, fp16: bool = True) -> None:
         self.model_name = model_name
-        self.device = device
-        self.fp16 = fp16
+        self.device = _resolve_device(device)
+        self.fp16 = fp16 and "cuda" in self.device
         self._model: CrossEncoder | None = None
 
     def _load(self) -> None:
