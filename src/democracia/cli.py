@@ -100,7 +100,55 @@ def ask(
     model: str | None = typer.Option(None, help="Modelo LLM a usar"),
 ) -> None:
     """Faz uma pergunta ao LLM com base nos planos de governo."""
-    console.print(f"[yellow]Q&A sobre '{query}' não implementado ainda.[/yellow]")
+    from democracia.generation.llm_client import get_llm_client
+    from democracia.generation.pipeline import answer
+
+    client = get_llm_client(component="chatbot", model=model) if model else None
+    targets = candidate if candidate else None
+
+    console.print(f"[bold blue]Pergunta:[/bold blue] {query}")
+    result = answer(question=query, candidates=targets, client=client)
+
+    if result.abstain:
+        console.print(f"[yellow]Abstenção:[/yellow] {result.abstain_reason}")
+        if result.discarded_statements_count > 0:
+            console.print(
+                f"[dim]Afirmações descartadas por falta de comprovação: "
+                f"{result.discarded_statements_count}[/dim]"
+            )
+        return
+
+    console.print("\n[bold green]Resposta Verificada:[/bold green]")
+    for idx, stmt in enumerate(result.verified_statements, start=1):
+        console.print(f"[{idx}] {stmt.text}")
+        for cit in stmt.citations:
+            console.print(f'    [dim]• Citação ({cit.chunk_id}): "{cit.literal_excerpt}"[/dim]')
+
+    if result.discarded_statements_count > 0:
+        console.print(
+            f"\n[dim]Nota: {result.discarded_statements_count} afirmação(ões) sem citação "
+            "comprovada foram descartadas pelos guardrails.[/dim]"
+        )
+
+    if result.sources:
+        table = Table(title="\nFontes Utilizadas")
+        table.add_column("Candidato", style="cyan")
+        table.add_column("Pág.", justify="right", style="magenta")
+        table.add_column("Seção", style="green")
+        table.add_column("Score", justify="right", style="yellow")
+
+        seen: set[str] = set()
+        for src in result.sources:
+            if src.chunk.chunk_id in seen:
+                continue
+            score_str = f"{src.rerank_score:.3f}" if src.rerank_score is not None else "-"
+            table.add_row(
+                src.chunk.candidate,
+                str(src.chunk.start_page),
+                src.chunk.section_path,
+                score_str,
+            )
+        console.print(table)
 
 
 @app.command()
