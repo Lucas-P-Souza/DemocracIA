@@ -20,3 +20,9 @@
 - **Decision:** Enforce structured output via Pydantic (`GeneratedAnswer`), requiring each statement to attach one or more citations with `chunk_id` and `literal_excerpt`. A programmatic post-generation verification step (`verify_answer`) normalizes excerpts via `textutils.normalize` and validates that each excerpt exists in the referenced chunk (exact substring match or `rapidfuzz.fuzz.partial_ratio >= 92.0`). Any unbacked statement is pruned, and the system abstains if zero verified statements remain or if candidate chunks fail the cross-encoder relevance gate. LLM calls are abstracted through `LLMClient` with local Ollama as default and cached Gemini as reference.
 - **Consequences:** Guarantees zero unverified claims reach the end user while maintaining predictable latency and auditability.
 
+## ADR-005: PyTorch Embedding Heads for Thematic Classification and Offline Precomputed Comparisons
+- **Context:** Online comparison across multi-candidate plans for 16 taxonomy themes is slow and expensive to compute on every page request. Additionally, chunks contain non-proposal text (diagnostics, boilerplate) that dilute thematic comparisons.
+- **Decision:** Train lightweight PyTorch MLP heads (`ThemeHead` and `ProposalHead`) directly on frozen 1024-d `BAAI/bge-m3` chunk embeddings to classify themes and flag actionable proposals. Use an offline pre-computation pipeline (`build-comparisons`) that filters proposal chunks, generates structured topic summaries per candidate and theme, verifies citations programmatically, and caches the results to disk (`data/comparisons/{theme}.json`).
+- **Consequences:** Near-instantaneous page loads in the Streamlit UI with 100% verified citations and zero risk of live LLM timeouts or hallucinated policy claims.
+
+
