@@ -30,12 +30,23 @@ class Reranker:
             if self.fp16 and "cuda" in self.device:
                 model_kwargs["torch_dtype"] = torch.float16
 
-            self._model = CrossEncoder(
-                self.model_name,
-                device=self.device,
-                max_length=512,
-                model_kwargs=model_kwargs,
-            )
+            try:
+                self._model = CrossEncoder(
+                    self.model_name,
+                    device=self.device,
+                    max_length=512,
+                    model_kwargs=model_kwargs,
+                )
+            except torch.cuda.OutOfMemoryError:
+                if torch.cuda.is_available():
+                    torch.cuda.empty_cache()
+                self.device = "cpu"
+                self.fp16 = False
+                self._model = CrossEncoder(
+                    self.model_name,
+                    device="cpu",
+                    max_length=512,
+                )
 
     def unload(self) -> None:
         if self._model is not None:
@@ -55,7 +66,15 @@ class Reranker:
         assert self._model is not None
 
         pairs = [(query, item.chunk.text) for item in items]
-        scores = self._model.predict(pairs, show_progress_bar=False)
+        try:
+            scores = self._model.predict(pairs, show_progress_bar=False)
+        except torch.cuda.OutOfMemoryError:
+            self.unload()
+            self.device = "cpu"
+            self.fp16 = False
+            self._load()
+            assert self._model is not None
+            scores = self._model.predict(pairs, show_progress_bar=False)
 
         for i, item in enumerate(items):
             item.rerank_score = float(scores[i])
