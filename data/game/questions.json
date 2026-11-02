@@ -1,0 +1,770 @@
+[
+  {
+    "id": "q_934c8573c35a2c92",
+    "masked_text": "Reduzir os custos diretos das operações financeiras começando pela redução do IOF, alinhando o Brasil às práticas dos países desenvolvidos.",
+    "original_text": "Reduzir os custos diretos das operações financeiras começando pela redução do IOF, alinhando o Brasil às práticas dos países desenvolvidos.",
+    "correct_candidate": "zema",
+    "theme": "economy_employment",
+    "source": {
+      "chunk_id": "934c8573c35a2c92",
+      "page": 18,
+      "section": "**_ROMEU ZEMA_** > RETIRAR O GOVERNO DE ONDE ELE NÃO É ESSENCIAL > DESENVOLVIMENTO ECONÔMICO > DERRUBAR UM DOS JUROS MAIS ALTOS DO MUNDO > **Reduzir os impostos dos empréstimos:**",
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_f8a8879ad516a4e3_55",
+    "masked_text": "Ampliamos a rede de hospitais universitários com a criação de [NÚMERO] novas unidades, inclusive onde esta infraestrutura não existia, como Acre e Rondônia. No próximo mandato, avançaremos na implantação de novos hospitais universitários e na sua articulação com o Agora tem Especialistas.\n\nAo priorizarmos a expansão da cobertura das creches, investirmos no ensino em tempo integral e criarmos mais oportunidades de acesso ao ensino técnico e superior, estaremos preparando nossas crianças e jovens para as exigências de um mundo em rápida transformação. A educação é o nosso pacto inegociável com o futuro, um investimento essencial para o desenvolvimento sustentável, inclusivo e soberano do Brasil.",
+    "original_text": "Ampliamos a rede de hospitais universitários com a criação de 13 novas unidades, inclusive onde esta infraestrutura não existia, como Acre e Rondônia. No próximo mandato, avançaremos na implantação de novos hospitais universitários e na sua articulação com o Agora tem Especialistas.\n\nAo priorizarmos a expansão da cobertura das creches, investirmos no ensino em tempo integral e criarmos mais oportunidades de acesso ao ensino técnico e superior, estaremos preparando nossas crianças e jovens para as exigências de um mundo em rápida transformação. A educação é o nosso pacto inegociável com o futuro, um investimento essencial para o desenvolvimento sustentável, inclusivo e soberano do Brasil.",
+    "correct_candidate": "lula",
+    "theme": "education",
+    "source": {
+      "chunk_id": "f8a8879ad516a4e3_55",
+      "page": 34,
+      "section": "Índice > **Gestão e Modernização do Estado** > **4. Garantir o Direito à Educação para Transformar Vidas e o País**",
+      "candidate_name": "Lula",
+      "party": "PT",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_8bbeef154156b8be",
+    "masked_text": "_energia abundante e barata é conta de luz menor e indústria de portas abertas_\n\nNosso objetivo é a segurança energética total ao menor preço possível para o consumidor. O Programa Nacional de Segurança Energética deverá ter foco em refino, processamento, escoamento e transporte de combustíveis e gás, permitir a exploração do gás não convencional ( _fracking_ ) com responsabilidade ambiental e cumprindo a lei, e expandir e modernizar a rede de transmissão, integrando novas fontes renováveis e reduzindo congestionamentos.\n\nE vamos transformar em energia e emprego a nossa riqueza de petróleo e gás. Foi o **governo [CANDIDATO] que sancionou a Nova Lei do Gás** , em 2021, quebrando o monopólio, abrindo o setor à concorrência e criando as condições para o preço do gás cair. Vamos dar continuidade a esse caminho,\n\n**destravando os investimentos em infraestrutura** que o país precisa: o Brasil produz cada vez mais gás no pré-sal, mas desperdiça parte dele por falta de escoamento, enquanto importa gás caro do exterior. Vamos **apoiar a**",
+    "original_text": "_energia abundante e barata é conta de luz menor e indústria de portas abertas_\n\nNosso objetivo é a segurança energética total ao menor preço possível para o consumidor. O Programa Nacional de Segurança Energética deverá ter foco em refino, processamento, escoamento e transporte de combustíveis e gás, permitir a exploração do gás não convencional ( _fracking_ ) com responsabilidade ambiental e cumprindo a lei, e expandir e modernizar a rede de transmissão, integrando novas fontes renováveis e reduzindo congestionamentos.\n\nE vamos transformar em energia e emprego a nossa riqueza de petróleo e gás. Foi o **governo Bolsonaro que sancionou a Nova Lei do Gás** , em 2021, quebrando o monopólio, abrindo o setor à concorrência e criando as condições para o preço do gás cair. Vamos dar continuidade a esse caminho,\n\n**destravando os investimentos em infraestrutura** que o país precisa: o Brasil produz cada vez mais gás no pré-sal, mas desperdiça parte dele por falta de escoamento, enquanto importa gás caro do exterior. Vamos **apoiar a**",
+    "correct_candidate": "flavio-bolsonaro",
+    "theme": "economy_employment",
+    "source": {
+      "chunk_id": "8bbeef154156b8be",
+      "page": 52,
+      "section": "**BRASIL QUE CRESCE** > **Energia**",
+      "candidate_name": "Flávio Bolsonaro",
+      "party": "PL",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_309926827dd629fe_29",
+    "masked_text": "Para superar a desigualdade na capacidade dos estados e municípios de prestar melhores serviços à população, buscaremos fortalecer ainda mais a cooperação e a governança federativa, por meio de instrumentos como compartilhamento de infraestrutura pública digital, formação de servidores e elaboração de estratégias nacionais. Como já fizemos na atual gestão, esta cooperação persistirá, orientada pelo princípio republicano.\n\nVamos dar sequência às medidas de controle e integridade da administração pública e ao combate à corrupção. O Plano de Integridade e Combate à Corrupção 2025–2027 representa um avanço institucional que será aprofundado, fortalecendo a prevenção, a investigação e a responsabilização de corruptos e corruptores, inclusive os do andar de cima, com pleno respeito à independência das instituições.\n\nPersistiremos, como no atual mandato, aprimorando as políticas e medidas de transparência. O Portal da Transparência receberá investimentos para evoluir para uma plataforma inteligente baseada em dados abertos e inteligência artificial. Fortaleceremos ainda mais organismos como a Ouvidoria-Geral da União e as consultas públicas, em laboratórios de inovação cívica, consultas digitais, uso de inteligência artificial, observatórios temáticos, fortalecendo uma nova cultura democrática baseada na participação da sociedade no combate à corrupção.",
+    "original_text": "Para superar a desigualdade na capacidade dos estados e municípios de prestar melhores serviços à população, buscaremos fortalecer ainda mais a cooperação e a governança federativa, por meio de instrumentos como compartilhamento de infraestrutura pública digital, formação de servidores e elaboração de estratégias nacionais. Como já fizemos na atual gestão, esta cooperação persistirá, orientada pelo princípio republicano.\n\nVamos dar sequência às medidas de controle e integridade da administração pública e ao combate à corrupção. O Plano de Integridade e Combate à Corrupção 2025–2027 representa um avanço institucional que será aprofundado, fortalecendo a prevenção, a investigação e a responsabilização de corruptos e corruptores, inclusive os do andar de cima, com pleno respeito à independência das instituições.\n\nPersistiremos, como no atual mandato, aprimorando as políticas e medidas de transparência. O Portal da Transparência receberá investimentos para evoluir para uma plataforma inteligente baseada em dados abertos e inteligência artificial. Fortaleceremos ainda mais organismos como a Ouvidoria-Geral da União e as consultas públicas, em laboratórios de inovação cívica, consultas digitais, uso de inteligência artificial, observatórios temáticos, fortalecendo uma nova cultura democrática baseada na participação da sociedade no combate à corrupção.",
+    "correct_candidate": "lula",
+    "theme": "political_institutional_reform",
+    "source": {
+      "chunk_id": "309926827dd629fe_29",
+      "page": 18,
+      "section": "Índice > **Gestão e Modernização do Estado**",
+      "candidate_name": "Lula",
+      "party": "PT",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_b499662fcfa4c44e_26",
+    "masked_text": "Queremos um país em que o poder seja exercido pelo povo, por meio de representantes eleitos e da participação social; em que o diálogo e a liberdade de opinião fortaleçam o debate democrático; e em que as instituições inspirem confiança, assegurando independência, harmonia e cooperação entre os Poderes em todos os níveis da Federação.",
+    "original_text": "Queremos um país em que o poder seja exercido pelo povo, por meio de representantes eleitos e da participação social; em que o diálogo e a liberdade de opinião fortaleçam o debate democrático; e em que as instituições inspirem confiança, assegurando independência, harmonia e cooperação entre os Poderes em todos os níveis da Federação.",
+    "correct_candidate": "lula",
+    "theme": "political_institutional_reform",
+    "source": {
+      "chunk_id": "b499662fcfa4c44e_26",
+      "page": 16,
+      "section": "Índice > **DIRETRIZES PROGRAMÁTICAS** > **1. Fortalecer a Democracia, a Participação Social e Modernizar o Estado**",
+      "candidate_name": "Lula",
+      "party": "PT",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_e2649e0f55820572",
+    "masked_text": "- **Quarentena de 1 ano** para que Ministros de Estado possam ser indicados ao STF.",
+    "original_text": "- **Quarentena de 1 ano** para que Ministros de Estado possam ser indicados ao STF.",
+    "correct_candidate": "flavio-bolsonaro",
+    "theme": "political_institutional_reform",
+    "source": {
+      "chunk_id": "e2649e0f55820572",
+      "page": 65,
+      "section": "**BRASIL QUE CUMPRE A CONSTITUIÇÃO** > **Reforma do Judiciário: o STF como Corte Constitucional**",
+      "candidate_name": "Flávio Bolsonaro",
+      "party": "PL",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_19559cbdd355dec1",
+    "masked_text": "Resgatar a tradição de um Brasil respeitado e independente, capaz de auxiliar na mediação de disputas e conflitos, sobretudo no entorno regional, que ameaçam a ordem e a paz internacional.",
+    "original_text": "Resgatar a tradição de um Brasil respeitado e independente, capaz de auxiliar na mediação de disputas e conflitos, sobretudo no entorno regional, que ameaçam a ordem e a paz internacional.",
+    "correct_candidate": "zema",
+    "theme": "foreign_policy_defense",
+    "source": {
+      "chunk_id": "19559cbdd355dec1",
+      "page": 37,
+      "section": "**_ROMEU ZEMA_** > RECUPERAR A CREDIBILIDADE E A INFLUÊNCIA DO BRASIL NO MUNDO > **Recuperar o prestígio e a credibilidade da diplomacia brasileira, preservando a nossa independência para mediar disputas e conflitos que ameaçam a ordem e a paz internacional:**",
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_4f18bebc88219379_97",
+    "masked_text": "para nossa população. Já ampliamos para 45% o percentual da alimentação escolar a ser comprada da agricultura familiar. E elevamos para 80% a parcela da alimentação escolar composta por alimentos in natura ou minimamente processados. No próximo mandato, continuaremos apoiando estados e municípios para cumprirem estes percentuais, inclusive por meio de soluções tecnológicas, como a plataforma Contrata+Brasil. Vamos também manter regras de publicidade que evitem a indução do consumo de produtos nocivos à saúde. Ao regulamentar a reforma tributária, vamos, por meio do Imposto Seletivo, desestimular produtos nocivos à saúde.\n\nA agricultura familiar contou, ao longo do atual mandato do [CANDIDATO], com políticas consistentes com sua importância para o Brasil. O crédito disponibilizado por meio do Pronaf foi, ano após ano, recorde, e buscou atender às diferentes necessidades da agricultura familiar. No próximo mandato, vamos assegurar que quem alimenta o Brasil continue a ter condições adequadas para produzir e prosperar.\n\nQueremos um país que garanta segurança alimentar, fortaleça sua produção agropecuária e agroindustrial, promova a inclusão produtiva no meio rural, fortaleça a agricultura familiar, agregue valor às exportações, preserve o meio ambiente e assegure alimentos de qualidade a preços acessíveis. Um Brasil competitivo, inovador e sustentável, capaz de produzir riqueza, combater a fome e ampliar sua presença nos mercados internacionais.",
+    "original_text": "para nossa população. Já ampliamos para 45% o percentual da alimentação escolar a ser comprada da agricultura familiar. E elevamos para 80% a parcela da alimentação escolar composta por alimentos in natura ou minimamente processados. No próximo mandato, continuaremos apoiando estados e municípios para cumprirem estes percentuais, inclusive por meio de soluções tecnológicas, como a plataforma Contrata+Brasil. Vamos também manter regras de publicidade que evitem a indução do consumo de produtos nocivos à saúde. Ao regulamentar a reforma tributária, vamos, por meio do Imposto Seletivo, desestimular produtos nocivos à saúde.\n\nA agricultura familiar contou, ao longo do atual mandato do Presidente Lula, com políticas consistentes com sua importância para o Brasil. O crédito disponibilizado por meio do Pronaf foi, ano após ano, recorde, e buscou atender às diferentes necessidades da agricultura familiar. No próximo mandato, vamos assegurar que quem alimenta o Brasil continue a ter condições adequadas para produzir e prosperar.\n\nQueremos um país que garanta segurança alimentar, fortaleça sua produção agropecuária e agroindustrial, promova a inclusão produtiva no meio rural, fortaleça a agricultura familiar, agregue valor às exportações, preserve o meio ambiente e assegure alimentos de qualidade a preços acessíveis. Um Brasil competitivo, inovador e sustentável, capaz de produzir riqueza, combater a fome e ampliar sua presença nos mercados internacionais.",
+    "correct_candidate": "lula",
+    "theme": "agriculture_agrarian",
+    "source": {
+      "chunk_id": "4f18bebc88219379_97",
+      "page": 59,
+      "section": "Índice > **Micro, pequenas e médias empresas** > **9. Segurança alimentar e produção agrícola**",
+      "candidate_name": "Lula",
+      "party": "PT",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_5204fff550b7d424_80",
+    "masked_text": "O crescimento sustentado depende da nossa capacidade de continuar mobilizando as potencialidades da economia brasileira e suas principais frentes de expansão: os investimentos produtivos públicos e privados, puxados pela ampliação e qualificação das infraestruturas logísticas, urbanas e sociais; a transformação ecológica, utilizando de forma ambientalmente sustentável os recursos naturais estratégicos com inovações e adensamento das cadeias industriais e proteção dos bens de uso comum; a mobilização da capacidade produtiva para atender as prioridades sociais e a força do nosso mercado interno com potencial de produção e consumo em massa.",
+    "original_text": "O crescimento sustentado depende da nossa capacidade de continuar mobilizando as potencialidades da economia brasileira e suas principais frentes de expansão: os investimentos produtivos públicos e privados, puxados pela ampliação e qualificação das infraestruturas logísticas, urbanas e sociais; a transformação ecológica, utilizando de forma ambientalmente sustentável os recursos naturais estratégicos com inovações e adensamento das cadeias industriais e proteção dos bens de uso comum; a mobilização da capacidade produtiva para atender as prioridades sociais e a força do nosso mercado interno com potencial de produção e consumo em massa.",
+    "correct_candidate": "lula",
+    "theme": "infrastructure_transport",
+    "source": {
+      "chunk_id": "5204fff550b7d424_80",
+      "page": 48,
+      "section": "Índice > **Esporte** > **8. Promover uma Economia Mais Sustentável, Produtiva e Digital, Para Todas e Todos**",
+      "candidate_name": "Lula",
+      "party": "PT",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_f5a02cf90efc658a",
+    "masked_text": "Garantir a paz, o desenvolvimento e a soberania do Brasil requer uma política de defesa e segurança nacional com visão de longo prazo, capaz de articular suas diferentes dimensões de forma coerente e de priorizar ações nas frentes em que existirem as maiores vulnerabilidades do país, garantindo a dissuasão de riscos.\n\nEsse desafio é especialmente relevante em um mundo marcado por uma rápida reconfiguração geopolítica e conflitos potencializados pelo avanço tecnológico, que multiplicam e sofisticam as ameaças. Pela sua posição geográfica, com fronteiras que tocam quase todos os países da América do Sul e exposição direta às crises regionais, o Brasil tem preocupações relevantes no campo da Defesa.\n\nPara concretizar seus objetivos estratégicos, o Brasil depende de capacidades e competências de defesa e inteligência que permitam ao país antecipar cenários, tomar decisões e dispor de suprimentos essenciais para proteger o país de ameaças e crises. A segurança das fronteiras torna-se ainda mais urgente diante do avanço do crime organizado transnacional e da instabilidade no entorno regional. A segurança cibernética é um desafio importante da modernidade, pois a vulnerabilidade nessa área amplia os riscos de interferência externa e de perda de controle sobre infraestrutura crítica.",
+    "original_text": "Garantir a paz, o desenvolvimento e a soberania do Brasil requer uma política de defesa e segurança nacional com visão de longo prazo, capaz de articular suas diferentes dimensões de forma coerente e de priorizar ações nas frentes em que existirem as maiores vulnerabilidades do país, garantindo a dissuasão de riscos.\n\nEsse desafio é especialmente relevante em um mundo marcado por uma rápida reconfiguração geopolítica e conflitos potencializados pelo avanço tecnológico, que multiplicam e sofisticam as ameaças. Pela sua posição geográfica, com fronteiras que tocam quase todos os países da América do Sul e exposição direta às crises regionais, o Brasil tem preocupações relevantes no campo da Defesa.\n\nPara concretizar seus objetivos estratégicos, o Brasil depende de capacidades e competências de defesa e inteligência que permitam ao país antecipar cenários, tomar decisões e dispor de suprimentos essenciais para proteger o país de ameaças e crises. A segurança das fronteiras torna-se ainda mais urgente diante do avanço do crime organizado transnacional e da instabilidade no entorno regional. A segurança cibernética é um desafio importante da modernidade, pois a vulnerabilidade nessa área amplia os riscos de interferência externa e de perda de controle sobre infraestrutura crítica.",
+    "correct_candidate": "zema",
+    "theme": "public_security",
+    "source": {
+      "chunk_id": "f5a02cf90efc658a",
+      "page": 77,
+      "section": "**_ROMEU ZEMA_** > PROFISSIONALIZAR A GESTÃO E A GOVERNANÇA DO TURISMO > DEFESA E SEGURANÇA NACIONAL",
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_3c9ed0c56e4afbc8",
+    "masked_text": "E, ao mesmo tempo, vamos **ampliar as alternativas de renda a partir da floresta preservada** , apoiando cadeias produtivas sustentáveis, manejo responsável, bioeconomia e agregação de valor aos produtos da biodiversidade. Preservar a Amazônia exige combater o crime, mas exige também dar à sua população um caminho real de desenvolvimento e de vida melhor.\n\nPara que isso funcione, o Estado precisa ser ágil e integrado. Vamos **eliminar superposições entre Ibama, Funai e ICMBio** , dando eficiência à fiscalização, e exigir **transparência de financiadores e de projetos das ONGs** que recebem recursos internacionais e judicializam ações contra a União, porque onde há dinheiro estrangeiro movendo decisões sobre o território brasileiro há riscos ao interesse nacional, sobre os quais o cidadão brasileiro deve estar informado.",
+    "original_text": "E, ao mesmo tempo, vamos **ampliar as alternativas de renda a partir da floresta preservada** , apoiando cadeias produtivas sustentáveis, manejo responsável, bioeconomia e agregação de valor aos produtos da biodiversidade. Preservar a Amazônia exige combater o crime, mas exige também dar à sua população um caminho real de desenvolvimento e de vida melhor.\n\nPara que isso funcione, o Estado precisa ser ágil e integrado. Vamos **eliminar superposições entre Ibama, Funai e ICMBio** , dando eficiência à fiscalização, e exigir **transparência de financiadores e de projetos das ONGs** que recebem recursos internacionais e judicializam ações contra a União, porque onde há dinheiro estrangeiro movendo decisões sobre o território brasileiro há riscos ao interesse nacional, sobre os quais o cidadão brasileiro deve estar informado.",
+    "correct_candidate": "flavio-bolsonaro",
+    "theme": "environment_climate",
+    "source": {
+      "chunk_id": "3c9ed0c56e4afbc8",
+      "page": 59,
+      "section": "**BRASIL QUE CRESCE** > **Meio ambiente: o ativo verde do Brasil**",
+      "candidate_name": "Flávio Bolsonaro",
+      "party": "PL",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_14cb9b9ca3a54e03",
+    "masked_text": "_o governo se antecipa à sua necessidade_\n\nA inteligência artificial não precisa ser uma abstração distante. Bem usada pelo Estado, ela é o que permite que o governo antecipe a necessidade do cidadão, em vez de esperar que ele descubra sozinho a porta certa.\n\nAssistentes automatizados vão **indicar a cada brasileiro os serviços e benefícios a que ele tem direito** e o caminho para obtê-los, sem que ele precise descobrir sozinho a qual órgão recorrer. A **ClarIA** , apresentada no Brasil por Elas, acompanhará cada cidadão em sua jornada. E um **aplicativo de companhia e alerta** dará mais segurança a quem vive sozinho na terceira idade.\n\nO objetivo é simples: que o cidadão precise saber cada vez menos sobre como o governo funciona por dentro para conseguir o que precisa dele.",
+    "original_text": "_o governo se antecipa à sua necessidade_\n\nA inteligência artificial não precisa ser uma abstração distante. Bem usada pelo Estado, ela é o que permite que o governo antecipe a necessidade do cidadão, em vez de esperar que ele descubra sozinho a porta certa.\n\nAssistentes automatizados vão **indicar a cada brasileiro os serviços e benefícios a que ele tem direito** e o caminho para obtê-los, sem que ele precise descobrir sozinho a qual órgão recorrer. A **ClarIA** , apresentada no Brasil por Elas, acompanhará cada cidadão em sua jornada. E um **aplicativo de companhia e alerta** dará mais segurança a quem vive sozinho na terceira idade.\n\nO objetivo é simples: que o cidadão precise saber cada vez menos sobre como o governo funciona por dentro para conseguir o que precisa dele.",
+    "correct_candidate": "flavio-bolsonaro",
+    "theme": "public_security",
+    "source": {
+      "chunk_id": "14cb9b9ca3a54e03",
+      "page": 25,
+      "section": "**BRASIL SEM FILA** > **Inteligência artificial a serviço do cidadão**",
+      "candidate_name": "Flávio Bolsonaro",
+      "party": "PL",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_8088ab8d876e959f_4",
+    "masked_text": "O que nos move são os sonhos do povo brasileiro.\n\n<!-- Start of picture text -->\n\n“steel ot<br>Se ae<br>6.pe ~<br>f<br><!-- End of picture text -->\n\n**4**\n\nE: ESÓViI ]",
+    "original_text": "O que nos move são os sonhos do povo brasileiro.\n\n<!-- Start of picture text -->\n\n“steel ot<br>Se ae<br>6.pe ~<br>f<br><!-- End of picture text -->\n\n**4**\n\nE: ESÓViI ]",
+    "correct_candidate": "lula",
+    "theme": "housing_sanitation",
+    "source": {
+      "chunk_id": "8088ab8d876e959f_4",
+      "page": 4,
+      "section": "Índice",
+      "candidate_name": "Lula",
+      "party": "PT",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_8f365ef371436484_63",
+    "masked_text": "Permaneceremos comprometidos com a saúde integral das mulheres em todas as fases da vida. Continuaremos reforçando a cobertura de exames e tratamento, incluindo o diagnóstico precoce dos cânceres de mama e do colo do útero, bem como os cuidados para mulheres que sofrem de endometriose e outras condições ginecológicas crônicas. Fortaleceremos o planejamento reprodutivo ampliando o acesso a métodos contraceptivos modernos e de longa duração, a serem distribuídos gratuitamente no SUS, como fizemos com o Implanom. Fortaleceremos, também, o Programa Dignidade Menstrual, com acesso aos insumos essenciais para a saúde menstrual – absorventes e medicamentos. A maternidade segura continuará sendo um compromisso central do SUS, com\n\n**38**\n\nintensificação da redução da mortalidade materna e atenção específica para mulheres negras, que seguem as mais afetadas por óbitos evitáveis. O acesso oportuno ao parto, especialmente para mulheres de áreas rurais, do campo, da floresta e das águas também será fortalecido. Fortaleceremos o Samu para atuação integrada com a Rede Alyne, as casas de gestantes próximas às maternidades, ambulância perinatal e enfermeiras obstétricas na Amazônia Legal.",
+    "original_text": "Permaneceremos comprometidos com a saúde integral das mulheres em todas as fases da vida. Continuaremos reforçando a cobertura de exames e tratamento, incluindo o diagnóstico precoce dos cânceres de mama e do colo do útero, bem como os cuidados para mulheres que sofrem de endometriose e outras condições ginecológicas crônicas. Fortaleceremos o planejamento reprodutivo ampliando o acesso a métodos contraceptivos modernos e de longa duração, a serem distribuídos gratuitamente no SUS, como fizemos com o Implanom. Fortaleceremos, também, o Programa Dignidade Menstrual, com acesso aos insumos essenciais para a saúde menstrual – absorventes e medicamentos. A maternidade segura continuará sendo um compromisso central do SUS, com\n\n**38**\n\nintensificação da redução da mortalidade materna e atenção específica para mulheres negras, que seguem as mais afetadas por óbitos evitáveis. O acesso oportuno ao parto, especialmente para mulheres de áreas rurais, do campo, da floresta e das águas também será fortalecido. Fortaleceremos o Samu para atuação integrada com a Rede Alyne, as casas de gestantes próximas às maternidades, ambulância perinatal e enfermeiras obstétricas na Amazônia Legal.",
+    "correct_candidate": "lula",
+    "theme": "health",
+    "source": {
+      "chunk_id": "8f365ef371436484_63",
+      "page": 38,
+      "section": "Índice > **Gestão e Modernização do Estado** > **5. Fortalecer a saúde com equidade, inovação e soberania**",
+      "candidate_name": "Lula",
+      "party": "PT",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_7015ab1edbc14b2f",
+    "masked_text": "Ampliar a oferta de ensino integral por meio de financiamento ao EMI e parcerias com organizações privadas, condicionadas a critérios de qualidade e resultados educacionais.",
+    "original_text": "Ampliar a oferta de ensino integral por meio de financiamento ao EMI e parcerias com organizações privadas, condicionadas a critérios de qualidade e resultados educacionais.",
+    "correct_candidate": "zema",
+    "theme": "education",
+    "source": {
+      "chunk_id": "7015ab1edbc14b2f",
+      "page": 51,
+      "section": "**_ROMEU ZEMA_** > TORNAR A APRENDIZAGEM DOS ESTUDANTES A PRIORIDADE DA EDUCAÇÃO BÁSICA > **Ampliar a oferta de ensino integral com foco em aprendizagem e desenvolvimento:**",
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_7df0dddbbb058913_32",
+    "masked_text": "Vamos acelerar a implementação da Política Nacional de Equidade, Educação para as Relações Étnico-Raciais e Educação Escolar Quilombola (PNEERQ). Implantamos o primeiro campus quilombo dos Institutos Federais, em Minas Nova, e teremos outros mais.\n\nTemos orgulho da retomada do processo de titulação de territórios quilombolas, que permitiu, desde 2023, a expedição de 65 titulações e assinatura de 72 decretos de desapropriação por interesse social, recorde histórico. Vamos dar continuidade a este processo de reconhecimento do direito ao território, buscando acelerar os procedimentos e garantir que sejam acompanhados de políticas de desenvolvimento territorial.\n\nA criação do inédito Ministério dos Povos Indígenas retomou o compromisso do Estado com os povos indígenas. Homologamos 20 novas terras indígenas, somando cerca de 3,2 milhões de hectares de terras protegidas em 11 estados. Publicamos 21 Portarias declaratórias terras indígenas. Realizamos desintrusão em 9 terras, retirando invasores e asseguro o usofruto dos povos indígenas. Na terra Yanomami enfrentamos a emergência em saúde e combatemos o garimpo ilegal, que foi reduzido em 99%.",
+    "original_text": "Vamos acelerar a implementação da Política Nacional de Equidade, Educação para as Relações Étnico-Raciais e Educação Escolar Quilombola (PNEERQ). Implantamos o primeiro campus quilombo dos Institutos Federais, em Minas Nova, e teremos outros mais.\n\nTemos orgulho da retomada do processo de titulação de territórios quilombolas, que permitiu, desde 2023, a expedição de 65 titulações e assinatura de 72 decretos de desapropriação por interesse social, recorde histórico. Vamos dar continuidade a este processo de reconhecimento do direito ao território, buscando acelerar os procedimentos e garantir que sejam acompanhados de políticas de desenvolvimento territorial.\n\nA criação do inédito Ministério dos Povos Indígenas retomou o compromisso do Estado com os povos indígenas. Homologamos 20 novas terras indígenas, somando cerca de 3,2 milhões de hectares de terras protegidas em 11 estados. Publicamos 21 Portarias declaratórias terras indígenas. Realizamos desintrusão em 9 terras, retirando invasores e asseguro o usofruto dos povos indígenas. Na terra Yanomami enfrentamos a emergência em saúde e combatemos o garimpo ilegal, que foi reduzido em 99%.",
+    "correct_candidate": "lula",
+    "theme": "education",
+    "source": {
+      "chunk_id": "7df0dddbbb058913_32",
+      "page": 20,
+      "section": "Índice > **Gestão e Modernização do Estado** > **2. Combater as desigualdades**",
+      "candidate_name": "Lula",
+      "party": "PT",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_9f348d034a847c5b",
+    "masked_text": "Garantir às comunidades indígenas o pleno direito de exploração econômica de suas terras, permitindo e regulamentando o exercício de atividades como agricultura, pecuária, extrativismo e turismo.",
+    "original_text": "Garantir às comunidades indígenas o pleno direito de exploração econômica de suas terras, permitindo e regulamentando o exercício de atividades como agricultura, pecuária, extrativismo e turismo.",
+    "correct_candidate": "zema",
+    "theme": "agriculture_agrarian",
+    "source": {
+      "chunk_id": "9f348d034a847c5b",
+      "page": 25,
+      "section": "**_ROMEU ZEMA_** > AMPLIAR A LIBERDADE DE TRABALHO > **Garantir aos indígenas o direito de trabalhar e prosperar com o seu trabalho:**",
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_a0ebd7dea050df0e_23",
+    "masked_text": "Para produzir desenvolvimento, essas potencialidades precisam ser articuladas com planejamento democrático, inteligência estratégica e soberania nacional. Precisam estar integradas ao combate às discriminações, condição essencial para o desenvolvimento democrático do Brasil. Precisam caminhar junto com a reafirmação de nossa luta pela redução de todas as dimensões da desigualdade. Precisa assegurar a defesa da vida, garantindo segurança para a população brasileira.\n\nFizemos muito, e é preciso fazer ainda mais. E é por isso que queremos continuar governando o Brasil, porque a tarefa de realizar as reformas estruturais necessárias para o país atingir um [PARTIDO] patamar de civilidade e implementar um verdadeiro projeto nacional de desenvolvimento segue em curso.\n\n**14**",
+    "original_text": "Para produzir desenvolvimento, essas potencialidades precisam ser articuladas com planejamento democrático, inteligência estratégica e soberania nacional. Precisam estar integradas ao combate às discriminações, condição essencial para o desenvolvimento democrático do Brasil. Precisam caminhar junto com a reafirmação de nossa luta pela redução de todas as dimensões da desigualdade. Precisa assegurar a defesa da vida, garantindo segurança para a população brasileira.\n\nFizemos muito, e é preciso fazer ainda mais. E é por isso que queremos continuar governando o Brasil, porque a tarefa de realizar as reformas estruturais necessárias para o país atingir um novo patamar de civilidade e implementar um verdadeiro projeto nacional de desenvolvimento segue em curso.\n\n**14**",
+    "correct_candidate": "lula",
+    "theme": "foreign_policy_defense",
+    "source": {
+      "chunk_id": "a0ebd7dea050df0e_23",
+      "page": 14,
+      "section": "Índice > **COMPROMISSO COM O PROJETO DE NAÇÃO**",
+      "candidate_name": "Lula",
+      "party": "PT",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_6874886e6d7c75a8",
+    "masked_text": "Enquanto isso, a maioria dos servidores, sobretudo os que atendem a população na ponta, enfrentam salários achatados, às vezes atrasados, chefias por indicação política e falta de infraestrutura para trabalhar. Na estrutura, o atual governo ampliou a máquina de 23 para 38 ministérios, o maior número da América Latina, multiplicando cargos, sobrepondo funções e tornando cada decisão mais lenta.\n\nCada uma dessas falhas custa caro ao contribuinte, rouba o tempo de quem só queria resolver a vida sem enfrentar fila e desperdiça o esforço do bom servidor que quer inovar e ser reconhecido. Reformar a administração pública é reorganizar o Estado para que custe menos, entregue mais, funcione para todos e valorize quem serve bem. Essa transformação precisa avançar em três eixos centrais:",
+    "original_text": "Enquanto isso, a maioria dos servidores, sobretudo os que atendem a população na ponta, enfrentam salários achatados, às vezes atrasados, chefias por indicação política e falta de infraestrutura para trabalhar. Na estrutura, o atual governo ampliou a máquina de 23 para 38 ministérios, o maior número da América Latina, multiplicando cargos, sobrepondo funções e tornando cada decisão mais lenta.\n\nCada uma dessas falhas custa caro ao contribuinte, rouba o tempo de quem só queria resolver a vida sem enfrentar fila e desperdiça o esforço do bom servidor que quer inovar e ser reconhecido. Reformar a administração pública é reorganizar o Estado para que custe menos, entregue mais, funcione para todos e valorize quem serve bem. Essa transformação precisa avançar em três eixos centrais:",
+    "correct_candidate": "zema",
+    "theme": "political_institutional_reform",
+    "source": {
+      "chunk_id": "6874886e6d7c75a8",
+      "page": 39,
+      "section": "**_ROMEU ZEMA_** > COMBATER AS AMEAÇAS QUE CRUZAM FRONTEIRAS > GESTÃO PÚBLICA E EFICIÊNCIA NO GOVERNO",
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_f5829d0dcb62d036_81",
+    "masked_text": "Vamos assegurar que a política econômica siga promovendo o crescimento e que ele continue se traduzindo em melhoria real das condições de vida da população. É preciso sustentar esse crescimento, ano após ano, década após década.\n\nPara isso, vamos elevar a taxa de investimento da economia. Ampliar os investimentos em infraestrutura logística, para dar mais competitividade à produção nacional, e em infraestrutura social, para aprimorar os serviços e os cuidados básicos prestados à população. Também continuaremos a incentivar os investimentos privados na indústria, com foco em inovação e em setores portadores de futuro, para que o Brasil avance posições na corrida tecnológica global.\n\nAo investir em infraestrutura, indústria e crédito produtivo, o Estado induz o aumento da produtividade e o adensamento produtivo, contribuindo para o crescimento sustentável da economia, com postos de trabalho de qualidade.\n\n**48**\n\nA taxa de juros é hoje o que a inflação foi no passado no Brasil: promove concentração de renda e desorganiza a nossa economia. Para impulsionar ainda mais os investimentos produtivos e o crescimento econômico de longo prazo, vamos criar as condições para uma redução sustentada das taxas de juros, com inflação controlada e assegurando uma política fiscal responsável. Para isso, manteremos o [PARTIDO] arcabouço fiscal, que controlou o crescimento das despesas sem prejudicar as políticas sociais e permitiu uma redução significativa do déficit primário.",
+    "original_text": "Vamos assegurar que a política econômica siga promovendo o crescimento e que ele continue se traduzindo em melhoria real das condições de vida da população. É preciso sustentar esse crescimento, ano após ano, década após década.\n\nPara isso, vamos elevar a taxa de investimento da economia. Ampliar os investimentos em infraestrutura logística, para dar mais competitividade à produção nacional, e em infraestrutura social, para aprimorar os serviços e os cuidados básicos prestados à população. Também continuaremos a incentivar os investimentos privados na indústria, com foco em inovação e em setores portadores de futuro, para que o Brasil avance posições na corrida tecnológica global.\n\nAo investir em infraestrutura, indústria e crédito produtivo, o Estado induz o aumento da produtividade e o adensamento produtivo, contribuindo para o crescimento sustentável da economia, com postos de trabalho de qualidade.\n\n**48**\n\nA taxa de juros é hoje o que a inflação foi no passado no Brasil: promove concentração de renda e desorganiza a nossa economia. Para impulsionar ainda mais os investimentos produtivos e o crescimento econômico de longo prazo, vamos criar as condições para uma redução sustentada das taxas de juros, com inflação controlada e assegurando uma política fiscal responsável. Para isso, manteremos o novo arcabouço fiscal, que controlou o crescimento das despesas sem prejudicar as políticas sociais e permitiu uma redução significativa do déficit primário.",
+    "correct_candidate": "lula",
+    "theme": "economy_employment",
+    "source": {
+      "chunk_id": "f5829d0dcb62d036_81",
+      "page": 48,
+      "section": "Índice > **Crescimento com Inclusão e Estabilidade**",
+      "candidate_name": "Lula",
+      "party": "PT",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_41df940d4d43d64b_45",
+    "masked_text": "As medidas de enfrentamento ao crime organizado, contudo, requerem também ações que consolidem a presença do Estado no território. Com repressão qualificada aos grupos criminosos e participação ativa das comunidades locais, priorizaremos investimentos continuados na urbanização de favelas e periferias, na requalificação de espaços públicos e na ampliação do acesso a serviços públicos essenciais para estimular atividades econômicas lícitas e reduzir mercados explorados pelo crime organizado.\n\nConsolidaremos o Sistema de Inteligência de Segurança Pública e Justiça Criminal, modernizaremos o SINESP e a Infoseg e ampliaremos as Forças Integradas de Combate ao Crime Organizado (FICCOs).\n\nA revogação dos decretos editados no governo anterior, que facilitavam o acesso a armas de fogo, foi uma medida acertada. Por isso, manteremos uma política de controle de armas e munições, fundamental para reduzir a violência e fortalecer uma política democrática de segurança pública. Aprimoraremos os mecanismos de rastreabilidade de armas e munições e reforçaremos a capacidade de fiscalização da Polícia Federal e do Exército sobre empresas de segurança privada, defesa pessoal e registros de caçadores, atiradores e colecionadores.",
+    "original_text": "As medidas de enfrentamento ao crime organizado, contudo, requerem também ações que consolidem a presença do Estado no território. Com repressão qualificada aos grupos criminosos e participação ativa das comunidades locais, priorizaremos investimentos continuados na urbanização de favelas e periferias, na requalificação de espaços públicos e na ampliação do acesso a serviços públicos essenciais para estimular atividades econômicas lícitas e reduzir mercados explorados pelo crime organizado.\n\nConsolidaremos o Sistema de Inteligência de Segurança Pública e Justiça Criminal, modernizaremos o SINESP e a Infoseg e ampliaremos as Forças Integradas de Combate ao Crime Organizado (FICCOs).\n\nA revogação dos decretos editados no governo anterior, que facilitavam o acesso a armas de fogo, foi uma medida acertada. Por isso, manteremos uma política de controle de armas e munições, fundamental para reduzir a violência e fortalecer uma política democrática de segurança pública. Aprimoraremos os mecanismos de rastreabilidade de armas e munições e reforçaremos a capacidade de fiscalização da Polícia Federal e do Exército sobre empresas de segurança privada, defesa pessoal e registros de caçadores, atiradores e colecionadores.",
+    "correct_candidate": "lula",
+    "theme": "public_security",
+    "source": {
+      "chunk_id": "41df940d4d43d64b_45",
+      "page": 28,
+      "section": "Índice > **Gestão e Modernização do Estado** > **3. Proteger a vida com uma segurança pública mais eficiente e integrada**",
+      "candidate_name": "Lula",
+      "party": "PT",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_808598532a745190",
+    "masked_text": "Condicionar os repasses federais às Instituições de Longa Permanência para Idosos (ILPIs) à adoção de procedimentos de fiscalização e à capacitação de suas equipes, garantindo tratamento digno aos idosos que dependem dessas instituições.",
+    "original_text": "Condicionar os repasses federais às Instituições de Longa Permanência para Idosos (ILPIs) à adoção de procedimentos de fiscalização e à capacitação de suas equipes, garantindo tratamento digno aos idosos que dependem dessas instituições.",
+    "correct_candidate": "zema",
+    "theme": "taxes_fiscal",
+    "source": {
+      "chunk_id": "808598532a745190",
+      "page": 65,
+      "section": "**_ROMEU ZEMA_** > PROTEGER AS PESSOAS EM SITUAÇÃO DE VULNERABILIDADE > **Garantir a qualidade dos serviços de cuidado a idosos em Instituições de Longa Permanência para Idosos:**",
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_2afdef7437afa3b0",
+    "masked_text": "No **ensino superior** , vamos transferir a governança para o **Ministério da Ciência, Tecnologia e Inovações** , unificando ciência e ensino superior sob o mesmo teto. A **CAPES e o CNPq** passarão a priorizar o **impacto produtivo, a inovação e a transferência de tecnologia** , para que a pesquisa feita na universidade chegue à indústria e vire produto, emprego e renda, em vez de ficar na estante. E os **cursos de pós-graduação voltados ao mercado** , o _lato_\n\n_sensu_ , vão aproximar empresas e universidades: as instituições de ensino poderão **receber recursos em troca da formação dos profissionais** de que o país precisa, premiando quem forma para o emprego que existe.\n\nVamos também aprimorar o financiamento estudantil. O modelo atual afasta o jovem de baixa renda, que desiste da faculdade com medo de terminar o curso afogado em dívida, antes mesmo do primeiro emprego. Em lugar dele, vamos adotar o **Empréstimo Contingente à Renda** : o estudante só começa a pagar quando estiver empregado e ganhando, o valor da parcela é proporcional ao que ele recebe e o prazo é bem mais longo. Estudar deixa de ser uma aposta arriscada e volta a ser o caminho seguro para subir na vida.",
+    "original_text": "No **ensino superior** , vamos transferir a governança para o **Ministério da Ciência, Tecnologia e Inovações** , unificando ciência e ensino superior sob o mesmo teto. A **CAPES e o CNPq** passarão a priorizar o **impacto produtivo, a inovação e a transferência de tecnologia** , para que a pesquisa feita na universidade chegue à indústria e vire produto, emprego e renda, em vez de ficar na estante. E os **cursos de pós-graduação voltados ao mercado** , o _lato_\n\n_sensu_ , vão aproximar empresas e universidades: as instituições de ensino poderão **receber recursos em troca da formação dos profissionais** de que o país precisa, premiando quem forma para o emprego que existe.\n\nVamos também aprimorar o financiamento estudantil. O modelo atual afasta o jovem de baixa renda, que desiste da faculdade com medo de terminar o curso afogado em dívida, antes mesmo do primeiro emprego. Em lugar dele, vamos adotar o **Empréstimo Contingente à Renda** : o estudante só começa a pagar quando estiver empregado e ganhando, o valor da parcela é proporcional ao que ele recebe e o prazo é bem mais longo. Estudar deixa de ser uma aposta arriscada e volta a ser o caminho seguro para subir na vida.",
+    "correct_candidate": "flavio-bolsonaro",
+    "theme": "science_technology_innovation",
+    "source": {
+      "chunk_id": "2afdef7437afa3b0",
+      "page": 36,
+      "section": "**BRASIL QUE PREPARA** > **Preparar para o trabalho que existe**",
+      "candidate_name": "Flávio Bolsonaro",
+      "party": "PL",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_e4c7397ca8562875",
+    "masked_text": "Usar tecnologia, parcerias e soluções já desenvolvidas pelo mercado, capacitando gestores para usarem essas ferramentas existentes e acelerar a prestação dos serviços públicos.",
+    "original_text": "Usar tecnologia, parcerias e soluções já desenvolvidas pelo mercado, capacitando gestores para usarem essas ferramentas existentes e acelerar a prestação dos serviços públicos.",
+    "correct_candidate": "zema",
+    "theme": "science_technology_innovation",
+    "source": {
+      "chunk_id": "e4c7397ca8562875",
+      "page": 41,
+      "section": "**_ROMEU ZEMA_** > TORNAR O ESTADO DIGITAL E TRANSPARENTE > **Trazer a inovação do setor privado para dentro do governo:**",
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_c24bbf7ee4df650f",
+    "masked_text": "**outorgas** , cujo prazo médio hoje é de 24 meses, desenvolver **polos de irrigação no Matopiba e no semiárido nordestino** e expandir a **água de reuso** para os períodos de estiagem.\n\nVamos também transformar o campo em fonte de energia limpa. Vamos **implementar as metas do combustível sustentável de aviação previstas em lei a partir de 2027** , com coordenação permanente entre os ministérios da Agricultura e de Minas e Energia, e **articular o Plano Safra com incentivos à produção de biomassa** .\n\nVamos consolidar o Cadastro Ambiental Rural e ampliar o pagamento por serviços ambientais para conservação e restauração, de modo que o produtor que preserva a vegetação nativa e recupera áreas degradadas seja reconhecido como parceiro da conservação, e não como suspeito.",
+    "original_text": "**outorgas** , cujo prazo médio hoje é de 24 meses, desenvolver **polos de irrigação no Matopiba e no semiárido nordestino** e expandir a **água de reuso** para os períodos de estiagem.\n\nVamos também transformar o campo em fonte de energia limpa. Vamos **implementar as metas do combustível sustentável de aviação previstas em lei a partir de 2027** , com coordenação permanente entre os ministérios da Agricultura e de Minas e Energia, e **articular o Plano Safra com incentivos à produção de biomassa** .\n\nVamos consolidar o Cadastro Ambiental Rural e ampliar o pagamento por serviços ambientais para conservação e restauração, de modo que o produtor que preserva a vegetação nativa e recupera áreas degradadas seja reconhecido como parceiro da conservação, e não como suspeito.",
+    "correct_candidate": "flavio-bolsonaro",
+    "theme": "agriculture_agrarian",
+    "source": {
+      "chunk_id": "c24bbf7ee4df650f",
+      "page": 55,
+      "section": "**BRASIL QUE CRESCE** > **Agronegócio e Campo**",
+      "candidate_name": "Flávio Bolsonaro",
+      "party": "PL",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_18975cbb54bc449a",
+    "masked_text": "_regras que valem para todos e não mudam no meio do jogo_\n\nUm país só prospera quando as regras são claras, valem para todos e não mudam ao sabor de quem está no poder. Quando um só Poder decide tudo, quando uma canetada substitui a lei votada pelos representantes do povo, quando ninguém sabe qual será a regra amanhã, o investimento foge, o emprego não vem e o cidadão perde a confiança nas instituições. O Estado brasileiro precisa ser modernizado, garantir o equilíbrio entre os Poderes e retomar a normalidade democrática. Não há espaço para privilégios, mordomias e a hipertrofia de um Poder sobre os demais. E o foco de tudo volta a ser o cidadão, que precisa poder cobrar seus representantes e ver suas necessidades atendidas.",
+    "original_text": "_regras que valem para todos e não mudam no meio do jogo_\n\nUm país só prospera quando as regras são claras, valem para todos e não mudam ao sabor de quem está no poder. Quando um só Poder decide tudo, quando uma canetada substitui a lei votada pelos representantes do povo, quando ninguém sabe qual será a regra amanhã, o investimento foge, o emprego não vem e o cidadão perde a confiança nas instituições. O Estado brasileiro precisa ser modernizado, garantir o equilíbrio entre os Poderes e retomar a normalidade democrática. Não há espaço para privilégios, mordomias e a hipertrofia de um Poder sobre os demais. E o foco de tudo volta a ser o cidadão, que precisa poder cobrar seus representantes e ver suas necessidades atendidas.",
+    "correct_candidate": "flavio-bolsonaro",
+    "theme": "health",
+    "source": {
+      "chunk_id": "18975cbb54bc449a",
+      "page": 65,
+      "section": "**BRASIL QUE CUMPRE A CONSTITUIÇÃO**",
+      "candidate_name": "Flávio Bolsonaro",
+      "party": "PL",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_028974776c80e1e3",
+    "masked_text": "_o preço na prateleira também é feito de tributo_\n\nBoa parte do que o brasileiro paga no supermercado não é comida: é imposto. E quem sente primeiro é quem tem menos, porque gasta quase tudo o que ganha justamente naquilo que é mais tributado. A comparação com outros países é dramática: com a atual reforma tributária, **o Brasil caminha para ter um dos maiores impostos sobre valor agregado (IVA) do mundo** , projetado em torno de [NÚMERO]%, contra uma média de 19% nos países da OCDE, e menos ainda em vários vizinhos.\n\nIsso porque a reforma tributária aprovada pela atual gestão foi entregue ao sabor dos lobbies. Toda a transição ficou para os mandatos seguintes, o que evitou desgaste político para quem a aprovou, permitiu que os mais fortes vencessem e deixou para a população um custo que se aproxima de R$ 1 trilhão, sem fonte orçamentária definida nos dois fundos criados pela reforma, além de mais de R$ 500 bilhões em exceções decorrentes dos lobbies, que passaram a ser permanentes.",
+    "original_text": "_o preço na prateleira também é feito de tributo_\n\nBoa parte do que o brasileiro paga no supermercado não é comida: é imposto. E quem sente primeiro é quem tem menos, porque gasta quase tudo o que ganha justamente naquilo que é mais tributado. A comparação com outros países é dramática: com a atual reforma tributária, **o Brasil caminha para ter um dos maiores impostos sobre valor agregado (IVA) do mundo** , projetado em torno de 30%, contra uma média de 19% nos países da OCDE, e menos ainda em vários vizinhos.\n\nIsso porque a reforma tributária aprovada pela atual gestão foi entregue ao sabor dos lobbies. Toda a transição ficou para os mandatos seguintes, o que evitou desgaste político para quem a aprovou, permitiu que os mais fortes vencessem e deixou para a população um custo que se aproxima de R$ 1 trilhão, sem fonte orçamentária definida nos dois fundos criados pela reforma, além de mais de R$ 500 bilhões em exceções decorrentes dos lobbies, que passaram a ser permanentes.",
+    "correct_candidate": "flavio-bolsonaro",
+    "theme": "taxes_fiscal",
+    "source": {
+      "chunk_id": "028974776c80e1e3",
+      "page": 30,
+      "section": "**BRASIL MAIS BARATO** > **Menos imposto no que você consome**",
+      "candidate_name": "Flávio Bolsonaro",
+      "party": "PL",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_7127c598b372c85b",
+    "masked_text": "- **Limitação das decisões monocráticas do STF** , privilegiando as decisões colegiadas e presumindo a constitucionalidade do processo legislativo, para que a caneta de um só ministro não se sobreponha ao trabalho de todo o Congresso.",
+    "original_text": "- **Limitação das decisões monocráticas do STF** , privilegiando as decisões colegiadas e presumindo a constitucionalidade do processo legislativo, para que a caneta de um só ministro não se sobreponha ao trabalho de todo o Congresso.",
+    "correct_candidate": "flavio-bolsonaro",
+    "theme": "housing_sanitation",
+    "source": {
+      "chunk_id": "7127c598b372c85b",
+      "page": 65,
+      "section": "**BRASIL QUE CUMPRE A CONSTITUIÇÃO** > **Reforma do Judiciário: o STF como Corte Constitucional**",
+      "candidate_name": "Flávio Bolsonaro",
+      "party": "PL",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_57fa1b54761eaf11",
+    "masked_text": "Nosso projeto garante a manutenção das oportunidades de renda e de trabalho trazidas pelo trabalho por aplicativos. Nada pode estar à frente dos interesses de quem trabalha, dos usuários e da efetiva proteção social e previdenciária a eles assegurada. Esses trabalhadores serão protegidos, sem os interesses de **dirigentes sindicais** a frente do processo.",
+    "original_text": "Nosso projeto garante a manutenção das oportunidades de renda e de trabalho trazidas pelo trabalho por aplicativos. Nada pode estar à frente dos interesses de quem trabalha, dos usuários e da efetiva proteção social e previdenciária a eles assegurada. Esses trabalhadores serão protegidos, sem os interesses de **dirigentes sindicais** a frente do processo.",
+    "correct_candidate": "flavio-bolsonaro",
+    "theme": "social_assistance_poverty",
+    "source": {
+      "chunk_id": "57fa1b54761eaf11",
+      "page": 45,
+      "section": "**BRASIL QUE PROSPERA** > **O trabalhador em primeiro lugar, não o sindicato**",
+      "candidate_name": "Flávio Bolsonaro",
+      "party": "PL",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_9b8947916ad242d8",
+    "masked_text": "Não plantamos coca nem produzimos cocaína. Mas, sob [CANDIDATO] e o [PARTIDO], o Porto de Santos se tornou um dos maiores exportadores de cocaína do mundo. Nós vamos usar tropas especiais da Marinha e da Aeronáutica para **ocupar e monitorar, de forma permanente, os portos e aeroportos brasileiros** . Traficante que resistir e enfrentar o Estado vai ser preso ou vai virar pó.",
+    "original_text": "Não plantamos coca nem produzimos cocaína. Mas, sob Lula e o PT, o Porto de Santos se tornou um dos maiores exportadores de cocaína do mundo. Nós vamos usar tropas especiais da Marinha e da Aeronáutica para **ocupar e monitorar, de forma permanente, os portos e aeroportos brasileiros** . Traficante que resistir e enfrentar o Estado vai ser preso ou vai virar pó.",
+    "correct_candidate": "flavio-bolsonaro",
+    "theme": "infrastructure_transport",
+    "source": {
+      "chunk_id": "9b8947916ad242d8",
+      "page": 15,
+      "section": "**BRASIL SEM MEDO** > **Acabar com a cocaína “made in Brazil”**",
+      "candidate_name": "Flávio Bolsonaro",
+      "party": "PL",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_6e8a902313a24d97",
+    "masked_text": "Modernizar a gestão de instituições federais ligadas à cultura, fortalecendo sua capacidade técnica, sua transparência e sua atuação na realização e atração de investimentos para equipamentos e eventos culturais.",
+    "original_text": "Modernizar a gestão de instituições federais ligadas à cultura, fortalecendo sua capacidade técnica, sua transparência e sua atuação na realização e atração de investimentos para equipamentos e eventos culturais.",
+    "correct_candidate": "zema",
+    "theme": "culture_sports",
+    "source": {
+      "chunk_id": "6e8a902313a24d97",
+      "page": 70,
+      "section": "**_ROMEU ZEMA_** > PROTEGER O PATRIMÔNIO HISTÓRICO E CULTURAL > **Melhorar a governança dos organismos nacionais de cultura:**",
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_d69990e947951932_94",
+    "masked_text": "O Brasil é um país de pequenos negócios. Dada a relevância deste segmento para o desenvolvimento de nosso país, é preciso aprofundar o seu fortalecimento nas políticas e planejamento governamental. Vamos transformar as micro e pequenas empresas em protagonistas da inovação, das exportações e da transição verde, fortalecendo o empreendedorismo feminino.\n\nDurante esse mandato, os programas como o Acredita, o Procred 360, o Desenrola Pequenos Negócios e os mecanismos de garantia, como o FGI PEAC e o FGO, ampliaram as possibilidades de financiamento para esse segmento. O Pronampe já atingiu 1,6 milhão de operações e o Procred 360 outras 211 mil, mobilizando um montante de R$ 130 bilhões. Criamos a plataforma MEI Conta Com a Gente, que permite o acesso a uma equipe de contadores para orientação inicial gratuita. O [PARTIDO] Desenrola já contratou 219 mil operações, permitindo renegociação de dívida, reduzindo o montante e os juros e alongando o prazo de pagamento.\n\nNo próximo período, vamos simplificar ainda mais o ambiente de negócios, ampliar o acesso das pequenas empresas às compras governamentais, assegurar tratamento tributário justo na implementação da reforma tributária e estimular uma cultura de inovação tecnológica e inserção exportadora.\n\n**57**",
+    "original_text": "O Brasil é um país de pequenos negócios. Dada a relevância deste segmento para o desenvolvimento de nosso país, é preciso aprofundar o seu fortalecimento nas políticas e planejamento governamental. Vamos transformar as micro e pequenas empresas em protagonistas da inovação, das exportações e da transição verde, fortalecendo o empreendedorismo feminino.\n\nDurante esse mandato, os programas como o Acredita, o Procred 360, o Desenrola Pequenos Negócios e os mecanismos de garantia, como o FGI PEAC e o FGO, ampliaram as possibilidades de financiamento para esse segmento. O Pronampe já atingiu 1,6 milhão de operações e o Procred 360 outras 211 mil, mobilizando um montante de R$ 130 bilhões. Criamos a plataforma MEI Conta Com a Gente, que permite o acesso a uma equipe de contadores para orientação inicial gratuita. O Novo Desenrola já contratou 219 mil operações, permitindo renegociação de dívida, reduzindo o montante e os juros e alongando o prazo de pagamento.\n\nNo próximo período, vamos simplificar ainda mais o ambiente de negócios, ampliar o acesso das pequenas empresas às compras governamentais, assegurar tratamento tributário justo na implementação da reforma tributária e estimular uma cultura de inovação tecnológica e inserção exportadora.\n\n**57**",
+    "correct_candidate": "lula",
+    "theme": "economy_employment",
+    "source": {
+      "chunk_id": "d69990e947951932_94",
+      "page": 57,
+      "section": "Índice > **Micro, pequenas e médias empresas**",
+      "candidate_name": "Lula",
+      "party": "PT",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_10a40a0a31af687d",
+    "masked_text": "Promover uma atuação mais integrada entre agências reguladoras, órgãos de controle e administração pública, privilegiando ações preventivas, uniformizando entendimentos e reduzindo incertezas regulatórias que atrasam investimentos e elevam custos dos projetos.",
+    "original_text": "Promover uma atuação mais integrada entre agências reguladoras, órgãos de controle e administração pública, privilegiando ações preventivas, uniformizando entendimentos e reduzindo incertezas regulatórias que atrasam investimentos e elevam custos dos projetos.",
+    "correct_candidate": "zema",
+    "theme": "infrastructure_transport",
+    "source": {
+      "chunk_id": "10a40a0a31af687d",
+      "page": 28,
+      "section": "**_ROMEU ZEMA_** > FORTALECER A INDEPENDÊNCIA DA REGULAÇÃO E A GOVERNANÇA DA INFRAESTRUTURA > **Fortalecer a coordenação entre reguladores e órgãos de controle:**",
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_066f1641f25adb10",
+    "masked_text": "Aprimorar os incentivos por resultados no financiamento da atenção primária a estados e municípios, priorizando a redução efetiva de doenças crônicas, como diabetes, hipertensão e doenças cardiovasculares.",
+    "original_text": "Aprimorar os incentivos por resultados no financiamento da atenção primária a estados e municípios, priorizando a redução efetiva de doenças crônicas, como diabetes, hipertensão e doenças cardiovasculares.",
+    "correct_candidate": "zema",
+    "theme": "political_institutional_reform",
+    "source": {
+      "chunk_id": "066f1641f25adb10",
+      "page": 58,
+      "section": "**_ROMEU ZEMA_** > CUIDAR DO BRASILEIRO ANTES DE A DOENÇA CHEGAR > **Garantir acompanhamento a pessoas com doenças crônicas:**",
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_365c0a9af137f85c",
+    "masked_text": "_crescer por dentro para competir por fora_\n\nDe nada adianta um punhado de campeãs nacionais se o restante da economia patina em baixa produtividade. A competitividade doméstica é o fundamento da projeção internacional: é o foco em **infraestrutura,**\n\n**produtividade, segurança jurídica, estabilidade macroeconômica, acesso à crédito e juros civilizados** que dá às empresas brasileiras, grandes e pequenas, as condições de um processo longo e seguro de inserção no mundo. Um país competitivo por dentro é um país que gera emprego, renda e prosperidade que chega a todos.",
+    "original_text": "_crescer por dentro para competir por fora_\n\nDe nada adianta um punhado de campeãs nacionais se o restante da economia patina em baixa produtividade. A competitividade doméstica é o fundamento da projeção internacional: é o foco em **infraestrutura,**\n\n**produtividade, segurança jurídica, estabilidade macroeconômica, acesso à crédito e juros civilizados** que dá às empresas brasileiras, grandes e pequenas, as condições de um processo longo e seguro de inserção no mundo. Um país competitivo por dentro é um país que gera emprego, renda e prosperidade que chega a todos.",
+    "correct_candidate": "flavio-bolsonaro",
+    "theme": "economy_employment",
+    "source": {
+      "chunk_id": "365c0a9af137f85c",
+      "page": 64,
+      "section": "**BRASIL QUE CRESCE** > **Competitividade doméstica**",
+      "candidate_name": "Flávio Bolsonaro",
+      "party": "PL",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_239bcfe4880e6361_89",
+    "masked_text": "Garantiremos a soberania digital para que o Brasil e os brasileiros tenham capacidade de desenvolver, operar, regular e governar tecnologias estratégicas e as infraestruturas críticas das quais dependem a economia, os serviços públicos, a ciência, a defesa e a democracia. Isso também significa assegurar que o ambiente digital esteja submetido às leis brasileiras, proteja os direitos fundamentais e sirva ao interesse público. É esse conjunto de capacidades que garantirá ao país liberdade de escolha e autodeterminação sobre seu futuro digital.\n\nPara que o Brasil ocupe posição de liderança em áreas estratégicas como inteligência artificial, transformação digital, biotecnologia, fármacos avançados e transição energética, precisamos avançar nos elos da cadeia de valor da transformação digital. No próximo ciclo, vamos fomentar o desenvolvimento do ecossistema nacional de tecnologia digital, desde a cadeia de datacenters até os serviços de nuvem, com destaque para o fortalecimento da inteligência artificial desenvolvida por empresas brasileiras. Mobilizaremos investimentos, inovação, compras governamentais e sinergias entre empresas públicas e privadas, universidades e centros de pesquisa, fortalecendo a capacidade nacional nas cadeias digitais.\n\nVamos avançar numa infraestrutura computacional soberana, com supercomputadores desenvolvidos e operados por instituições nacionais. Vamos assegurar que a expansão de data centers e infraestruturas de inteligência artificial seja acompanhada de salvaguardas socioambientais obrigatórias,\n\n**54**",
+    "original_text": "Garantiremos a soberania digital para que o Brasil e os brasileiros tenham capacidade de desenvolver, operar, regular e governar tecnologias estratégicas e as infraestruturas críticas das quais dependem a economia, os serviços públicos, a ciência, a defesa e a democracia. Isso também significa assegurar que o ambiente digital esteja submetido às leis brasileiras, proteja os direitos fundamentais e sirva ao interesse público. É esse conjunto de capacidades que garantirá ao país liberdade de escolha e autodeterminação sobre seu futuro digital.\n\nPara que o Brasil ocupe posição de liderança em áreas estratégicas como inteligência artificial, transformação digital, biotecnologia, fármacos avançados e transição energética, precisamos avançar nos elos da cadeia de valor da transformação digital. No próximo ciclo, vamos fomentar o desenvolvimento do ecossistema nacional de tecnologia digital, desde a cadeia de datacenters até os serviços de nuvem, com destaque para o fortalecimento da inteligência artificial desenvolvida por empresas brasileiras. Mobilizaremos investimentos, inovação, compras governamentais e sinergias entre empresas públicas e privadas, universidades e centros de pesquisa, fortalecendo a capacidade nacional nas cadeias digitais.\n\nVamos avançar numa infraestrutura computacional soberana, com supercomputadores desenvolvidos e operados por instituições nacionais. Vamos assegurar que a expansão de data centers e infraestruturas de inteligência artificial seja acompanhada de salvaguardas socioambientais obrigatórias,\n\n**54**",
+    "correct_candidate": "lula",
+    "theme": "science_technology_innovation",
+    "source": {
+      "chunk_id": "239bcfe4880e6361_89",
+      "page": 54,
+      "section": "Índice > **Economia digital**",
+      "candidate_name": "Lula",
+      "party": "PT",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_03926840aba5885c",
+    "masked_text": "Restringir a publicidade do governo apenas às campanhas essenciais de interesse público, como as de educação, saúde e segurança, para que o dinheiro do contribuinte deixe de financiar a autopromoção de quem governa.",
+    "original_text": "Restringir a publicidade do governo apenas às campanhas essenciais de interesse público, como as de educação, saúde e segurança, para que o dinheiro do contribuinte deixe de financiar a autopromoção de quem governa.",
+    "correct_candidate": "zema",
+    "theme": "health",
+    "source": {
+      "chunk_id": "03926840aba5885c",
+      "page": 76,
+      "section": "**_ROMEU ZEMA_** > PROFISSIONALIZAR A GESTÃO E A GOVERNANÇA DO TURISMO > REFORMA INSTITUCIONAL > AMPLIAR A EFICIÊNCIA E TRANSPARÊNCIA DO CONGRESSO > **Reduzir os gastos com publicidade estatal, acabando com a promoção do governo na imprensa e mantendo apenas campanhas de interesse público:**",
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_84772f8b03c47d7c",
+    "masked_text": "_o cuidado como parte da economia_\n\nAs mulheres dedicam quase o dobro de horas dos homens ao trabalho doméstico, um cuidado não remunerado que equivale a cerca de 8,5% do PIB brasileiro. Vamos **ampliar a oferta de creches** para as crianças desde a primeira infância, em período integral, com alimentação digna e foco no desenvolvimento infantil. Onde não houver vaga na rede pública, a família receberá um **voucher-creche** para acesso à rede privada credenciada até a vaga pública surgir, para que nenhuma mulher deixe de trabalhar, estudar ou empreender por falta de creche. Também estruturaremos uma **Rede Nacional de Cuidado** , ampliando o apoio a idosos e pessoas com deficiência, com centros-dia e atendimento domiciliar em parcerias público privado com estados, municípios e organizações sociais. Nosso compromisso é devolver às mulheres aquilo que hoje lhes falta: tempo, inclusive para cuidar de si mesmas.",
+    "original_text": "_o cuidado como parte da economia_\n\nAs mulheres dedicam quase o dobro de horas dos homens ao trabalho doméstico, um cuidado não remunerado que equivale a cerca de 8,5% do PIB brasileiro. Vamos **ampliar a oferta de creches** para as crianças desde a primeira infância, em período integral, com alimentação digna e foco no desenvolvimento infantil. Onde não houver vaga na rede pública, a família receberá um **voucher-creche** para acesso à rede privada credenciada até a vaga pública surgir, para que nenhuma mulher deixe de trabalhar, estudar ou empreender por falta de creche. Também estruturaremos uma **Rede Nacional de Cuidado** , ampliando o apoio a idosos e pessoas com deficiência, com centros-dia e atendimento domiciliar em parcerias público privado com estados, municípios e organizações sociais. Nosso compromisso é devolver às mulheres aquilo que hoje lhes falta: tempo, inclusive para cuidar de si mesmas.",
+    "correct_candidate": "flavio-bolsonaro",
+    "theme": "human_rights_minorities",
+    "source": {
+      "chunk_id": "84772f8b03c47d7c",
+      "page": 21,
+      "section": "**BRASIL POR ELAS** > **Creche garantida para toda criança**",
+      "candidate_name": "Flávio Bolsonaro",
+      "party": "PL",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_8775aa43b5dcb62e_73",
+    "masked_text": "No atual mandato, começamos a implantação de Arenas Brasil em todos os estados com o [PARTIDO] PAC, apoiamos 500 unidades por todo o Brasil. Ampliaremos este apoio no [PARTIDO] mandato, para assegurar acesso às práticas esportivas em todo o território nacional.\n\nQueremos um país que reconheça a cultura, a economia criativa, e o esporte como forças estratégicas do desenvolvimento nacional, capazes de gerar trabalho, renda, inovação, pertencimento, qualidade de vida e desenvolvimento em todos os territórios brasileiros.",
+    "original_text": "No atual mandato, começamos a implantação de Arenas Brasil em todos os estados com o Novo PAC, apoiamos 500 unidades por todo o Brasil. Ampliaremos este apoio no novo mandato, para assegurar acesso às práticas esportivas em todo o território nacional.\n\nQueremos um país que reconheça a cultura, a economia criativa, e o esporte como forças estratégicas do desenvolvimento nacional, capazes de gerar trabalho, renda, inovação, pertencimento, qualidade de vida e desenvolvimento em todos os territórios brasileiros.",
+    "correct_candidate": "lula",
+    "theme": "culture_sports",
+    "source": {
+      "chunk_id": "8775aa43b5dcb62e_73",
+      "page": 44,
+      "section": "Índice > **Esporte**",
+      "candidate_name": "Lula",
+      "party": "PT",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_2b8b847e006417f8",
+    "masked_text": "**Definir metas de redução de impostos que forcem o corte efetivo de gastos:**\n\nFixar metas progressivas de redução da carga tributária que imponham os cortes de gastos necessários para atingi-las, invertendo a lógica atual em que o gasto define o imposto.",
+    "original_text": "**Definir metas de redução de impostos que forcem o corte efetivo de gastos:**\n\nFixar metas progressivas de redução da carga tributária que imponham os cortes de gastos necessários para atingi-las, invertendo a lógica atual em que o gasto define o imposto.",
+    "correct_candidate": "zema",
+    "theme": "taxes_fiscal",
+    "source": {
+      "chunk_id": "2b8b847e006417f8",
+      "page": 16,
+      "section": "**_ROMEU ZEMA_** > RETIRAR O GOVERNO DE ONDE ELE NÃO É ESSENCIAL > CORTAR OS IMPOSTOS QUE SUFOCAM O BRASILEIRO",
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_a3647bc4bbe54884",
+    "masked_text": "Garantir critérios técnicos, previsibilidade e segurança jurídica no licenciamento ambiental, assegurando o cumprimento do Código Florestal e a análise do CAR, sem penalizar quem produz e investe dentro da lei.",
+    "original_text": "Garantir critérios técnicos, previsibilidade e segurança jurídica no licenciamento ambiental, assegurando o cumprimento do Código Florestal e a análise do CAR, sem penalizar quem produz e investe dentro da lei.",
+    "correct_candidate": "zema",
+    "theme": "environment_climate",
+    "source": {
+      "chunk_id": "a3647bc4bbe54884",
+      "page": 47,
+      "section": "**_ROMEU ZEMA_** > CONSERVAR A NATUREZA SEM TRAVAR O DESENVOLVIMENTO > **Garantir um licenciamento ambiental que proteja o meio ambiente sem prejudicar o desenvolvimento econômico:**",
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_9eeb29608ca3f5db",
+    "masked_text": "Unificar programas de transferência de renda e aumentar a qualidade do CadÚnico, integrando fontes alternativas de informação para evitar fraudes e duplicidade de benefícios, de modo que os esforços do governo sejam voltados para tirar as pessoas da pobreza de forma definitiva.",
+    "original_text": "Unificar programas de transferência de renda e aumentar a qualidade do CadÚnico, integrando fontes alternativas de informação para evitar fraudes e duplicidade de benefícios, de modo que os esforços do governo sejam voltados para tirar as pessoas da pobreza de forma definitiva.",
+    "correct_candidate": "zema",
+    "theme": "social_assistance_poverty",
+    "source": {
+      "chunk_id": "9eeb29608ca3f5db",
+      "page": 15,
+      "section": "**_ROMEU ZEMA_** > REALIZAR UM CHOQUE FISCAL NOS GASTOS DO GOVERNO > **Eliminar fraudes e ineficiências nos programas sociais para que o dinheiro chegue a quem mais precisa:**",
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_7638173d864ca1b9",
+    "masked_text": "**Soberania com profissionalismo, não com ideologia**\n\n_soberania se exerce na prática, não no discurso_\n\nSoberania é a capacidade de uma nação governar a si própria, fazer suas leis e cuidar do seu território. Ela se exerce na prática, com ações concretas, e não repetindo a palavra \"soberania\" a todo momento. Nos últimos anos, a política externa brasileira trocou o interesse nacional pela ideologia, protegendo regimes propensos ao terror e seus criminosos.\n\nE a soberania não começa longe, começa dentro de casa. De nada adianta um país erguer a voz contra inimigos distantes se não protege o próprio cidadão na esquina de casa, do assaltante, do traficante, do medo que tira a liberdade de andar na rua. O brasileiro quer viver em paz no seu bairro e na sua cidade, e garanti-la é a prioridade do Brasil sem Medo. Um país só se faz respeitar no mundo quando protege primeiro os seus, e quem não garante a segurança aqui dentro não tem autoridade para falar em soberania lá fora.\n\nO governo recebeu com honras o ditador venezuelano Nicolás Maduro, fraudador do processo eleitoral e preso por narcotráfico e narcoterrorismo. [CANDIDATO] autorizou a atracação de navios de guerra iranianos em portos brasileiros,",
+    "original_text": "**Soberania com profissionalismo, não com ideologia**\n\n_soberania se exerce na prática, não no discurso_\n\nSoberania é a capacidade de uma nação governar a si própria, fazer suas leis e cuidar do seu território. Ela se exerce na prática, com ações concretas, e não repetindo a palavra \"soberania\" a todo momento. Nos últimos anos, a política externa brasileira trocou o interesse nacional pela ideologia, protegendo regimes propensos ao terror e seus criminosos.\n\nE a soberania não começa longe, começa dentro de casa. De nada adianta um país erguer a voz contra inimigos distantes se não protege o próprio cidadão na esquina de casa, do assaltante, do traficante, do medo que tira a liberdade de andar na rua. O brasileiro quer viver em paz no seu bairro e na sua cidade, e garanti-la é a prioridade do Brasil sem Medo. Um país só se faz respeitar no mundo quando protege primeiro os seus, e quem não garante a segurança aqui dentro não tem autoridade para falar em soberania lá fora.\n\nO governo recebeu com honras o ditador venezuelano Nicolás Maduro, fraudador do processo eleitoral e preso por narcotráfico e narcoterrorismo. Lula autorizou a atracação de navios de guerra iranianos em portos brasileiros,",
+    "correct_candidate": "flavio-bolsonaro",
+    "theme": "foreign_policy_defense",
+    "source": {
+      "chunk_id": "7638173d864ca1b9",
+      "page": 61,
+      "section": "**BRASIL QUE CRESCE** > **preservar e prosperar podem caminhar juntos.**",
+      "candidate_name": "Flávio Bolsonaro",
+      "party": "PL",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_d616befd7ba71c0a",
+    "masked_text": "**Apoiamos a escola em tempo integral** , para que a criança tenha mais tempo de aprendizado, reforço e atividades formativas, e não fique entregue à própria sorte no contraturno. Manteremos as escolas abertas nas férias com o **Escola**\n\n**nas Férias** , oferecendo esporte, arte, música e literatura em vez de deixar a criança ociosa. E onde faltar vaga na rede pública, a família receberá um **voucher educacional** para matricular o filho em outra escola, porque a prioridade é a criança aprender, não a defesa de um sistema que falhou com ela.",
+    "original_text": "**Apoiamos a escola em tempo integral** , para que a criança tenha mais tempo de aprendizado, reforço e atividades formativas, e não fique entregue à própria sorte no contraturno. Manteremos as escolas abertas nas férias com o **Escola**\n\n**nas Férias** , oferecendo esporte, arte, música e literatura em vez de deixar a criança ociosa. E onde faltar vaga na rede pública, a família receberá um **voucher educacional** para matricular o filho em outra escola, porque a prioridade é a criança aprender, não a defesa de um sistema que falhou com ela.",
+    "correct_candidate": "flavio-bolsonaro",
+    "theme": "culture_sports",
+    "source": {
+      "chunk_id": "d616befd7ba71c0a",
+      "page": 35,
+      "section": "**BRASIL QUE PREPARA** > **Ensinar de verdade**",
+      "candidate_name": "Flávio Bolsonaro",
+      "party": "PL",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_d9fff665c2170b62",
+    "masked_text": "_escola boa é escola onde o aluno aprende_\n\nHá anos o Brasil empurra alunos de um ano para o outro sem que eles tenham aprendido. A criança que não é alfabetizada na idade certa vira o adolescente que passa de série sem entender a matéria e o jovem que termina a escola sem saber o suficiente para conseguir um bom emprego. E não é por falta de dinheiro: o país **mais do que triplicou o gasto por aluno e continua entre as últimas colocações do mundo** . No PISA, principal avaliação internacional de\n\neducação, o Brasil aparece na **65a posição entre 81 países em matemática** . Faltou método, faltou cobrança e sobrou ideologia.\n\nO começo de tudo é alfabetizar direito. Vamos priorizar o **método fônico** , que é o de melhor resultado comprovado pela ciência, ensinando a criança a ligar cada som à sua letra, em vez das abordagens que fracassaram por décadas.\n\nE, para o aluno com dificuldade ao longo do ensino fundamental, vamos criar o **Programa Acolher: um aluno com bom desempenho é remunerado para dar reforço aos colegas que precisam** , de forma remota ou presencial. Todos ganham, quem precisa recebe ajuda de alguém próximo, que fala a sua língua, e quem ajuda ganha uma renda e aprende ainda mais ao ensinar. O objetivo é claro: ninguém avança de série sem ter aprendido.",
+    "original_text": "_escola boa é escola onde o aluno aprende_\n\nHá anos o Brasil empurra alunos de um ano para o outro sem que eles tenham aprendido. A criança que não é alfabetizada na idade certa vira o adolescente que passa de série sem entender a matéria e o jovem que termina a escola sem saber o suficiente para conseguir um bom emprego. E não é por falta de dinheiro: o país **mais do que triplicou o gasto por aluno e continua entre as últimas colocações do mundo** . No PISA, principal avaliação internacional de\n\neducação, o Brasil aparece na **65a posição entre 81 países em matemática** . Faltou método, faltou cobrança e sobrou ideologia.\n\nO começo de tudo é alfabetizar direito. Vamos priorizar o **método fônico** , que é o de melhor resultado comprovado pela ciência, ensinando a criança a ligar cada som à sua letra, em vez das abordagens que fracassaram por décadas.\n\nE, para o aluno com dificuldade ao longo do ensino fundamental, vamos criar o **Programa Acolher: um aluno com bom desempenho é remunerado para dar reforço aos colegas que precisam** , de forma remota ou presencial. Todos ganham, quem precisa recebe ajuda de alguém próximo, que fala a sua língua, e quem ajuda ganha uma renda e aprende ainda mais ao ensinar. O objetivo é claro: ninguém avança de série sem ter aprendido.",
+    "correct_candidate": "flavio-bolsonaro",
+    "theme": "education",
+    "source": {
+      "chunk_id": "d9fff665c2170b62",
+      "page": 34,
+      "section": "**BRASIL QUE PREPARA** > **Ensinar de verdade**",
+      "candidate_name": "Flávio Bolsonaro",
+      "party": "PL",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_d80d0b0dc78b908c",
+    "masked_text": "Impedir o uso político dos preços dos combustíveis, assegurando que sigam referências de mercado e fiquem livres da interferência de governos, para dar previsibilidade ao consumidor e reduzir o risco de desabastecimento.",
+    "original_text": "Impedir o uso político dos preços dos combustíveis, assegurando que sigam referências de mercado e fiquem livres da interferência de governos, para dar previsibilidade ao consumidor e reduzir o risco de desabastecimento.",
+    "correct_candidate": "zema",
+    "theme": "housing_sanitation",
+    "source": {
+      "chunk_id": "d80d0b0dc78b908c",
+      "page": 34,
+      "section": "**_ROMEU ZEMA_** > DESTRAVAR OS INVESTIMENTOS EM PETRÓLEO E GÁS > **Tirar o preço dos combustíveis das mãos da política:**",
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_e7477cec66160cb8_42",
+    "masked_text": "Queremos um país que enfrente as desigualdades por meio da justiça tributária, da valorização do trabalho, da proteção social e da universalização do acesso à educação, à saúde, à renda e aos demais direitos fundamentais. Um país em que todas as pessoas, independentemente de origem, raça, etnia, gênero, orientação sexual, idade, crença ou condição social, possam desenvolver plenamente seu potencial e viver com dignidade. Um Brasil comprometido com a dignidade humana, democrático e inclusivo, que combata todas as formas de discriminação e assegure os direitos das mulheres, da população negra, dos povos indígenas e quilombolas, da população LGBTQIAP+, das pessoas com deficiência, dos povos do campo, das águas e das florestas, com amplo respeito às liberdades e aos direitos humanos.",
+    "original_text": "Queremos um país que enfrente as desigualdades por meio da justiça tributária, da valorização do trabalho, da proteção social e da universalização do acesso à educação, à saúde, à renda e aos demais direitos fundamentais. Um país em que todas as pessoas, independentemente de origem, raça, etnia, gênero, orientação sexual, idade, crença ou condição social, possam desenvolver plenamente seu potencial e viver com dignidade. Um Brasil comprometido com a dignidade humana, democrático e inclusivo, que combata todas as formas de discriminação e assegure os direitos das mulheres, da população negra, dos povos indígenas e quilombolas, da população LGBTQIAP+, das pessoas com deficiência, dos povos do campo, das águas e das florestas, com amplo respeito às liberdades e aos direitos humanos.",
+    "correct_candidate": "lula",
+    "theme": "human_rights_minorities",
+    "source": {
+      "chunk_id": "e7477cec66160cb8_42",
+      "page": 26,
+      "section": "Índice > **Gestão e Modernização do Estado** > **2. Combater as desigualdades**",
+      "candidate_name": "Lula",
+      "party": "PT",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  },
+  {
+    "id": "q_20dfa0a882846578_127",
+    "masked_text": "Protegeremos as fronteiras, a Amazônia e a Amazônia Azul. Fortaleceremos a vigilância territorial, a proteção dos recursos naturais e o combate ao crime organizado transnacional. As regiões de fronteira serão tratadas como espaços estratégicos de integração e desenvolvimento, com maior presença do Estado, infraestrutura, serviços públicos e cooperação com os países vizinhos.\n\nO Brasil voltou a ser ouvido e respeitado no mundo. Restauramos políticas que sempre nos diferenciaram, como o combate ao desmatamento na Amazônia, o enfrentamento ao aquecimento global, a defesa e a proteção de refugiados, o compromisso com a paz. Sediamos, com sucesso, eventos internacionais, como a COP [NÚMERO], a 17a Cúpula dos BRICS, a 19a Cúpula de Chefes de Estado do G20. Propusemos a criação de mecanismos inovadores como a Aliança Global contra a Fome e a Pobreza e o Fundo Florestas Tropicais para Sempre (TFFF). Nossa diplomacia comercial permitiu abrir 656 novos mercados para os produtos brasileiros e a conclusão de acordos do Mercosul com a União Europeia, EFTA e Singapura. E o Brasil foi reinserido na rota do turismo internacional, com recordes de estrangeiros vindo visitar nosso País.",
+    "original_text": "Protegeremos as fronteiras, a Amazônia e a Amazônia Azul. Fortaleceremos a vigilância territorial, a proteção dos recursos naturais e o combate ao crime organizado transnacional. As regiões de fronteira serão tratadas como espaços estratégicos de integração e desenvolvimento, com maior presença do Estado, infraestrutura, serviços públicos e cooperação com os países vizinhos.\n\nO Brasil voltou a ser ouvido e respeitado no mundo. Restauramos políticas que sempre nos diferenciaram, como o combate ao desmatamento na Amazônia, o enfrentamento ao aquecimento global, a defesa e a proteção de refugiados, o compromisso com a paz. Sediamos, com sucesso, eventos internacionais, como a COP 30, a 17a Cúpula dos BRICS, a 19a Cúpula de Chefes de Estado do G20. Propusemos a criação de mecanismos inovadores como a Aliança Global contra a Fome e a Pobreza e o Fundo Florestas Tropicais para Sempre (TFFF). Nossa diplomacia comercial permitiu abrir 656 novos mercados para os produtos brasileiros e a conclusão de acordos do Mercosul com a União Europeia, EFTA e Singapura. E o Brasil foi reinserido na rota do turismo internacional, com recordes de estrangeiros vindo visitar nosso País.",
+    "correct_candidate": "lula",
+    "theme": "environment_climate",
+    "source": {
+      "chunk_id": "20dfa0a882846578_127",
+      "page": 79,
+      "section": "Índice > **Micro, pequenas e médias empresas** > **13. Defender a soberania nacional e o protagonismo internacional do Brasil**",
+      "candidate_name": "Lula",
+      "party": "PT",
+      "url": "https://divulgacandcontas.tse.jus.br"
+    },
+    "approved": true
+  }
+]
