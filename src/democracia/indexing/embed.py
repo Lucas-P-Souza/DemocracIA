@@ -30,11 +30,21 @@ class Embedder:
             if self.fp16 and "cuda" in self.device:
                 model_kwargs["torch_dtype"] = torch.float16
 
-            self._model = SentenceTransformer(
-                self.model_name,
-                device=self.device,
-                model_kwargs=model_kwargs,
-            )
+            try:
+                self._model = SentenceTransformer(
+                    self.model_name,
+                    device=self.device,
+                    model_kwargs=model_kwargs,
+                )
+            except torch.cuda.OutOfMemoryError:
+                if torch.cuda.is_available():
+                    torch.cuda.empty_cache()
+                self.device = "cpu"
+                self.fp16 = False
+                self._model = SentenceTransformer(
+                    self.model_name,
+                    device="cpu",
+                )
 
     def unload(self) -> None:
         if self._model is not None:
@@ -55,13 +65,27 @@ class Embedder:
         sorted_indices = np.argsort(lengths)
         sorted_texts = [texts[i] for i in sorted_indices]
 
-        embeddings = self._model.encode(
-            sorted_texts,
-            batch_size=batch_size,
-            show_progress_bar=True,
-            normalize_embeddings=True,
-            convert_to_numpy=True,
-        )
+        try:
+            embeddings = self._model.encode(
+                sorted_texts,
+                batch_size=batch_size,
+                show_progress_bar=True,
+                normalize_embeddings=True,
+                convert_to_numpy=True,
+            )
+        except torch.cuda.OutOfMemoryError:
+            self.unload()
+            self.device = "cpu"
+            self.fp16 = False
+            self._load()
+            assert self._model is not None
+            embeddings = self._model.encode(
+                sorted_texts,
+                batch_size=batch_size,
+                show_progress_bar=True,
+                normalize_embeddings=True,
+                convert_to_numpy=True,
+            )
 
         original_order = np.zeros(len(texts), dtype=int)
         for new_idx, old_idx in enumerate(sorted_indices):
@@ -73,11 +97,25 @@ class Embedder:
         self._load()
         assert self._model is not None
 
-        emb = self._model.encode(
-            [text],
-            batch_size=1,
-            show_progress_bar=False,
-            normalize_embeddings=True,
-            convert_to_numpy=True,
-        )
+        try:
+            emb = self._model.encode(
+                [text],
+                batch_size=1,
+                show_progress_bar=False,
+                normalize_embeddings=True,
+                convert_to_numpy=True,
+            )
+        except torch.cuda.OutOfMemoryError:
+            self.unload()
+            self.device = "cpu"
+            self.fp16 = False
+            self._load()
+            assert self._model is not None
+            emb = self._model.encode(
+                [text],
+                batch_size=1,
+                show_progress_bar=False,
+                normalize_embeddings=True,
+                convert_to_numpy=True,
+            )
         return emb[0]
