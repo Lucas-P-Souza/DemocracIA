@@ -16,7 +16,7 @@ class Settings(BaseSettings):
     chunk_max_tokens: int = 600
     chunk_overlap_ratio: float = 0.12
     retrieve_k_per_candidate: int = 30
-    rerank_top_k_per_candidate: int = 5
+    rerank_top_k_per_candidate: int = 8
     rrf_k: int = 60
     gate_threshold: float = 0.002
     seed: int = 42

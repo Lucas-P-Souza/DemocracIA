@@ -1,8 +1,13 @@
 from democracia.indexing.embed import Embedder
 from democracia.retrieval.hybrid import retrieve
 from democracia.retrieval.rerank import Reranker
-from democracia.schemas import RetrievedChunk
+from democracia.schemas import Chunk, RetrievedChunk
 from democracia.settings import settings
+
+
+def _is_table_of_contents(chunk: Chunk) -> bool:
+    path = chunk.section_path.lower()
+    return any(marker in path for marker in ("índice", "indice", "sumário", "sumario"))
 
 
 def search(
@@ -48,10 +53,15 @@ def search(
             final_results[candidate] = []
             continue
 
+        substantive = [c for c in chunks if not _is_table_of_contents(c.chunk)]
+        candidate_chunks = substantive if substantive else chunks
+
         if use_rerank and reranker:
-            final_results[candidate] = reranker.rerank(query, chunks, top_k=top_k_per_candidate)
+            final_results[candidate] = reranker.rerank(
+                query, candidate_chunks, top_k=top_k_per_candidate
+            )
         else:
-            final_results[candidate] = chunks[:top_k_per_candidate]
+            final_results[candidate] = candidate_chunks[:top_k_per_candidate]
 
     if own_reranker and reranker:
         reranker.unload()

@@ -42,7 +42,10 @@ def build_generation_messages(
 
     if history:
         for entry in history[-4:]:
-            messages.append({"role": entry["role"], "content": entry["content"]})
+            content = entry.get("content", "")
+            if "abstenção" in content.lower():
+                continue
+            messages.append({"role": entry["role"], "content": content})
 
     context_blocks = [format_context_chunk(c) for c in retrieved_chunks]
     context_str = "\n\n---\n\n".join(context_blocks)
