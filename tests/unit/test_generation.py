@@ -331,3 +331,22 @@ def test_answer_pipeline_successful_generation() -> None:
     assert result.abstain is False
     assert len(result.verified_statements) == 1
     assert result.verified_statements[0].citations[0].chunk_id == "chunk_saude_01"
+
+
+def test_build_generation_messages_prompt_version_and_guidelines() -> None:
+    from democracia.generation.prompts import (
+        PROMPT_VERSION,
+        SYSTEM_PROMPT,
+        build_generation_messages,
+    )
+
+    assert PROMPT_VERSION == "1.1.0"
+    assert "NUNCA gere afirmações genéricas" in SYSTEM_PROMPT
+
+    chunk_text = "Construiremos vinte novas Unidades Básicas de Saúde integradas na região."
+    fake_retrieved = [_make_retrieved_chunk("chunk_saude_01", chunk_text)]
+    messages = build_generation_messages("Quais as propostas de saúde?", fake_retrieved)
+
+    assert len(messages) == 2
+    assert messages[0]["role"] == "system"
+    assert "propostas concretas" in messages[1]["content"]
