@@ -53,14 +53,14 @@ def answer(
 
     eligible_by_candidate: dict[str, list[RetrievedChunk]] = {}
     for cand, items in search_results.items():
-        passing = [
-            item
-            for item in items
-            if item.rerank_score is not None
-            and passes_gate(item.rerank_score, settings.gate_threshold)
-        ]
-        if passing:
-            eligible_by_candidate[cand] = passing
+        if not items:
+            continue
+        best_score = max(
+            (item.rerank_score for item in items if item.rerank_score is not None),
+            default=None,
+        )
+        if best_score is not None and passes_gate(best_score, settings.gate_threshold):
+            eligible_by_candidate[cand] = items
 
     if not eligible_by_candidate:
         return Answer(
