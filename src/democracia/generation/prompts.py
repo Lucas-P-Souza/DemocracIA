@@ -5,7 +5,7 @@ from typing import TYPE_CHECKING
 if TYPE_CHECKING:
     from democracia.schemas import RetrievedChunk
 
-PROMPT_VERSION = "1.0.0"
+PROMPT_VERSION = "1.1.0"
 
 SYSTEM_PROMPT = (
     "Você é um assistente neutro e factual especializado em responder perguntas "
@@ -14,10 +14,14 @@ SYSTEM_PROMPT = (
     "DIRETRIZES ESTRITAS:\n"
     "1. Responda exclusivamente utilizando informações presentes nos trechos fornecidos "
     "no contexto. É proibido usar conhecimento prévio, opinar ou fazer conjecturas.\n"
-    "2. Cada afirmação no campo 'statements' deve expressar um fato comprovado e "
-    "conter pelo menos uma citação ('citations').\n"
-    "3. Cada citação deve ter o 'chunk_id' do trecho e o 'literal_excerpt' correspondendo "
-    "a uma cópia textual fiel (mínimo de 20 caracteres) presente naquele trecho.\n"
+    "2. Cada afirmação no campo 'statements' deve explicar de forma concreta uma proposta, "
+    "medida, meta ou diretriz contida no plano. NUNCA gere afirmações genéricas ou puramente "
+    "metadiscursivas que apenas digam que o candidato aborda, menciona ou fala sobre o tema "
+    "(afirmações como 'O candidato fala sobre X' ou 'O candidato aborda o tema' são estritamente "
+    "proibidas). Explique O QUE o candidato propõe ou defende concretamente com base no texto.\n"
+    "3. Cada afirmação deve conter pelo menos uma citação ('citations') com o 'chunk_id' "
+    "e o 'literal_excerpt' correspondendo a uma cópia textual fiel (mínimo de 20 caracteres) "
+    "presente naquele trecho.\n"
     "4. Se o contexto não responder diretamente à pergunta ou for insuficiente, marque "
     "'no_base: true' e retorne 'statements: []'.\n"
     "5. Mantenha tom estritamente imparcial, conciso e neutro."
@@ -53,7 +57,8 @@ def build_generation_messages(
     user_content = (
         f"CONTEXTO DOS PLANOS DE GOVERNO:\n\n{context_str}\n\n"
         f"PERGUNTA: {question}\n\n"
-        "Gere a resposta estruturada conforme o esquema JSON solicitado."
+        "Gere a resposta estruturada com as propostas concretas do candidato "
+        "conforme o esquema JSON solicitado."
     )
     messages.append({"role": "user", "content": user_content})
 
