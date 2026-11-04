@@ -1,0 +1,284 @@
+{
+  "theme": "public_security",
+  "theme_name": "Segurança Pública",
+  "description": "Forças policiais, prevenção e combate ao crime organizado, sistema prisional, controle de fronteiras e redução da violência.",
+  "generated_at": "2026-11-04T23:37:41.126379",
+  "model": "qwen2.5:7b-instruct",
+  "prompt_version": "1.0.0",
+  "candidates": {
+    "lula": {
+      "candidate_name": "Lula",
+      "party": "PT",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O governo Lula propõe a criação do Ministério da Segurança Pública para coordenar políticas nacionais de segurança pública.",
+          "citations": [
+            {
+              "chunk_id": "6949e7e11a46a990_49",
+              "literal_excerpt": "Uma vez aprovada a PEC da Segurança Pública proposta pelo Executivo, criaremos o Ministério da Segurança Pública para coordenar, em articulação com estados e municípios, a execução das políticas nacionais de segurança pública no âmbito do Sistema Único de Segurança Pública (SUSP)."
+            }
+          ]
+        },
+        {
+          "text": "A proposta inclui a modernização do Sistema de Inteligência de Segurança Pública e Justiça Criminal, incluindo a ampliação das Forças Integradas de Combate ao Crime Organizado (FICCOs).",
+          "citations": [
+            {
+              "chunk_id": "41df940d4d43d64b_45",
+              "literal_excerpt": "Consolidaremos o Sistema de Inteligência de Segurança Pública e Justiça Criminal, modernizaremos o SINESP e a Infoseg e ampliaremos as Forças Integradas de Combate ao Crime Organizado (FICCOs)."
+            }
+          ]
+        },
+        {
+          "text": "O plano prevê a implementação do Pacto Nacional de Execução Penal para o Enfrentamento ao Crime Organizado, com metas para o Plano Pena Justa.",
+          "citations": [
+            {
+              "chunk_id": "744aa46168e73285_46",
+              "literal_excerpt": "Cumpriremos as metas do Plano Pena Justa e instituiremos o Pacto Nacional de Execução Penal para o Enfrentamento ao Crime Organizado, fortalecendo a governança do sistema prisional e a cooperação entre União, estados e sistema de justiça."
+            }
+          ]
+        },
+        {
+          "text": "A proposta envolve a criação do Programa Brasil Contra o Crime Organizado, com investimentos de R$ 10 bilhões do Fundo Nacional de Investimento em Infraestrutura Social (FIIS) para estados e municípios.",
+          "citations": [
+            {
+              "chunk_id": "d361489134b8e48d_44",
+              "literal_excerpt": "Em conjunto com os demais poderes, vamos continuar liderando o processo de estabelecimento de procedimentos jurídicos mais ágeis para punir esses crimes, além de medidas rígidas para barrar candidaturas de indivíduos ligados ao crime organizado. Fortaleceremos o Programa Brasil Contra o Crime Organizado, lançado em maio de 2026. Em cooperação com estados e municípios, vamos avançar no enfrentamento ao tráfico de armas, munições, acessórios e explosivos; asfixia financeira do crime organizado e das milícias; qualificação da investigação de homicídios; retomada de territórios; e fortalecimento da segurança no sistema prisional. O programa prevê R$ 10 bilhões do Fundo Nacional de Investimento em Infraestrutura Social (FIIS) para estados e municípios realizarem investimentos em equipamentos e infraestrutura."
+            }
+          ]
+        },
+        {
+          "text": "O plano inclui ações para fortalecer a presença do Estado no território, como investimentos na urbanização de favelas e periferias, requalificação de espaços públicos e ampliação do acesso a serviços públicos.",
+          "citations": [
+            {
+              "chunk_id": "41df940d4d43d64b_45",
+              "literal_excerpt": "Com repressão qualificada aos grupos criminosos e participação ativa das comunidades locais, priorizaremos investimentos continuados na urbanização de favelas e periferias, na requalificação de espaços públicos e na ampliação do acesso a serviços públicos essenciais para estimular atividades econômicas lícitas e reduzir mercados explorados pelo crime organizado."
+            }
+          ]
+        },
+        {
+          "text": "A proposta envolve a manutenção de políticas de controle de armas e munições, incluindo aprimoramento dos mecanismos de rastreabilidade e fiscalização.",
+          "citations": [
+            {
+              "chunk_id": "41df940d4d43d64b_45",
+              "literal_excerpt": "Aprimoraremos os mecanismos de rastreabilidade de armas e munições e reforçaremos a capacidade de fiscalização da Polícia Federal e do Exército sobre empresas de segurança privada, defesa pessoal e registros de caçadores, atiradores e colecionadores."
+            }
+          ]
+        },
+        {
+          "text": "O plano prevê a implementação do Programa Celular Seguro, com a criação da Base Nacional de Celulares com Restrição para verificar a integridade dos aparelhos antes da compra.",
+          "citations": [
+            {
+              "chunk_id": "5ccf3b3e35338534_47",
+              "literal_excerpt": "Continuaremos expandindo e aprimorando o Programa Celular Seguro, que já conta com mais de 4 milhões de usuários cadastrados. Com a criação da Base Nacional de Celulares com Restrição, o programa passou a oferecer ao cidadão possibilidade de verificar, antes da compra, se o aparelho possui restrição."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "99b2da040a9d44f8_43",
+          "page": 26,
+          "section": "Índice > **Gestão e Modernização do Estado** > **3. Proteger a vida com uma segurança pública mais eficiente e integrada**",
+          "text": "A segurança é um direito de toda brasileira e de todo brasileiro e uma responsabilidade do Estado. O compromisso do governo Lula é proteger a vida, garantir a cidadania e assegurar a presença do Estado onde a violência e o crime organizado tentam impor o medo e controlar territórios.\n\nA segurança pública é prioridade nacional e exige coordenação federativa, integração de dados, inteligência, prevenção, repressão qualificada e políticas\n\n**26**\n\nbaseadas em evidências. O crime organizado deve ser enfrentado com firmeza, nos marcos da Constituição e do Estado Democrático de Direito, por meio da desarticulação de suas estruturas econômicas e financeiras.\n\nO enfrentamento da violência requer uma ação permanente e integrada do Estado, baseada em investigação, cooperação entre as instituições, controle das fronteiras e das redes de financiamento do crime, além de políticas de prevenção, redução das desigualdades e ampliação de oportunidades, especialmente para a juventude. É nesse contexto que deve avançar a construção de um Sistema Nacional de Segurança Pública mais articulado, capaz de combinar medidas imediatas com as reformas constitucionais e legais necessárias para superar o atual modelo fragmentado.\n\nEnviamos ao Congresso Nacional proposta de emenda constitucional para revisar as atribuições dos entes da Federação na área de segurança pública. Precisamos aprofundar a cooperação entre as instituições dos três níveis de governo e ampliar o escopo de ação do Poder Federal para podermos avançar ainda mais no enfrentamento à violência."
+        },
+        {
+          "chunk_id": "6949e7e11a46a990_49",
+          "page": 30,
+          "section": "Índice > **Gestão e Modernização do Estado** > **3. Proteger a vida com uma segurança pública mais eficiente e integrada**",
+          "text": "Uma vez aprovada a PEC da Segurança Pública proposta pelo Executivo, criaremos o Ministério da Segurança Pública para coordenar, em articulação com estados e municípios, a execução das políticas nacionais de segurança pública no âmbito do Sistema Único de Segurança Pública (SUSP). O Ministério fortalecerá a integração entre os entes federados, a inteligência estatal, o enfrentamento ao crime organizado, a prevenção da violência e a proteção dos direitos civis.\n\nA valorização e a qualificação dos profissionais de segurança pública são fundamentais para fortalecer a atuação policial, assegurar o uso legítimo da força e ampliar a confiança da população nas instituições. Construiremos, junto com os entes federados, programas no modelo de policiamento de proximidade, fortalecendo a relação entre polícias e comunidades. Ampliaremos o programa de estímulos para uso de câmeras corporais, com padrões nacionais para utilização, gestão e preservação das imagens. Estimularemos o fortalecimento dos mecanismos de controle interno e externo da atividade policial.\n\nQueremos um país em que todas as pessoas possam viver em paz e segurança, protegidas por instituições fortes, democráticas e comprometidas com os direitos humanos. Um país capaz de combater eficazmente o crime organizado e todas as formas de violência, assegurando a vida, a liberdade, a igualdade e a proteção da população em todo o território nacional."
+        },
+        {
+          "chunk_id": "41df940d4d43d64b_45",
+          "page": 28,
+          "section": "Índice > **Gestão e Modernização do Estado** > **3. Proteger a vida com uma segurança pública mais eficiente e integrada**",
+          "text": "As medidas de enfrentamento ao crime organizado, contudo, requerem também ações que consolidem a presença do Estado no território. Com repressão qualificada aos grupos criminosos e participação ativa das comunidades locais, priorizaremos investimentos continuados na urbanização de favelas e periferias, na requalificação de espaços públicos e na ampliação do acesso a serviços públicos essenciais para estimular atividades econômicas lícitas e reduzir mercados explorados pelo crime organizado.\n\nConsolidaremos o Sistema de Inteligência de Segurança Pública e Justiça Criminal, modernizaremos o SINESP e a Infoseg e ampliaremos as Forças Integradas de Combate ao Crime Organizado (FICCOs).\n\nA revogação dos decretos editados no governo anterior, que facilitavam o acesso a armas de fogo, foi uma medida acertada. Por isso, manteremos uma política de controle de armas e munições, fundamental para reduzir a violência e fortalecer uma política democrática de segurança pública. Aprimoraremos os mecanismos de rastreabilidade de armas e munições e reforçaremos a capacidade de fiscalização da Polícia Federal e do Exército sobre empresas de segurança privada, defesa pessoal e registros de caçadores, atiradores e colecionadores."
+        },
+        {
+          "chunk_id": "744aa46168e73285_46",
+          "page": 28,
+          "section": "Índice > **Gestão e Modernização do Estado** > **3. Proteger a vida com uma segurança pública mais eficiente e integrada**",
+          "text": "A gestão do sistema prisional é estratégica para o enfrentamento ao crime organizado, a redução da reincidência e a garantia de direitos. Cumpriremos as metas do Plano Pena Justa e instituiremos o Pacto Nacional de Execução Penal para o Enfrentamento ao Crime Organizado, fortalecendo a governança do sistema prisional e a cooperação entre União, estados e sistema de justiça. Seguiremos apoiando Estados para implementar padrões nacionais de gestão, monitoramento e modernização das penitenciárias estaduais.\n\nFortaleceremos o sistema penitenciário federal, ampliando sua capacidade operacional e de isolamento de lideranças criminosas, e implantaremos um protocolo nacional de classificação e transferência de presos de alta periculosidade, baseado em critérios objetivos e evidências.\n\n**28**"
+        },
+        {
+          "chunk_id": "d361489134b8e48d_44",
+          "page": 27,
+          "section": "Índice > **Gestão e Modernização do Estado** > **3. Proteger a vida com uma segurança pública mais eficiente e integrada**",
+          "text": "Com a Lei Antifacção, sancionada em 2026, ampliamos nossa capacidade de enfrentar o crime organizado, as milícias e as redes criminosas que alimentam mercados ilícitos, crimes financeiros, corrupção e violência. Manteremos a estratégia de asfixia financeira do crime organizado por meio de ações articuladas, que já permitiu, desde 2023, causar R$ 35,8 bilhões de prejuízos às organizações criminosas. Em conjunto com os demais poderes, vamos continuar liderando o processo de estabelecimento de procedimentos jurídicos mais ágeis para punir esses crimes, além de medidas rígidas para barrar candidaturas de indivíduos ligados ao crime organizado.\n\nFortaleceremos o Programa Brasil Contra o Crime Organizado, lançado em maio de 2026. Em cooperação com estados e municípios, vamos avançar no enfrentamento ao tráfico de armas, munições, acessórios e explosivos; asfixia financeira do crime organizado e das milícias; qualificação da investigação de homicídios; retomada de territórios; e fortalecimento da segurança no sistema prisional. O programa prevê R$ 10 bilhões do Fundo Nacional de Investimento em\n\n**27**\n\nInfraestrutura Social (FIIS) para estados e municípios realizarem investimentos em equipamentos e infraestrutura."
+        },
+        {
+          "chunk_id": "5ccf3b3e35338534_47",
+          "page": 29,
+          "section": "Índice > **Gestão e Modernização do Estado** > **3. Proteger a vida com uma segurança pública mais eficiente e integrada**",
+          "text": "Vamos fortalecer ainda mais as ações de segurança na Amazônia Legal, em cooperação federativa e consolidando o modelo das Forças Integradas de Combate ao Crime Organizado (FICCOs) como política de Estado. Manteremos as Forças Armadas presentes nas fronteiras amazônicas e na Pan-Amazônia, com patrulhamento fluvial e aéreo, inteligência policial e ambiental e cooperação com os países da Organização do Tratado de Cooperação Amazônica (OTCA). Daremos continuidade aos investimentos em radares, drones, sensores, imagens de satélite e centros integrados de comando e controle para fortalecer o monitoramento territorial, integrar a detecção do desmatamento às ações de segurança e incorporar o controle das rotas fluviais ao sistema nacional de enfrentamento ao crime ambiental. O combate à mineração ilegal continuará sendo prioridade estratégica, com investigação financeira obrigatória em todas as ações de desarticulação de organizações criminosas.\n\nContinuaremos expandindo e aprimorando o Programa Celular Seguro, que já conta com mais de 4 milhões de usuários cadastrados. Com a criação da Base Nacional de Celulares com Restrição, o programa passou a oferecer ao cidadão possibilidade de verificar, antes da compra, se o aparelho possui restrição. Vamos continuar intensificando o enfrentamento às redes de receptação, reduzindo também fraudes bancárias, golpes financeiros e outros crimes associados."
+        }
+      ]
+    },
+    "flavio-bolsonaro": {
+      "candidate_name": "Flávio Bolsonaro",
+      "party": "PL",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O novo governo do Brasil vai dobrar os investimentos federais em segurança pública ao longo do mandato.",
+          "citations": [
+            {
+              "chunk_id": "a70aaf176a4a8b12",
+              "literal_excerpt": "O novo governo do Brasil vai dobrar os investimentos federais em segurança pública ao longo do mandato."
+            }
+          ]
+        },
+        {
+          "text": "Vamos declarar guerra ao crime organizado. PCC, CV, milícias e todas as outras facções serão declaradas como organizações narcoterroristas.",
+          "citations": [
+            {
+              "chunk_id": "118a3bf4e4bf207e",
+              "literal_excerpt": "Vamos declarar guerra ao crime organizado. PCC, CV, milícias e todas as outras facções serão declaradas como organizações narcoterroristas."
+            }
+          ]
+        },
+        {
+          "text": "Vamos criar o Sistema Nacional de Fronteira, uma tropa de elite do Exército, da Marinha e da Força Aérea Brasileira, equipada com armas de guerra, inteligência e tecnologia, responsável por criar um paredão na fronteira.",
+          "citations": [
+            {
+              "chunk_id": "25391393497b721a",
+              "literal_excerpt": "Vamos criar o Sistema Nacional de Fronteira, uma tropa de elite do Exército, da Marinha e da Força Aérea Brasileira, equipada com armas de guerra, inteligência e tecnologia, responsável por criar um paredão na fronteira."
+            }
+          ]
+        },
+        {
+          "text": "O Brasil terá 5 novos presídios de segurança máxima no modelo adotado por El Salvador. Junto com os atuais 5 presídios federais, eles formarão o Complexo Federal de Segurança Máxima. Para tirar o medo do cidadão e botar medo no bandido, ele vai se chamar TREVA.",
+          "citations": [
+            {
+              "chunk_id": "738388a09d27a7c7",
+              "literal_excerpt": "O Brasil terá 5 novos presídios de segurança máxima no modelo adotado por El Salvador. Junto com os atuais 5 presídios federais, eles formarão o Complexo Federal de Segurança Máxima. Para tirar o medo do cidadão e botar medo no bandido, ele vai se chamar TREVA."
+            }
+          ]
+        },
+        {
+          "text": "Com isso, os bandidos vão viver sem celular, sem visita íntima e com visitas monitoradas. Em parceria com os governos estaduais, vamos criar meio milhão de novas vagas no sistema prisional em 4 anos e zerar o déficit carcerário.",
+          "citations": [
+            {
+              "chunk_id": "738388a09d27a7c7",
+              "literal_excerpt": "Em parceria com os governos estaduais, vamos criar meio milhão de novas vagas no sistema prisional em 4 anos e zerar o déficit carcerário."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "118a3bf4e4bf207e",
+          "page": 13,
+          "section": "**BRASIL SEM MEDO** > **Terrorista vai ser tratado como terrorista**",
+          "text": "Vamos declarar guerra ao crime organizado. PCC, CV, milícias e todas as outras **facções serão declaradas como organizações narcoterroristas** . Elas serão combatidas com força, inteligência e integração para que seus líderes sejam presos e seus negócios ilícitos, asfixiados. Vamos seguir o dinheiro do crime: bloquearemos ativos e desarticularemos a lavagem de dinheiro que sustenta as facções. Bandido armado com fuzil na mão vai ser abatido pelas forças de segurança. Vamos fazer consórcios e convênios com estados e municípios para investir em inteligência, retomada de territórios alinhada a políticas públicas estruturantes, tecnologia, armamentos de última geração e valorização do policial. Quem vai voltar a mandar no Brasil será a lei."
+        },
+        {
+          "chunk_id": "a70aaf176a4a8b12",
+          "page": 15,
+          "section": "**BRASIL SEM MEDO** > **Menos verbo mais verba**",
+          "text": "O novo governo do Brasil vai **dobrar os investimentos federais em segurança pública** ao longo do mandato. O blá-blá-blá ideológico da esquerda não traz resultados práticos. Dados do Ministério da Fazenda apontam que o Governo Federal destina somente 0,4% dos seus gastos à segurança pública. Assim, fica difícil combater o crime. Quem tem que viver em paz é o cidadão de bem, não as facções do mal. Não se combate o crime a quatro meses de uma eleição com discurso e PowerPoint, como faz Lula e o PT, depois de 18 anos no poder passando pano para bandido."
+        },
+        {
+          "chunk_id": "10869e7fa40a2d48",
+          "page": 63,
+          "section": "**BRASIL QUE CRESCE** > **Brasil no mundo**",
+          "text": "Vamos executar um **plano nacional de integração às cadeias globais de valor** , com apoio real para o setor produtivo ganhar produtividade, tendo como prioridade a **agroindústria avançada, os minerais críticos, a saúde e a economia digital** , e apoiar a **internacionalização das pequenas e médias empresas via BNDES e Apex-Brasil** , para que o produto brasileiro chegue mais longe. Nossa **energia limpa e a sustentabilidade** são vantagens competitivas que sustentam essa projeção: nossa meta para 2030 é posicionar\n\no **Brasil entre os principais destinos mundiais de investimento em transição energética** , tendo os biocombustíveis, a energia solar, a eólica e o hidrogênio verde como alavancas e a diplomacia como instrumento permanente. E vamos **fortalecer as multinacionais brasileiras** , ampliando sua presença internacional pela abertura econômica, pela adesão às regras da OCDE e por acordos comerciais de ganho mútuo. País integrado ao mundo é país que atrai investimento, e investimento é emprego que chega à ponta.\n\nNossas ações concentrarão esforços no combate ao crime organizado e outras ameaças à **segurança e defesa nacional** . Incentivaremos amplo espectro de tecnologias disponíveis, com foco em inovação como drones e inteligência artificial. Os investimentos nas Forças Armadas devem ser condizentes com a inserção de um país que é membro de diferentes blocos e grupos de nações, voltados ao enfrentamento de desafios políticos e econômicos globais."
+        },
+        {
+          "chunk_id": "25391393497b721a",
+          "page": 13,
+          "section": "**BRASIL SEM MEDO** > **Tropa de elite nas fronteiras**",
+          "text": "Hoje, temos 16 mil quilômetros de fronteiras abertas e um efetivo de 1 policial para cada 100 quilômetros. Esse “liberou geral” vai acabar. Vamos criar o **Sistema Nacional de Fronteira** , uma tropa de elite do Exército, da Marinha e\n\nda Força Aérea Brasileira, equipada com armas de guerra, inteligência e tecnologia, responsável por criar um paredão na fronteira. Fuzis e drogas que abastecem 100% das facções serão interceptados por terra, pelos portos e pelo espaço aéreo. Vamos **desorganizar o crime organizado e asfixiar o crime física e financeiramente** ."
+        },
+        {
+          "chunk_id": "738388a09d27a7c7",
+          "page": 14,
+          "section": "**BRASIL SEM MEDO** > **Mais presídios, menos bandidos soltos**",
+          "text": "O Brasil terá **5 novos presídios de segurança máxima** no modelo adotado por El Salvador. Junto com os atuais 5 presídios federais, eles formarão o Complexo Federal de Segurança Máxima. Para tirar o medo do cidadão e botar medo no bandido, ele vai se chamar **TREVA** . Chefes de quadrilha e marginais de alta periculosidade serão tirados de circulação e isolados. Com isso, os bandidos vão deixar de controlar as facções criminosas de dentro dos presídios, como ocorre hoje. Eles vão viver sem celular, sem visita íntima e com visitas monitoradas. Em parceria com os governos estaduais, vamos criar **meio milhão de novas vagas no sistema prisional em 4 anos** e **zerar o déficit carcerário** . Quem comete crimes graves vai entender que prisão é punição."
+        },
+        {
+          "chunk_id": "a37e435be4a5967d",
+          "page": 13,
+          "section": "**BRASIL SEM MEDO**",
+          "text": "_A soberania começa na porta da sua casa_\n\nNenhuma família vive, trabalha ou prospera sob o domínio do medo. Antes de qualquer outra coisa, o brasileiro precisa poder deixar o filho ir à escola, abrir a porta do comércio de manhã e voltar para casa à noite sem rezar para chegar inteiro. Segurança não é um tema entre outros: é a condição para todos os demais. Sem ela, não há emprego que vingue, negócio que abra, criança brincando na rua nem futuro que se construa.\n\nPor isso a jornada deste Plano começa aqui, devolvendo o Brasil às mãos de quem trabalha e tirando-o do controle do crime. O que se segue não é discurso: é um conjunto de medidas duras, concretas e aplicáveis desde o primeiro dia, para que quem volte a mandar no Brasil seja a lei."
+        }
+      ]
+    },
+    "zema": {
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe combater o crime organizado e as facções criminosas por meio de uma abordagem multifacetada, incluindo aprofundar a presença do Estado nas fronteiras e na Amazônia, além de fortalecer a atuação policial com proteção legal e equipamentos tecnológicos.",
+          "citations": [
+            {
+              "chunk_id": "1a0ff5a1fbf6031d",
+              "literal_excerpt": "Ampliar a presença do Estado brasileiro nos postos de fronteira e na Amazônia, integrando inteligência, vigilância e forças de segurança para sufocar a entrada de drogas e armas que abastecem o crime organizado."
+            },
+            {
+              "chunk_id": "c9f0c861492dae74",
+              "literal_excerpt": "Fortalecer a atuação policial, garantindo proteção legal na legítima defesa contra criminosos armados, especialmente com fuzis, e fornecer estrutura para o trabalho policial, integrando em tempo real as informações entre as polícias federal e estaduais e ampliando o acesso a equipamentos e tecnologias."
+            }
+          ]
+        },
+        {
+          "text": "Para garantir a segurança nos destinos turísticos, o candidato planeja implementar um programa com metas verificáveis de redução da criminalidade, policiamento ostensivo integrado e monitoramento tecnológico, visando criar ambientes seguros para moradores e visitantes.",
+          "citations": [
+            {
+              "chunk_id": "2913bb94d2e6f5c6",
+              "literal_excerpt": "Enfrentar o maior obstáculo à vinda de turistas ao Brasil, que é a segurança pública, por meio de um programa com metas verificáveis de redução da criminalidade, policiamento ostensivo integrado e monitoramento tecnológico nos destinos mais visitados do país, garantindo ambientes seguros para os moradores e visitantes."
+            }
+          ]
+        },
+        {
+          "text": "O candidato também destaca a importância de uma política de defesa e segurança nacional com visão de longo prazo, que priorize ações nas frentes em que existam as maiores vulnerabilidades do país, incluindo a segurança cibernética e a proteção das fronteiras.",
+          "citations": [
+            {
+              "chunk_id": "f5a02cf90efc658a",
+              "literal_excerpt": "Garantir a paz, o desenvolvimento e a soberania do Brasil requer uma política de defesa e segurança nacional com visão de longo prazo, capaz de articular suas diferentes dimensões de forma coerente e de priorizar ações nas frentes em que existirem as maiores vulnerabilidades do país, garantindo a dissuasão de riscos."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "ed5c1dd68f2cb60f",
+          "page": 5,
+          "section": "**_ROMEU ZEMA_** > SEGURANÇA PÚBLICA",
+          "text": "A segurança pública segue sendo a principal preocupação dos brasileiros, e os dados comprovam que isso tem motivo. Viramos o país do “prende e solta”, onde 4 em cada 10 criminosos capturados são liberados em menos de 24 horas, após a audiência de custódia.\n\nAlém disso, em um período de 20 anos, o Brasil ultrapassou a marca de um milhão de homicídios, com perdas de vidas que superam as registradas em conflitos como a Guerra Civil da Síria e a guerra entre Rússia e Ucrânia. Desde 1997, são registrados mais de 40 mil homicídios por ano. Considerando que o país tem, em média, 38 mil habitantes por município, na prática, nós testemunhamos o assassinato de uma cidade brasileira todos os anos, há três décadas.\n\nAo mesmo tempo, nestes últimos anos, as cerca de 90 facções que atuam no Brasil expandem seu controle sobre o território nacional. Estudos recentes apontam que entre 28 e 60 milhões de pessoas vivem sob o domínio do crime organizado. No entanto, as políticas de segurança pública e o sistema judiciário brasileiros se mostram pouco eficazes no combate ao crime, contribuindo para o aumento da sensação de insegurança nas ruas. O resultado é um país em que o bandido perdeu o medo e o cidadão de bem perdeu a paz.\n\nPara virar esse jogo, fazer o crime voltar a temer a lei e devolver ao brasileiro o direito de viver sem medo, apresentamos soluções em cinco eixos centrais:"
+        },
+        {
+          "chunk_id": "2913bb94d2e6f5c6",
+          "page": 71,
+          "section": "**_ROMEU ZEMA_** > QUALIFICAR OS DESTINOS TURÍSTICOS E ATRAIR VISITANTES > **Garantir a segurança nos destinos turísticos:**",
+          "text": "Enfrentar o maior obstáculo à vinda de turistas ao Brasil, que é a segurança pública, por meio de um programa com metas verificáveis de redução da criminalidade, policiamento ostensivo integrado e monitoramento tecnológico nos destinos mais visitados do país, garantindo ambientes seguros para os moradores e visitantes."
+        },
+        {
+          "chunk_id": "f5a02cf90efc658a",
+          "page": 77,
+          "section": "**_ROMEU ZEMA_** > PROFISSIONALIZAR A GESTÃO E A GOVERNANÇA DO TURISMO > DEFESA E SEGURANÇA NACIONAL",
+          "text": "Garantir a paz, o desenvolvimento e a soberania do Brasil requer uma política de defesa e segurança nacional com visão de longo prazo, capaz de articular suas diferentes dimensões de forma coerente e de priorizar ações nas frentes em que existirem as maiores vulnerabilidades do país, garantindo a dissuasão de riscos.\n\nEsse desafio é especialmente relevante em um mundo marcado por uma rápida reconfiguração geopolítica e conflitos potencializados pelo avanço tecnológico, que multiplicam e sofisticam as ameaças. Pela sua posição geográfica, com fronteiras que tocam quase todos os países da América do Sul e exposição direta às crises regionais, o Brasil tem preocupações relevantes no campo da Defesa.\n\nPara concretizar seus objetivos estratégicos, o Brasil depende de capacidades e competências de defesa e inteligência que permitam ao país antecipar cenários, tomar decisões e dispor de suprimentos essenciais para proteger o país de ameaças e crises. A segurança das fronteiras torna-se ainda mais urgente diante do avanço do crime organizado transnacional e da instabilidade no entorno regional. A segurança cibernética é um desafio importante da modernidade, pois a vulnerabilidade nessa área amplia os riscos de interferência externa e de perda de controle sobre infraestrutura crítica."
+        },
+        {
+          "chunk_id": "1a0ff5a1fbf6031d",
+          "page": 38,
+          "section": "**_ROMEU ZEMA_** > COMBATER AS AMEAÇAS QUE CRUZAM FRONTEIRAS > **Assumir protagonismo regional no combate ao crime que extrapola nossas fronteiras:**",
+          "text": "Ampliar a presença do Estado brasileiro nos postos de fronteira e na Amazônia, integrando inteligência, vigilância e forças de segurança para sufocar a entrada de drogas e armas que abastecem o crime organizado."
+        },
+        {
+          "chunk_id": "c9f0c861492dae74",
+          "page": 7,
+          "section": "**_ROMEU ZEMA_** > FORTALECER A ATUAÇÃO DOS ESTADOS NA SEGURANÇA > **Dar respaldo legal e condições materiais e tecnológicas para as polícias poderem agir com firmeza e segurança:**",
+          "text": "Fortalecer a atuação policial, garantindo proteção legal na legítima defesa contra criminosos armados, especialmente com fuzis, e fornecer estrutura para o trabalho policial, integrando em tempo real as informações entre as polícias federal e estaduais e ampliando o acesso a equipamentos e tecnologias."
+        },
+        {
+          "chunk_id": "66b60fda720c730c",
+          "page": 7,
+          "section": "**_ROMEU ZEMA_** > REDUZIR A SUBNOTIFICAÇÃO E REINCIDÊNCIA DE CASOS DE VIOLÊNCIA CONTRA A MULHER > **Proteger a mulher e monitorar o agressor após a denúncia:**",
+          "text": "Expandir nas redes de segurança pública e saúde de estados e municípios as Patrulhas Maria da Penha, que monitoram o cumprimento de medidas protetivas para reduzir a reincidência, e as Salas Lilás, com espaços de acolhimento às vítimas em unidades policiais."
+        }
+      ]
+    }
+  }
+}

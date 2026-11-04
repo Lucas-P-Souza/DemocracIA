@@ -1,0 +1,78 @@
+{
+  "theme": "political_institutional_reform",
+  "theme_name": "Reforma Política e Institucional",
+  "description": "Reforma administrativa, combate à corrupção, transparência governamental, digitalização de serviços públicos e gestão de estado.",
+  "generated_at": "2026-11-05T00:10:58.162778",
+  "model": "qwen2.5:7b-instruct",
+  "prompt_version": "1.0.0",
+  "candidates": {
+    "lula": {
+      "candidate_name": "Lula",
+      "party": "PT",
+      "covered": false,
+      "statements": [],
+      "sources": []
+    },
+    "flavio-bolsonaro": {
+      "candidate_name": "Flávio Bolsonaro",
+      "party": "PL",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe aprofundar a reforma política, visando a representatividade e a proximidade entre o eleitor e o eleito, além de fortalecer a nitidez programática e a densidade dos partidos.",
+          "citations": [
+            {
+              "chunk_id": "83ebf6298a59670b",
+              "literal_excerpt": "A reforma política é urgente e será prioridade. O modelo atual favorece a perpetuação de políticas de 'meia-entrada', o capitalismo de compadrio e a falta de atenção às necessidades básicas da população."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "4385089606e3d881",
+          "page": 69,
+          "section": "**BRASIL QUE NÃO VOLTA ATRÁS** > **Enxugar a Máquina e Profissionalizar a Gestão Pública**",
+          "text": "A máquina pública não pertence a quem está no poder: pertence ao cidadão que a paga. Um Estado bem gerido custa menos e serve melhor. Daremos continuidade à **reforma administrativa** que já colocamos em discussão, para modernizar o funcionamento do Estado e a carreira do servidor. E faremos **uma ampla revisão normativa infralegal** , na gestão pública e nas áreas tributária, previdenciária e trabalhista, que elimine o excesso de regras que trava a economia e encarece a máquina. Isso inclui o **corte de no mínimo 10**\n\n**ministérios** , a **redução de cargos comissionados** e de **despesas administrativas** e o **combate aos penduricalhos e supersalários** que corroem o orçamento, tudo com um objetivo: mais eficiência e racionalidade para servir à sociedade. A tecnologia é nossa aliada nessa tarefa: a digitalização dos serviços públicos, que devolve tempo ao cidadão no Brasil sem Fila, é também o que permite um Estado mais ágil e menos custoso por dentro.\n\nVamos também **profissionalizar as agências reguladoras** , fortalecendo os critérios técnicos na indicação de seus dirigentes, com avaliações periódicas e um amplo revogaço regulatório, preservada a segurança jurídica."
+        },
+        {
+          "chunk_id": "b9ffe44cfdd0eb2c",
+          "page": 70,
+          "section": "**BRASIL QUE NÃO VOLTA ATRÁS** > **Enxugar a Máquina e Profissionalizar a Gestão Pública**",
+          "text": "Vamos **blindar os fundos de pensão das estatais da indicação política** , porque a aposentadoria do trabalhador não pode virar cofre de projeto de poder. E vamos retomar o **Programa Nacional de Desestatização** com critério, avaliando caso a caso onde a presença do Estado deixou de fazer sentido. Estatal não é palanque nem cabide de apadrinhado: é patrimônio do brasileiro, e vai ser tratada como tal.\n\nÉ assim que se **combate a corrupção** de forma duradoura: organizando o Estado para preveni-la. Comando técnico no lugar do apadrinhamento, estatais e fundos de pensão protegidos da indicação política e transparência sobre cada gasto são medidas que fecham as portas ao desvio. Um Estado bem estruturado é a forma mais eficaz de combater a corrupção."
+        },
+        {
+          "chunk_id": "5897165709d72dc8",
+          "page": 12,
+          "section": "**APRESENTAÇÃO** > **Brasil sem Fila** , seu tempo é seu",
+          "text": "Instituições fortes, cada Poder dentro de seus limites e um Tesouraço na Censura para garantir a liberdade de criticar sem medo. Regras iguais para todos: ninguém está acima da Constituição.\n\n**Brasil que Não Volta Atrás** , para que isso seja permanente\n\nTesouraço nos gastos públicas: equilíbrio fiscal, reforma do Estado, combate à corrupção e menos impostos. A garantia que tudo o que foi prometido tem lastro."
+        },
+        {
+          "chunk_id": "257166940bc94e98",
+          "page": 24,
+          "section": "**BRASIL SEM FILA** > **Estado Digital: todos os serviços na palma da mão**",
+          "text": "_uma porta só, sem sair de casa_\n\nHoje, o brasileiro precisa adivinhar qual órgão resolve o seu problema e depois provar a esse órgão aquilo que outro órgão já sabe. É o cidadão fazendo o trabalho de integração que o Estado deveria ter feito.\n\nVamos **digitalizar 100% dos serviços públicos do Governo Federal passíveis de digitalização** , sob o princípio do _digital by design_ , e **eliminar a exigência de reapresentar documentos que o Estado já possui** . Se o governo já tem a informação, não vai pedir de novo.\n\nA **identidade digital única** , com autenticação integrada ao Gov.br, permitirá que assistentes automatizados montem a trilha de serviços de cada cidadão, **inclusive por comando de voz** , o que facilita a vida de quem tem mais idade ou menos familiaridade com tecnologia. Em vez de o cidadão procurar o serviço, o serviço passa a encontrá-lo. **Vamos assegurar que esses serviços sejam simples, intuitivos e acessíveis a qualquer cidadão** .\n\nO Brasil se tornou uma das maiores referências mundiais em governo digital, graças ao trabalho do governo Bolsonaro. Vamos aprofundar essa liderança e fazê-la chegar a cada brasileiro, onde quer que ele viva, até que nenhum serviço público exija sair de casa ou perder o dia de trabalho."
+        },
+        {
+          "chunk_id": "c808a80cb6ab37fc",
+          "page": 68,
+          "section": "**BRASIL QUE NÃO VOLTA ATRÁS**",
+          "text": "_para que tudo isso seja permanente, e não uma bolha que estoura_\n\nUm plano de governo não vale pelo que promete, mas pelo que consegue sustentar. De nada adianta baixar imposto hoje se a conta volta amanhã, nem prometer serviço melhor se o Estado gasta mais do que arrecada e joga a fatura para os filhos e netos de quem trabalha. Este capítulo é a garantia de que tudo o que foi prometido nos anteriores tem lastro, e não vai virar uma bolha que estoura depois da eleição. É o compromisso com quem paga a conta: o cidadão.\n\nO contraste é claro. A gestão atual elevou a relação entre a dívida bruta e o PIB em **13 pontos percentuais em quatro anos** , sem enfrentar nenhuma pandemia, e o resultado veio na forma de inflação fora da meta, a **maior taxa de juros em 19 anos** e **30 novos impostos ou aumentos de alíquota** . Nós fizemos o oposto: mesmo diante da maior pandemia em cem anos, **reduzimos em 4 pontos percentuais** esse mesmo indicador. Já demos o exemplo, e vamos dar de novo.\n\nNossa bandeira é um **grande TESOURAÇO** : um corte profundo e por todos os lados, que enxuga a máquina, coloca as contas em ordem e reduz os impostos que pesam sobre quem produz. E é também um Estado organizado para prevenir a corrupção: com transparência, mérito e regras claras, fecha-se o espaço para o desvio. É o que detalham as próximas páginas."
+        },
+        {
+          "chunk_id": "83ebf6298a59670b",
+          "page": 66,
+          "section": "**BRASIL QUE CUMPRE A CONSTITUIÇÃO** > **Reforma política**",
+          "text": "A reforma política é urgente e será prioridade. O modelo atual favorece a perpetuação de políticas de \"meia-entrada\", o capitalismo de compadrio e a falta de atenção às necessidades básicas da população. Houve, recentemente, uma queda importante no número de partidos com assento no parlamento, mas é preciso ir além, para que os partidos tenham de fato nitidez programática e densidade. O foco deve ser a representatividade e a proximidade entre o eleitor e o eleito, superando o sistema atual em que a desconexão perdura ao longo de toda a legislatura de quatro anos."
+        }
+      ]
+    },
+    "zema": {
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
+      "covered": false,
+      "statements": [],
+      "sources": []
+    }
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "theme": "science_technology_innovation",
+  "theme_name": "Ciência, Tecnologia e Inovação",
+  "description": "Pesquisa científica, transformação digital, inteligência artificial, inclusão digital, conectividade e apoio a startups.",
+  "generated_at": "2026-11-04T23:58:48.454098",
+  "model": "qwen2.5:7b-instruct",
+  "prompt_version": "1.0.0",
+  "candidates": {
+    "lula": {
+      "candidate_name": "Lula",
+      "party": "PT",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O governo propõe fortalecer e ampliar os investimentos em ciência, tecnologia e inovação, com foco em pesquisas que sustentam o desenvolvimento produtivo do país.",
+          "citations": [
+            {
+              "chunk_id": "1e5ef01d0a068dc3_84",
+              "literal_excerpt": "O governo seguirá fortalecendo e ampliando os investimentos em ciência, tecnologia e inovação, área fundamental para fomentar pesquisas que sustentam o desenvolvimento produtivo do país."
+            }
+          ]
+        },
+        {
+          "text": "O candidato planeja a continuidade do Programa Conhecimento Brasil, com o objetivo de repatriar e fixar talentos científicos brasileiros no país.",
+          "citations": [
+            {
+              "chunk_id": "1e5ef01d0a068dc3_84",
+              "literal_excerpt": "Começamos a enfrentar o desafio da repatriação e fixação de talentos científicos, com o Programa Conhecimento Brasil. Já temos 599 pesquisadores aprovados de 2.500 que demonstraram interesse. Daremos sequência a esta ação, para que cientistas brasileiros possam permanecer ou retornar ao Brasil, contribuindo para o desenvolvimento tecnológico e inovação no País."
+            }
+          ]
+        },
+        {
+          "text": "O governo pretende utilizar financiamento direcionado, com soluções inovadoras de parceria entre crédito público e privado, compras públicas, concessões, regulações e benefícios condicionados a conteúdo local, valor agregado nacional, margens de preferência com estímulos para empresas brasileiras.",
+          "citations": [
+            {
+              "chunk_id": "1e5ef01d0a068dc3_84",
+              "literal_excerpt": "Seguiremos fortalecendo os instrumentos de apoio à indústria. Utilizaremos financiamento direcionado, com soluções inovadoras de parceria entre crédito público e privado, compras públicas, concessões, regulações e benefícios condicionados a conteúdo local, valor agregado nacional, margens de preferência com estímulos para empresas brasileiras."
+            }
+          ]
+        },
+        {
+          "text": "O candidato defende a continuidade do uso estratégico do FNDCT, que sustentou o maior ciclo de investimentos de sua história e deixou de ter seus recursos contingenciados.",
+          "citations": [
+            {
+              "chunk_id": "1e5ef01d0a068dc3_84",
+              "literal_excerpt": "Asseguraremos ainda a continuidade do uso estratégico do FNDCT, que sustentou o maior ciclo de investimentos de sua história e deixou de ter seus recursos contingenciados."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "1e5ef01d0a068dc3_84",
+          "page": 50,
+          "section": "Índice > **Indústria ainda mais forte, inovadora e verde**",
+          "text": "O governo seguirá fortalecendo e ampliando os investimentos em ciência, tecnologia e inovação, área fundamental para fomentar pesquisas que sustentam o desenvolvimento produtivo do país. Essa estratégia se apoia em uma rede articulada de instituições que financiam a inovação e a modernização produtiva; que sustentam o fomento direto à pesquisa e ao desenvolvimento tecnológico; que conectam a ciência ao agronegócio e à indústria, inovando a ampliando a produtividade; e que apoiam a capacitação e a competitividade de micro, pequenas e médias empresas; e que formam talentos e geram o conhecimento. É desse ecossistema que nascerão novas soluções, que permitirão ao Brasil competir em melhores condições.\n\nComeçamos a enfrentar o desafio da repatriação e fixação de talentos científicos,\n\n**50**\n\ncom o Programa Conhecimento Brasil. Já temos 599 pesquisadores aprovados de 2.500 que demonstraram interesse. Daremos sequência a esta ação, para que cientistas brasileiros possam permanecer ou retornar ao Brasil, contribuindo para o desenvolvimento tecnológico e inovação no País.\n\nSeguiremos fortalecendo os instrumentos de apoio à indústria. Utilizaremos financiamento direcionado, com soluções inovadoras de parceria entre crédito público e privado, compras públicas, concessões, regulações e benefícios condicionados a conteúdo local, valor agregado nacional, margens de preferência com estímulos para empresas brasileiras. Asseguraremos ainda a continuidade do uso estratégico do FNDCT, que sustentou o maior ciclo de investimentos de sua história e deixou de ter seus recursos contingenciados."
+        },
+        {
+          "chunk_id": "239bcfe4880e6361_89",
+          "page": 54,
+          "section": "Índice > **Economia digital**",
+          "text": "Garantiremos a soberania digital para que o Brasil e os brasileiros tenham capacidade de desenvolver, operar, regular e governar tecnologias estratégicas e as infraestruturas críticas das quais dependem a economia, os serviços públicos, a ciência, a defesa e a democracia. Isso também significa assegurar que o ambiente digital esteja submetido às leis brasileiras, proteja os direitos fundamentais e sirva ao interesse público. É esse conjunto de capacidades que garantirá ao país liberdade de escolha e autodeterminação sobre seu futuro digital.\n\nPara que o Brasil ocupe posição de liderança em áreas estratégicas como inteligência artificial, transformação digital, biotecnologia, fármacos avançados e transição energética, precisamos avançar nos elos da cadeia de valor da transformação digital. No próximo ciclo, vamos fomentar o desenvolvimento do ecossistema nacional de tecnologia digital, desde a cadeia de datacenters até os serviços de nuvem, com destaque para o fortalecimento da inteligência artificial desenvolvida por empresas brasileiras. Mobilizaremos investimentos, inovação, compras governamentais e sinergias entre empresas públicas e privadas, universidades e centros de pesquisa, fortalecendo a capacidade nacional nas cadeias digitais.\n\nVamos avançar numa infraestrutura computacional soberana, com supercomputadores desenvolvidos e operados por instituições nacionais. Vamos assegurar que a expansão de data centers e infraestruturas de inteligência artificial seja acompanhada de salvaguardas socioambientais obrigatórias,\n\n**54**"
+        },
+        {
+          "chunk_id": "5c0204a8841402ad_90",
+          "page": 55,
+          "section": "Índice > **Economia digital**",
+          "text": "exigindo eficiência energética, utilização progressiva de fontes 100% renováveis e avaliação de impactos sobre o sistema elétrico, hídrico e populações locais. Além disso, a instalação dos datacenters em solo brasileiro deve prever contrapartidas de conteúdo local e capacidade computacional para o mercado interno.\n\nVamos desenvolver e sustentar modelos de linguagem em português e outras línguas, voltados aos problemas do País, apoiados numa plataforma nacional de dados para treinamento e avaliação. Junto disso, estabeleceremos regras e infraestrutura para uma economia de dados.\n\nVamos acelerar a difusão da inteligência artificial no setor produtivo, com foco em agro, saúde e serviços financeiros. Vamos investir em instituições públicas de pesquisa e desenvolvimento que já desenvolvem IA e na indústria que produz tecnologia de hardware e software de alto desempenho no país. E vamos levar essa transformação digital à pequena empresa e à economia popular.\n\nTambém formaremos talentos para consolidar um hub nacional de competências digitais, reforçando a articulação entre polos de inovação, universidades, centros de pesquisa e setor produtivo.\n\nAo mesmo tempo, avançaremos ainda mais na oferta de conectividade significativa. Vamos reduzir o déficit de fibra óptica que ainda atinge 11% dos municípios e ampliar o 5G no campo, com prioridade para Norte, Nordeste e periferias. Manteremos o uso do FUST, que voltou a operar depois de mais de duas décadas, como instrumentos de apoio a investimentos em conectividade em todo o país."
+        },
+        {
+          "chunk_id": "3ffc6e65dcaad895_131",
+          "page": 81,
+          "section": "Índice > **Micro, pequenas e médias empresas** > **13. Defender a soberania nacional e o protagonismo internacional do Brasil**",
+          "text": "Seguiremos advogando a reforma e fortalecimento da Organização Mundial do Comércio, defendendo a retomada do mecanismo de solução de controvérsias, o tratamento diferenciado para os países em desenvolvimento e a articulação entre comércio, sustentabilidade e acesso a tecnologias verdes. Defenderemos a reforma da arquitetura financeira internacional, com a democratização do FMI, do Banco Mundial e dos bancos multilaterais e o fortalecimento do CAF, do Novo Banco de Desenvolvimento (NDB) e dos mecanismos financeiros dos BRICS.\n\nAprofundaremos a aproximação geopolítica com o BRICS e com o Sul Global, bem como com o G20, espaços fundamentais para a afirmação dos interesses da maioria da humanidade.\n\nAmpliaremos a Cooperação Sul-Sul em áreas nas quais o Brasil é referência contribuindo para a redução das desigualdades globais.\n\nSerá necessário redobrado protagonismo diplomático brasileiro para acelerar o cumprimento global dos Objetivos de Desenvolvimento Sustentável (ODS) em seus anos finais de implementação e negociar uma nova agenda de desenvolvimento sustentável pós-2030.\n\nSerão prioridades de nossa ação externa a implementação da Aliança Global contra a Fome e a Pobreza e o enfrentamento da emergência climática, inclusive o Fundo Florestas Tropicais para Sempre (TFFF).\n\nQueremos liderar a construção de uma governança internacional para as\n\n**81**\n\ntecnologias digitais e a inteligência artificial, baseada na soberania digital com proteção de dados, cooperação científica, transferência de tecnologias estratégicas e regulamentação democrática das plataformas digitais e da IA."
+        },
+        {
+          "chunk_id": "d2710b71ab3706bd_2",
+          "page": 3,
+          "section": "Índice",
+          "text": "|**DIRETRIZES**<br>**PARA**<br>**O**<br>**PROGRAMA**<br>**DE**<br>**TRANSFORMAÇÃO**<br>**DO**|**BRASIL:**|\n|---|---|\n|10. AMPLIAR A SEGURANÇA ENERGÉTICA E LIDERAR A TRANSIÇÃO PARA UMA ECONOMIA|DE BAIXO|\n|CARBONO ............................................................................................................................................................................................................................|.................63|\n|11. PROMOVER A SUSTENTABILIDADE AMBIENTAL E CLIMÁTICA .......................................................................................|.................69|\n|12. VALORIZAR O TRABALHO EM SUAS MÚLTIPLAS FORMAS ................................................................................................|..................73|\n|13. DEFENDER A SOBERANIA NACIONAL E O PROTAGONISMO INTERNACIONAL DO BRASIL ......................|.................77|"
+        },
+        {
+          "chunk_id": "6d8fd29756b46262_1",
+          "page": 3,
+          "section": "Índice",
+          "text": "|**DIRETRIZES**<br>**PARA**<br>**O**<br>**PROGRAMA**<br>**DE**<br>**TRANSFORMAÇÃO**<br>**DO**|**BRASIL:**|\n|---|---|\n|**UM PAÍS SOBERANO, DEMOCRÁTICO, DESENVOLVIDO SUSTENTÁVEL E CRIATIVO .......................**|**.............. 6**|\n|**COMPROMISSO COM O PROJETO DE NAÇÃO ....................................................................................**|**..............6**|\n|1. FORTALECER A DEMOCRACIA, A PARTICIPAÇÃO SOCIAL E MODERNIZAR O ESTADO .................................|................. 15|\n|2. COMBATER AS DESIGUALDADES ............................................................................................................................................................|...................18|\n|3. PROTEGER A VIDA COM UMA SEGURANÇA PÚBLICA MAIS EFICIENTE E INTEGRADA ...............................|.................26|\n|4. GARANTIR O DIREITO À EDUCAÇÃO PARA TRANSFORMAR VIDAS E O PAÍS .........................................................|.................30|\n|5. FORTALECER A SAÚDE COM EQUIDADE, INOVAÇÃO E SOBERANIA .............................................................................|.................34|\n|6. AMPLIAR O ACESSO À CULTURA E AO ESPORTE COMO VETORES DE TRANSFORMAÇÃO SOCIAL .|.................40|\n|7. FORTALECER O DIREITO À CIDADE ..........................................................................................................................................................|..................44|\n|8. PROMOVER UMA ECONOMIA MAIS SUSTENTÁVEL, PRODUTIVA E DIGITAL, PARA TODAS E TODOS|................47|\n|9. SEGURANÇA ALIMENTAR E PRODUÇÃO AGRÍCOLA .................................................................................................................|.................58|"
+        }
+      ]
+    },
+    "flavio-bolsonaro": {
+      "candidate_name": "Flávio Bolsonaro",
+      "party": "PL",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe uma legislação voltada à liberdade de criar e inovar, inspirada nas melhores práticas internacionais, para facilitar o desenvolvimento de tecnologia no Brasil.",
+          "citations": [
+            {
+              "chunk_id": "1f8aac12f8b252f9",
+              "literal_excerpt": "Proporemos uma **legislação voltada à liberdade de criar e inovar** , inspirada nas melhores práticas internacionais, para que a tecnologia seja desenvolvida aqui sem entraves, em vez de sufocada por regras que afugentam o investimento."
+            }
+          ]
+        },
+        {
+          "text": "O candidato defende a modernização do Estado e a utilização da tecnologia para aumentar a produtividade da economia brasileira.",
+          "citations": [
+            {
+              "chunk_id": "15c953e4576352b3",
+              "literal_excerpt": "A tecnologia terá, ao mesmo tempo, duas funções: **modernizar o Estado e ser motor de produtividade da economia** ."
+            }
+          ]
+        },
+        {
+          "text": "O plano inclui a implementação de uma estratégia nacional de inteligência artificial para beneficiar micro, pequenas e médias empresas, com foco em indústria, agronegócio, saúde e logística.",
+          "citations": [
+            {
+              "chunk_id": "15c953e4576352b3",
+              "literal_excerpt": "A **Estratégia Nacional de Inteligência Artificial** vai difundir a IA para as **micro, pequenas e médias empresas** em larga escala, com prioridade para indústria, agronegócio, saúde e logística."
+            }
+          ]
+        },
+        {
+          "text": "O candidato visa tornar o Brasil protagonista da economia do século 21, não apenas como consumidor, mas também como desenvolvedor e produtor de tecnologia.",
+          "citations": [
+            {
+              "chunk_id": "15c953e4576352b3",
+              "literal_excerpt": "Não seremos apenas consumidores de tecnologia: seremos também seus desenvolvedores e produtores** ."
+            }
+          ]
+        },
+        {
+          "text": "O plano prevê a integração do Brasil às cadeias globais de valor, com foco em agroindústria avançada, minerais críticos, saúde e economia digital.",
+          "citations": [
+            {
+              "chunk_id": "10869e7fa40a2d48",
+              "literal_excerpt": "Vamos executar um **plano nacional de integração às cadeias globais de valor** , com apoio real para o setor produtivo ganhar produtividade, tendo como prioridade a **agroindústria avançada, os minerais críticos, a saúde e a economia digital** ,"
+            }
+          ]
+        },
+        {
+          "text": "O candidato destaca a importância da energia limpa e sustentabilidade para a competitividade do Brasil no cenário global.",
+          "citations": [
+            {
+              "chunk_id": "10869e7fa40a2d48",
+              "literal_excerpt": "Nossa **energia limpa e a sustentabilidade** são vantagens competitivas que sustentam essa projeção: nossa meta para 2030 é posicionar o **Brasil entre os principais destinos mundiais de investimento em transição energética** ,"
+            }
+          ]
+        },
+        {
+          "text": "O plano inclui a expansão de parques tecnológicos, incubadoras e apoio a startups de base tecnológica, além da aproximação entre universidades e empresas.",
+          "citations": [
+            {
+              "chunk_id": "1f8aac12f8b252f9",
+              "literal_excerpt": "fortalecer os parques tecnológicos, expandir as incubadoras, apoiar as startups de base tecnológica e aproximar universidades e empresas"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "1f8aac12f8b252f9",
+          "page": 56,
+          "section": "**BRASIL QUE CRESCE** > **Tecnologia e inovação**",
+          "text": "Para isso, o Estado atuará como indutor, pelas compras públicas, pelo GovTech e pelo investimento em pesquisa, e vamos elevar a participação brasileira nas patentes de inteligência artificial. Proporemos uma **legislação voltada à liberdade de criar e inovar** , inspirada nas melhores práticas internacionais, para que a tecnologia seja desenvolvida aqui sem entraves, em vez de\n\nsufocada por regras que afugentam o investimento. E vamos construir o ambiente onde a inovação nasce: **fortalecer os parques tecnológicos, expandir as incubadoras, apoiar as startups de base tecnológica e aproximar universidades e empresas** , com a gestão das universidades integrada à ciência e à tecnologia. É assim que o jovem encontra trabalho qualificado sem precisar deixar o país.\n\nToda essa transformação digital exige uma contrapartida inegociável: proteger quem está do outro lado da tela. Os dados do cidadão são dele, não do governo, e serão tratados com **privacidade e segurança** . Vamos fortalecer a defesa cibernética do país, protegendo serviços públicos, infraestrutura crítica e cidadãos contra ataques e fraudes, e garantir que a inteligência artificial seja usada a serviço das pessoas, não contra elas."
+        },
+        {
+          "chunk_id": "15c953e4576352b3",
+          "page": 56,
+          "section": "**BRASIL QUE CRESCE** > **Tecnologia e inovação**",
+          "text": "_a inovação que faz o pequeno vender mais e o jovem trabalhar sem sair do país_\n\nDaremos alta prioridade à pesquisa e ao desenvolvimento, que são a base da inovação. A tecnologia terá, ao mesmo tempo, duas funções: **modernizar o Estado e ser motor de produtividade da economia** . A primeira já foi tratada no Brasil sem Fila, com o Estado Digital que coloca todos os serviços públicos na palma da mão do cidadão. A segunda é a deste capítulo: usar a tecnologia para fazer a economia brasileira produzir mais e melhor.\n\nA tecnologia não é assunto de elite: é o que multiplica o valor do trabalho de todos. A **Estratégia Nacional de Inteligência Artificial** vai difundir a IA para as **micro, pequenas e médias empresas** em larga escala, com prioridade para indústria, agronegócio, saúde e logística.\n\nMais do que usar a inteligência artificial, o Brasil tem tudo para produzi-la. Podemos reunir o que poucos países têm ao mesmo tempo: energia limpa e barata para alimentar os data centers, os minerais críticos que são a matériaprima da tecnologia, e o talento de um povo criativo, que este Plano se compromete a formar. **Não seremos apenas consumidores de tecnologia: seremos também seus desenvolvedores e produtores** . Esses elementos, hoje tratados como peças soltas, formam uma única estratégia nacional para tornar o **Brasil protagonista da economia do século 21** ."
+        },
+        {
+          "chunk_id": "10869e7fa40a2d48",
+          "page": 63,
+          "section": "**BRASIL QUE CRESCE** > **Brasil no mundo**",
+          "text": "Vamos executar um **plano nacional de integração às cadeias globais de valor** , com apoio real para o setor produtivo ganhar produtividade, tendo como prioridade a **agroindústria avançada, os minerais críticos, a saúde e a economia digital** , e apoiar a **internacionalização das pequenas e médias empresas via BNDES e Apex-Brasil** , para que o produto brasileiro chegue mais longe. Nossa **energia limpa e a sustentabilidade** são vantagens competitivas que sustentam essa projeção: nossa meta para 2030 é posicionar\n\no **Brasil entre os principais destinos mundiais de investimento em transição energética** , tendo os biocombustíveis, a energia solar, a eólica e o hidrogênio verde como alavancas e a diplomacia como instrumento permanente. E vamos **fortalecer as multinacionais brasileiras** , ampliando sua presença internacional pela abertura econômica, pela adesão às regras da OCDE e por acordos comerciais de ganho mútuo. País integrado ao mundo é país que atrai investimento, e investimento é emprego que chega à ponta.\n\nNossas ações concentrarão esforços no combate ao crime organizado e outras ameaças à **segurança e defesa nacional** . Incentivaremos amplo espectro de tecnologias disponíveis, com foco em inovação como drones e inteligência artificial. Os investimentos nas Forças Armadas devem ser condizentes com a inserção de um país que é membro de diferentes blocos e grupos de nações, voltados ao enfrentamento de desafios políticos e econômicos globais."
+        },
+        {
+          "chunk_id": "bb9db9a072ead7e6",
+          "page": 35,
+          "section": "**BRASIL QUE PREPARA** > **Ensinar de verdade**",
+          "text": "A escola será cobrada pelo que existe para fazer. A gestão passa a ser **baseada em indicadores de resultado e proficiência** , e o financiamento seguirá o **orçamento por resultados** , com repasses vinculados a metas de aprendizagem, sem abandonar regiões que enfrentam maiores dificuldades. Os professores terão **qualificação contínua baseada em evidências científicas** , e não em modismos pedagógicos, com formação que os prepare para ensinar bem, e não para militar em sala de aula.\n\nA educação será orientada pelo conhecimento e **livre de doutrinação político-partidária** , respeitando a liberdade de consciência e o papel das famílias. Escola é lugar de aprender a pensar, não de aprender o que pensar, e quem decide sobre os valores que o filho recebe são os pais. Vamos ampliar as **Escolas Cívico-Militares** , que uniram disciplina e bom desempenho onde foram implantadas, e garantir atendimento ao **aluno com altas habilidades** , que hoje se perde por falta de estímulo: a política nacional que trata do tema é lei mas segue sem implementação, e nós vamos tirá-la do papel.\n\nVamos ainda levar **robótica, computadores, tablets e internet** às escolas, e incluir **no currículo competências para a economia digital** , preparando o jovem para lidar com o próprio dinheiro, empreender e usar as novas tecnologias, entre elas a inteligência artificial."
+        },
+        {
+          "chunk_id": "2afdef7437afa3b0",
+          "page": 36,
+          "section": "**BRASIL QUE PREPARA** > **Preparar para o trabalho que existe**",
+          "text": "No **ensino superior** , vamos transferir a governança para o **Ministério da Ciência, Tecnologia e Inovações** , unificando ciência e ensino superior sob o mesmo teto. A **CAPES e o CNPq** passarão a priorizar o **impacto produtivo, a inovação e a transferência de tecnologia** , para que a pesquisa feita na universidade chegue à indústria e vire produto, emprego e renda, em vez de ficar na estante. E os **cursos de pós-graduação voltados ao mercado** , o _lato_\n\n_sensu_ , vão aproximar empresas e universidades: as instituições de ensino poderão **receber recursos em troca da formação dos profissionais** de que o país precisa, premiando quem forma para o emprego que existe.\n\nVamos também aprimorar o financiamento estudantil. O modelo atual afasta o jovem de baixa renda, que desiste da faculdade com medo de terminar o curso afogado em dívida, antes mesmo do primeiro emprego. Em lugar dele, vamos adotar o **Empréstimo Contingente à Renda** : o estudante só começa a pagar quando estiver empregado e ganhando, o valor da parcela é proporcional ao que ele recebe e o prazo é bem mais longo. Estudar deixa de ser uma aposta arriscada e volta a ser o caminho seguro para subir na vida."
+        },
+        {
+          "chunk_id": "77cc7365a0053d6e",
+          "page": 55,
+          "section": "**BRASIL QUE CRESCE** > **Minerais críticos**",
+          "text": "_a riqueza do subsolo virando emprego qualificado aqui dentro_\n\nOs **data centers** e a transição energética funcionam sobre minerais que poucos países têm, e o Brasil é um deles. Temos **lítio, nióbio, grafite, cobre, níquel, urânio e terras-raras** , insumos essenciais para semicondutores, baterias, turbinas eólicas, veículos elétricos, defesa e inteligência artificial. E temos algo que quase ninguém tem junto: o mineral e a **energia limpa e competitiva para transformá-lo aqui dentro** . Em vez de somente exportar a pedra bruta e comprar de volta o produto acabado, vamos agregar valor no Brasil, conectando nossa riqueza mineral, nossa energia e a demanda dos **data centers e das novas tecnologias** numa estratégia única. O Estado atuará como regulador e coordenador, não como empresário, apoiado em seis pilares: **marco regulatório claro e estável, licenciamento ágil e técnico, atração de capital e tecnologia, verticalização com incentivos de mercado, governança e transparência** . Vamos trabalhar para atrair o capital estrangeiro e a tecnologia que já existem no mundo, aplicando aqui o que outros países já dominam e transferindo esse conhecimento ao Brasil. Para termos sucesso nesse desafio, vamos tratar o investimento na mineração com o mesmo respeito e atenção com que trataremos o investimento na indústria de transformação. Estabeleceremos parcerias internacionais com todos os\n\npaíses que queiram a cooperação do Brasil, sem preconceitos ou ranços ideológicos."
+        }
+      ]
+    },
+    "zema": {
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
+      "covered": true,
+      "statements": [
+        {
+          "text": "Concentrar recursos de pesquisa, ciência e tecnologia nas instituições com histórico comprovado de produção científica relevante, criando um modelo de financiamento baseado em desempenho que premie resultados e atraia talentos.",
+          "citations": [
+            {
+              "chunk_id": "bb25b80589d9e367",
+              "literal_excerpt": "Concentrar recursos de pesquisa, ciência e tecnologia nas instituições com histórico comprovado de produção científica relevante, criando um modelo de financiamento baseado em desempenho que premie resultados e atraia talentos."
+            }
+          ]
+        },
+        {
+          "text": "Ampliar as vagas e o financiamento de bolsas de pesquisa para as áreas de ciências, tecnologia, engenharia e matemática, alinhando a oferta do ensino superior às demandas da economia e aos setores com maior potencial de geração de renda e inovação para o Brasil.",
+          "citations": [
+            {
+              "chunk_id": "63a2f825ccf68c8d",
+              "literal_excerpt": "Ampliar as vagas e o financiamento de bolsas de pesquisa para as áreas de ciências, tecnologia, engenharia e matemática, alinhando a oferta do ensino superior às demandas da economia e aos setores com maior potencial de geração de renda e inovação para o Brasil."
+            }
+          ]
+        },
+        {
+          "text": "Facilitar a entrada de capital internacional e privado para P&D no campo, conectando centros de pesquisa nacionais aos internacionais, avançando na conectividade rural com banda larga e 5G e reorientando a Embrapa para inovação aplicada.",
+          "citations": [
+            {
+              "chunk_id": "525e53849d6cc761",
+              "literal_excerpt": "Facilitar a entrada de capital internacional e privado para P&D no campo, conectando centros de pesquisa nacionais aos internacionais, avançando na conectividade rural com banda larga e 5G e reorientando a Embrapa para inovação aplicada."
+            }
+          ]
+        },
+        {
+          "text": "Transferir a gestão do ensino superior do Ministério da Educação para o Ministério de Ciência e Tecnologia, de forma a integrar o ensino superior, o financiamento à pesquisa e o desenvolvimento tecnológico em uma única direção.",
+          "citations": [
+            {
+              "chunk_id": "a772269ca3b6536e",
+              "literal_excerpt": "Transferir a gestão do ensino superior do Ministério da Educação para o Ministério de Ciência e Tecnologia, de forma a integrar o ensino superior, o financiamento à pesquisa e o desenvolvimento tecnológico em uma única direção."
+            }
+          ]
+        },
+        {
+          "text": "Criar um ambiente regulatório que facilite a instalação de centros de pesquisa e desenvolvimento, com apoio do setor produtivo dentro das universidades públicas, aproximando a produção científica das demandas reais do mercado e gerando o financiamento privado complementar às instituições.",
+          "citations": [
+            {
+              "chunk_id": "b8eb99b081d1b039",
+              "literal_excerpt": "Criar um ambiente regulatório que facilite a instalação de centros de pesquisa e desenvolvimento, com apoio do setor produtivo dentro das universidades públicas, aproximando a produção científica das demandas reais do mercado e gerando o financiamento privado complementar às instituições."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "bb25b80589d9e367",
+          "page": 55,
+          "section": "**_ROMEU ZEMA_** > IMPULSIONAR A CIÊNCIA E TECNOLOGIA BRASILEIRA > **Impulsionar as instituições que desenvolvem pesquisa, ciência e tecnologia de ponta:**",
+          "text": "Concentrar recursos de pesquisa, ciência e tecnologia nas instituições com histórico comprovado de produção científica relevante, criando um modelo de financiamento baseado em desempenho que premie resultados e atraia talentos."
+        },
+        {
+          "chunk_id": "63a2f825ccf68c8d",
+          "page": 56,
+          "section": "**_ROMEU ZEMA_** > IMPULSIONAR A CIÊNCIA E TECNOLOGIA BRASILEIRA > CONECTAR AS UNIVERSIDADES ÀS DEMANDAS DO MERCADO > **Fortalecer a formação dos brasileiros em ciências, tecnologias, engenharias e matemáticas:**",
+          "text": "Ampliar as vagas e o financiamento de bolsas de pesquisa para as áreas de ciências, tecnologia, engenharia e matemática, alinhando a oferta do ensino superior às demandas da economia e aos setores com maior potencial de geração de renda e inovação para o Brasil."
+        },
+        {
+          "chunk_id": "525e53849d6cc761",
+          "page": 43,
+          "section": "**_ROMEU ZEMA_** > IMPULSIONAR A PRODUTIVIDADE DA AGROINDÚSTRIA > **Facilitar a inovação privada no agro:**",
+          "text": "Facilitar a entrada de capital internacional e privado para P&D no campo, conectando centros de pesquisa nacionais aos internacionais, avançando na conectividade rural com banda larga e 5G e reorientando a Embrapa para inovação aplicada."
+        },
+        {
+          "chunk_id": "a772269ca3b6536e",
+          "page": 54,
+          "section": "**_ROMEU ZEMA_** > DAR UM CHOQUE DE GESTÃO E EFICIÊNCIA NAS UNIVERSIDADES E INSTITUTOS FEDERAIS > **Transferir o ensino superior para o Ministério de Ciência e Tecnologia:**",
+          "text": "Transferir a gestão do ensino superior do Ministério da Educação para o Ministério de Ciência e Tecnologia, de forma a integrar o ensino superior, o financiamento à pesquisa e o desenvolvimento tecnológico em uma única direção.\n\n**Adotar critérios técnicos para a escolha de reitores das universidades e institutos federais:**\n\nSubstituir o atual modelo de eleição interna de reitores por um processo de escolha técnico e transparente, com participação de conselhos externos e critérios objetivos de capacidade de gestão, despolitizando as universidades e profissionalizando sua gestão."
+        },
+        {
+          "chunk_id": "9bf596c92d1cbbbe",
+          "page": 21,
+          "section": "**_ROMEU ZEMA_** > ATRAIR INVESTIMENTOS EM NOVAS TECNOLOGIAS > **Destravar investimentos, principalmente em setores de forte crescimento como data centers:**",
+          "text": "Atrair investimentos internacionais em inovação e tecnologia, principalmente em data centers, aproveitando a energia barata em excesso, a disponibilidade de recursos hídricos e a posição geopolítica favorável, por meio de um ambiente regulatório estável, remoção de burocracias e oferta de mão de obra qualificada."
+        },
+        {
+          "chunk_id": "b8eb99b081d1b039",
+          "page": 56,
+          "section": "**_ROMEU ZEMA_** > IMPULSIONAR A CIÊNCIA E TECNOLOGIA BRASILEIRA > CONECTAR AS UNIVERSIDADES ÀS DEMANDAS DO MERCADO > **Eliminar barreiras à criação de centros de inovação e pesquisa de empresas dentro das universidades brasileiras:**",
+          "text": "Criar um ambiente regulatório que facilite a instalação de centros de pesquisa e desenvolvimento, com apoio do setor produtivo dentro das universidades públicas, aproximando a produção científica das demandas reais do mercado e gerando o financiamento privado complementar às instituições."
+        }
+      ]
+    }
+  }
+}

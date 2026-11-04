@@ -1,0 +1,351 @@
+{
+  "theme": "education",
+  "theme_name": "Educação",
+  "description": "Educação básica, ensino médio, universidades, creches, valorização de professores, alfabetização e ensino técnico.",
+  "generated_at": "2026-11-04T23:34:18.980103",
+  "model": "qwen2.5:7b-instruct",
+  "prompt_version": "1.0.0",
+  "candidates": {
+    "lula": {
+      "candidate_name": "Lula",
+      "party": "PT",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O governo Lula 3 estabeleceu a educação básica como prioridade, atuando em regime de colaboração federativa para acelerar a superação dos gargalos e insuficiências ainda existentes neste nível de escolaridade.",
+          "citations": [
+            {
+              "chunk_id": "8d95781310728921_50",
+              "literal_excerpt": "A educação básica como prioridade, atuando em regime de colaboração federativa para acelerar a superação dos gargalos e insuficiências ainda existentes neste nível de escolaridade."
+            }
+          ]
+        },
+        {
+          "text": "O Compromisso Nacional Criança Alfabetizada instituiu uma estratégia nacional de cooperação federativa, cujos resultados – 66% das crianças alfabetizadas na idade certa em 2025 - superaram a meta prevista de 64%.",
+          "citations": [
+            {
+              "chunk_id": "8d95781310728921_50",
+              "literal_excerpt": "Compromisso Nacional Criança Alfabetizada instituiu uma estratégia nacional de cooperação federativa, cujos resultados – 66% das crianças alfabetizadas na idade certa em 2025 - superaram a meta prevista de 64%."
+            }
+          ]
+        },
+        {
+          "text": "Continuaremos fortalecendo as políticas de enfrentamento do analfabetismo na população adulta e vamos instituir uma estratégia nacional permanente de recomposição e aceleração das aprendizagens, com atenção especial aos anos finais do ensino fundamental e ao ensino médio.",
+          "citations": [
+            {
+              "chunk_id": "8d95781310728921_50",
+              "literal_excerpt": "Continuaremos fortalecendo as políticas de enfrentamento do analfabetismo na população adulta e vamos instituir uma estratégia nacional permanente de recomposição e aceleração das aprendizagens, com atenção especial aos anos finais do ensino fundamental e ao ensino médio."
+            }
+          ]
+        },
+        {
+          "text": "Estamos levando internet de qualidade às escolas brasileiras, já tendo alcançado 75% delas com conectividade nos parâmetros adequados. Vamos universalizar este serviço no próximo mandato, garantindo acesso a essa dimensão cada vez mais central para a qualidade da educação.",
+          "citations": [
+            {
+              "chunk_id": "1e96239586fde425_52",
+              "literal_excerpt": "Estamos levando internet de qualidade às escolas brasileiras, já tendo alcançado 75% delas com conectividade nos parâmetros adequados. Vamos universalizar este serviço no próximo mandato, garantindo acesso a essa dimensão cada vez mais central para a qualidade da educação."
+            }
+          ]
+        },
+        {
+          "text": "Aprovamos a nova lei do ensino médio, buscando reequilibrar a formação geral básica e a formação profissional, e criamos o Pé-de-Meia, para enfrentar o desafio da evasão no ensino médio. O programa já beneficiou 7,3 milhões de jovens e mostrou ter impacto sobre os indicadores de permanência e de participação no Enem.",
+          "citations": [
+            {
+              "chunk_id": "1e96239586fde425_52",
+              "literal_excerpt": "Aprovamos a nova lei do ensino médio, buscando reequilibrar a formação geral básica e a formação profissional, e criamos o Pé-de-Meia, para enfrentar o desafio da evasão no ensino médio. O programa já beneficiou 7,3 milhões de jovens e mostrou ter impacto sobre os indicadores de permanência e de participação no Enem."
+            }
+          ]
+        },
+        {
+          "text": "Continuaremos exercendo liderança estratégica, apoiando tecnicamente os estados, o Distrito Federal e os municípios para fortalecer a cooperação entre os entes e contribuir com a formação de gestores e equipes técnicas. Avançaremos com o compartilhamento de dados para eficiente execução das políticas educacionais.",
+          "citations": [
+            {
+              "chunk_id": "1e96239586fde425_52",
+              "literal_excerpt": "Continuaremos exercendo liderança estratégica, apoiando tecnicamente os estados, o Distrito Federal e os municípios para fortalecer a cooperação entre os entes e contribuir com a formação de gestores e equipes técnicas. Avançaremos com o compartilhamento de dados para eficiente execução das políticas educacionais."
+            }
+          ]
+        },
+        {
+          "text": "Daremos sequência ao fomento ao ensino superior no próximo mandato. Além de concluir as obras em curso, inclusive dos novos campi, será concluída a implantação da nova unidade do ITA, no Ceará, e da Universidade Indígena e da Universidade do Esporte. Haverá também novo ciclo expansão e interiorização da educação superior pública para superar os vazios educacionais e as assimetrias regionais. Adotaremos medidas para aperfeiçoar a assistência estudantil, para garantir a permanência e a conclusão dos cursos pelos estudantes nas instituições públicas.",
+          "citations": [
+            {
+              "chunk_id": "8b4be8b01d5e58e9_54",
+              "literal_excerpt": "Daremos sequência ao fomento ao ensino superior no próximo mandato. Além de concluir as obras em curso, inclusive dos novos campi, será concluída a implantação da nova unidade do ITA, no Ceará, e da Universidade Indígena e da Universidade do Esporte. Haverá também novo ciclo expansão e interiorização da educação superior pública para superar os vazios educacionais e as assimetrias regionais. Adotaremos medidas para aperfeiçoar a assistência estudantil, para garantir a permanência e a conclusão dos cursos pelos estudantes nas instituições públicas."
+            }
+          ]
+        },
+        {
+          "text": "Continuaremos a investir na ampliação e na melhoria da qualidade de pósgraduação nas áreas de conhecimento, nas regiões e nas localidades pouco ou não atendidas.",
+          "citations": [
+            {
+              "chunk_id": "8b4be8b01d5e58e9_54",
+              "literal_excerpt": "Continuaremos a investir na ampliação e na melhoria da qualidade de pósgraduação nas áreas de conhecimento, nas regiões e nas localidades pouco ou não atendidas."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "8d95781310728921_50",
+          "page": 30,
+          "section": "Índice > **Gestão e Modernização do Estado** > **4. Garantir o Direito à Educação para Transformar Vidas e o País**",
+          "text": "A educação constitui o principal instrumento de transformação social, mobilidade social intergeracional e de construção de um projeto nacional de desenvolvimento democrático, soberano, sustentável e inclusivo. É por meio dela que um país amplia sua capacidade de produzir e compartilhar conhecimento, reduzir desigualdades, fortalecer a democracia e afirmar sua soberania.\n\nO governo Lula 3 estabeleceu a educação básica como prioridade, atuando em\n\n**30**\n\nregime de colaboração federativa para acelerar a superação dos gargalos e insuficiências ainda existentes neste nível de escolaridade. Mesmo priorizando a educação básica, voltamos a investir na expansão do ensino técnico e tecnológico, e retomamos o fomento ao ensino superior, em especial à rede federal.\n\nNo novo mandato, a conciliação destes objetivos continuará orientando a ação federal, que será também pautada pelo compromisso em cumprir as metas do Plano Nacional de Educação 2026-2036.\n\nO Compromisso Nacional Criança Alfabetizada instituiu uma estratégia nacional de cooperação federativa, cujos resultados – 66% das crianças alfabetizadas na idade certa em 2025 - superaram a meta prevista de 64%. Seguiremos com as ações e políticas já pactuadas com os estados e municípios brasileiros para chegarmos à meta de 80% das nossas crianças alfabetizadas na idade certa.\n\nAo mesmo tempo, continuaremos fortalecendo as políticas de enfrentamento do analfabetismo na população adulta e vamos instituir uma estratégia nacional permanente de recomposição e aceleração das aprendizagens, com atenção especial aos anos finais do ensino fundamental e ao ensino médio."
+        },
+        {
+          "chunk_id": "1e96239586fde425_52",
+          "page": 32,
+          "section": "Índice > **Gestão e Modernização do Estado** > **4. Garantir o Direito à Educação para Transformar Vidas e o País**",
+          "text": "Também com recursos do Novo PAC, estamos levando internet de qualidade às escolas brasileiras, já tendo alcançado 75% delas com conectividade nos parâmetros adequados. Vamos universalizar este serviço no próximo mandato, garantindo acesso a essa dimensão cada vez mais central para a qualidade da educação.\n\nAprovamos a nova lei do ensino médio, buscando reequilibrar a formação geral básica e a formação profissional, e criamos o Pé-de-Meia, para enfrentar o desafio da evasão no ensino médio. O programa já beneficiou 7,3 milhões de jovens e mostrou ter impacto sobre os indicadores de permanência e de participação no Enem. Vamos dar continuidade e fortalecer o Pé-de-Meia. Nenhum jovem em situação de pobreza ou vulnerabilidade social no Brasil deve deixar a escola por falta de renda.\n\nLançamos o MEC Livros e o MEC Idiomas, iniciativas que, ao permitir o acesso via celular, democratizam o acesso a leitura e aprendizagem de inglês e espanhol. No próximo mandato seguiremos ampliando o acervo do MEC Livros e incluindo novas línguas no MEC Idiomas.\n\nContinuaremos exercendo liderança estratégica, apoiando tecnicamente os estados, o Distrito Federal e os municípios para fortalecer a cooperação entre os entes e contribuir com a formação de gestores e equipes técnicas. Avançaremos com o compartilhamento de dados para eficiente execução das políticas educacionais.\n\nNão existe educação de qualidade sem professores qualificados, valorizados e\n\n**32**"
+        },
+        {
+          "chunk_id": "f8a8879ad516a4e3_55",
+          "page": 34,
+          "section": "Índice > **Gestão e Modernização do Estado** > **4. Garantir o Direito à Educação para Transformar Vidas e o País**",
+          "text": "Ampliamos a rede de hospitais universitários com a criação de 13 novas unidades, inclusive onde esta infraestrutura não existia, como Acre e Rondônia. No próximo mandato, avançaremos na implantação de novos hospitais universitários e na sua articulação com o Agora tem Especialistas.\n\nAo priorizarmos a expansão da cobertura das creches, investirmos no ensino em tempo integral e criarmos mais oportunidades de acesso ao ensino técnico e superior, estaremos preparando nossas crianças e jovens para as exigências de um mundo em rápida transformação. A educação é o nosso pacto inegociável com o futuro, um investimento essencial para o desenvolvimento sustentável, inclusivo e soberano do Brasil."
+        },
+        {
+          "chunk_id": "32a3f0d9a41c831a_53",
+          "page": 33,
+          "section": "Índice > **Gestão e Modernização do Estado** > **4. Garantir o Direito à Educação para Transformar Vidas e o País**",
+          "text": "com condições adequadas de trabalho. O Piso Nacional do Magistério será mantido e daremos continuidade às medidas de apoio à formação docente, de elevação da atratividade das licenciaturas, por meio do Pé-de-Meia Licenciatura, e de fixação de docentes em regiões do país e áreas do conhecimento, por meio do Bolsa Mais Professores.\n\nA educação e formação profissional é uma prioridade para os jovens e toda a sociedade brasileira. Por isto, retomamos a expansão da rede de institutos federais de educação técnica e tecnológica, os IFs. Serão mais 111 IFs, com novos campus em 106 municípios de todos os estados. Também criamos o Partiu IF, que oferece cursinho preparatório gratuito para estudantes do nono ano do ensino fundamental, para facilitar o ingresso nos IFs. As duas iniciativas têm um propósito comum – democratizar o acesso à educação técnica de qualidade.\n\nNo novo mandato, continuaremos a expansão da nossa rede de institutos federais, priorizando a interiorização, os vazios educacionais, as periferias urbanas e os municípios com baixa oferta de cursos técnicos."
+        },
+        {
+          "chunk_id": "619feda7616d76a9_51",
+          "page": 31,
+          "section": "Índice > **Gestão e Modernização do Estado** > **4. Garantir o Direito à Educação para Transformar Vidas e o País**",
+          "text": "A creche cumpre papel decisivo no desenvolvimento cognitivo, social e emocional da criança, período em que se constroem as bases do aprendizado ao longo da vida, e representa também um ganho concreto para as famílias, sobretudo para a inserção das mães no mercado de trabalho, que passam a contar com a tranquilidade de saber que seus filhos estão em ambiente seguro e estimulante enquanto trabalham. O Novo PAC apoiou a construção de 3.562 creches e escolas de educação infantil em 2.360 municípios. Na segunda edição do Novo PAC, ampliaremos ainda mais o fomento a estados e municípios para juntos alcançarmos a metas do PNE.\n\nO fomento à expansão da educação em tempo integral terá absoluta prioridade no novo mandato. Entre 2023 e 2025, 1,8 milhão de novas matrículas foram registradas. A partir de 2026, com a inclusão, no Fundeb, do financiamento à educação em tempo integral, a expectativa é que a ampliação dessa modalidade se acelere, garantindo melhores condições de aprendizado para os estudantes.\n\n**31**\n\nCom recursos do Novo PAC, apoiamos, no atual mandato, estados e municípios na melhoria e expansão de sua infraestrutura de educação básica. Repassamos recursos para a construção de 686 escolas de educação em tempo integral. Na segunda edição do Novo PAC, manteremos o apoio a estados e municípios. Vale lembrar que o governo Lula também retomou obras que estavam paralisadas em governos anteriores – no caso da educação, são 5.967 creches, escolas, quadras esportivas e outros equipamentos que tiveram seus contratos repactuados e voltaram a receber recursos para conclusão."
+        },
+        {
+          "chunk_id": "8b4be8b01d5e58e9_54",
+          "page": 33,
+          "section": "Índice > **Gestão e Modernização do Estado** > **4. Garantir o Direito à Educação para Transformar Vidas e o País**",
+          "text": "Uma marca de todos os mandatos do Presidente Lula é o financiamento ao ensino superior, fundamental para a formação e produção de conhecimento e condição para a soberania nacional e para a democracia. O orçamento das universidades, para custeio e para investimento, foi restaurado. O Novo PAC destinou recursos para 10 novos campi da rede federal e para 367 obras na infraestrutura das universidades, tais como laboratórios, restaurantes, salas de aula, novas sedes. O ProUni voltou a bater recorde de ofertas de bolsa e renegociamos, por duas vezes, as dívidas do FIES. Reajustamos as bolsas de estudo que estavam congeladas por uma década.\n\nDaremos sequência ao fomento ao ensino superior no próximo mandato. Além de concluir as obras em curso, inclusive dos novos campi, será concluída a implantação da nova unidade do ITA, no Ceará, e da Universidade Indígena e da Universidade do Esporte. Haverá também novo ciclo expansão e interiorização da educação superior pública para superar os vazios educacionais e as assimetrias regionais. Adotaremos medidas para aperfeiçoar a assistência estudantil, para garantir a permanência e a conclusão dos cursos pelos estudantes nas instituições públicas.\n\n**33**\n\nContinuaremos a investir na ampliação e na melhoria da qualidade de pósgraduação nas áreas de conhecimento, nas regiões e nas localidades pouco ou não atendidas."
+        }
+      ]
+    },
+    "flavio-bolsonaro": {
+      "candidate_name": "Flávio Bolsonaro",
+      "party": "PL",
+      "covered": true,
+      "statements": [
+        {
+          "text": "A gestão escolar passará a ser baseada em indicadores de resultado e proficiência, com financiamento vinculado a metas de aprendizagem.",
+          "citations": [
+            {
+              "chunk_id": "bb9db9a072ead7e6",
+              "literal_excerpt": "A gestão passa a ser baseada em indicadores de resultado e proficiência, e o financiamento seguirá o orçamento por resultados, com repasses vinculados a metas de aprendizagem"
+            }
+          ]
+        },
+        {
+          "text": "Os professores terão qualificação contínua baseada em evidências científicas, e não em modismos pedagógicos.",
+          "citations": [
+            {
+              "chunk_id": "bb9db9a072ead7e6",
+              "literal_excerpt": "Os professores terão qualificação contínua baseada em evidências científicas, e não em modismos pedagógicos, com formação que os prepare para ensinar bem, e não para militar em sala de aula."
+            }
+          ]
+        },
+        {
+          "text": "A educação será orientada pelo conhecimento e livre de doutrinação político-partidária, respeitando a liberdade de consciência e o papel das famílias.",
+          "citations": [
+            {
+              "chunk_id": "bb9db9a072ead7e6",
+              "literal_excerpt": "A educação será orientada pelo conhecimento e livre de doutrinação político-partidária, respeitando a liberdade de consciência e o papel das famílias."
+            }
+          ]
+        },
+        {
+          "text": "Serão ampliadas as Escolas Cívico-Militares, que uniram disciplina e bom desempenho onde foram implantadas, e garantido atendimento ao aluno com altas habilidades.",
+          "citations": [
+            {
+              "chunk_id": "bb9db9a072ead7e6",
+              "literal_excerpt": "Vamos ampliar as Escolas Cívico-Militares, que uniram disciplina e bom desempenho onde foram implantadas, e garantir atendimento ao aluno com altas habilidades, que hoje se perde por falta de estímulo: a política nacional que trata do tema é lei mas segue sem implementação, e nós vamos tirá-la do papel."
+            }
+          ]
+        },
+        {
+          "text": "Serão levar robótica, computadores, tablets e internet às escolas, e incluir no currículo competências para a economia digital.",
+          "citations": [
+            {
+              "chunk_id": "bb9db9a072ead7e6",
+              "literal_excerpt": "Vamos ainda levar robótica, computadores, tablets e internet às escolas, e incluir no currículo competências para a economia digital, preparando o jovem para lidar com o próprio dinheiro, empreender e usar as novas tecnologias, entre elas a inteligência artificial."
+            }
+          ]
+        },
+        {
+          "text": "Será ampliada a oferta de educação técnica para os alunos do ensino médio, para que o jovem saia da escola já com uma profissão na mão, e não apenas com um diploma.",
+          "citations": [
+            {
+              "chunk_id": "45cbf262ebe6674e",
+              "literal_excerpt": "Há anos, setores organizados resistem a um ensino técnico voltado às necessidades reais do mercado, como se preparar o jovem para trabalhar fosse algo menor. Vamos ampliar a oferta de educação técnica para os alunos do ensino médio, para que o jovem saia da escola já com uma profissão na mão, e não apenas com um diploma."
+            }
+          ]
+        },
+        {
+          "text": "A formação técnica será feita em parceria com o setor produtivo, com foco na inovação, e o setor produtivo poderá custear bolsas de formação técnica.",
+          "citations": [
+            {
+              "chunk_id": "45cbf262ebe6674e",
+              "literal_excerpt": "E vamos fazer essa formação técnica em parceria com o setor produtivo, com foco na inovação, de modo que quem forma o profissional converse diretamente com quem vai contratá-lo. Nessa parceria, o setor produtivo poderá custear bolsas de formação técnica, financiando a qualificação dos profissionais de que precisa."
+            }
+          ]
+        },
+        {
+          "text": "Será tratada a formação como vetor da transformação tecnológica, adequando o que se ensina às profissões do presente e do futuro, e criada a Política Nacional de Formação de Talentos, para identificar e desenvolver as habilidades que o mercado de trabalho vai exigir.",
+          "citations": [
+            {
+              "chunk_id": "45cbf262ebe6674e",
+              "literal_excerpt": "A escola também precisa preparar para a economia que vem chegando. Vamos tratar a formação como vetor da transformação tecnológica, adequando o que se ensina às profissões do presente e do futuro, e criar a Política Nacional de Formação de Talentos, para identificar e desenvolver as habilidades que o mercado de trabalho vai exigir."
+            }
+          ]
+        },
+        {
+          "text": "Será priorizado o método fônico para alfabetização, ensinando a criança a ligar cada som à sua letra.",
+          "citations": [
+            {
+              "chunk_id": "d9fff665c2170b62",
+              "literal_excerpt": "O começo de tudo é alfabetizar direito. Vamos priorizar o método fônico, que é o de melhor resultado comprovado pela ciência, ensinando a criança a ligar cada som à sua letra, em vez das abordagens que fracassaram por décadas."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "bb9db9a072ead7e6",
+          "page": 35,
+          "section": "**BRASIL QUE PREPARA** > **Ensinar de verdade**",
+          "text": "A escola será cobrada pelo que existe para fazer. A gestão passa a ser **baseada em indicadores de resultado e proficiência** , e o financiamento seguirá o **orçamento por resultados** , com repasses vinculados a metas de aprendizagem, sem abandonar regiões que enfrentam maiores dificuldades. Os professores terão **qualificação contínua baseada em evidências científicas** , e não em modismos pedagógicos, com formação que os prepare para ensinar bem, e não para militar em sala de aula.\n\nA educação será orientada pelo conhecimento e **livre de doutrinação político-partidária** , respeitando a liberdade de consciência e o papel das famílias. Escola é lugar de aprender a pensar, não de aprender o que pensar, e quem decide sobre os valores que o filho recebe são os pais. Vamos ampliar as **Escolas Cívico-Militares** , que uniram disciplina e bom desempenho onde foram implantadas, e garantir atendimento ao **aluno com altas habilidades** , que hoje se perde por falta de estímulo: a política nacional que trata do tema é lei mas segue sem implementação, e nós vamos tirá-la do papel.\n\nVamos ainda levar **robótica, computadores, tablets e internet** às escolas, e incluir **no currículo competências para a economia digital** , preparando o jovem para lidar com o próprio dinheiro, empreender e usar as novas tecnologias, entre elas a inteligência artificial."
+        },
+        {
+          "chunk_id": "45cbf262ebe6674e",
+          "page": 36,
+          "section": "**BRASIL QUE PREPARA** > **Preparar para o trabalho que existe**",
+          "text": "_estudar tem que levar a emprego, não a um diploma sem uso_\n\nHá jovem formado sem encontrar emprego e empresa com vaga aberta sem encontrar quem saiba fazer. Essa distância entre o que a escola ensina e o que o mercado precisa custa caro duas vezes: custa ao jovem os anos de estudo que não viram trabalho, e custa ao país o crescimento que ele deixa de ter por falta de gente qualificada.\n\nHá anos, setores organizados resistem a um ensino técnico voltado às necessidades reais do mercado, como se preparar o jovem para trabalhar fosse algo menor. Vamos **ampliar a oferta de educação técnica para os alunos do ensino médio** , para que o jovem saia da escola já com uma profissão na mão, e não apenas com um diploma. E vamos fazer essa **formação técnica em**\n\n**parceria com o setor produtivo, com foco na inovação** , de modo que quem forma o profissional converse diretamente com quem vai contratá-lo. Nessa parceria, o **setor produtivo poderá custear bolsas de formação técnica** , financiando a qualificação dos profissionais de que precisa.\n\nA escola também precisa preparar para a economia que vem chegando. Vamos tratar a **formação como vetor da transformação tecnológica** , adequando o que se ensina às profissões do presente e do futuro, e criar a **Política Nacional de Formação de Talentos** , para identificar e desenvolver as habilidades que o mercado de trabalho vai exigir. O Brasil não pode formar gente para o passado enquanto o mundo do trabalho corre para a frente."
+        },
+        {
+          "chunk_id": "d9fff665c2170b62",
+          "page": 34,
+          "section": "**BRASIL QUE PREPARA** > **Ensinar de verdade**",
+          "text": "_escola boa é escola onde o aluno aprende_\n\nHá anos o Brasil empurra alunos de um ano para o outro sem que eles tenham aprendido. A criança que não é alfabetizada na idade certa vira o adolescente que passa de série sem entender a matéria e o jovem que termina a escola sem saber o suficiente para conseguir um bom emprego. E não é por falta de dinheiro: o país **mais do que triplicou o gasto por aluno e continua entre as últimas colocações do mundo** . No PISA, principal avaliação internacional de\n\neducação, o Brasil aparece na **65a posição entre 81 países em matemática** . Faltou método, faltou cobrança e sobrou ideologia.\n\nO começo de tudo é alfabetizar direito. Vamos priorizar o **método fônico** , que é o de melhor resultado comprovado pela ciência, ensinando a criança a ligar cada som à sua letra, em vez das abordagens que fracassaram por décadas.\n\nE, para o aluno com dificuldade ao longo do ensino fundamental, vamos criar o **Programa Acolher: um aluno com bom desempenho é remunerado para dar reforço aos colegas que precisam** , de forma remota ou presencial. Todos ganham, quem precisa recebe ajuda de alguém próximo, que fala a sua língua, e quem ajuda ganha uma renda e aprende ainda mais ao ensinar. O objetivo é claro: ninguém avança de série sem ter aprendido."
+        },
+        {
+          "chunk_id": "2afdef7437afa3b0",
+          "page": 36,
+          "section": "**BRASIL QUE PREPARA** > **Preparar para o trabalho que existe**",
+          "text": "No **ensino superior** , vamos transferir a governança para o **Ministério da Ciência, Tecnologia e Inovações** , unificando ciência e ensino superior sob o mesmo teto. A **CAPES e o CNPq** passarão a priorizar o **impacto produtivo, a inovação e a transferência de tecnologia** , para que a pesquisa feita na universidade chegue à indústria e vire produto, emprego e renda, em vez de ficar na estante. E os **cursos de pós-graduação voltados ao mercado** , o _lato_\n\n_sensu_ , vão aproximar empresas e universidades: as instituições de ensino poderão **receber recursos em troca da formação dos profissionais** de que o país precisa, premiando quem forma para o emprego que existe.\n\nVamos também aprimorar o financiamento estudantil. O modelo atual afasta o jovem de baixa renda, que desiste da faculdade com medo de terminar o curso afogado em dívida, antes mesmo do primeiro emprego. Em lugar dele, vamos adotar o **Empréstimo Contingente à Renda** : o estudante só começa a pagar quando estiver empregado e ganhando, o valor da parcela é proporcional ao que ele recebe e o prazo é bem mais longo. Estudar deixa de ser uma aposta arriscada e volta a ser o caminho seguro para subir na vida."
+        },
+        {
+          "chunk_id": "d616befd7ba71c0a",
+          "page": 35,
+          "section": "**BRASIL QUE PREPARA** > **Ensinar de verdade**",
+          "text": "**Apoiamos a escola em tempo integral** , para que a criança tenha mais tempo de aprendizado, reforço e atividades formativas, e não fique entregue à própria sorte no contraturno. Manteremos as escolas abertas nas férias com o **Escola**\n\n**nas Férias** , oferecendo esporte, arte, música e literatura em vez de deixar a criança ociosa. E onde faltar vaga na rede pública, a família receberá um **voucher educacional** para matricular o filho em outra escola, porque a prioridade é a criança aprender, não a defesa de um sistema que falhou com ela."
+        },
+        {
+          "chunk_id": "08284db3acdc5057",
+          "page": 34,
+          "section": "**BRASIL QUE PREPARA**",
+          "text": "_para sua família ter as ferramentas para vencer_\n\nToda família brasileira quer a mesma coisa: que o filho tenha uma vida melhor do que a sua. É o pacto silencioso de todo pai e toda mãe que acordam cedo, trabalham muito e economizam no próprio prato para que o filho estude e vá mais longe.\n\nPreparar uma família para a vida envolve a criança que aprende a ler na idade certa e o jovem que sai da escola sabendo fazer algo que o mercado precisa. Envolve a mãe que só consegue trabalhar se tiver onde deixar o filho pequeno, e o filho que só cresce na carreira se tiver com quem deixar o pai idoso. Envolve a saúde, porque criança doente não aprende e adulto doente não trabalha. E envolve o esporte, que tira o jovem da rua e ensina o que a sala de aula sozinha não ensina. Tudo isso faz parte do que é necessário para uma família subir na vida pelo próprio esforço.\n\nO Estado brasileiro tem falhado em quase tudo isso: faltou ensino de qualidade, faltou creche para a mãe trabalhar, faltou saúde preventiva e faltou apoio às famílias que cuidam de um idoso. Gastou-se muito e entregou-se pouco, porque faltou compromisso com o resultado e sobrou ideologia.\n\nNo governo Bolsonaro, voltamos a colocar a família no centro das políticas públicas e a defender uma escola que ensina, e não que doutrina, respeitando os valores que os pais passam em casa. Vamos retomar esse caminho, garantindo que os bons sistemas e as boas experiências sejam aproveitados por toda rede de ensino. Com isso, iremos muito além."
+        }
+      ]
+    },
+    "zema": {
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe transferir as atribuições relacionadas ao ensino superior do atual Ministério da Educação para o Ministério de Ciência e Tecnologia, permitindo que o MEC esteja exclusivamente focado na aprendizagem das crianças e jovens.",
+          "citations": [
+            {
+              "chunk_id": "704d7f68323e43ea",
+              "literal_excerpt": "Transferir as atribuições relacionadas ao ensino superior do atual Ministério da Educação para o Ministério de Ciência e Tecnologia, permitindo que o MEC esteja exclusivamente focado na aprendizagem das crianças e jovens e nos desafios inerentes à primeira infância, alfabetização, ensinos fundamental e médio e na educação profissional e tecnológica."
+            }
+          ]
+        },
+        {
+          "text": "O candidato planeja formar e valorizar professores que ensinam com excelência e diretores que lideram, além de aprimorar a formação de professores na graduação para aproxima-la da prática em sala de aula e das evidências científicas sobre aprendizagem.",
+          "citations": [
+            {
+              "chunk_id": "704d7f68323e43ea",
+              "literal_excerpt": "Transferir as atribuições relacionadas ao ensino superior do atual Ministério da Educação para o Ministério de Ciência e Tecnologia, permitindo que o MEC esteja exclusivamente focado na aprendizagem das crianças e jovens e nos desafios inerentes à primeira infância, alfabetização, ensinos fundamental e médio e na educação profissional e tecnológica."
+            },
+            {
+              "chunk_id": "9e6793fcac21276a",
+              "literal_excerpt": "Fortalecer a formação dos professores na graduação para aproximá-la da prática em sala de aula e das evidências científicas sobre aprendizagem, com prioridade para alfabetização, matemática e ensino estruturado, fortalecendo os critérios de qualidade para cursos de licenciatura, ampliando residências pedagógicas e incentivando programas que atraiam e desenvolvam os melhores talentos para a carreira docente."
+            }
+          ]
+        },
+        {
+          "text": "O candidato propõe criar diretrizes nacionais para carreiras docentes baseadas em desenvolvimento e desempenho, avançando na adoção de modelos mais modernos de valorização docente.",
+          "citations": [
+            {
+              "chunk_id": "1861e3f40ec9a0b1",
+              "literal_excerpt": "Avançar na adoção de modelos mais modernos de valorização docente, para que a progressão na carreira dependa do desenvolvimento profissional, do desempenho pedagógico e da atuação em contextos vulneráveis, e não do tempo de serviço."
+            }
+          ]
+        },
+        {
+          "text": "O candidato planeja dar um choque de gestão e eficiência nas universidades e institutos federais, transferindo a gestão do ensino superior para o Ministério de Ciência e Tecnologia e adotando critérios técnicos para a escolha de reitores.",
+          "citations": [
+            {
+              "chunk_id": "a772269ca3b6536e",
+              "literal_excerpt": "Transferir a gestão do ensino superior do Ministério da Educação para o Ministério de Ciência e Tecnologia, de forma a integrar o ensino superior, o financiamento à pesquisa e o desenvolvimento tecnológico em uma única direção."
+            },
+            {
+              "chunk_id": "a772269ca3b6536e",
+              "literal_excerpt": "Adotar critérios técnicos para a escolha de reitores das universidades e institutos federais: Substituir o atual modelo de eleição interna de reitores por um processo de escolha técnico e transparente, com participação de conselhos externos e critérios objetivos de capacidade de gestão, despolitizando as universidades e profissionalizando sua gestão."
+            }
+          ]
+        },
+        {
+          "text": "O candidato pretende oferecer a melhor primeira infância a todas as crianças, ampliando a oferta de vagas em creches e pré-escolas com foco em qualidade e acesso, priorizando parcerias com o setor privado.",
+          "citations": [
+            {
+              "chunk_id": "3cdd101444d79eb4",
+              "literal_excerpt": "Aumentar o acesso à educação infantil, especialmente para famílias mais vulneráveis, por meio do fortalecimento das redes públicas e de parcerias com entidades privadas e comunitárias, com e sem fins lucrativos, priorizando a expansão com qualidade, a transparência no uso dos recursos e metas claras de atendimento, aprendizagem e desenvolvimento."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "9ebd59675e60619d",
+          "page": 50,
+          "section": "**_ROMEU ZEMA_** > PROMOVER EDUCAÇÃO AMBIENTAL SEM RADICALISMO > EDUCAÇÃO BÁSICA",
+          "text": "A educação básica brasileira ainda enfrenta problemas graves: apenas 13,3% dos alunos saem do ensino fundamental sabendo Português e Matemática de forma adequada. No ensino médio, a situação é ainda mais trágica: somente 4,5% dos estudantes se formam com conhecimento adequado. Esses números são refletidos nos resultados do Brasil em exames internacionais, como o PISA, em que o país recorrentemente está entre os 25% piores países, com desempenho muito aquém do desejado em Matemática, Leitura e Ciências.\n\nO problema começa cedo e atravessa todas as etapas. Cerca de 826 mil crianças estão na fila de espera por vagas em creches, 4 em cada 10 alunos do 2<sup>o</sup> ano do ensino fundamental ainda não estão alfabetizados e cerca de 230 mil estudantes abandonam o ensino médio todos os anos. Na educação profissional, somente 17,2% dos alunos estão matriculados em cursos técnicos, contra 37% na média da OCDE, gerando uma lacuna de 9,6 milhões de profissionais qualificados no mercado de trabalho.\n\nO resultado é um sistema que falha em todas as etapas: não desenvolve as crianças na primeira infância, não alfabetiza na idade certa e não qualifica para o mercado de trabalho no ensino médio. O Brasil precisa mudar essa rota e finalmente colocar no centro o que realmente importa: a aprendizagem do aluno. Por isso, apresentamos propostas em seis eixos centrais:"
+        },
+        {
+          "chunk_id": "704d7f68323e43ea",
+          "page": 52,
+          "section": "**_ROMEU ZEMA_** > TORNAR A APRENDIZAGEM DOS ESTUDANTES A PRIORIDADE DA EDUCAÇÃO BÁSICA > **Dedicar o MEC apenas à educação básica e formação de professores:**",
+          "text": "Transferir as atribuições relacionadas ao ensino superior do atual Ministério da Educação para o Ministério de Ciência e Tecnologia, permitindo que o MEC esteja exclusivamente focado na aprendizagem das crianças e jovens e nos desafios inerentes à primeira infância, alfabetização, ensinos fundamental e médio e na educação profissional e tecnológica.\n\nFORMAR E VALORIZAR PROFESSORES QUE ENSINAM COM EXCELÊNCIA E DIRETORES QUE LIDERAM"
+        },
+        {
+          "chunk_id": "9e6793fcac21276a",
+          "page": 52,
+          "section": "**_ROMEU ZEMA_** > TORNAR A APRENDIZAGEM DOS ESTUDANTES A PRIORIDADE DA EDUCAÇÃO BÁSICA > **Aprimorar a formação de professores na graduação:**",
+          "text": "Fortalecer a formação dos professores na graduação para aproximá-la da prática em sala de aula e das evidências científicas sobre aprendizagem, com prioridade para alfabetização, matemática e ensino estruturado, fortalecendo os critérios de qualidade para cursos de licenciatura, ampliando residências pedagógicas e incentivando programas que atraiam e desenvolvam os melhores talentos para a carreira docente."
+        },
+        {
+          "chunk_id": "a772269ca3b6536e",
+          "page": 54,
+          "section": "**_ROMEU ZEMA_** > DAR UM CHOQUE DE GESTÃO E EFICIÊNCIA NAS UNIVERSIDADES E INSTITUTOS FEDERAIS > **Transferir o ensino superior para o Ministério de Ciência e Tecnologia:**",
+          "text": "Transferir a gestão do ensino superior do Ministério da Educação para o Ministério de Ciência e Tecnologia, de forma a integrar o ensino superior, o financiamento à pesquisa e o desenvolvimento tecnológico em uma única direção.\n\n**Adotar critérios técnicos para a escolha de reitores das universidades e institutos federais:**\n\nSubstituir o atual modelo de eleição interna de reitores por um processo de escolha técnico e transparente, com participação de conselhos externos e critérios objetivos de capacidade de gestão, despolitizando as universidades e profissionalizando sua gestão."
+        },
+        {
+          "chunk_id": "1861e3f40ec9a0b1",
+          "page": 52,
+          "section": "**_ROMEU ZEMA_** > TORNAR A APRENDIZAGEM DOS ESTUDANTES A PRIORIDADE DA EDUCAÇÃO BÁSICA > **Criar diretrizes nacionais para carreiras docentes baseadas em desenvolvimento e desempenho:**",
+          "text": "Avançar na adoção de modelos mais modernos de valorização docente, para que a progressão na carreira dependa do desenvolvimento profissional, do desempenho pedagógico e da atuação em contextos vulneráveis, e não do tempo de serviço.\n\nTRANSFORMAR O ENSINO MÉDIO EM PORTA DE ENTRADA PARA O TRABALHO E OPORTUNIDADES PARA A VIDA"
+        },
+        {
+          "chunk_id": "3cdd101444d79eb4",
+          "page": 50,
+          "section": "**_ROMEU ZEMA_** > OFERECER A MELHOR PRIMEIRA INFÂNCIA A TODAS AS CRIANÇAS > **Ampliar a oferta de vagas em creches e pré-escolas com foco em qualidade e acesso, priorizando parcerias com o setor privado:**",
+          "text": "Aumentar o acesso à educação infantil, especialmente para famílias mais vulneráveis, por meio do fortalecimento das redes públicas e de parcerias com entidades privadas e comunitárias, com e sem fins lucrativos, priorizando a expansão com qualidade, a transparência no uso dos recursos e metas claras de atendimento, aprendizagem e desenvolvimento."
+        }
+      ]
+    }
+  }
+}

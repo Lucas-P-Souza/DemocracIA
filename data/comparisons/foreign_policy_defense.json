@@ -1,0 +1,188 @@
+{
+  "theme": "foreign_policy_defense",
+  "theme_name": "Política Externa e Defesa",
+  "description": "Relações internacionais, diplomacia, comércio exterior, soberania nacional e modernização das Forças Armadas.",
+  "generated_at": "2026-11-05T00:04:39.226237",
+  "model": "qwen2.5:7b-instruct",
+  "prompt_version": "1.0.0",
+  "candidates": {
+    "lula": {
+      "candidate_name": "Lula",
+      "party": "PT",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato Lula propõe aprofundar o Mercosul e os espaços de integração regional, especialmente nas áreas de infraestrutura, defesa, segurança pública, energia e saúde, visando consolidar o Mercosul como principal plataforma de integração econômica, produtiva, política e social da América do Sul.",
+          "citations": [
+            {
+              "chunk_id": "3a06f17905262557_129",
+              "literal_excerpt": "Aprofundaremos a integração em infraestrutura, priorizando redes multimodais, com destaque para as conexões com o Pacífico e o Caribe. Promoveremos um mercado comum sul-americano de energia, com interconexões e coordenação regulatória. Consolidaremos a Amazônia como eixo estratégico da integração regional fortalecendo a Organização do Tratado de Cooperação Amazônica (OTCA) na bioeconomia, na ciência, no financiamento verde e no combate coordenado aos ilícitos transnacionais."
+            }
+          ]
+        },
+        {
+          "text": "O candidato Lula reafirma a independência nacional e a prevalência dos direitos humanos na política externa, buscando evitar retrocessos na garantia de direitos e proteger as brasileiras e os brasileiros no exterior.",
+          "citations": [
+            {
+              "chunk_id": "30b051a976778171_128",
+              "literal_excerpt": "Seguiremos reafirmando os princípios constitucionais que orientam a política externa brasileira — independência nacional, prevalência dos direitos humanos, autodeterminação dos povos, não-intervenção, igualdade entre os Estados, defesa da paz, solução pacífica dos conflitos, repudio ao terrorismo e ao racismo, cooperação entre os povos para o progresso da humanidade e concessão de asilo político —, porque acreditamos em um país com autonomia para decidir seus próprios rumos, livre de interferências externas e comprometido com a paz, a cooperação e o direito internacional."
+            }
+          ]
+        },
+        {
+          "text": "O candidato Lula enfatiza a importância da defesa cibernética, protegendo infraestruturas críticas e bases de dados governamentais, desenvolvendo tecnologias próprias e reduzindo a dependência externa em áreas estratégicas.",
+          "citations": [
+            {
+              "chunk_id": "6a3a37c85b73f859_126",
+              "literal_excerpt": "Reforçaremos a defesa cibernética, protegendo infraestruturas críticas e bases de dados governamentais, desenvolvendo tecnologias próprias e reduzindo a dependência externa em áreas estratégicas."
+            }
+          ]
+        },
+        {
+          "text": "O candidato Lula destaca a importância da Base Industrial e Tecnológica de Defesa para a autonomia estratégica do Brasil, fortalecendo a produção de equipamentos essenciais à defesa do país e estimulando inovações com impactos positivos sobre a economia.",
+          "citations": [
+            {
+              "chunk_id": "a9db7ad47bcf6c9a_125",
+              "literal_excerpt": "Fortaleceremos a Base Industrial e Tecnológica de Defesa, de modo a assegurar maior autonomia nacional nesse campo e estimular inovações com impactos positivos sobre o conjunto da economia. Sua importância é estratégica, por estar vinculada à produção de equipamentos essenciais à defesa do país, mas também econômica, já que envolve o domínio de tecnologias sensíveis, a geração de empregos de alta qualificação e a ampliação de exportações de maior valor agregado."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "a9db7ad47bcf6c9a_125",
+          "page": 77,
+          "section": "Índice > **Micro, pequenas e médias empresas** > **13. Defender a soberania nacional e o protagonismo internacional do Brasil**",
+          "text": "O mundo contemporâneo vivencia o ressurgimento do unilateralismo, do protecionismo e de conflitos sem precedentes desde a Segunda Guerra Mundial. Em um cenário de tensões geopolíticas crescentes e quebras das regras de convivência internacional, o Brasil deve reafirmar sua soberania e preservar sua\n\n**77**\n\ncapacidade de fazer escolhas políticas e econômicas de forma independente, à luz de seus interesses, sem qualquer tipo de subordinação estratégica\n\nNeste cenário, política externa e defesa nacional são dimensões complementares de uma mesma estratégia voltada à proteção dos interesses do Brasil.\n\nNão há projeção internacional soberana sem capacidade de defesa. Defendemos uma política de defesa baseada na autonomia estratégica, na inovação tecnológica, na integração entre defesa e desenvolvimento e na combinação entre persuasão diplomática e capacidade de dissuasão, o que exige um orçamento nacional consoante a essas necessidades e responsabilidades.\n\nA defesa nacional exige Forças Armadas bem equipadas e uma indústria de defesa sólida, capazes de proteger o território brasileiro e seus recursos naturais diante de ameaças externas. Por isso, fortaleceremos a Base Industrial e Tecnológica de Defesa, de modo a assegurar maior autonomia nacional nesse campo e estimular inovações com impactos positivos sobre o conjunto da economia. Sua importância é estratégica, por estar vinculada à produção de equipamentos essenciais à defesa do país, mas também econômica, já que envolve o domínio de tecnologias sensíveis, a geração de empregos de alta qualificação e a ampliação de exportações de maior valor agregado."
+        },
+        {
+          "chunk_id": "3a06f17905262557_129",
+          "page": 80,
+          "section": "Índice > **Micro, pequenas e médias empresas** > **13. Defender a soberania nacional e o protagonismo internacional do Brasil**",
+          "text": "Na política externa, o Brasil deverá ser cada vez mais independente, ativo e comprometido com a integração regional e com a afirmação da América do Sul e do Caribe como zona de paz. A integração sul-americana é o primeiro círculo de projeção estratégica do Brasil. Seguiremos aprofundando o Mercosul e os espaços de integração regional, especialmente nas áreas de infraestrutura, defesa, segurança pública, energia e saúde. Consolidaremos o Mercosul como principal plataforma de integração econômica, produtiva, política e social da América do Sul. Aprofundaremos a integração em infraestrutura, priorizando redes multimodais, com destaque para as conexões com o Pacífico e o Caribe. Promoveremos um mercado comum sul-americano de energia, com interconexões e coordenação regulatória. Consolidaremos a Amazônia como eixo estratégico da integração regional fortalecendo a Organização do Tratado de Cooperação Amazônica (OTCA) na bioeconomia, na ciência, no financiamento verde e no combate coordenado aos ilícitos transnacionais.\n\nManteremos uma política externa universalista e ampliaremos os esforços de cooperação e negociação com todas as regiões do mundo, diversificando nossas parcerias estratégicas. Investiremos em novos acordos comerciais e na abertura de novos mercados para nossos bens e serviços, de modo a continuar enfrentando agressões comerciais e a defender os interesses do país com base nas normas internacionais e no multilateralismo."
+        },
+        {
+          "chunk_id": "30b051a976778171_128",
+          "page": 79,
+          "section": "Índice > **Micro, pequenas e médias empresas** > **13. Defender a soberania nacional e o protagonismo internacional do Brasil**",
+          "text": "Seguiremos reafirmando os princípios constitucionais que orientam a política externa brasileira — independência nacional, prevalência dos direitos humanos, autodeterminação dos povos, não-intervenção, igualdade entre os Estados, defesa da paz, solução pacífica dos conflitos, repudio ao terrorismo e ao racismo, cooperação entre os povos para o progresso da humanidade e concessão de asilo político —, porque acreditamos em um país com autonomia para decidir seus\n\n**79**\n\npróprios rumos, livre de interferências externas e comprometido com a paz, a cooperação e o direito internacional."
+        },
+        {
+          "chunk_id": "ae4e38cee5fc80e9_132",
+          "page": 82,
+          "section": "Índice > **Micro, pequenas e médias empresas** > **13. Defender a soberania nacional e o protagonismo internacional do Brasil**",
+          "text": "Reforçaremos os compromissos internacionais do Brasil em matéria de direitos humanos e igualdade de gênero e raça, trabalhando para evitar retrocessos na garantia de direitos.\n\nValorizaremos e protegeremos as brasileiras e os brasileiros no exterior, fortalecendo a assistência e a proteção consular, ampliando os mecanismos de participação da diáspora e reconhecendo seu papel como elo cultural, econômico e afetivo entre o Brasil e o mundo.\n\n**82**\n\nFaremos firme oposição a qualquer tentativa de subordinar o Brasil a interesses estrangeiros ou de reduzir nosso país a uma posição de dependência geopolítica. Rejeitamos a visão daqueles que aceitam, com servilismo, a renúncia à soberania nacional em nome de alinhamentos automáticos e ideologias fracassadas.\n\nDefenderemos os interesses do Brasil e do povo brasileiro com firmeza, responsabilidade e altivez. Para nós, soberania não é palavra de ocasião: é princípio permanente e inegociável.\n\n**Lula encarna, como poucos, a defesa da soberania do Brasil e a esperança teimosa de um povo que não abre mão de seu próprio destino.**\n\n**83**\n\n<!-- Start of picture text -->"
+        },
+        {
+          "chunk_id": "6a3a37c85b73f859_126",
+          "page": 78,
+          "section": "Índice > **Micro, pequenas e médias empresas** > **13. Defender a soberania nacional e o protagonismo internacional do Brasil**",
+          "text": "Retomamos o investimento na capacitação tecnológica de nossas Forças Armadas e o fortalecimento da política de defesa nacional. Aprovamos nova legislação orçamentária que assegura previsibilidade e continuidade para os investimentos em defesa, o que garante continuidade dos projetos e fortalece a Base Industrial e Tecnológica de Defesa como vetor de inovação, geração de empregos qualificados, exportações e neoindustrialização.\n\nCom o Novo PAC, o Brasil tem alavancado fortemente os investimentos na área de Defesa. Desde 2023 já foram executados R$ 20,4 bilhões em projetos estratégicos. Entregamos 7 caças gripens-F-39, tendo sido produzida a primeira aeronave em solo brasileiro este ano. Adquirimos 3 cargueiros KC-390 fabricados no país. Estamos construindo 4 fragatas, a primeira já em operação. Produzimos 226 viaturas blindadas.\n\n**78**\n\nReforçaremos a defesa cibernética, protegendo infraestruturas críticas e bases de dados governamentais, desenvolvendo tecnologias próprias e reduzindo a dependência externa em áreas estratégicas.\n\nFortaleceremos a Inteligência de Estado como instrumento de proteção da soberania, da capacidade decisória e da segurança nacional diante de ameaças geopolíticas, tecnológicas, cibernéticas e do crime organizado transnacional. A atividade será exercida em caráter civil, subordinada ao Estado Democrático de Direito, à neutralidade político-partidária, aos direitos fundamentais e ao controle democrático, rejeitando seu uso para fins de perseguição política."
+        },
+        {
+          "chunk_id": "20dfa0a882846578_127",
+          "page": 79,
+          "section": "Índice > **Micro, pequenas e médias empresas** > **13. Defender a soberania nacional e o protagonismo internacional do Brasil**",
+          "text": "Protegeremos as fronteiras, a Amazônia e a Amazônia Azul. Fortaleceremos a vigilância territorial, a proteção dos recursos naturais e o combate ao crime organizado transnacional. As regiões de fronteira serão tratadas como espaços estratégicos de integração e desenvolvimento, com maior presença do Estado, infraestrutura, serviços públicos e cooperação com os países vizinhos.\n\nO Brasil voltou a ser ouvido e respeitado no mundo. Restauramos políticas que sempre nos diferenciaram, como o combate ao desmatamento na Amazônia, o enfrentamento ao aquecimento global, a defesa e a proteção de refugiados, o compromisso com a paz. Sediamos, com sucesso, eventos internacionais, como a COP 30, a 17a Cúpula dos BRICS, a 19a Cúpula de Chefes de Estado do G20. Propusemos a criação de mecanismos inovadores como a Aliança Global contra a Fome e a Pobreza e o Fundo Florestas Tropicais para Sempre (TFFF). Nossa diplomacia comercial permitiu abrir 656 novos mercados para os produtos brasileiros e a conclusão de acordos do Mercosul com a União Europeia, EFTA e Singapura. E o Brasil foi reinserido na rota do turismo internacional, com recordes de estrangeiros vindo visitar nosso País."
+        }
+      ]
+    },
+    "flavio-bolsonaro": {
+      "candidate_name": "Flávio Bolsonaro",
+      "party": "PL",
+      "covered": true,
+      "statements": [
+        {
+          "text": "A proposta do candidato Flávio Bolsonaro é uma diplomacia guiada pelo profissionalismo e pragmatismo, não pela ideologia.",
+          "citations": [
+            {
+              "chunk_id": "bdc209d6d41b859a",
+              "literal_excerpt": "A diplomacia voltará a ser conduzida pela competência técnica que sempre marcou seus quadros, e o Brasil voltará a privilegiar os parceiros interessados no ganho mútuo do comércio, sem escolher amigos por afinidade ideológica."
+            }
+          ]
+        },
+        {
+          "text": "O Brasil buscará reverter relações tensas com países tradicionais, como Argentina, Estados Unidos e Israel, com foco no interesse nacional.",
+          "citations": [
+            {
+              "chunk_id": "bdc209d6d41b859a",
+              "literal_excerpt": "Vamos reverter esse quadro com profissionalismo e foco no interesse do Brasil. Negociaremos com todos os que interessam ao Brasil, da China à União Europeia, dos Estados Unidos aos mercados asiáticos, porque o que orienta a nossa diplomacia é o interesse do produtor e do trabalhador brasileiro, não a simpatia ou a antipatia por este ou aquele governo."
+            }
+          ]
+        },
+        {
+          "text": "O Brasil buscará ser um destino global de investimento em transição energética, com foco em biocombustíveis, energia solar, eólica e hidrogênio verde.",
+          "citations": [
+            {
+              "chunk_id": "10869e7fa40a2d48",
+              "literal_excerpt": "Nossa meta para 2030 é posicionar o Brasil entre os principais destinos mundiais de investimento em transição energética, tendo os biocombustíveis, a energia solar, a eólica e o hidrogênio verde como alavancas e a diplomacia como instrumento permanente."
+            }
+          ]
+        },
+        {
+          "text": "O Brasil buscará fortalecer as multinacionais brasileiras, ampliando sua presença internacional.",
+          "citations": [
+            {
+              "chunk_id": "10869e7fa40a2d48",
+              "literal_excerpt": "E vamos fortalecer as multinacionais brasileiras, ampliando sua presença internacional pela abertura econômica, pela adesão às regras da OCDE e por acordos comerciais de ganho mútuo."
+            }
+          ]
+        },
+        {
+          "text": "O Brasil buscará proteger sua soberania através da defesa do interesse nacional e da segurança interna.",
+          "citations": [
+            {
+              "chunk_id": "7638173d864ca1b9",
+              "literal_excerpt": "Soberania é a capacidade de uma nação governar a si própria, fazer suas leis e cuidar do seu território. Ela se exerce na prática, com ações concretas, e não repetindo a palavra 'soberania' a todo momento."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "bdc209d6d41b859a",
+          "page": 62,
+          "section": "**BRASIL QUE CRESCE** > **preservar e prosperar podem caminhar juntos.**",
+          "text": "apesar da posição contrária de parceiros históricos, e no ano seguinte, enviou o vice-presidente da República à posse de líder do regime iraniano, marcada pela ausência de lideranças democráticas do Ocidente. Na bagagem, o governo brasileiro trouxe uma emblemática foto ao lado de lideranças terroristas, mortas poucos dias depois. Muito alinhamento ideológico, nenhum retorno para o Brasil: nem comércio, nem investimento, nem respeito.\n\nNossa proposta é o oposto: uma diplomacia guiada pelo profissionalismo e pelo pragmatismo, não pela ideologia. O Itamaraty voltará a ser conduzido pela competência técnica que sempre marcou seus quadros, e o Brasil voltará a privilegiar os parceiros interessados no ganho mútuo do comércio, sem escolher amigos por afinidade ideológica.\n\nNão trataremos como adversários os nossos parceiros mais importantes e tradicionais. Nos últimos anos, as relações com países como Argentina, Estados Unidos e Israel foram levadas ao limite do rompimento. Vamos reverter esse quadro com profissionalismo e foco no interesse do Brasil. Negociaremos com todos os que interessam ao Brasil, da China à União Europeia, dos Estados Unidos aos mercados asiáticos, porque o que orienta a nossa diplomacia é o interesse do produtor e do trabalhador brasileiro, não a simpatia ou a antipatia por este ou aquele governo.\n\nDefender a soberania de verdade não é fazer discurso: é abrir mercados para quem produz aqui, atrair investimento e garantir que o Brasil seja respeitado por sua força econômica e por sua seriedade, não por bravata."
+        },
+        {
+          "chunk_id": "10869e7fa40a2d48",
+          "page": 63,
+          "section": "**BRASIL QUE CRESCE** > **Brasil no mundo**",
+          "text": "Vamos executar um **plano nacional de integração às cadeias globais de valor** , com apoio real para o setor produtivo ganhar produtividade, tendo como prioridade a **agroindústria avançada, os minerais críticos, a saúde e a economia digital** , e apoiar a **internacionalização das pequenas e médias empresas via BNDES e Apex-Brasil** , para que o produto brasileiro chegue mais longe. Nossa **energia limpa e a sustentabilidade** são vantagens competitivas que sustentam essa projeção: nossa meta para 2030 é posicionar\n\no **Brasil entre os principais destinos mundiais de investimento em transição energética** , tendo os biocombustíveis, a energia solar, a eólica e o hidrogênio verde como alavancas e a diplomacia como instrumento permanente. E vamos **fortalecer as multinacionais brasileiras** , ampliando sua presença internacional pela abertura econômica, pela adesão às regras da OCDE e por acordos comerciais de ganho mútuo. País integrado ao mundo é país que atrai investimento, e investimento é emprego que chega à ponta.\n\nNossas ações concentrarão esforços no combate ao crime organizado e outras ameaças à **segurança e defesa nacional** . Incentivaremos amplo espectro de tecnologias disponíveis, com foco em inovação como drones e inteligência artificial. Os investimentos nas Forças Armadas devem ser condizentes com a inserção de um país que é membro de diferentes blocos e grupos de nações, voltados ao enfrentamento de desafios políticos e econômicos globais."
+        },
+        {
+          "chunk_id": "7638173d864ca1b9",
+          "page": 61,
+          "section": "**BRASIL QUE CRESCE** > **preservar e prosperar podem caminhar juntos.**",
+          "text": "**Soberania com profissionalismo, não com ideologia**\n\n_soberania se exerce na prática, não no discurso_\n\nSoberania é a capacidade de uma nação governar a si própria, fazer suas leis e cuidar do seu território. Ela se exerce na prática, com ações concretas, e não repetindo a palavra \"soberania\" a todo momento. Nos últimos anos, a política externa brasileira trocou o interesse nacional pela ideologia, protegendo regimes propensos ao terror e seus criminosos.\n\nE a soberania não começa longe, começa dentro de casa. De nada adianta um país erguer a voz contra inimigos distantes se não protege o próprio cidadão na esquina de casa, do assaltante, do traficante, do medo que tira a liberdade de andar na rua. O brasileiro quer viver em paz no seu bairro e na sua cidade, e garanti-la é a prioridade do Brasil sem Medo. Um país só se faz respeitar no mundo quando protege primeiro os seus, e quem não garante a segurança aqui dentro não tem autoridade para falar em soberania lá fora.\n\nO governo recebeu com honras o ditador venezuelano Nicolás Maduro, fraudador do processo eleitoral e preso por narcotráfico e narcoterrorismo. Lula autorizou a atracação de navios de guerra iranianos em portos brasileiros,"
+        },
+        {
+          "chunk_id": "a37e435be4a5967d",
+          "page": 13,
+          "section": "**BRASIL SEM MEDO**",
+          "text": "_A soberania começa na porta da sua casa_\n\nNenhuma família vive, trabalha ou prospera sob o domínio do medo. Antes de qualquer outra coisa, o brasileiro precisa poder deixar o filho ir à escola, abrir a porta do comércio de manhã e voltar para casa à noite sem rezar para chegar inteiro. Segurança não é um tema entre outros: é a condição para todos os demais. Sem ela, não há emprego que vingue, negócio que abra, criança brincando na rua nem futuro que se construa.\n\nPor isso a jornada deste Plano começa aqui, devolvendo o Brasil às mãos de quem trabalha e tirando-o do controle do crime. O que se segue não é discurso: é um conjunto de medidas duras, concretas e aplicáveis desde o primeiro dia, para que quem volte a mandar no Brasil seja a lei."
+        },
+        {
+          "chunk_id": "9f8a3481154c9e76",
+          "page": 62,
+          "section": "**BRASIL QUE CRESCE** > **Brasil no mundo**",
+          "text": "_país integrado ao mundo é país que atrai investimento e emprego_\n\nUm país que produz precisa vender ao mundo e atrair quem queira investir aqui, sem se tornar refém de ninguém. Nosso projeto equilibra a **abertura comercial** com o papel do Estado de **evitar a dependência excessiva em áreas críticas** , como as cadeias de suprimentos e de tecnologia. É uma diplomacia que reconhece o peso de atores que vão além dos Estados, e que trabalha para **aprofundar a inserção do Brasil junto aos principais polos econômicos e tecnológicos do mundo** e para **avançar em acordos que ampliem mercados e reduzam vulnerabilidades** .\n\nO passo mais urgente é **retomar o cronograma interrompido de adesão à OCDE** , incluindo o **fim gradual do IOF sobre o câmbio** , que é condição obrigatória do processo. A adesão à OCDE é mais do que um selo: ela exige **convergência das nossas normas aos padrões internacionais** , melhora a **governança das empresas estatais** , reduz a corrupção e integra o Brasil às melhores práticas globais. Retomar esse referencial permitirá, inclusive, **superar a relativização da Lei das Estatais** conduzida em 2023 por decisão judicial, devolvendo segurança e previsibilidade a quem investe. E vamos nos preparar para uma **abertura comercial** que dê ao setor produtivo acesso a **bens de capital, tecnologia e insumos importados** , num ambiente de concorrência que reduz preços e melhora a oferta ao consumidor."
+        },
+        {
+          "chunk_id": "93a9f4ab929990ec",
+          "page": 58,
+          "section": "**BRASIL QUE CRESCE** > **Meio ambiente: o ativo verde do Brasil**",
+          "text": "_Amazônia: soberania e oportunidade._ A Amazônia ocupa posição estratégica para o Brasil e para o mundo, mas pertence, antes de tudo, **aos brasileiros** . Sua proteção será conduzida com **soberania, presença do Estado e oportunidade para quem vive na região** . Vamos **fortalecer a fiscalização ambiental** , com prioridade para as áreas de maior pressão de desmatamento e queimadas, usando inteligência, satélite e atuação coordenada dos órgãos federais para identificar as áreas críticas com mais rapidez. Vamos **ampliar a cooperação com os países vizinhos** contra os crimes ambientais transfronteiriços e reforçar o combate às organizações criminosas envolvidas\n\nem desmatamento, extração ilegal de madeira, garimpo ilegal e ocupação irregular de terras públicas.\n\nO rigor da fiscalização será dirigido a quem comanda o crime organizado, não a quem vive na floresta. O morador da Amazônia, o ribeirinho, o pequeno produtor, o extrativista, não será tratado como criminoso por tirar da terra o seu sustento. A ele, o Estado deve orientação e apoio para o bom uso e preservação dos recursos naturais, e não a perseguição que hoje pesa sobre quem menos tem. Vamos acabar com a política que criminaliza o morador da floresta, substituindo a punição cega por um caminho de orientação, regularização e oportunidade."
+        }
+      ]
+    },
+    "zema": {
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
+      "covered": false,
+      "statements": [],
+      "sources": []
+    }
+  }
+}

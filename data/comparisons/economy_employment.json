@@ -1,0 +1,262 @@
+{
+  "theme": "economy_employment",
+  "theme_name": "Economia e Emprego",
+  "description": "Geração de empregos, crescimento econômico, controle da inflação, indústria, comércio, empreendedorismo e crédito.",
+  "generated_at": "2026-11-04T23:41:05.315228",
+  "model": "qwen2.5:7b-instruct",
+  "prompt_version": "1.0.0",
+  "candidates": {
+    "lula": {
+      "candidate_name": "Lula",
+      "party": "PT",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe aprimorar e fortalecer a neoindustrialização, com foco em inovação, IA, minerais críticos e outros ativos, visando colocar o Brasil como protagonista em áreas portadoras de futuro.",
+          "citations": [
+            {
+              "chunk_id": "6c137f1ced2313cf_83",
+              "literal_excerpt": "repensando o papel da indústria no Brasil a partir das prioridades da sociedade, de suas contribuições para a melhoria das condições de vida das pessoas, para a geração de empregos decentes e para a prosperidade econômica. O foco estratégico está na inovação, IA, minerais críticos e outros ativos capazes de colocar o Brasil de uma vez por todas como protagonista em áreas portadoras de futuro."
+            }
+          ]
+        },
+        {
+          "text": "A proposta inclui a criação de condições para uma redução sustentada das taxas de juros, com inflação controlada, visando impulsionar os investimentos produtivos e o crescimento econômico de longo prazo.",
+          "citations": [
+            {
+              "chunk_id": "f5829d0dcb62d036_81",
+              "literal_excerpt": "Para impulsionar ainda mais os investimentos produtivos e o crescimento econômico de longo prazo, vamos criar as condições para uma redução sustentada das taxas de juros, com inflação controlada e assegurando uma política fiscal responsável."
+            }
+          ]
+        },
+        {
+          "text": "O candidato destaca a importância de elevar a produtividade e a geração de empregos qualificados, além de descarbonizar a economia, como parte do plano para aprimorar a neoindustrialização.",
+          "citations": [
+            {
+              "chunk_id": "6c137f1ced2313cf_83",
+              "literal_excerpt": "Além disso, o aumento da capacidade inovativa e da produtividade industrial será fundamental para reduzir pressões inflacionárias e melhorar a inserção externa do Brasil por meio da diversificação de mercados."
+            }
+          ]
+        },
+        {
+          "text": "A proposta inclui a manutenção do controle da inflação e a promoção de justiça tributária, além de aprofundar o mercado de capitais doméstico e monitorar o endividamento das famílias e das empresas.",
+          "citations": [
+            {
+              "chunk_id": "4cb0f3ef14e7cb19_82",
+              "literal_excerpt": "A inflação baixa e a estabilidade de preços são pressupostos fundamentais do nosso governo. Manteremos a inflação sob controle de forma duradoura e sustentável, garantindo que a renda real da população cresça acima do custo de vida."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "6c137f1ced2313cf_83",
+          "page": 50,
+          "section": "Índice > **Indústria ainda mais forte, inovadora e verde**",
+          "text": "A retomada do crescimento industrial nesse mandato é resultado do enfrentamento do processo de desindustrialização por meio dos investimentos coordenados por uma nova, legítima e indispensável política industrial, a Nova Indústria Brasil (NIB). Somente em financiamentos por meio do Plano Mais Produção (P+P), a NIB terá disponibilizado R$ 860 bilhões entre 2023 e 2026.\n\nNo próximo ciclo governamental, nosso objetivo central será aprimorar e fortalecer a neoindustrialização, repensando o papel da indústria no Brasil a partir das prioridades da sociedade, de suas contribuições para a melhoria das condições de vida das pessoas, para a geração de empregos decentes e para a prosperidade econômica. O foco estratégico está na inovação, IA, minerais críticos e outros ativos capazes de colocar o Brasil de uma vez por todas como protagonista em áreas portadoras de futuro.\n\nVamos continuar integrando as políticas industrial, científica, tecnológica, de inovação e de comércio exterior, combinando cinco objetivos centrais: elevar a produtividade, agregar valor às cadeias produtivas, fortalecer a soberania tecnológica, gerar empregos qualificados e descarbonizar a economia.\n\nAlém disso, o aumento da capacidade inovativa e da produtividade industrial será fundamental para reduzir pressões inflacionárias e melhorar a inserção externa do Brasil por meio da diversificação de mercados."
+        },
+        {
+          "chunk_id": "f5829d0dcb62d036_81",
+          "page": 48,
+          "section": "Índice > **Crescimento com Inclusão e Estabilidade**",
+          "text": "Vamos assegurar que a política econômica siga promovendo o crescimento e que ele continue se traduzindo em melhoria real das condições de vida da população. É preciso sustentar esse crescimento, ano após ano, década após década.\n\nPara isso, vamos elevar a taxa de investimento da economia. Ampliar os investimentos em infraestrutura logística, para dar mais competitividade à produção nacional, e em infraestrutura social, para aprimorar os serviços e os cuidados básicos prestados à população. Também continuaremos a incentivar os investimentos privados na indústria, com foco em inovação e em setores portadores de futuro, para que o Brasil avance posições na corrida tecnológica global.\n\nAo investir em infraestrutura, indústria e crédito produtivo, o Estado induz o aumento da produtividade e o adensamento produtivo, contribuindo para o crescimento sustentável da economia, com postos de trabalho de qualidade.\n\n**48**\n\nA taxa de juros é hoje o que a inflação foi no passado no Brasil: promove concentração de renda e desorganiza a nossa economia. Para impulsionar ainda mais os investimentos produtivos e o crescimento econômico de longo prazo, vamos criar as condições para uma redução sustentada das taxas de juros, com inflação controlada e assegurando uma política fiscal responsável. Para isso, manteremos o novo arcabouço fiscal, que controlou o crescimento das despesas sem prejudicar as políticas sociais e permitiu uma redução significativa do déficit primário."
+        },
+        {
+          "chunk_id": "1845369883bbace4_79",
+          "page": 47,
+          "section": "Índice > **Esporte** > **8. Promover uma Economia Mais Sustentável, Produtiva e Digital, Para Todas e Todos**",
+          "text": "Para dar um salto em nosso processo de desenvolvimento, precisamos seguir transformando nossa economia. O governo Lula III consolidou um legado de combate estruturante às desigualdades, aliando responsabilidade social, fiscal e ambiental. Fizemos uma política econômica assentada em cinco pilares: (i) a retomada do crescimento econômico e do emprego; (ii) o combate às desigualdades e a promoção da justiça social; (iii) inflação controlada e responsabilidade fiscal; (iv) a modernização produtiva, com a neoindustrialização e a transformação ecológica como eixos estruturantes; e (v) a reabertura do Brasil ao mundo, assegurando a soberania nacional.\n\nA economia brasileira voltou a crescer com inclusão e estabilidade, promovendo também mudanças estruturais para um futuro mais próspero. Para consolidar\n\n**47**\n\nesse ciclo e dar um salto de desenvolvimento, é necessário continuar implementando uma política macroeconômica comprometida com o crescimento, a redução das desigualdades, a valorização do trabalho, a responsabilidade ambiental, a responsabilidade fiscal, a queda dos juros e a inflação controlada. Nosso desafio é sustentar taxas robustas de crescimento, ampliar os investimentos, elevar a produtividade e consolidar os avanços promovidos pela reforma tributária e pelas políticas de desenvolvimento produtivo."
+        },
+        {
+          "chunk_id": "d74e7bf061e136bf_118",
+          "page": 73,
+          "section": "Índice > **Micro, pequenas e médias empresas** > **12. Valorizar o Trabalho em suas Múltiplas Formas**",
+          "text": "O novo mandato do Presidente Lula continuará construindo um país que valorize o trabalho em todas as suas formas, assegure direitos às trabalhadoras e aos trabalhadores, prepare as pessoas para as transformações tecnológicas e fortaleça o empreendedorismo, o cooperativismo e a economia solidária. Um Brasil capaz de combinar inovação, produtividade, proteção social e geração de oportunidades, colocando o trabalho no centro do desenvolvimento nacional.\n\nNo atual mandato, a retomada do crescimento, do investimento em infraestrutura, da política industrial e a oferta de linhas de crédito adequadas aos vários perfis e segmentos produtivos recolocaram o emprego em trajetória de expansão. O Brasil chegou às mais baixas taxas de desemprego da história e gerou 8,0 milhões de empregos entre 2023 e junho de 2026. Com a retomada da política de valorização do salário-mínimo, asseguramos aumento real para o piso de remuneração todos os anos, permitindo a recuperação de seu poder de compra e impulsionando os rendimentos do trabalho, que chegaram aos maiores patamares reais da história.\n\nOs desafios para assegurar a valorização do trabalho decente, protegido,\n\n**73**\n\nprodutivo, bem remunerado e socialmente reconhecido persistem. O Brasil precisa continuar crescendo, e gerando oportunidades, precisa superar a estratégia de competitividade com baixos salários e avançar para o desenvolvimento sustentado pela inovação e difusão tecnológica, qualificação profissional contínua, infraestrutura econômica e social, acesso ao crédito produtivo, assistência técnica e aos mercados."
+        },
+        {
+          "chunk_id": "5aa454afd52f0b90_88",
+          "page": 53,
+          "section": "Índice > **Investimentos em logística**",
+          "text": "E tudo isso aconteceu articulando os objetivos de industrialização contidos na Nova Indústria Brasil (NIB), no Plano de Transição Ecológica (PTE) e no desenvolvimento regional. Dessa forma, o Novo PAC estimulou a geração de empregos de qualidade, como na indústria naval e na produção de trens, e em setores que colaboram com a sustentabilidade ambiental, como na geração de energia eólica e solar, na garantia de recursos hídricos no Nordeste brasileiro e nos investimentos em saneamento.\n\nA nova edição do Novo PAC manterá a articulação dos investimentos públicos e privados em infraestrutura logística, dando sequência a obras públicas e concessões. Manteremos o ritmo nas concessões rodoviárias e intensificaremos as de ferrovias em duas frentes: leilão de novos projetos e repactuação dos contratos existentes.\n\nEm relação aos aeroportos, tendo em vista que as principais infraestruturas já estão concedidas, daremos continuidade ao fortalecimento dos investimentos em aeroportos regionais e medidas de incentivo a novas rotas aéreas.\n\n**53**\n\nAlém disso, daremos prosseguimento à política de novos arrendamentos nos portos organizados, bem como aos processos de concessão da manutenção dos canais de acesso e outros serviços portuários.\n\nEnfim, poucos países possuem tantas oportunidades econômicas com a consolidação de sua infraestrutura. O Brasil tem a possibilidade de cumprir essa missão articulando um plano de desenvolvimento com geração de empregos de qualidade, sustentabilidade ambiental e integração regional."
+        },
+        {
+          "chunk_id": "4cb0f3ef14e7cb19_82",
+          "page": 49,
+          "section": "Índice > **Crescimento com Inclusão e Estabilidade**",
+          "text": "O resultado fiscal virá, como fizemos até aqui, da retomada do crescimento econômico, do controle do aumento do gasto primário, investindo na melhoria da eficiência e da qualidade do gasto público, da promoção de justiça tributária e do combate aos privilégios e às distorções.\n\nA inflação baixa e a estabilidade de preços são pressupostos fundamentais do nosso governo. Manteremos a inflação sob controle de forma duradoura e sustentável, garantindo que a renda real da população cresça acima do custo de vida.\n\nVamos também garantir a estabilidade e a saúde do sistema financeiro nacional por meio do fortalecimento dos órgãos de regulação, fiscalização e controle. E vamos aprofundar o mercado de capitais doméstico – aprimorando o uso das debêntures de infraestrutura, dos fundos de investimento em participações e do mercado secundário de recebíveis – e ampliar a atuação de investidores institucionais como financiadores de longo prazo.\n\nAlém disso, seguiremos monitorando a evolução do endividamento das famílias e das empresas, assegurando a continuidade dos fundos garantidores, mantendo os mecanismos de controle de gastos excessivos em apostas on-line e aprimorando as regras de oferta e responsabilidade na concessão de crédito, conferindo maior proteção aos consumidores.\n\n**49**"
+        }
+      ]
+    },
+    "flavio-bolsonaro": {
+      "candidate_name": "Flávio Bolsonaro",
+      "party": "PL",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe criar o 'Minha Primeira Empresa' para reduzir burocracia, oferecer capacitação e acesso a crédito.",
+          "citations": [
+            {
+              "chunk_id": "26a8642bbe4f98b9",
+              "literal_excerpt": "menos burocracia para abrir e formalizar o negócio, capacitação e orientação pelo Sistema S, para que o empreendedor aprenda a gerir o que criou, e uma esteira de crédito e serviços da CAIXA ao seu alcance, que o acompanhe do primeiro balcão ao primeiro faturamento."
+            }
+          ]
+        },
+        {
+          "text": "O plano inclui apoio ao pequeno negócio com crédito e orientação, e apoio à internacionalização de pequenas e médias empresas.",
+          "citations": [
+            {
+              "chunk_id": "26a8642bbe4f98b9",
+              "literal_excerpt": "apoiar o pequeno negócio com crédito para empreender e orientação, pela rede da CAIXA, e apoiar a internacionalização de pequenas e médias empresas via BNDES e Apex-Brasil, para que o produto brasileiro chegue mais longe."
+            }
+          ]
+        },
+        {
+          "text": "O candidato almeja um crescimento econômico de 4% ao ano, apoiado em investimento privado, segurança jurídica e competitividade.",
+          "citations": [
+            {
+              "chunk_id": "7941d5a8eed608e8",
+              "literal_excerpt": "A meta é dobrar esse ritmo e alcançar um crescimento sustentado de 4% ao ano ao longo da próxima década, apoiado no investimento privado, na segurança jurídica e na competitividade do agro, da indústria e dos serviços."
+            }
+          ]
+        },
+        {
+          "text": "O plano visa melhorar a produtividade e a competitividade doméstica através de infraestrutura, produtividade, segurança jurídica, estabilidade macroeconômica, acesso ao crédito e juros civilizados.",
+          "citations": [
+            {
+              "chunk_id": "365c0a9af137f85c",
+              "literal_excerpt": "A competitividade doméstica é o fundamento da projeção internacional: é o foco em infraestrutura, produtividade, segurança jurídica, estabilidade macroeconômica, acesso à crédito e juros civilizados que dá às empresas brasileiras, grandes e pequenas, as condições de um processo longo e seguro de inserção no mundo."
+            }
+          ]
+        },
+        {
+          "text": "O candidato propõe criar um sistema que integra vagas de emprego, qualificação, abertura simplificada de empresa e apoio ao pequeno negócio.",
+          "citations": [
+            {
+              "chunk_id": "5fda40a47290531f",
+              "literal_excerpt": "Vamos criar um sistema que integre vagas de emprego, qualificação, abertura simplificada de empresa, apoio ao pequeno negócio e intermediação de mão de obra."
+            }
+          ]
+        },
+        {
+          "text": "O plano inclui uma reformulação nas regras fiscais com foco na estabilização e redução da dívida pública, além de um choque de gestão para melhorar o uso do patrimônio público.",
+          "citations": [
+            {
+              "chunk_id": "2b64aec4d308cae2",
+              "literal_excerpt": "Vamos fazer nossos gastos caberem no orçamento, o que permitirá cobrar menos impostos e não empurrará dívida para as próximas gerações. Apresentaremos uma reformulação nas atuais regras fiscais, com regras claras focadas na estabilização e na redução da dívida pública conforme determina a Constituição."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "26a8642bbe4f98b9",
+          "page": 45,
+          "section": "**BRASIL QUE PROSPERA** > **Negócio próprio**",
+          "text": "_quem emprega a si mesmo tira o país das costas do Estado_\n\nMilhões de brasileiros não querem emprego: querem o próprio negócio. São eles que geram a maior parte das vagas de trabalho no país, e é a eles que o Estado mais atrapalha, com burocracia, imposto e falta de crédito. E muitos desses são jovens, que preferem empregar a si mesmos a esperar pela primeira vaga.\n\nPara quem está começando, vamos criar o **Minha Primeira Empresa** : **menos burocracia** para abrir e formalizar o negócio, **capacitação e orientação pelo Sistema S** , para que o empreendedor aprenda a gerir o que criou, e uma **esteira de crédito e serviços da CAIXA ao seu alcance** , que o acompanhe do primeiro balcão ao primeiro faturamento.\n\nVamos **apoiar o pequeno negócio** com **crédito para empreender** e orientação, pela rede da CAIXA, e apoiar a **internacionalização de pequenas**\n\n**e médias empresas via BNDES e Apex-Brasil** , para que o produto brasileiro chegue mais longe. Somado à redução de tributos sobre a produção que este plano defende e ao Brasil sem Fila, que corta a burocracia de abrir e tocar uma empresa, o recado é um só: quem quer empreender vai encontrar no Estado um parceiro, não um obstáculo."
+        },
+        {
+          "chunk_id": "7941d5a8eed608e8",
+          "page": 49,
+          "section": "**BRASIL QUE CRESCE**",
+          "text": "_o país que dá condições a quem quer trabalhar e produzir_\n\nOs capítulos anteriores trataram da vida de cada família, e do que muda nela desde o primeiro dia, sem depender de esperar por nada. Este capítulo trata de outra coisa: do país que cresce por baixo dessa vida e faz cada conquista ir mais longe. A internet é infraestrutura tão essencial quanto a estrada e a energia, e a conexão que dá acesso a tudo já vem tratada no Brasil sem Fila. A casa própria já vem no Brasil que Prospera; mas é a infraestrutura deste capítulo que faz chegar a esse bairro a estrada, o transporte e o emprego ao redor. O preço no mercado já cai no Brasil Mais Barato; mas é a energia e a logística baratas que sustentam essa queda no tempo. O brasileiro não precisa esperar o país crescer para viver melhor. Mas, quando o país cresce, o que ele conquistou vale mais, dura mais e alcança mais gente.\n\nVamos fazer o Brasil crescer, e esse é um compromisso central do nosso governo. O país cresceu, em média, 2% ao ano nas últimas duas décadas, menos do que o mundo. Nossa meta é dobrar esse ritmo e alcançar um crescimento sustentado de 4% ao ano ao longo da próxima década, apoiado no investimento privado, na segurança jurídica e na competitividade do agro, da indústria e dos serviços. Não é promessa vazia: é o resultado de escolhas concretas, e é delas que trata este capítulo. O papel do Estado aqui não é ser o empresário, é ser o país que funciona, para que quem produz possa produzir e para que o esforço de cada um renda ainda mais."
+        },
+        {
+          "chunk_id": "365c0a9af137f85c",
+          "page": 64,
+          "section": "**BRASIL QUE CRESCE** > **Competitividade doméstica**",
+          "text": "_crescer por dentro para competir por fora_\n\nDe nada adianta um punhado de campeãs nacionais se o restante da economia patina em baixa produtividade. A competitividade doméstica é o fundamento da projeção internacional: é o foco em **infraestrutura,**\n\n**produtividade, segurança jurídica, estabilidade macroeconômica, acesso à crédito e juros civilizados** que dá às empresas brasileiras, grandes e pequenas, as condições de um processo longo e seguro de inserção no mundo. Um país competitivo por dentro é um país que gera emprego, renda e prosperidade que chega a todos."
+        },
+        {
+          "chunk_id": "5fda40a47290531f",
+          "page": 20,
+          "section": "**BRASIL POR ELAS** > **Mais Trabalho para Elas**",
+          "text": "_mais emprego, mais renda, mais independência_\n\nVamos criar um sistema que integre vagas de emprego, qualificação, abertura simplificada de empresa, apoio ao pequeno negócio e intermediação de mão de obra. E vamos montar um grande banco de dados conectado ao RH de empresas de todo o país, para impulsionar de forma mais segura a colocação de mais mulheres no mercado de trabalho."
+        },
+        {
+          "chunk_id": "2b64aec4d308cae2",
+          "page": 71,
+          "section": "**BRASIL QUE NÃO VOLTA ATRÁS** > **Contas em ordem para juros e inflação menores**",
+          "text": "Vamos fazer o oposto: faremos nossos gastos caberem no orçamento, o que permitirá cobrar menos impostos e não empurrará dívida para as próximas gerações. Apresentaremos uma **reformulação nas atuais regras fiscais** , com regras claras focadas na **estabilização e na redução da dívida pública** conforme determina a Constituição. Vamos construir o equilíbrio fiscal duradouro, entregando superávits primários e limitando o crédito subsidiado com recursos do Tesouro, mitigando pressões inflacionárias. E haverá uma regra clara de controle de gastos discricionários dos três Poderes da União. Regras claras trazem previsibilidade e credibilidade, tornando o país mais atrativo e competitivo. A meta é alcançar, no menor prazo possível, a estabilidade e depois a queda da relação Dívida/PIB, o que puxa os juros para a média internacional e leva a inflação ao centro da meta. Não é abstração de economista: é o que faz o crediário caber no bolso, o financiamento da casa ser possível e o salário parar de derreter no fim do mês.\n\nJunto disso, um **choque de gestão** vai colocar o patrimônio público a serviço da sociedade, com reforma do processo orçamentário e uma **agenda permanente de transparência e avaliação de políticas públicas** , identificando quem são os beneficiários de cada programa e medindo o impacto real de cada gasto. Dinheiro público é dinheiro do cidadão, e cada real precisa mostrar o que entregou."
+        },
+        {
+          "chunk_id": "15c953e4576352b3",
+          "page": 56,
+          "section": "**BRASIL QUE CRESCE** > **Tecnologia e inovação**",
+          "text": "_a inovação que faz o pequeno vender mais e o jovem trabalhar sem sair do país_\n\nDaremos alta prioridade à pesquisa e ao desenvolvimento, que são a base da inovação. A tecnologia terá, ao mesmo tempo, duas funções: **modernizar o Estado e ser motor de produtividade da economia** . A primeira já foi tratada no Brasil sem Fila, com o Estado Digital que coloca todos os serviços públicos na palma da mão do cidadão. A segunda é a deste capítulo: usar a tecnologia para fazer a economia brasileira produzir mais e melhor.\n\nA tecnologia não é assunto de elite: é o que multiplica o valor do trabalho de todos. A **Estratégia Nacional de Inteligência Artificial** vai difundir a IA para as **micro, pequenas e médias empresas** em larga escala, com prioridade para indústria, agronegócio, saúde e logística.\n\nMais do que usar a inteligência artificial, o Brasil tem tudo para produzi-la. Podemos reunir o que poucos países têm ao mesmo tempo: energia limpa e barata para alimentar os data centers, os minerais críticos que são a matériaprima da tecnologia, e o talento de um povo criativo, que este Plano se compromete a formar. **Não seremos apenas consumidores de tecnologia: seremos também seus desenvolvedores e produtores** . Esses elementos, hoje tratados como peças soltas, formam uma única estratégia nacional para tornar o **Brasil protagonista da economia do século 21** ."
+        }
+      ]
+    },
+    "zema": {
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
+      "covered": true,
+      "statements": [
+        {
+          "text": "Reduzir gradualmente o imposto de renda das empresas para aproximar o Brasil das economias desenvolvidas e permitir que mais recursos fiquem na atividade produtiva impulsinando investimento, expansão e geração de empregos.",
+          "citations": [
+            {
+              "chunk_id": "6e69626df488167c",
+              "literal_excerpt": "Reduzir gradualmente o imposto de renda das empresas para aproximar o Brasil das economias desenvolvidas e permitir que mais recursos fiquem na atividade produtiva impulsinando investimento, expansão e geração de empregos."
+            }
+          ]
+        },
+        {
+          "text": "Reformar a tributação das empresas, em especial os impostos diretos como o IRPJ, partindo do princípio de que é o Estado, e não o contribuinte, que deve calcular o imposto, com a Receita apurando o valor automaticamente a partir da nota fiscal eletrônica e eliminando anexos, faixas e obrigações acessórias, para que o empreendedor troque tempo e dinheiro gastos com burocracia por investimento, crescimento e geração de empregos.",
+          "citations": [
+            {
+              "chunk_id": "e463a769c2f9cf14",
+              "literal_excerpt": "Reformar a tributação das empresas, em especial os impostos diretos como o IRPJ, partindo do princípio de que é o Estado, e não o contribuinte, que deve calcular o imposto, com a Receita apurando o valor automaticamente a partir da nota fiscal eletrônica e eliminando anexos, faixas e obrigações acessórias, para que o empreendedor troque tempo e dinheiro gastos com burocracia por investimento, crescimento e geração de empregos."
+            }
+          ]
+        },
+        {
+          "text": "Reconhecer o turismo como vetor de desenvolvimento econômico, geração de empregos, preservação do patrimônio e redução das desigualdades regionais.",
+          "citations": [
+            {
+              "chunk_id": "031e5ef540f4acdb",
+              "literal_excerpt": "Reconhecer o turismo como vetor de desenvolvimento econômico, geração de empregos, preservação do patrimônio e redução das desigualdades regionais."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "3d79d73d8bc3b437",
+          "page": 1,
+          "section": "",
+          "text": "IMPLACAVEL Propostas concretas para os maiores problemas do país ����� ����������"
+        },
+        {
+          "chunk_id": "6e69626df488167c",
+          "page": 19,
+          "section": "**_ROMEU ZEMA_** > AJUDAR AS FAMÍLIAS ENDIVIDADAS A SAIR DO ENDIVIDAMENTO > SIMPLIFICAR O EMPREENDEDORISMO E REDUZIR OS IMPOSTOS > **Reduzir o imposto de renda das empresas para o nível dos países desenvolvidos:**",
+          "text": "Reduzir gradualmente o imposto de renda das empresas para aproximar o Brasil das economias desenvolvidas e permitir que mais recursos fiquem na atividade produtiva impulsinando investimento, expansão e geração de empregos."
+        },
+        {
+          "chunk_id": "e463a769c2f9cf14",
+          "page": 19,
+          "section": "**_ROMEU ZEMA_** > AJUDAR AS FAMÍLIAS ENDIVIDADAS A SAIR DO ENDIVIDAMENTO > SIMPLIFICAR O EMPREENDEDORISMO E REDUZIR OS IMPOSTOS > **Reformar o IRPJ e simplificar de vez o pagamento de impostos das empresas:**",
+          "text": "Reformar a tributação das empresas, em especial os impostos diretos como o IRPJ, partindo do princípio de que é o Estado, e não o contribuinte, que deve calcular o imposto, com a Receita apurando o valor automaticamente a partir da nota fiscal eletrônica e eliminando anexos, faixas e obrigações acessórias, para que o empreendedor troque tempo e dinheiro gastos com burocracia por investimento, crescimento e geração de empregos."
+        },
+        {
+          "chunk_id": "3b5ce311cd98f264",
+          "page": 36,
+          "section": "**_ROMEU ZEMA_** > TRANSFORMAR A ENERGIA LIMPA E BARATA EM RIQUEZA > POLÍTICA EXTERNA",
+          "text": "O Brasil já foi uma voz respeitada no mundo, com uma diplomacia reconhecida pelo pragmatismo e pela capacidade de defender os interesses nacionais. Esse patrimônio foi dilapidado nos últimos anos. Em vez de servir ao desenvolvimento do país, a política externa passou a ser orientada por afinidades ideológicas, aproximando o Brasil de regimes autoritários e afastando-o das democracias que são seus parceiros naturais e seus maiores mercados.\n\nOs números expõem o tamanho do retrocesso. O Brasil tem uma das economias mais fechadas do planeta: apesar de ser a nona maior economia do mundo, o país ocupa apenas a 22<sup>a</sup> posição em exportações. Dentre 203 países, o Brasil tem a quinta menor proporção entre importações e seu PIB (15,7%). Enquanto vizinhos avançam em acordos e atraem investimentos, seguimos no final da fila do comércio mundial e fora da OCDE.\n\nNa vizinhança, o país que um dia liderou a integração regional perdeu protagonismo e credibilidade, justamente quando o crime organizado transnacional avança sobre as fronteiras e a crise venezuelana ameaça a estabilidade de toda a América do Sul. O resultado é um Brasil isolado, menos próspero e menos seguro, ausente das grandes decisões que afetam diretamente o país. Essa escolha não é apenas um erro diplomático, mas sim um entrave ao crescimento, ao emprego e à segurança da população. Recolocar o Brasil no mundo exige uma diplomacia pragmática e soberana. Por isso, apresentamos propostas em três eixos centrais:"
+        },
+        {
+          "chunk_id": "031e5ef540f4acdb",
+          "page": 71,
+          "section": "**_ROMEU ZEMA_** > GERAR EMPREGO E RENDA POR MEIO DA CULTURA > DESTRAVAR O INVESTIMENTO PRIVADO EM TURISMO > **Tratar o turismo como vetor de desenvolvimento econômico regional:**",
+          "text": "Reconhecer o turismo como vetor de desenvolvimento econômico, geração de empregos, preservação do patrimônio e redução das desigualdades regionais."
+        },
+        {
+          "chunk_id": "c763fbf387ace294",
+          "page": 32,
+          "section": "**_ROMEU ZEMA_** > SUPERAR OS DESAFIOS DOS DIFERENTES SETORES DA INFRAESTRUTURA > MINAS E ENERGIA",
+          "text": "E, mesmo sendo o 2<sup>o</sup> maior produtor de biocombustíveis do mundo, com essa fonte já respondendo por mais de 30% da nossa oferta energética, o Brasil desperdiça a chance de transformar essa liderança em ainda mais riqueza, emprego e exportação. Na mineração, o problema se repete. Temos a segunda maior reserva de terras raras do mundo, liderança global em nióbio e reservas relevantes de lítio, exatamente o que a indústria global de tecnologia disputa hoje, e ainda assim quem quer investir na mineração legal enfrenta anos de fila.\n\nA conta de toda essa ineficiência recai sobre o cidadão e sobre quem produz: energia cara na tomada, combustível refém da política, investimento que não chega e uma vocação natural que rende muito menos do que poderia. O Brasil precisa fazer o oposto do que fez nas últimas décadas: baixar a conta de luz do brasileiro, destravar os investimentos em petróleo e gás e transformar a energia limpa em riqueza. Para isso, apresentamos soluções em quatro eixos centrais:"
+        }
+      ]
+    }
+  }
+}

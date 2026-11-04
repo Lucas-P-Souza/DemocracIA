@@ -1,0 +1,96 @@
+{
+  "theme": "others",
+  "theme_name": "Outros",
+  "description": "Temas gerais, diagnósticos históricos ou propostas que não se enquadram nas categorias temáticas anteriores.",
+  "generated_at": "2026-11-05T00:12:44.470143",
+  "model": "qwen2.5:7b-instruct",
+  "prompt_version": "1.0.0",
+  "candidates": {
+    "lula": {
+      "candidate_name": "Lula",
+      "party": "PT",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe a manutenção e ampliação de políticas de proteção social, como o Bolsa Família, valorização do salário-mínimo e programas de transferência de renda.",
+          "citations": [
+            {
+              "chunk_id": "f0eb4ef388cfa26d_30",
+              "literal_excerpt": "Recriamos e expandimos o Bolsa Família. Reinstituímos a política de valorização do salário-mínimo, que assegurou ganhos reais para trabalhadores, aposentados e beneficiários do BPC."
+            }
+          ]
+        },
+        {
+          "text": "O candidato destaca a importância de políticas públicas transversais e intersetoriais para enfrentar as desigualdades estruturais.",
+          "citations": [
+            {
+              "chunk_id": "f0eb4ef388cfa26d_30",
+              "literal_excerpt": "Esse processo exige políticas públicas transversais e intersetoriais que enfrentem suas causas estruturais."
+            }
+          ]
+        },
+        {
+          "text": "O candidato destaca a importância de investir em moradias, incluindo o MCMV, o Compra Assistida e o Periferia Viva, com foco em áreas urbanas e periferias.",
+          "citations": [
+            {
+              "chunk_id": "7f8afc9028817415_76",
+              "literal_excerpt": "O MCMV será mantido e ampliado no próximo mandato, para todas as faixas de renda e preservando seu foco nas famílias de mais baixa renda. Serão mobilizados novos instrumentos para ampliar o acesso à moradia, como o Compra Assistida, que, em situações excepcionais, permite a aquisição de imóveis já prontos. Continuaremos melhorando o padrão construtivo, simplificando processos, apoiando os movimentos sociais a participarem do programa. Daremos sequência também à iniciativa, que se mostrou bem-sucedida, de utilizar áreas da União, algumas em regiões centrais e valorizadas das cidades, para construir moradias do MCMV, inclusive com novos instrumentos, como o Fundo Imobiliário da União. Aprimoraremos e ampliaremos o Reforma Casa Brasil."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "f0eb4ef388cfa26d_30",
+          "page": 18,
+          "section": "Índice > **Gestão e Modernização do Estado** > **2. Combater as desigualdades**",
+          "text": "O combate às desigualdades requer justiça tributária, fortalecimento do Estado de bem-estar social, valorização do salário-mínimo, inclusão produtiva, educação, saúde, programas eficientes de transferência de renda. Por isso, devemos manter, aperfeiçoar e ampliar as políticas de proteção social para quem mais necessita.\n\n**18**\n\nEsse processo exige políticas públicas transversais e intersetoriais que enfrentem suas causas estruturais. Desde 2023, avançamos muito na reconstrução e criação de políticas para combater as desigualdades. Recriamos e expandimos o Bolsa Família. Reinstituímos a política de valorização do salário-mínimo, que assegurou ganhos reais para trabalhadores, aposentados e beneficiários do BPC. Reorganizamos o Estado para que segmentos historicamente excluídos voltassem a ter canais de interlocução. Voltamos a assegurar aos povos e comunidades tradicionais – indígenas, quilombolas e ribeirinhos – seus direitos, inclusive em relação a seus territórios. Reorganizamos as redes de proteção para enfrentar a violência contra as mulheres e de fomento à autonomia das mulheres. Aprovamos a reforma tributária do consumo e isentamos de imposto de renda todos os que ganham até R$ 5.000, compromisso assumido na campanha de 2022, marcos do início do processo de redução da regressividade do sistema tributário brasileiro."
+        },
+        {
+          "chunk_id": "235ec4429ceb26b4_11",
+          "page": 6,
+          "section": "Índice > **COMPROMISSO COM O PROJETO DE NAÇÃO**",
+          "text": "O povo brasileiro sonha e almeja um futuro melhor. A esperança é o que nos move. Sem sonhos, criatividade, desejo de transformação, fé, esperança e trabalho, nada acontece. É com essa força coletiva que o Brasil pode seguir transformando realidades.\n\nTodas as vezes que estivemos à frente do Executivo Federal, governamos para todas as pessoas, sobretudo, para quem mais precisa, comprometidos com aqueles e aquelas cujos sonhos parecem mais distantes e cujas necessidades ainda não foram plenamente atendidas. Nosso compromisso histórico é construir um Brasil como potência criativa, sustentável, democrática e soberana, com menos desigualdades.\n\nQueremos continuar trabalhando para fortalecer uma democracia real e efetiva, capaz de assegurar que todos os brasileiros participem dos benefícios do crescimento econômico e dos frutos do progresso social. Isso exige políticas públicas orientadas pela inclusão, pela equidade, pela solidariedade e pelo interesse público.\n\nO Brasil proposto por este programa de governo não é uma utopia distante nem uma promessa vaga. É a continuidade de um projeto concreto de ampliação de direitos, reconstrução do Estado, aprofundamento da democracia e transformação estrutural do país. Todos os compromissos aqui assumidos são factíveis, necessários e possíveis, e têm como base as conquistas e entregas do atual mandato.\n\nVamos continuar fazendo as escolhas políticas necessárias à construção de um país em que o trabalho seja valorizado, os serviços públicos sejam continuamente aprimorados, a democracia seja praticada e não apenas declarada, e a soberania nacional seja efetivamente exercida.\n\n**6**"
+        },
+        {
+          "chunk_id": "744aa46168e73285_46",
+          "page": 28,
+          "section": "Índice > **Gestão e Modernização do Estado** > **3. Proteger a vida com uma segurança pública mais eficiente e integrada**",
+          "text": "A gestão do sistema prisional é estratégica para o enfrentamento ao crime organizado, a redução da reincidência e a garantia de direitos. Cumpriremos as metas do Plano Pena Justa e instituiremos o Pacto Nacional de Execução Penal para o Enfrentamento ao Crime Organizado, fortalecendo a governança do sistema prisional e a cooperação entre União, estados e sistema de justiça. Seguiremos apoiando Estados para implementar padrões nacionais de gestão, monitoramento e modernização das penitenciárias estaduais.\n\nFortaleceremos o sistema penitenciário federal, ampliando sua capacidade operacional e de isolamento de lideranças criminosas, e implantaremos um protocolo nacional de classificação e transferência de presos de alta periculosidade, baseado em critérios objetivos e evidências.\n\n**28**"
+        },
+        {
+          "chunk_id": "d856c6bd96fb63d1_38",
+          "page": 23,
+          "section": "Índice > **Gestão e Modernização do Estado** > **2. Combater as desigualdades**",
+          "text": "Estamos comprometidos com a proteção das crianças e de suas infâncias, do que são exemplo as medidas que implantamos, como os benefícios especiais do\n\n**23**\n\nBolsa Família para crianças e adolescentes, a proibição de celular nas escolas, os investimentos na construção de creches e pré-escolas por meio do Novo PAC, a expansão da educação em tempo integral, a retomada e fortalecimento do programa de vacinação, e o ECA digital. Continuaremos buscando ampliar e fortalecer as políticas para nossas crianças, por meio do enfrentamento da pobreza infantil, da garantia de acesso às políticas públicas e do direito ao brincar.\n\nO combate à pedofilia continuará prioritário e persistirá sendo executado, envolvendo diferentes esferas governamentais e sociais. Reforçaremos ações de inteligência e justiça para agilizar as investigações e a punição de crimes contra crianças e adolescentes. Não recuaremos um passo sequer na proteção digital de crianças e adolescentes, com aprimoramento do ECA Digital, regulamentação do uso de telas por faixa etária, promoção do uso seguro das tecnologias e regulamentação das plataformas de jogos e dos ambientes digitais.\n\nA juventude brasileira está no centro dos desafios e das disputas que definirão o futuro do país. A persistência das desigualdades e das limitações do desenvolvimento brasileiro impede que a juventude realize plenamente seu potencial e construa perspectivas de futuro compatíveis com suas expectativas e direitos. Estamos comprometidos em ampliar, para os jovens, além de mais oportunidades na educação, o acesso ao lazer, à cultura, ao esporte, ao descanso e às oportunidades de desenvolvimento pessoal e profissional."
+        },
+        {
+          "chunk_id": "d2710b71ab3706bd_2",
+          "page": 3,
+          "section": "Índice",
+          "text": "|**DIRETRIZES**<br>**PARA**<br>**O**<br>**PROGRAMA**<br>**DE**<br>**TRANSFORMAÇÃO**<br>**DO**|**BRASIL:**|\n|---|---|\n|10. AMPLIAR A SEGURANÇA ENERGÉTICA E LIDERAR A TRANSIÇÃO PARA UMA ECONOMIA|DE BAIXO|\n|CARBONO ............................................................................................................................................................................................................................|.................63|\n|11. PROMOVER A SUSTENTABILIDADE AMBIENTAL E CLIMÁTICA .......................................................................................|.................69|\n|12. VALORIZAR O TRABALHO EM SUAS MÚLTIPLAS FORMAS ................................................................................................|..................73|\n|13. DEFENDER A SOBERANIA NACIONAL E O PROTAGONISMO INTERNACIONAL DO BRASIL ......................|.................77|"
+        },
+        {
+          "chunk_id": "7f8afc9028817415_76",
+          "page": 45,
+          "section": "Índice > **Esporte** > **7. Fortalecer o direito à cidade**",
+          "text": "Esta equação bem-sucedida continuará. O MCMV será mantido e ampliado no próximo mandato, para todas as faixas de renda e preservando seu foco nas famílias de mais baixa renda. Serão mobilizados novos instrumentos para ampliar o acesso à moradia, como o Compra Assistida, que, em situações excepcionais, permite a aquisição de imóveis já prontos. Continuaremos melhorando o padrão construtivo, simplificando processos, apoiando os movimentos sociais a participarem do programa. Daremos sequência também à iniciativa, que se mostrou bem-sucedida, de utilizar áreas da União, algumas em regiões centrais e valorizadas das cidades, para construir moradias do MCMV, inclusive com novos instrumentos, como o Fundo Imobiliário da União. Aprimoraremos e ampliaremos o Reforma Casa Brasil.\n\nCom o Periferia Viva, voltamos a investir em urbanização de favelas e em regularização fundiária, abandonados no governo anterior. Retomamos 85 obras que estavam paralisadas ou em ritmo muito lento e selecionamos outras 59\n\n**45**\n\npropostas, que envolvem provimento de infraestrutura, moradia digna, equipamentos e serviços públicos. No próximo mandato, todas estas obras terão recursos assegurados para sua conclusão, para garantir melhores condições de vida às periferias por elas atendidas. Faremos novas rodadas de seleção, visando apoiar mais projetos e persistir em nosso compromisso de garantir que as periferias sejam parte do nosso projeto de desenvolvimento urbano sustentável."
+        }
+      ]
+    },
+    "flavio-bolsonaro": {
+      "candidate_name": "Flávio Bolsonaro",
+      "party": "PL",
+      "covered": false,
+      "statements": [],
+      "sources": []
+    },
+    "zema": {
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
+      "covered": false,
+      "statements": [],
+      "sources": []
+    }
+  }
+}
