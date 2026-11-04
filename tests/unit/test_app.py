@@ -90,3 +90,55 @@ def test_rewrite_query_fallback_on_error() -> None:
     follow_up = "E o outro?"
     result = rewrite_query(follow_up, history=history, client=FailingClient())  # type: ignore[arg-type]
     assert result == follow_up
+
+
+def test_format_answer_markdown_multiple_candidates() -> None:
+    from democracia.schemas import Chunk, RetrievedChunk
+
+    chunk_a = Chunk(
+        chunk_id="chk_lula_01",
+        candidate="lula",
+        party="PT",
+        start_page=10,
+        end_page=10,
+        section_path="Segurança",
+        chunk_type="text",
+        text="Proposta de segurança integrada.",
+        token_count=30,
+    )
+    chunk_b = Chunk(
+        chunk_id="chk_flavio_01",
+        candidate="flavio-bolsonaro",
+        party="PL",
+        start_page=20,
+        end_page=20,
+        section_path="Fronteiras",
+        chunk_type="text",
+        text="Proposta de sistema de fronteira.",
+        token_count=30,
+    )
+
+    statements = [
+        Statement(
+            text="Fortalecimento do policiamento comunitário.",
+            citations=[Citation(chunk_id="chk_lula_01", literal_excerpt="policiamento integrado")],
+        ),
+        Statement(
+            text="Criação do sistema nacional de fronteira.",
+            citations=[Citation(chunk_id="chk_flavio_01", literal_excerpt="sistema de fronteira")],
+        ),
+    ]
+
+    ans = Answer(
+        question="O que os candidatos propõem para a segurança?",
+        abstain=False,
+        abstain_reason=None,
+        verified_statements=statements,
+        sources=[RetrievedChunk(chunk=chunk_a), RetrievedChunk(chunk=chunk_b)],
+    )
+
+    formatted = format_answer_markdown(ans)
+    assert "### Lula (PT)" in formatted or "### LULA" in formatted
+    assert "### Flávio Bolsonaro (PL)" in formatted or "### FLAVIO-BOLSONARO" in formatted
+    assert "• Fortalecimento do policiamento comunitário. [1]" in formatted
+    assert "• Criação do sistema nacional de fronteira. [2]" in formatted

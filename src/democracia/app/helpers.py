@@ -21,20 +21,63 @@ def format_answer_markdown(answer: Answer) -> str:
             )
         return msg
 
-    lines: list[str] = []
+    chunk_candidate_map: dict[str, str] = {
+        s.chunk.chunk_id: s.chunk.candidate for s in answer.sources
+    }
     chunk_index_map: dict[str, int] = {}
     current_index = 1
 
-    for stmt in answer.verified_statements:
-        badge_tags: list[str] = []
-        for cit in stmt.citations:
-            if cit.chunk_id not in chunk_index_map:
-                chunk_index_map[cit.chunk_id] = current_index
-                current_index += 1
-            badge_tags.append(f"[{chunk_index_map[cit.chunk_id]}]")
+    candidate_display: dict[str, str] = {}
+    from democracia.settings import settings
 
-        badges_str = "".join(badge_tags)
-        lines.append(f"• {stmt.text} {badges_str}".strip())
+    config_path = settings.data_dir.parent / "config" / "candidates.yaml"
+    if config_path.exists():
+        import yaml
+
+        with open(config_path, encoding="utf-8") as f:
+            cdata = yaml.safe_load(f) or {}
+            for c in cdata.get("candidates", []):
+                candidate_display[c["slug"]] = (
+                    f"{c.get('ballot_name', c.get('name'))} ({c.get('party_acronym')})"
+                )
+
+    statement_candidates: list[str | None] = []
+    for stmt in answer.verified_statements:
+        cand: str | None = None
+        for cit in stmt.citations:
+            cand = chunk_candidate_map.get(cit.chunk_id)
+            if cand:
+                break
+        statement_candidates.append(cand)
+
+    distinct_candidates = list(dict.fromkeys(c for c in statement_candidates if c is not None))
+
+    lines: list[str] = []
+    if len(distinct_candidates) > 1:
+        for cand in distinct_candidates:
+            display_title = candidate_display.get(cand, cand.upper())
+            lines.append(f"### {display_title}")
+            for stmt, c_cand in zip(answer.verified_statements, statement_candidates, strict=False):
+                if c_cand != cand:
+                    continue
+                badge_tags: list[str] = []
+                for cit in stmt.citations:
+                    if cit.chunk_id not in chunk_index_map:
+                        chunk_index_map[cit.chunk_id] = current_index
+                        current_index += 1
+                    badge_tags.append(f"[{chunk_index_map[cit.chunk_id]}]")
+                badges_str = "".join(badge_tags)
+                lines.append(f"• {stmt.text} {badges_str}".strip())
+    else:
+        for stmt in answer.verified_statements:
+            badge_tags = []
+            for cit in stmt.citations:
+                if cit.chunk_id not in chunk_index_map:
+                    chunk_index_map[cit.chunk_id] = current_index
+                    current_index += 1
+                badge_tags.append(f"[{chunk_index_map[cit.chunk_id]}]")
+            badges_str = "".join(badge_tags)
+            lines.append(f"• {stmt.text} {badges_str}".strip())
 
     if answer.discarded_statements_count > 0:
         lines.append(
@@ -42,7 +85,7 @@ def format_answer_markdown(answer: Answer) -> str:
             "comprovada foram descartadas pelos guardrails.)*"
         )
 
-    return "\n\n".join(lines)
+    return "\n\n".join(lines).strip()
 
 
 REWRITE_PROMPT = (
