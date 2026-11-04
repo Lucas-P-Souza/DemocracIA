@@ -18,10 +18,10 @@ class Settings(BaseSettings):
     retrieve_k_per_candidate: int = 30
     rerank_top_k_per_candidate: int = 5
     rrf_k: int = 60
-    gate_threshold: float = 0.05
+    gate_threshold: float = 0.002
     seed: int = 42
 
-    device_policy: Literal["sequential", "cpu_retrieval"] = "sequential"
+    device_policy: Literal["sequential", "cpu_retrieval"] = "cpu_retrieval"
     llm_provider_by_component: dict[str, str] = {}
     gemini_model: str = "gemini-1.5-flash"
     gemini_daily_budget: int = 1500
