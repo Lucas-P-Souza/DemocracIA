@@ -1,0 +1,288 @@
+{
+  "theme": "environment_climate",
+  "theme_name": "Meio Ambiente e Clima",
+  "description": "Mudanças climáticas, combate ao desmatamento, preservação da Amazônia, transição energética e desenvolvimento sustentável.",
+  "generated_at": "2026-11-04T23:47:13.935658",
+  "model": "qwen2.5:7b-instruct",
+  "prompt_version": "1.0.0",
+  "candidates": {
+    "lula": {
+      "candidate_name": "Lula",
+      "party": "PT",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O Brasil reafirma a meta de desmatamento líquido zero até 2030, com a implementação dos planos de controle e prevenção do desmatamento e do Plano Nacional de Manejo Integrado do Fogo.",
+          "citations": [
+            {
+              "chunk_id": "8034a7c351438c91_114",
+              "literal_excerpt": "Para isto, todas as instâncias do governo persistirão atuando de forma integrada na implementação dos planos de controle e prevenção do desmatamento e na implementação plena do Plano Nacional de Manejo Integrado do Fogo."
+            }
+          ]
+        },
+        {
+          "text": "O Brasil continuará a mobilizar financiamento climático, com o Fundo Clima e o Eco Invest sendo instrumentos fundamentais para financiar a descarbonização da economia.",
+          "citations": [
+            {
+              "chunk_id": "bfe309282a880274_115",
+              "literal_excerpt": "O Fundo Clima e o Eco Invest continuarão a ser instrumentos fundamentais para o financiar a descarbonização da economia."
+            }
+          ]
+        },
+        {
+          "text": "O Brasil continuará a implementar a nova NDC, com metas de redução de 59% a 67% das emissões líquidas de gases de efeito estufa até 2035, em relação a 2005.",
+          "citations": [
+            {
+              "chunk_id": "926e388da2f3633c_113",
+              "literal_excerpt": "A nova NDC, entregue em Baku durante a COP29, estabeleceu uma meta de redução de 59% a 67% das emissões líquidas de gases de efeito estufa até 2035, em relação a 2005."
+            }
+          ]
+        },
+        {
+          "text": "O Brasil continuará a investir em segurança hídrica, revitalizando bacias hidrográficas e ampliando infraestruturas para garantir água de qualidade e proteção contra cheias e enchentes.",
+          "citations": [
+            {
+              "chunk_id": "f534b9455899d696_117",
+              "literal_excerpt": "Vamos avançar nos investimentos para revitalizar as bacias hidrográficas e ampliar as infraestruturas para Segurança hídrica, garantindo água de qualidade para beber e produzir e proteção contra cheias e enchentes"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "8034a7c351438c91_114",
+          "page": 70,
+          "section": "Índice > **Micro, pequenas e médias empresas** > **11. Promover a Sustentabilidade Ambiental e Climática**",
+          "text": "No financiamento climático, houve grande mudança de escala. O Fundo Clima e o Eco Invest mobilizaram R$ 179 bilhões desde 2023. Só o Fundo Clima, que saiu de uma média anual de R$ 400 milhões até 2022, mobilizou R$ 52,4 bilhões desde 2023 e R$ 34,6 bilhões apenas em 2025. A esses se somam o Fundo Amazônia, a Plataforma Brasil de Investimentos Climáticos e o Fundo Florestas Tropicais para Sempre, que juntos contam com cerca de R$ 350 bilhões, motor para viabilizarmos um novo ciclo de prosperidade que combina conservação e desenvolvimento sustentável. O TFFF lançado na COP30, em Belém, consagrou a liderança do Brasil na construção de soluções multilaterais para desafios globais.\n\nA transformação ecológica é uma oportunidade histórica do Brasil no século XXI. Não é um custo a pagar, é um caminho para desenvolver o país.\n\nNo próximo mandato, continuaremos trabalhando para alcançar o desmatamento líquido zero até 2030, meta que reafirmamos. Para isto, todas as instâncias do governo persistirão atuando de forma integrada na implementação dos planos de controle e prevenção do desmatamento e na implementação plena do Plano Nacional de Manejo Integrado do Fogo. Continuaremos mobilizando políticas para assegurar a efetividade do Código Florestal e da Lei da Mata Atlântica. Vamos avançar na destinação das terras públicas para unidades de conservação, territórios indígenas e quilombolas ou assentamentos, e reforçar a regularização fundiária.\n\n**70**"
+        },
+        {
+          "chunk_id": "f534b9455899d696_117",
+          "page": 72,
+          "section": "Índice > **Micro, pequenas e médias empresas** > **11. Promover a Sustentabilidade Ambiental e Climática**",
+          "text": "O Novo PAC retomou os investimentos de segurança hídrica, investindo R$ 15 bilhões em obras complementares da transposição do São Francisco e em 2.800 km de canais e adutoras, 2,2 milhões de m3 em novos reservatórios, recuperação de 162 barragens e construção de 172,4 mil cisternas.\n\nFrente aos riscos associados às mudanças climáticas, vamos avançar nos investimentos para revitalizar as bacias hidrográficas e ampliar as infraestruturas para Segurança hídrica, garantindo água de qualidade para beber e produzir e proteção contra cheias e enchentes\n\nContinuaremos a ampliar o investimento em políticas de prevenção e redução de riscos de desastres. Institucionalizaremos a adaptação climática como eixo\n\n**72**\n\npermanente do planejamento público, assegurando continuidade e fortalecimento do Plano Nacional de Adaptação à Mudança do Clima e estimulando a criação de planos estaduais e municipais de enfrentamento ao calor extremo e fortalecimento da capacidade de prevenção e resposta a eventos climáticos extremos. Com base nas experiências de enfrentamento dos impactos sobre a sociedade de desastres climáticos, como foi o caso do Rio Grande do Sul, construímos protocolos de oferta de políticas de proteção à população afetada ou deslocada que serão continuamente aprimorados.\n\nAvançaremos na agenda ecológica com a mobilização de financiamento, inovação tecnológica e cooperação entre governos, setor privado e sociedade civil para transformar os desafios ambientais e climáticos em oportunidades de desenvolvimento sustentável, consolidando o Brasil como uma referência global na construção de um futuro mais justo, resiliente e ambientalmente responsável."
+        },
+        {
+          "chunk_id": "bfe309282a880274_115",
+          "page": 71,
+          "section": "Índice > **Micro, pequenas e médias empresas** > **11. Promover a Sustentabilidade Ambiental e Climática**",
+          "text": "Vamos contribuir, no contexto internacional, para implementar o mapa do caminho para eliminação global do desmatamento, articulando instrumentos nacionais com compromissos internacionais.\n\nArticularemos as políticas e mobilizaremos todos os atores governamentais, privados e da sociedade civil para que cumpramos a nossa nova NDC. Continuaremos acompanhando e participando do debate internacional sobre a construção de um mapa do caminho global para longe dos combustíveis fósseis, preservando soberania e segurança energéticas, responsabilidade ambiental e social e previsibilidade regulatória.\n\nSeguiremos ampliando os instrumentos necessários para o financiamento climático. O Fundo Clima e o Eco Invest continuarão a ser instrumentos fundamentais para o financiar a descarbonização da economia. O Fundo Florestas Tropicais para Sempre implementará suas estruturas de governança para que os investimentos possam começar a ocorrer.\n\nEntendemos que o fortalecimento de arranjos regionais de planejamento e governança, envolvendo União, estados, municípios, consórcios públicos, universidades, instituições financeiras e setor produtivo, permitirá acelerar a implementação de políticas climáticas, compartilhar capacidades técnicas, estruturar projetos de escala regional e ampliar a eficiência dos investimentos públicos.\n\nVamos seguir fortalecendo instrumentos e equipamentos que assegurem a preservação de nossa biodiversidade, sem abdicar de seu potencial para o desenvolvimento do país. Incentivaremos a criação de Reservas Particulares do Patrimônio Natural (RPPNs) e buscaremos avançar em uma política de valorização dos 75 parques nacionais, integrando conservação ambiental, turismo sustentável, desenvolvimento regional e educação ambiental."
+        },
+        {
+          "chunk_id": "d2710b71ab3706bd_2",
+          "page": 3,
+          "section": "Índice",
+          "text": "|**DIRETRIZES**<br>**PARA**<br>**O**<br>**PROGRAMA**<br>**DE**<br>**TRANSFORMAÇÃO**<br>**DO**|**BRASIL:**|\n|---|---|\n|10. AMPLIAR A SEGURANÇA ENERGÉTICA E LIDERAR A TRANSIÇÃO PARA UMA ECONOMIA|DE BAIXO|\n|CARBONO ............................................................................................................................................................................................................................|.................63|\n|11. PROMOVER A SUSTENTABILIDADE AMBIENTAL E CLIMÁTICA .......................................................................................|.................69|\n|12. VALORIZAR O TRABALHO EM SUAS MÚLTIPLAS FORMAS ................................................................................................|..................73|\n|13. DEFENDER A SOBERANIA NACIONAL E O PROTAGONISMO INTERNACIONAL DO BRASIL ......................|.................77|"
+        },
+        {
+          "chunk_id": "926e388da2f3633c_113",
+          "page": 69,
+          "section": "Índice > **Micro, pequenas e médias empresas** > **11. Promover a Sustentabilidade Ambiental e Climática**",
+          "text": "No campo da mudança climática, o Brasil voltou a planejar com ambição e base institucional. A nova NDC, entregue em Baku durante a COP29, estabeleceu uma meta de redução de 59% a 67% das emissões líquidas de gases de efeito estufa até 2035, em relação a 2005. O Plano Clima passou a orientar a política climática brasileira até 2035, com 8 planos de mitigação, 16 planos de adaptação e 5 estratégias transversais para ação climática. O AdaptaCidades lançou estratégia para 581 cidades, alcançando mais de 50 milhões de pessoas. Ainda em 2024, o\n\n**69**\n\npaís aprovou e submeteu à ONU seu Primeiro Relatório Nacional Bienal de Transparência. Promovemos uma das principais reformas da política climática nacional ao instituir o mercado regulado de carbono, com a lei que criou o Sistema Brasileiro de Comércio de Emissões (SBCE).\n\nNa COP30, o Brasil assumiu a liderança pelo exemplo. O Pacote de Belém reuniu 29 decisões aprovadas por consenso, incluindo avanços em transição justa, financiamento da adaptação, comércio, gênero e tecnologia. O Roteiro Baku– Belém definiu a missão de US$ 1,3 trilhão para financiamento climático. O Balanço Ético Global – iniciativa liderada pelo Presidente Lula e pelo Secretário-Geral das Nações Unidas, António Guterres – mobilizou 128 lideranças nos seis continentes e atores sociais em 49 países."
+        },
+        {
+          "chunk_id": "6a9a686d098cb8fc_78",
+          "page": 46,
+          "section": "Índice > **Esporte** > **7. Fortalecer o direito à cidade**",
+          "text": "Nosso compromisso é continuar apoiando investimentos em transporte coletivo de alta capacidade e na modernização e eletrificação progressiva das frotas do transporte coletivo. Manteremos a diretriz de apoiar investimentos que gerem demanda para a indústria nacional de equipamentos de transporte, integrando política urbana e política industrial.\n\n**46**\n\nOutra área em que pretendemos avançar, por sua urgência cada vez maior, é na preparação de nossas cidades para enfrentar os desafios das mudanças climáticas. Já voltamos a investir R$ 25 bilhões, com o Novo PAC, em obras de contenção de encostas e drenagem urbana sustentável, priorizando áreas mapeadas e classificadas com risco alto ou muito alto em municípios com problemas recorrentes de deslizamentos e inundações. Vamos aperfeiçoar nossa capacidade de resposta e seguir aprimorando a Defesa Civil. Queremos fomentar a adaptação climática por meio de infraestrutura verde, proteção de mananciais e ocupação resiliente do território.\n\nA gestão dos resíduos sólidos e o tratamento de esgotos continuarão a ter o apoio da União, estimulando soluções inovadoras, como a produção de biogás e biometano.\n\nQueremos um país que invista na construção de cidades mais inclusivas, sustentáveis e inovadoras, ampliando a qualidade de vida da população, reduzindo desigualdades territoriais e fortalecendo uma rede policêntrica de cidades que impulsione a integração nacional e sul-americana, valorizando o papel das cidades médias na geração de oportunidades, serviços e desenvolvimento."
+        }
+      ]
+    },
+    "flavio-bolsonaro": {
+      "candidate_name": "Flávio Bolsonaro",
+      "party": "PL",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O Brasil protegerá todos os seus biomas, respeitando as diferenças ambientais, sociais e econômicas de cada um.",
+          "citations": [
+            {
+              "chunk_id": "dbc45670aaf6e6d2",
+              "literal_excerpt": "O Brasil protegerá todos os seus biomas, respeitando as diferenças ambientais, sociais e econômicas de cada um."
+            }
+          ]
+        },
+        {
+          "text": "A meta é zerar o desmatamento ilegal até 2029, com ações como combate a queimadas ilegais, fortalecimento da prevenção, monitoramento, fiscalização e combate aos crimes ambientais, utilizando ferramentas como inteligência artificial, bancos de dados em tempo real, imagens de satélite e ação coordenada das agências do Estado.",
+          "citations": [
+            {
+              "chunk_id": "dbc45670aaf6e6d2",
+              "literal_excerpt": "Teremos a meta de zerar o desmatamento ilegal até 2029, retomando e levando até o fim o compromisso que já assumimos no Governo Bolsonaro perante o mundo, e combateremos as queimadas ilegais, fortalecendo a prevenção, o monitoramento, a fiscalização e o combate aos crimes ambientais, com ferramentas aperfeiçoadas por inteligência artificial, bancos de dados em tempo real, imagens de satélite e ação coordenada das agências do Estado."
+            }
+          ]
+        },
+        {
+          "text": "O foco será identificar e combater a grilagem de terras, a ocupação ilegal de áreas públicas e os responsáveis pelo desmatamento ilegal, sem criar novas obrigações ou custos desnecessários para o produtor rural que atua dentro da lei.",
+          "citations": [
+            {
+              "chunk_id": "dbc45670aaf6e6d2",
+              "literal_excerpt": "O foco será identificar e combater a grilagem de terras, a ocupação ilegal de áreas públicas e os responsáveis pelo desmatamento ilegal, sem criar novas obrigações ou custos desnecessários para o produtor rural que atua dentro da lei."
+            }
+          ]
+        },
+        {
+          "text": "A Amazônia será protegida com soberania, presença do Estado e oportunidade para quem vive na região, fortalecendo a fiscalização ambiental, ampliando a cooperação com os países vizinhos e reforçando o combate às organizações criminosas.",
+          "citations": [
+            {
+              "chunk_id": "93a9f4ab929990ec",
+              "literal_excerpt": "A Amazônia ocupa posição estratégica para o Brasil e para o mundo, mas pertence, antes de tudo, aos brasileiros. Sua proteção será conduzida com soberania, presença do Estado e oportunidade para quem vive na região."
+            },
+            {
+              "chunk_id": "93a9f4ab929990ec",
+              "literal_excerpt": "Vamos fortalecer a fiscalização ambiental, com prioridade para as áreas de maior pressão de desmatamento e queimadas, usando inteligência, satélite e atuação coordenada dos órgãos federais para identificar as áreas críticas com mais rapidez."
+            },
+            {
+              "chunk_id": "93a9f4ab929990ec",
+              "literal_excerpt": "Vamos ampliar a cooperação com os países vizinhos contra os crimes ambientais transfronteiriços e reforçar o combate às organizações criminosas envolvidas em desmatamento, extração ilegal de madeira, garimpo ilegal e ocupação irregular de terras públicas."
+            }
+          ]
+        },
+        {
+          "text": "A Amazônia será preservada e produzida ao mesmo tempo, com alternativas de renda a partir da floresta preservada, apoiando cadeias produtivas sustentáveis, manejo responsável, bioeconomia e agregação de valor aos produtos da biodiversidade.",
+          "citations": [
+            {
+              "chunk_id": "3c9ed0c56e4afbc8",
+              "literal_excerpt": "E, ao mesmo tempo, vamos ampliar as alternativas de renda a partir da floresta preservada, apoiando cadeias produtivas sustentáveis, manejo responsável, bioeconomia e agregação de valor aos produtos da biodiversidade."
+            }
+          ]
+        },
+        {
+          "text": "O mercado regulado de carbono será consolidado com segurança jurídica, posicionando o Brasil como fornecedor global de ativos ambientais, e a bioeconomia será impulsionada, com biotecnologia, fármacos, cosméticos e novos materiais a partir da biodiversidade.",
+          "citations": [
+            {
+              "chunk_id": "d10b446aaeb077f9",
+              "literal_excerpt": "Vamos consolidar o mercado regulado de carbono com segurança jurídica, posicionando o Brasil como fornecedor global de ativos ambientais, e impulsionar a bioeconomia, com biotecnologia, fármacos, cosméticos e novos materiais a partir da biodiversidade."
+            }
+          ]
+        },
+        {
+          "text": "Mecanismos de incentivo econômico à preservação serão criados, ampliando o pagamento por serviços ambientais e desenvolvendo instrumentos para remunerar produtores, comunidades e proprietários rurais que conservam a vegetação nativa, recuperam áreas degradadas e protegem os recursos hídricos.",
+          "citations": [
+            {
+              "chunk_id": "d10b446aaeb077f9",
+              "literal_excerpt": "Vamos criar mecanismos de incentivo econômico à preservação, ampliando o pagamento por serviços ambientais e desenvolvendo instrumentos capazes de remunerar produtores, comunidades e proprietários rurais que conservam a vegetação nativa, recuperam áreas degradadas e protegem os recursos hídricos."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "dbc45670aaf6e6d2",
+          "page": 58,
+          "section": "**BRASIL QUE CRESCE** > **Meio ambiente: o ativo verde do Brasil**",
+          "text": "_Proteção dos biomas e combate ao crime ambiental._ O Brasil protegerá **todos os seus biomas** , respeitando as diferenças ambientais, sociais e econômicas de cada um. Teremos a meta de **zerar o desmatamento ilegal até 2029** , retomando e levando até o fim o compromisso que já assumimos no Governo Bolsonaro perante o mundo, e combateremos as queimadas ilegais, fortalecendo a prevenção, o monitoramento, a fiscalização e o combate aos crimes ambientais, com ferramentas aperfeiçoadas por **inteligência artificial, bancos de dados em tempo real, imagens de satélite e ação coordenada das agências do Estado** . Vamos **integrar e aprimorar os sistemas e bases de dados já existentes** , utilizando informações fundiárias e ambientais e monitoramento por satélite para tornar a fiscalização mais eficiente e direcionada. O foco será identificar e combater a grilagem de terras, a ocupação ilegal de áreas públicas e os responsáveis pelo desmatamento ilegal, sem criar novas obrigações ou custos desnecessários para o produtor rural que atua dentro da lei. Quem produz respeitando a legislação deve ser tratado como parceiro na proteção ambiental, e não submetido à presunção de irregularidade. Combater o crime ambiental é separar com clareza quem produz legalmente de quem se apropria do patrimônio público e destrói o meio ambiente para lucrar."
+        },
+        {
+          "chunk_id": "c24bbf7ee4df650f",
+          "page": 55,
+          "section": "**BRASIL QUE CRESCE** > **Agronegócio e Campo**",
+          "text": "**outorgas** , cujo prazo médio hoje é de 24 meses, desenvolver **polos de irrigação no Matopiba e no semiárido nordestino** e expandir a **água de reuso** para os períodos de estiagem.\n\nVamos também transformar o campo em fonte de energia limpa. Vamos **implementar as metas do combustível sustentável de aviação previstas em lei a partir de 2027** , com coordenação permanente entre os ministérios da Agricultura e de Minas e Energia, e **articular o Plano Safra com incentivos à produção de biomassa** .\n\nVamos consolidar o Cadastro Ambiental Rural e ampliar o pagamento por serviços ambientais para conservação e restauração, de modo que o produtor que preserva a vegetação nativa e recupera áreas degradadas seja reconhecido como parceiro da conservação, e não como suspeito."
+        },
+        {
+          "chunk_id": "93a9f4ab929990ec",
+          "page": 58,
+          "section": "**BRASIL QUE CRESCE** > **Meio ambiente: o ativo verde do Brasil**",
+          "text": "_Amazônia: soberania e oportunidade._ A Amazônia ocupa posição estratégica para o Brasil e para o mundo, mas pertence, antes de tudo, **aos brasileiros** . Sua proteção será conduzida com **soberania, presença do Estado e oportunidade para quem vive na região** . Vamos **fortalecer a fiscalização ambiental** , com prioridade para as áreas de maior pressão de desmatamento e queimadas, usando inteligência, satélite e atuação coordenada dos órgãos federais para identificar as áreas críticas com mais rapidez. Vamos **ampliar a cooperação com os países vizinhos** contra os crimes ambientais transfronteiriços e reforçar o combate às organizações criminosas envolvidas\n\nem desmatamento, extração ilegal de madeira, garimpo ilegal e ocupação irregular de terras públicas.\n\nO rigor da fiscalização será dirigido a quem comanda o crime organizado, não a quem vive na floresta. O morador da Amazônia, o ribeirinho, o pequeno produtor, o extrativista, não será tratado como criminoso por tirar da terra o seu sustento. A ele, o Estado deve orientação e apoio para o bom uso e preservação dos recursos naturais, e não a perseguição que hoje pesa sobre quem menos tem. Vamos acabar com a política que criminaliza o morador da floresta, substituindo a punição cega por um caminho de orientação, regularização e oportunidade."
+        },
+        {
+          "chunk_id": "72fa47f55441014b",
+          "page": 60,
+          "section": "**BRASIL QUE CRESCE** > **Desenvolvimento regional: reduzir a distância entre as regiões**",
+          "text": "O Nordeste não é só o passado que resistiu, é o futuro que começa. Tem sol e vento de sobra para ser a **capital da energia limpa do país** , e é essa energia farta e competitiva que vai **atrair os data centers e a nova indústria de**\n\n**tecnologia** . Tem as terras raras, matéria-prima sem a qual não existe a economia do século 21. O Nordeste tem tudo para oferecer ao nordestino a chance de prosperar na sua própria terra, atraindo investimento, talento e oportunidade.\n\nO **Norte** guarda o maior patrimônio natural do país, e seu futuro está em **transformar a floresta preservada em riqueza** . A **bioeconomia** é o caminho: gerar renda a partir da floresta em pé, com biotecnologia, fármacos, cosméticos e novos materiais a partir da biodiversidade, o manejo sustentável e a agregação de valor ao que a Amazônia produz, em vez de derrubá-la. Esse desenvolvimento respeita quem vive na região: os povos indígenas e as comunidades quilombolas terão autonomia para decidir sobre as atividades produtivas em suas terras, e o morador da floresta, o ribeirinho e o extrativista serão tratados como parceiros do desenvolvimento, não como obstáculo. A proteção da Amazônia contra o crime e a presença soberana do Estado, são detalhados no bloco sobre meio ambiente. **Desenvolver o Norte é provar que**"
+        },
+        {
+          "chunk_id": "3c9ed0c56e4afbc8",
+          "page": 59,
+          "section": "**BRASIL QUE CRESCE** > **Meio ambiente: o ativo verde do Brasil**",
+          "text": "E, ao mesmo tempo, vamos **ampliar as alternativas de renda a partir da floresta preservada** , apoiando cadeias produtivas sustentáveis, manejo responsável, bioeconomia e agregação de valor aos produtos da biodiversidade. Preservar a Amazônia exige combater o crime, mas exige também dar à sua população um caminho real de desenvolvimento e de vida melhor.\n\nPara que isso funcione, o Estado precisa ser ágil e integrado. Vamos **eliminar superposições entre Ibama, Funai e ICMBio** , dando eficiência à fiscalização, e exigir **transparência de financiadores e de projetos das ONGs** que recebem recursos internacionais e judicializam ações contra a União, porque onde há dinheiro estrangeiro movendo decisões sobre o território brasileiro há riscos ao interesse nacional, sobre os quais o cidadão brasileiro deve estar informado."
+        },
+        {
+          "chunk_id": "d10b446aaeb077f9",
+          "page": 57,
+          "section": "**BRASIL QUE CRESCE** > **Meio ambiente: o ativo verde do Brasil**",
+          "text": "_preservar e produzir ao mesmo tempo_\n\nO Brasil tem a maior floresta tropical e uma das matrizes de energia mais limpas do planeta. Isso é um patrimônio que temos o dever de preservar para os nossos filhos e, ao mesmo tempo, uma vantagem que quase nenhum país\n\ntem. Tratamos o **meio ambiente como um ativo estratégico, não como um obstáculo ao desenvolvimento** : quem cuida da floresta em pé e dos rios limpos protege a natureza e gera renda ao fazê-lo. E rio limpo também depende de esgoto tratado: uma das maiores agendas ambientais da nossa história foi o Marco Legal do Saneamento, aprovado no governo Bolsonaro, cuja universalização vamos levar adiante, como já detalhado no Brasil que Prospera.\n\nE vamos consolidar o **mercado regulado de carbono com segurança jurídica** , posicionando o Brasil como fornecedor global de ativos ambientais, e impulsionar a **bioeconomia** , com biotecnologia, fármacos, cosméticos e novos materiais a partir da biodiversidade.\n\n_Preservar deve gerar oportunidade._ Vamos criar **mecanismos de incentivo econômico à preservação** , ampliando o **pagamento por serviços ambientais** e desenvolvendo instrumentos capazes de **remunerar produtores, comunidades e proprietários rurais** que conservam a vegetação nativa, recuperam áreas degradadas e protegem os recursos hídricos. O"
+        }
+      ]
+    },
+    "zema": {
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe combater a grilagem e o desmatamento ilegal, integrando forças de segurança, órgãos ambientais e o sistema de justiça, com monitoramento por satélite, punição efetiva dos infratores e proteção às comunidades indígenas.",
+          "citations": [
+            {
+              "chunk_id": "e188537341ab8bfd",
+              "literal_excerpt": "Combater com rigor a grilagem e o desmatamento ilegal, integrando forças de segurança, órgãos ambientais e o sistema de justiça, com monitoramento por satélite, punição efetiva dos infratores e proteção às comunidades indígenas."
+            }
+          ]
+        },
+        {
+          "text": "O candidato defende a proposta de assumir o protagonismo do Brasil no meio ambiente, segurança alimentar e transição energética, estreitando a cooperação com os países da bacia amazônica.",
+          "citations": [
+            {
+              "chunk_id": "58ee46a1ccbdf916",
+              "literal_excerpt": "Estreitar a cooperação com os países da bacia amazônica para que o Brasil volte a liderar as agendas de meio ambiente, segurança alimentar e transição energética, setores nos quais o país tem competitividade inquestionável, transformando nossos ativos naturais em poder diplomático."
+            }
+          ]
+        },
+        {
+          "text": "O candidato propõe proteger o Brasil como uma potência ambiental, destacando a importância de transformar o potencial ambiental em riqueza, como no mercado de créditos de carbono e fitoterápicos.",
+          "citations": [
+            {
+              "chunk_id": "d6f83624fd105bee",
+              "literal_excerpt": "O Brasil é uma potência ambiental: abriga a maior biodiversidade do planeta, conserva mais de dois terços do seu território com vegetação nativa e é referência mundial em energia limpa e produção agropecuária sustentável. Nenhum outro país reúne tantos ativos naturais."
+            }
+          ]
+        },
+        {
+          "text": "O candidato sugere ampliar investimentos em tecnologia e infraestrutura contra desastres climáticos, atraindo investimento privado em infraestrutura de contenção e sistemas de monitoramento climático.",
+          "citations": [
+            {
+              "chunk_id": "07a42fc15c55d451",
+              "literal_excerpt": "Atrair investimento privado em infraestrutura de contenção e sistemas de monitoramento climático, prevenção e resposta rápida a desastres, integrando ciência, tecnologia e gestão territorial para reduzir riscos ambientais no campo e nas cidades."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "3d79d73d8bc3b437",
+          "page": 1,
+          "section": "",
+          "text": "IMPLACAVEL Propostas concretas para os maiores problemas do país ����� ����������"
+        },
+        {
+          "chunk_id": "71deebd4e1b71304",
+          "page": 47,
+          "section": "**_ROMEU ZEMA_** > DEFENDER A PROPRIEDADE RURAL > MEIO AMBIENTE",
+          "text": "Tratar o meio ambiente como ativo, e não como entrave, é proteger vidas, gerar emprego e renda e colocar o Brasil na vanguarda do mundo. Conservar a natureza, transformar o potencial ambiental em riqueza e preparar as cidades para o clima extremo são objetivos que caminham juntos. Para isso, apresentamos soluções em quatro eixos centrais:"
+        },
+        {
+          "chunk_id": "e188537341ab8bfd",
+          "page": 48,
+          "section": "**_ROMEU ZEMA_** > CONSERVAR A NATUREZA SEM TRAVAR O DESENVOLVIMENTO > **Enfrentar a grilagem e o desmatamento ilegal:**",
+          "text": "Combater com rigor a grilagem e o desmatamento ilegal, integrando forças de segurança, órgãos ambientais e o sistema de justiça, com monitoramento por satélite, punição efetiva dos infratores e proteção às comunidades indígenas."
+        },
+        {
+          "chunk_id": "58ee46a1ccbdf916",
+          "page": 37,
+          "section": "**_ROMEU ZEMA_** > RECUPERAR A CREDIBILIDADE E A INFLUÊNCIA DO BRASIL NO MUNDO > **Assumir o protagonismo do Brasil no meio ambiente, segurança alimentar e transição energética:**",
+          "text": "Estreitar a cooperação com os países da bacia amazônica para que o Brasil volte a liderar as agendas de meio ambiente, segurança alimentar e transição energética, setores nos quais o país tem competitividade inquestionável, transformando nossos ativos naturais em poder diplomático."
+        },
+        {
+          "chunk_id": "d6f83624fd105bee",
+          "page": 47,
+          "section": "**_ROMEU ZEMA_** > DEFENDER A PROPRIEDADE RURAL > MEIO AMBIENTE",
+          "text": "O Brasil é uma potência ambiental: abriga a maior biodiversidade do planeta, conserva mais de dois terços do seu território com vegetação nativa e é referência mundial em energia limpa e produção agropecuária sustentável. Nenhum outro país reúne tantos ativos naturais.\n\nContudo, seguimos desperdiçando o potencial de transformar isso em riqueza. O Brasil poderia suprir até 20% da demanda mundial por créditos de carbono e mal participa desse mercado. Além disso, o mercado global de fitoterápicos deve movimentar mais de US$400 bilhões até 2032 e respondemos por menos de 0,1% desse mercado.\n\nEnquanto isso, a agenda de preservação segue fraca, o desmatamento ilegal avança, puxado pela grilagem e pelo crime organizado. Só entre 2023 e 2024, os alertas de degradação na Amazônia subiram 44%, e cerca de metade do desmatamento ocorreu em florestas públicas sem destinação, onde o Estado perdeu o controle do território.\n\nA conta da falta de atenção a uma agenda ambiental séria é paga pelo cidadão, às vezes com a vida. Em 2024, as enchentes no Rio Grande do Sul expuseram a fragilidade do país diante de eventos climáticos extremos: 94,7% dos municípios não têm plano de drenagem, mais de 3,7 mil cidades convivem com risco de inundação, e o país ainda descarta de forma inadequada cerca de 40% do lixo que produz."
+        },
+        {
+          "chunk_id": "07a42fc15c55d451",
+          "page": 49,
+          "section": "**_ROMEU ZEMA_** > PROTEGER O BRASILEIRO DE TRAGÉDIAS AMBIENTAIS > **Ampliar investimentos em tecnologia e infraestrutura contra desastres climáticos:**",
+          "text": "Atrair investimento privado em infraestrutura de contenção e sistemas de monitoramento climático, prevenção e resposta rápida a desastres, integrando ciência, tecnologia e gestão territorial para reduzir riscos ambientais no campo e nas cidades."
+        }
+      ]
+    }
+  }
+}

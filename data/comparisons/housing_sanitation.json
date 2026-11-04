@@ -1,0 +1,253 @@
+{
+  "theme": "housing_sanitation",
+  "theme_name": "Habitação e Saneamento",
+  "description": "Moradia popular, regularização fundiária urbana, planejamento urbano, abastecimento de água, coleta e tratamento de esgoto.",
+  "generated_at": "2026-11-04T23:52:40.118186",
+  "model": "qwen2.5:7b-instruct",
+  "prompt_version": "1.0.0",
+  "candidates": {
+    "lula": {
+      "candidate_name": "Lula",
+      "party": "PT",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O programa Minha Casa Minha Vida (MCMV) será mantido e ampliado, com foco nas famílias de baixa renda, mas também com a inclusão de uma nova faixa de renda para atingir a classe média.",
+          "citations": [
+            {
+              "chunk_id": "f0fab5c7e16ab9c8_75",
+              "literal_excerpt": "Recriamos o Minha Casa Minha Vida – MCMV, introduzindo melhorias no padrão construtivo, elevando os valores dos imóveis enquadráveis no programa, criando uma nova faixa de renda no programa para atingir a classe média, que estava ameaçada por insuficiência de recursos da poupança para seu financiamento."
+            }
+          ]
+        },
+        {
+          "text": "Serão mobilizados novos instrumentos para ampliar o acesso à moradia, como o Compra Assistida, que permite a aquisição de imóveis já prontos em situações excepcionais.",
+          "citations": [
+            {
+              "chunk_id": "7f8afc9028817415_76",
+              "literal_excerpt": "Serão mobilizados novos instrumentos para ampliar o acesso à moradia, como o Compra Assistida, que, em situações excepcionais, permite a aquisição de imóveis já prontos."
+            }
+          ]
+        },
+        {
+          "text": "O governo federal promoverá a regularização fundiária, especialmente na região Norte, e acelerará a titulação dos territórios quilombola e a regularização fundiária de povos e comunidades tradicionais, promovendo a reparação histórica.",
+          "citations": [
+            {
+              "chunk_id": "f1fc16f88715a9c0_99",
+              "literal_excerpt": "A regularização fundiária, especialmente na região Norte, também é essencial para a segurança jurídica dos produtores rurais e incentivo aos investimentos. Ao mesmo tempo, é crítico acelerar a titulação dos territórios quilombola e a regularização fundiária dos povos e comunidades tradicionais, promovendo a reparação histórica."
+            }
+          ]
+        },
+        {
+          "text": "O saneamento básico será priorizado, com o objetivo de universalizar o acesso à água tratada e ao esgotamento sanitário, especialmente em periferias historicamente negligenciadas.",
+          "citations": [
+            {
+              "chunk_id": "ab18e661c6b11747_77",
+              "literal_excerpt": "Continuaremos, no próximo mandato, a perseguir o objetivo de apoiar estados e municípios a universalizar acesso à água tratada e ao esgotamento sanitário, buscando priorizar periferias historicamente negligenciadas."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "7f8afc9028817415_76",
+          "page": 45,
+          "section": "Índice > **Esporte** > **7. Fortalecer o direito à cidade**",
+          "text": "Esta equação bem-sucedida continuará. O MCMV será mantido e ampliado no próximo mandato, para todas as faixas de renda e preservando seu foco nas famílias de mais baixa renda. Serão mobilizados novos instrumentos para ampliar o acesso à moradia, como o Compra Assistida, que, em situações excepcionais, permite a aquisição de imóveis já prontos. Continuaremos melhorando o padrão construtivo, simplificando processos, apoiando os movimentos sociais a participarem do programa. Daremos sequência também à iniciativa, que se mostrou bem-sucedida, de utilizar áreas da União, algumas em regiões centrais e valorizadas das cidades, para construir moradias do MCMV, inclusive com novos instrumentos, como o Fundo Imobiliário da União. Aprimoraremos e ampliaremos o Reforma Casa Brasil.\n\nCom o Periferia Viva, voltamos a investir em urbanização de favelas e em regularização fundiária, abandonados no governo anterior. Retomamos 85 obras que estavam paralisadas ou em ritmo muito lento e selecionamos outras 59\n\n**45**\n\npropostas, que envolvem provimento de infraestrutura, moradia digna, equipamentos e serviços públicos. No próximo mandato, todas estas obras terão recursos assegurados para sua conclusão, para garantir melhores condições de vida às periferias por elas atendidas. Faremos novas rodadas de seleção, visando apoiar mais projetos e persistir em nosso compromisso de garantir que as periferias sejam parte do nosso projeto de desenvolvimento urbano sustentável."
+        },
+        {
+          "chunk_id": "dd9128b08fb87577_74",
+          "page": 44,
+          "section": "Índice > **Esporte** > **7. Fortalecer o direito à cidade**",
+          "text": "No governo Lula 3, as cidades brasileiras readquiriram centralidade no planejamento e execução de investimentos federais. O direito à cidade exige uma reforma urbana que integre habitação, saneamento, mobilidade, uso do solo, gestão de riscos, adaptação às mudanças climáticas, meio ambiente urbano, cultura, comunicação e desenvolvimento econômico local. Cidades criativas articulam inovação, tecnologia, cultura e participação social em torno de suas vocações e potencialidades. As históricas desigualdades territoriais, as crescentes demandas por infraestrutura e serviços urbanos, associados aos impactos das mudanças climáticas, exigem contínuos aperfeiçoamentos nas políticas públicas, capazes de aprofundar a integração entre planejamento, investimento e participação social.\n\nCom uma carteira de projetos de R$ 118 bilhões no Novo PAC, a infraestrutura urbana voltou a receber atenção para assegurar um desenvolvimento urbano inclusivo, com base em cidades mais inteligentes, sustentáveis e resilientes.\n\nFizemos isto recuperando a institucionalidade responsável pela política urbana no Governo Federal, recriando o Ministério das Cidades, e reinstituindo o diálogo com setor produtivo, movimentos sociais e estados e municípios, do que é exemplar a retomada da Conferência Nacional das Cidades. Dialogamos continuamente com governos estaduais e municipais, para que a carteira de investimento refletisse as prioridades de cada local. Qualificamos, desta forma, os empreendimentos apoiados. E este método cooperativo federativo mostrou\n\n**44**"
+        },
+        {
+          "chunk_id": "f0fab5c7e16ab9c8_75",
+          "page": 45,
+          "section": "Índice > **Esporte** > **7. Fortalecer o direito à cidade**",
+          "text": "que instituir instrumentos para reforçar a capacidade técnica e financeira dos municípios para planejar, executar e fiscalizar os investimentos deve seguir como tarefa a ser apoiada no próximo mandato.\n\nGarantir moradia digna, em especial para as famílias de menor renda, voltou a ser prioridade do governo federal. Recriamos o Minha Casa Minha Vida – MCMV, introduzindo melhorias no padrão construtivo, elevando os valores dos imóveis enquadráveis no programa, criando uma nova faixa de renda no programa para atingir a classe média, que estava ameaçada por insuficiência de recursos da poupança para seu financiamento. Retomamos obras do MCMV que estavam paralisadas, algumas desde 2014, por falta de apoio do governo anterior.\n\nOs resultados foram extraordinários. O programa alcançou sua meta de contratar 2 milhões de moradias com um ano de antecedência, o que nos levou a elevar esta meta para 3 milhões até o final de 2026. Mais de 80% das obras que estavam paralisadas já foram retomadas. Um milhão de moradias foram quitadas para beneficiários do Bolsa Família e BPC. Mais importante, dinamizamos o mercado imobiliário, fazendo com que, pela primeira vez na história, o crédito imobiliário ultrapassasse a barreira dos 10% do PIB."
+        },
+        {
+          "chunk_id": "f1fc16f88715a9c0_99",
+          "page": 60,
+          "section": "Índice > **Micro, pequenas e médias empresas** > **9. Segurança alimentar e produção agrícola**",
+          "text": "A produção sustentável da agricultura familiar será priorizada. O Plano Nacional de Agroecologia e Produção Orgânica (PLANAPO) vai avançar ainda mais. Vamos ampliar o Programa Nacional de Florestas Produtivas e os sistemas agroflorestais. Vamos ampliar o fomento à produção nacional de bioinsumos para reduzir a dependência de fertilizantes químicos importados. Haverá incentivos para os agricultores familiares recuperarem áreas degradadas e conservar nascentes.\n\nO acesso à terra é um tema central para o desenvolvimento rural e para a promoção da paz no campo. Continuaremos a avançar na política de reforma agrária, assentando as famílias acampadas, estruturando os assentamentos e ampliando o acesso ao crédito fundiário. A regularização fundiária, especialmente na região Norte, também é essencial para a segurança jurídica dos produtores rurais e incentivo aos investimentos. Ao mesmo tempo, é crítico acelerar a titulação dos territórios quilombola e a regularização fundiária dos povos e comunidades tradicionais, promovendo a reparação histórica.\n\nAmpliaremos o Programa Nacional de Educação na Reforma Agrária (PRONERA), garantindo acesso ao ensino técnico e superior às populações do campo. Ampliar a busca pela universalização do acesso à água potável e ampliar os investimentos em saneamento rural ecológico. Ampliaremos o Programa Cisternas em regiões com estresse hídrico, garantindo água para consumo e produção. Será buscada a universalização do acesso à energia elétrica no campo, priorizando fontes\n\n**60**"
+        },
+        {
+          "chunk_id": "ab18e661c6b11747_77",
+          "page": 46,
+          "section": "Índice > **Esporte** > **7. Fortalecer o direito à cidade**",
+          "text": "O governo Lula investiu de forma consistente em saneamento. A partir de 2023, foram R$ 23,3 bilhões para novas obras de abastecimento de água, esgotamento sanitário e gestão de resíduos sólidos, além de R$ 3,5 bilhões para retomada e conclusão de obras inacabadas de anos anteriores. Continuaremos, no próximo mandato, a perseguir o objetivo de apoiar estados e municípios a universalizar acesso à água tratada e ao esgotamento sanitário, buscando priorizar periferias historicamente negligenciadas.\n\nA mobilidade urbana é um dos maiores desafios para tornar as médias e grandes cidades espaços mais inclusivos. O tempo perdido em deslocamentos, a precariedade do transporte coletivo, o elevado custo das tarifas e a saturação dos sistemas de transporte reduzem a qualidade de vida da população e comprometem a produtividade da economia. Com o Novo PAC, o governo federal voltou a investir em infraestrutura de transporte e renovação de frota. A atual carteira, entre retomada de obras e novos investimentos, resultará em mais 233 km de metrôs, trens e VLTs e outros 296 km de corredores exclusivos de ônibus no padrão BRT. Permitirá também renovar a frota de ônibus de 144 municípios, com a aquisição de 3.942 ônibus Euro 6, 203 ônibus elétricos e 39 veículos sobre trilhos. Além disso, finalizamos estudos e focaremos em investimentos na integração das regiões metropolitanas e das médias cidades do país."
+        },
+        {
+          "chunk_id": "6a9a686d098cb8fc_78",
+          "page": 46,
+          "section": "Índice > **Esporte** > **7. Fortalecer o direito à cidade**",
+          "text": "Nosso compromisso é continuar apoiando investimentos em transporte coletivo de alta capacidade e na modernização e eletrificação progressiva das frotas do transporte coletivo. Manteremos a diretriz de apoiar investimentos que gerem demanda para a indústria nacional de equipamentos de transporte, integrando política urbana e política industrial.\n\n**46**\n\nOutra área em que pretendemos avançar, por sua urgência cada vez maior, é na preparação de nossas cidades para enfrentar os desafios das mudanças climáticas. Já voltamos a investir R$ 25 bilhões, com o Novo PAC, em obras de contenção de encostas e drenagem urbana sustentável, priorizando áreas mapeadas e classificadas com risco alto ou muito alto em municípios com problemas recorrentes de deslizamentos e inundações. Vamos aperfeiçoar nossa capacidade de resposta e seguir aprimorando a Defesa Civil. Queremos fomentar a adaptação climática por meio de infraestrutura verde, proteção de mananciais e ocupação resiliente do território.\n\nA gestão dos resíduos sólidos e o tratamento de esgotos continuarão a ter o apoio da União, estimulando soluções inovadoras, como a produção de biogás e biometano.\n\nQueremos um país que invista na construção de cidades mais inclusivas, sustentáveis e inovadoras, ampliando a qualidade de vida da população, reduzindo desigualdades territoriais e fortalecendo uma rede policêntrica de cidades que impulsione a integração nacional e sul-americana, valorizando o papel das cidades médias na geração de oportunidades, serviços e desenvolvimento."
+        }
+      ]
+    },
+    "flavio-bolsonaro": {
+      "candidate_name": "Flávio Bolsonaro",
+      "party": "PL",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O governo do PT tentou desarticulá-lo por decreto; nós vamos garantir sua plena aplicação e acelerar as concessões e parcerias para universalizar o acesso à água tratada e ao esgoto, com atenção especial ao saneamento rural.",
+          "citations": [
+            {
+              "chunk_id": "b4ccf6393c9cc6d7",
+              "literal_excerpt": "nós vamos garantir sua plena aplicação e acelerar as concessões e parcerias para universalizar o acesso à água tratada e ao esgoto, com atenção especial ao saneamento rural"
+            }
+          ]
+        },
+        {
+          "text": "Nenhuma escola sem água até 2030, e a meta do Programa Lixão Zero, acabando com os lixões.",
+          "citations": [
+            {
+              "chunk_id": "b4ccf6393c9cc6d7",
+              "literal_excerpt": "nenhuma escola sem água até 2030, e a meta do Programa Lixão Zero"
+            }
+          ]
+        },
+        {
+          "text": "Ter a casa própria é o maior sonho da família brasileira, e o primeiro patrimônio que passa de uma geração para a outra. Quem paga aluguel a vida inteira nunca constrói nada seu; quem conquista a casa própria tem onde morar e tem um bem que garante o futuro.",
+          "citations": [
+            {
+              "chunk_id": "0c84e7e3c92eee62",
+              "literal_excerpt": "Ter a casa própria é o maior sonho da família brasileira, e o primeiro patrimônio que passa de uma geração para a outra. Quem paga aluguel a vida inteira nunca constrói nada seu; quem conquista a casa própria tem onde morar e tem um bem que garante o futuro."
+            }
+          ]
+        },
+        {
+          "text": "Vamos retomar o Casa Verde e Amarelo, com meta de 2,5 milhões de residências e a menor taxa de juros possível no financiamento.",
+          "citations": [
+            {
+              "chunk_id": "0c84e7e3c92eee62",
+              "literal_excerpt": "Vamos retomar o Casa Verde e Amarelo, com meta de 2,5 milhões de residências e a menor taxa de juros possível no financiamento."
+            }
+          ]
+        },
+        {
+          "text": "Além disso, vamos promover a urbanização de áreas degradadas, evitando o risco de deslizamentos em encostas, e incentivar a regularização fundiária, priorizando as áreas urbanas já consolidadas e reduzindo os vazios urbanos, com parcerias público-privadas que integrem moradia e infraestrutura no mesmo contrato.",
+          "citations": [
+            {
+              "chunk_id": "0c84e7e3c92eee62",
+              "literal_excerpt": "Além disso, vamos promover a urbanização de áreas degradadas, evitando o risco de deslizamentos em encostas, e incentivar a regularização fundiária, priorizando as áreas urbanas já consolidadas e reduzindo os vazios urbanos, com parcerias público-privadas que integrem moradia e infraestrutura no mesmo contrato."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "b4ccf6393c9cc6d7",
+          "page": 47,
+          "section": "**BRASIL QUE PROSPERA** > **A casa própria**",
+          "text": "Moradia digna **tem água e esgoto** . O maior avanço do país nessa área tem nome e sobrenome: foi o **Marco Legal do Saneamento, sancionado pelo governo Bolsonaro em 2020** , que abriu o setor ao investimento privado e fixou a meta de levar água e esgoto a praticamente toda a população até 2033. Foi também uma das maiores agendas ambientais da nossa história — porque esgoto tratado é rio limpo, é praia sem contaminação, é criança que não adoece. O governo do PT tentou desarticulá-lo por decreto; nós vamos garantir sua **plena aplicação** e **acelerar as concessões e parcerias para universalizar o acesso à água tratada e ao esgoto** , com atenção especial ao **saneamento rural** . Água encanada e esgoto tratado são a forma mais barata de evitar doença que existe.\n\nA esse esforço somamos um compromisso social direto: **nenhuma escola sem água até 2030** , e a meta do **Programa Lixão Zero** , acabando com os lixões a"
+        },
+        {
+          "chunk_id": "c24bbf7ee4df650f",
+          "page": 55,
+          "section": "**BRASIL QUE CRESCE** > **Agronegócio e Campo**",
+          "text": "**outorgas** , cujo prazo médio hoje é de 24 meses, desenvolver **polos de irrigação no Matopiba e no semiárido nordestino** e expandir a **água de reuso** para os períodos de estiagem.\n\nVamos também transformar o campo em fonte de energia limpa. Vamos **implementar as metas do combustível sustentável de aviação previstas em lei a partir de 2027** , com coordenação permanente entre os ministérios da Agricultura e de Minas e Energia, e **articular o Plano Safra com incentivos à produção de biomassa** .\n\nVamos consolidar o Cadastro Ambiental Rural e ampliar o pagamento por serviços ambientais para conservação e restauração, de modo que o produtor que preserva a vegetação nativa e recupera áreas degradadas seja reconhecido como parceiro da conservação, e não como suspeito."
+        },
+        {
+          "chunk_id": "0c84e7e3c92eee62",
+          "page": 47,
+          "section": "**BRASIL QUE PROSPERA** > **A casa própria**",
+          "text": "_a chave da casa é o começo do patrimônio de uma família_\n\nTer a casa própria é o maior sonho da família brasileira, e o primeiro patrimônio que passa de uma geração para a outra. Quem paga aluguel a vida inteira nunca constrói nada seu; quem conquista a casa própria tem onde morar e tem um bem que garante o futuro.\n\nVamos retomar o **Casa Verde e Amarela** , com meta de **2,5 milhões de residências** e a menor taxa de juros possível no financiamento. Alinhado ao Brasil sem Medo, vamos **retomar as áreas hoje sob domínio de facções** , devolvendo aos moradores a liberdade de ir e vir na própria comunidade — ninguém é dono de verdade da sua casa enquanto o tráfico manda na esquina.\n\nVamos promover a **urbanização de áreas degradadas** , evitando o risco de deslizamentos em encostas, e incentivar a **regularização fundiária** , priorizando as **áreas urbanas já consolidadas** e reduzindo os vazios urbanos, com **parcerias público-privadas que integrem moradia e infraestrutura no mesmo contrato** . Assim, a família que já mora há anos no mesmo lugar tem a **escritura no próprio nome — de preferência, no nome da mulher** , como prevê o Brasil por Elas. Sem esse documento, a casa não serve de garantia nem pode ser herdada com segurança; com ele, vira patrimônio de verdade."
+        },
+        {
+          "chunk_id": "4ab3251a552e693c",
+          "page": 51,
+          "section": "**BRASIL QUE CRESCE** > **Mobilidade urbana**",
+          "text": "_menos tempo no trânsito, mais tempo em casa_\n\nMilhões de brasileiros perdem, todo dia, horas dentro de um ônibus lotado para ir e voltar do trabalho. É tempo roubado da família, do descanso e do estudo. Vamos pensar o desenvolvimento das cidades para **reduzir o deslocamento da população** , com o **transporte coletivo como base** da mobilidade e parcerias que diminuam o tempo de viagem do trabalhador, valorizando os contratos que conciliam moradia e infraestrutura no mesmo projeto. Os bancos públicos priorizarão o financiamento de **linhas de metrô,**\n\n**transporte sobre trilhos e ônibus movidos a eletricidade e biocombustíveis** .\n\nMenos tempo no trânsito é mais tempo em casa, e uma cidade que se atravessa rápido é uma cidade que trabalha melhor e polui menos."
+        },
+        {
+          "chunk_id": "d3b94d1422dfc156",
+          "page": 52,
+          "section": "**BRASIL QUE CRESCE** > **Segurança hídrica**",
+          "text": "_água que chega, e enchente que não destrói_\n\nPara milhões de brasileiros, sobretudo no Nordeste, a água ainda é uma incerteza diária, e a cada temporada de chuva outras tantas famílias perdem tudo em enchentes e deslizamentos. Nós já mostramos que sabemos resolver isso. O **Eixo Norte da Transposição do Rio São Francisco** , foi **concluído no governo Bolsonaro** , e as águas do Velho Chico finalmente chegaram ao Ceará, à Paraíba e ao Rio Grande do Norte, levando segurança hídrica a milhões de nordestinos.\n\nVamos retomar essa mesma eficiência para tocar as próximas obras. Iremos concluir, iniciar, executar estruturas como o **Ramal do Apodi** , o **Ramal do Salgado, a Adutora do Seridó, o Canal do Xingó, o Ramal do Piancó, os Canais do Sertão Baiano, Piauiense e Alagoano, o CAC e a duplicação do Eixão das Águas do Ceará** , sem o abandono de obras que marcou gestões anteriores. E vamos ampliar a infraestrutura de prevenção a eventos climáticos extremos, com **barragens de usos múltiplos, reservatórios de controle de cheias, diques, canais e obras de drenagem e macrodrenagem** , além do fortalecimento do monitoramento, alerta e resposta da **Defesa Civil** . Água que chega com segurança à torneira e à lavoura, e cidades protegidas da seca e da enchente."
+        },
+        {
+          "chunk_id": "7d5bf06bb000b726",
+          "page": 51,
+          "section": "**BRASIL QUE CRESCE** > **Logística e transporte**",
+          "text": "**Mato Grosso, o oeste do Paraná e Santa Catarina** ; **implantar o Trem do Nordeste** , uma malha de passageiros ligando capitais da região, para aproximar cidades, movimentar o turismo e integrar o Nordeste; e **concluir a Transnordestina e ampliar o seu escopo** para que a Paraíba e o Rio Grande do Norte sejam contemplados.\n\nVamos trabalhar para destravar, sempre com responsabilidade ambiental, os **projetos de infraestrutura fluvial** que escoam a produção do país, como a Hidrovia do Tapajós, com planejamento e diálogo prévio com as comunidades locais, cumprindo a lei e levando sempre em consideração o interesse maior da sociedade."
+        }
+      ]
+    },
+    "zema": {
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe melhorar o saneamento básico e a gestão de resíduos no país, atraindo investimentos para alcançar as metas do Novo Marco do Saneamento.",
+          "citations": [
+            {
+              "chunk_id": "1ce67e3742597500",
+              "literal_excerpt": "Avançar na implementação do Novo Marco do Saneamento, atraindo investimentos nacionais e internacionais para universalizar o acesso à água potável, à coleta e ao tratamento de esgoto e viabilizar a eliminação de lixões."
+            }
+          ]
+        },
+        {
+          "text": "O candidato também defende a universalização do saneamento básico, fortalecendo a regionalização da prestação dos serviços, ampliando a estruturação de projetos de concessão e PPPs.",
+          "citations": [
+            {
+              "chunk_id": "304ac1b72d0e9b6d",
+              "literal_excerpt": "Fortalecer a regionalização da prestação dos serviços, ampliar a estruturação de projetos de concessão e PPPs e promover soluções que ampliam a escala, a eficiência operacional e a capacidade de investimento dos prestadores, em articulação entre a União, estados e municípios, para cumprir as metas do Novo Marco do Saneamento."
+            }
+          ]
+        },
+        {
+          "text": "O candidato apoia a elaboração de planos diretores modernos para as cidades brasileiras, ampliando o adensamento urbano nas áreas centrais, habitação em áreas seguras e investimentos em drenagem urbana, para reduzir a vulnerabilidade a enchentes e deslizamentos.",
+          "citations": [
+            {
+              "chunk_id": "d2a8f3bd5ebef44b",
+              "literal_excerpt": "Apoiar estados e municípios na elaboração de planos diretores modernos, ampliando o ampliando o adensamento urbano nas áreas centrais, habitação em áreas seguras e investimentos em drenagem urbana, para reduzir a vulnerabilidade a enchentes e deslizamentos."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "3d79d73d8bc3b437",
+          "page": 1,
+          "section": "",
+          "text": "IMPLACAVEL Propostas concretas para os maiores problemas do país ����� ����������"
+        },
+        {
+          "chunk_id": "1ce67e3742597500",
+          "page": 48,
+          "section": "**_ROMEU ZEMA_** > CONSERVAR A NATUREZA SEM TRAVAR O DESENVOLVIMENTO > **Melhorar o saneamento básico e a gestão de resíduos no país, atraindo investimentos para alcançar as metas do Novo Marco do Saneamento:**",
+          "text": "Avançar na implementação do Novo Marco do Saneamento, atraindo investimentos nacionais e internacionais para universalizar o acesso à água potável, à coleta e ao tratamento de esgoto e viabilizar a eliminação de lixões."
+        },
+        {
+          "chunk_id": "304ac1b72d0e9b6d",
+          "page": 31,
+          "section": "**_ROMEU ZEMA_** > SUPERAR OS DESAFIOS DOS DIFERENTES SETORES DA INFRAESTRUTURA > **Acelerar a universalização do saneamento básico:**",
+          "text": "Fortalecer a regionalização da prestação dos serviços, ampliar a estruturação de projetos de concessão e PPPs e promover soluções que ampliem a escala, a eficiência operacional e a capacidade de investimento dos prestadores, em articulação entre a União, estados e municípios, para cumprir as metas do Novo Marco do Saneamento."
+        },
+        {
+          "chunk_id": "d2a8f3bd5ebef44b",
+          "page": 49,
+          "section": "**_ROMEU ZEMA_** > PROTEGER O BRASILEIRO DE TRAGÉDIAS AMBIENTAIS > **Melhorar o urbanismo e o planejamento territorial das cidades brasileiras:**",
+          "text": "Apoiar estados e municípios na elaboração de planos diretores modernos, ampliando o ampliando o adensamento urbano nas áreas centrais, habitação em áreas seguras e investimentos em drenagem urbana, para reduzir a vulnerabilidade a enchentes e deslizamentos."
+        },
+        {
+          "chunk_id": "b45ad969cfdf3c81",
+          "page": 29,
+          "section": "**_ROMEU ZEMA_** > FORTALECER A INDEPENDÊNCIA DA REGULAÇÃO E A GOVERNANÇA DA INFRAESTRUTURA > **Fortalecer a Agência Nacional de Águas e Saneamento Básico (ANA) como agência reguladora:**",
+          "text": "Consolidar a ANA como coordenadora nacional da regulação do saneamento, ampliando a adoção de suas normas de referência pelas entidades reguladoras subnacionais e estabelecendo mecanismos de alinhamento de incentivos que condicionem o acesso a recursos e instrumentos federais à observância das diretrizes regulatórias da agência, especialmente quanto a governança, autonomia institucional, capacidade técnica, transparência e qualidade dos dados, de modo a fortalecer a harmonização regulatória e a efetividade do Novo Marco do Saneamento."
+        },
+        {
+          "chunk_id": "645b01bec1ed9186",
+          "page": 64,
+          "section": "**_ROMEU ZEMA_** > COMBATER FRAUDES E MELHORAR O FUNCIONAMENTO DOS PROGRAMAS SOCIAIS > ENFRENTAR O DESAFIO DE REDUZIR A POPULAÇÃO EM SITUAÇÃO DE RUA > **Proibir a instalação de barracas e abrigos improvisados nas calçadas, praças e espaços públicos:**",
+          "text": "Facilitar a remoção de moradias irregulares, como barracas e abrigos improvisados instalados em espaços públicos, para preservar a ordem urbana, garantindo o encaminhamento das pessoas para abrigos e para os serviços de saúde e assistência social."
+        }
+      ]
+    }
+  }
+}

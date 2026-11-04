@@ -1,0 +1,271 @@
+{
+  "theme": "agriculture_agrarian",
+  "theme_name": "Agricultura e Questão Agrária",
+  "description": "Agronegócio, agricultura familiar, crédito rural, segurança alimentar, assistência técnica e regularização fundiária rural.",
+  "generated_at": "2026-11-05T00:09:38.062015",
+  "model": "qwen2.5:7b-instruct",
+  "prompt_version": "1.0.0",
+  "candidates": {
+    "lula": {
+      "candidate_name": "Lula",
+      "party": "PT",
+      "covered": true,
+      "statements": [
+        {
+          "text": "A produção sustentável da agricultura familiar será priorizada. O Plano Nacional de Agroecologia e Produção Orgânica (PLANAPO) vai avançar ainda mais. Vamos ampliar o Programa Nacional de Florestas Produtivas e os sistemas agroflorestais. Vamos ampliar o fomento à produção nacional de bioinsumos para reduzir a dependência de fertilizantes químicos importados. Haverá incentivos para os agricultores familiares recuperarem áreas degradadas e conservar nascentes.",
+          "citations": [
+            {
+              "chunk_id": "f1fc16f88715a9c0_99",
+              "literal_excerpt": "A produção sustentável da agricultura familiar será priorizada. O Plano Nacional de Agroecologia e Produção Orgânica (PLANAPO) vai avançar ainda mais. Vamos ampliar o Programa Nacional de Florestas Produtivas e os sistemas agroflorestais. Vamos ampliar o fomento à produção nacional de bioinsumos para reduzir a dependência de fertilizantes químicos importados. Haverá incentivos para os agricultores familiares recuperarem áreas degradadas e conservar nascentes."
+            }
+          ]
+        },
+        {
+          "text": "O acesso à terra é um tema central para o desenvolvimento rural e para a promoção da paz no campo. Continuaremos a avançar na política de reforma agrária, assentando as famílias acampadas, estruturando os assentamentos e ampliando o acesso ao crédito fundiário. A regularização fundiária, especialmente na região Norte, também é essencial para a segurança jurídica dos produtores rurais e incentivo aos investimentos. Ao mesmo tempo, é crítico acelerar a titulação dos territórios quilombola e a regularização fundiária dos povos e comunidades tradicionais, promovendo a reparação histórica.",
+          "citations": [
+            {
+              "chunk_id": "f1fc16f88715a9c0_99",
+              "literal_excerpt": "O acesso à terra é um tema central para o desenvolvimento rural e para a promoção da paz no campo. Continuaremos a avançar na política de reforma agrária, assentando as famílias acampadas, estruturando os assentamentos e ampliando o acesso ao crédito fundiário. A regularização fundiária, especialmente na região Norte, também é essencial para a segurança jurídica dos produtores rurais e incentivo aos investimentos. Ao mesmo tempo, é crítico acelerar a titulação dos territórios quilombola e a regularização fundiária dos povos e comunidades tradicionais, promovendo a reparação histórica."
+            }
+          ]
+        },
+        {
+          "text": "Ampliaremos o Programa Nacional de Educação na Reforma Agrária (PRONERA), garantindo acesso ao ensino técnico e superior às populações do campo. Ampliar a busca pela universalização do acesso à água potável e ampliar os investimentos em saneamento rural ecológico. Ampliaremos o Programa Cisternas em regiões com estresse hídrico, garantindo água para consumo e produção. Será buscada a universalização do acesso à energia elétrica no campo, priorizando fontes renováveis, como solar e eólica.",
+          "citations": [
+            {
+              "chunk_id": "f1fc16f88715a9c0_99",
+              "literal_excerpt": "Ampliaremos o Programa Nacional de Educação na Reforma Agrária (PRONERA), garantindo acesso ao ensino técnico e superior às populações do campo. Ampliar a busca pela universalização do acesso à água potável e ampliar os investimentos em saneamento rural ecológico. Ampliaremos o Programa Cisternas em regiões com estresse hídrico, garantindo água para consumo e produção. Será buscada a universalização do acesso à energia elétrica no campo, priorizando fontes renováveis, como solar e eólica."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "f1fc16f88715a9c0_99",
+          "page": 60,
+          "section": "Índice > **Micro, pequenas e médias empresas** > **9. Segurança alimentar e produção agrícola**",
+          "text": "A produção sustentável da agricultura familiar será priorizada. O Plano Nacional de Agroecologia e Produção Orgânica (PLANAPO) vai avançar ainda mais. Vamos ampliar o Programa Nacional de Florestas Produtivas e os sistemas agroflorestais. Vamos ampliar o fomento à produção nacional de bioinsumos para reduzir a dependência de fertilizantes químicos importados. Haverá incentivos para os agricultores familiares recuperarem áreas degradadas e conservar nascentes.\n\nO acesso à terra é um tema central para o desenvolvimento rural e para a promoção da paz no campo. Continuaremos a avançar na política de reforma agrária, assentando as famílias acampadas, estruturando os assentamentos e ampliando o acesso ao crédito fundiário. A regularização fundiária, especialmente na região Norte, também é essencial para a segurança jurídica dos produtores rurais e incentivo aos investimentos. Ao mesmo tempo, é crítico acelerar a titulação dos territórios quilombola e a regularização fundiária dos povos e comunidades tradicionais, promovendo a reparação histórica.\n\nAmpliaremos o Programa Nacional de Educação na Reforma Agrária (PRONERA), garantindo acesso ao ensino técnico e superior às populações do campo. Ampliar a busca pela universalização do acesso à água potável e ampliar os investimentos em saneamento rural ecológico. Ampliaremos o Programa Cisternas em regiões com estresse hídrico, garantindo água para consumo e produção. Será buscada a universalização do acesso à energia elétrica no campo, priorizando fontes\n\n**60**"
+        },
+        {
+          "chunk_id": "748df709e3ac06f1_98",
+          "page": 59,
+          "section": "Índice > **Micro, pequenas e médias empresas** > **9. Segurança alimentar e produção agrícola**",
+          "text": "Vamos continuar expandindo o Plano Safra da Agricultura Familiar, com juros compatíveis com o perfil do agricultor e tipo de produto, com prioridade para produção de alimentos da cesta básica. Reforçaremos ainda mais as linhas de crédito específicas para agroecologia, produção orgânica e sociobiodiversidade, a inovação e a introdução de tecnologias e máquinas adaptadas. Manteremos linhas de crédito diferenciadas para jovens agricultores, promovendo a sucessão familiar e reduzindo o êxodo rural; para mulheres agricultoras, e para cooperativas e associações. Simplificaremos o acesso ao crédito, escalando soluções digitais, como o aplicativo Meu Imóvel Rural, e tornando processos menos burocráticos.\n\nA ampliação do PAA será mantida, priorizando a compra de alimentos frescos e\n\n**59**\n\ndiversificados da agricultura familiar e da sociobiodiversidade para equipamentos públicos e famílias vulneráveis. Continuaremos ampliando a oferta de Assistência Técnica e Extensão Rural (ATER). Avançaremos no aperfeiçoamento da segurança agropecuária para agroindústrias familiares, facilitando a comercialização interestadual.\n\nRetomamos o programa Mais Alimentos e o acesso da agricultura familiar à mecanização adaptada às pequenas propriedades voltou a receber apoio, estratégia fundamental para elevação da produtividade, que será fortalecida. Frente à maior frequência da ocorrência de eventos climáticos extremos, daremos especial atenção ao fortalecimento do Programa Garantia-Safra e à ampliação do acesso ao seguro rural da agricultura familiar."
+        },
+        {
+          "chunk_id": "4f18bebc88219379_97",
+          "page": 59,
+          "section": "Índice > **Micro, pequenas e médias empresas** > **9. Segurança alimentar e produção agrícola**",
+          "text": "para nossa população. Já ampliamos para 45% o percentual da alimentação escolar a ser comprada da agricultura familiar. E elevamos para 80% a parcela da alimentação escolar composta por alimentos in natura ou minimamente processados. No próximo mandato, continuaremos apoiando estados e municípios para cumprirem estes percentuais, inclusive por meio de soluções tecnológicas, como a plataforma Contrata+Brasil. Vamos também manter regras de publicidade que evitem a indução do consumo de produtos nocivos à saúde. Ao regulamentar a reforma tributária, vamos, por meio do Imposto Seletivo, desestimular produtos nocivos à saúde.\n\nA agricultura familiar contou, ao longo do atual mandato do Presidente Lula, com políticas consistentes com sua importância para o Brasil. O crédito disponibilizado por meio do Pronaf foi, ano após ano, recorde, e buscou atender às diferentes necessidades da agricultura familiar. No próximo mandato, vamos assegurar que quem alimenta o Brasil continue a ter condições adequadas para produzir e prosperar.\n\nQueremos um país que garanta segurança alimentar, fortaleça sua produção agropecuária e agroindustrial, promova a inclusão produtiva no meio rural, fortaleça a agricultura familiar, agregue valor às exportações, preserve o meio ambiente e assegure alimentos de qualidade a preços acessíveis. Um Brasil competitivo, inovador e sustentável, capaz de produzir riqueza, combater a fome e ampliar sua presença nos mercados internacionais."
+        },
+        {
+          "chunk_id": "d4a4941f47165daf_101",
+          "page": 61,
+          "section": "Índice > **Micro, pequenas e médias empresas** > **9. Segurança alimentar e produção agrícola**",
+          "text": "No atual mandato, foram batidos recordes de produção de grãos, graças a uma oferta crescente de crédito rural, em condições adequadas à produção agrícola. Continuaremos fortalecendo o crédito rural, ampliando os recursos do Plano Safra e assegurando juros compatíveis com a rentabilidade da atividade agropecuária. Queremos consolidar o crédito como instrumento de modernização, priorizando o financiamento de máquinas, equipamentos, sistemas de irrigação e tecnologias para o aumento da produtividade. Buscaremos também continuar diversificando as fontes de financiamento, estimulando o mercado de capitais e títulos do agronegócio. Haverá medidas para simplificar ainda mais o acesso ao crédito, com processos menos burocráticos e critérios claros.\n\nFrente ao crescente risco associado às mudanças climáticas, buscaremos implementar um programa nacional de resiliência climática no campo, ampliando as áreas irrigadas, promovendo a conservação dos solos, incentivando a agricultura de precisão e o plantio direto, além de modernizar ainda mais o monitoramento meteorológico e os sistemas de alerta precoce para os produtores. Aprimoraremos os instrumentos de fomento a sistemas produtivos integrados,\n\n**61**\n\ncomo a Integração Lavoura-Pecuária-Floresta (ILPF), para aumentar a retenção de água no solo, reduzir o estresse térmico das culturas e do rebanho e fortalecer a gestão do risco climático como fator de competitividade e continuidade da produção."
+        },
+        {
+          "chunk_id": "347d38fdcd4bfe6a_100",
+          "page": 61,
+          "section": "Índice > **Micro, pequenas e médias empresas** > **9. Segurança alimentar e produção agrícola**",
+          "text": "renováveis, como solar e eólica. Fortaleceremos políticas de prevenção e combate à violência no campo, assegurando a proteção de quem vive no campo e dos defensores dos direitos humanos e ambientais.\n\nNo novo mandato, manteremos nosso compromisso com o fomento à pesca artesanal e à aquicultura familiar, com a implementação das diretrizes e prioridades estabelecidas no Plano Nacional da Pesca Artesanal (PNPA). Fortaleceremos a promoção da proteção dos territórios pesqueiros, da sociobiodiversidade e dos modos de vida das comunidades das águas como dimensão estratégica do desenvolvimento nacional.\n\nO agronegócio é fundamental para o desempenho de nossa balança comercial e para a evolução do PIB nacional. Para seu desenvolvimento é necessário políticas que integrem a eficiência produtiva à sustentabilidade ambiental e à inovação tecnológica. Adicionar valor à pauta exportadora é um desafio que precisamos avançar ainda mais, diminuindo de forma relativa a primarização das relações comerciais brasileiras."
+        },
+        {
+          "chunk_id": "ac75b89f7273087f_102",
+          "page": 62,
+          "section": "Índice > **Micro, pequenas e médias empresas** > **9. Segurança alimentar e produção agrícola**",
+          "text": "Daremos especial atenção ao fortalecimento da política de seguro rural. Estabeleceremos diálogo com o setor produtivo para viabilizar um instrumento de mitigação dos efeitos das catástrofes para cobrir perdas sistêmicas decorrentes de quebras severas de safra e para promover a educação em gestão de riscos, integrando o seguro rural a instrumentos de comercialização e proteção financeira.\n\nNo atual mandato, foram abertos 656 novos mercados para a produção agrícola e pecuária brasileira, permitindo diversificar destinos para nossos produtos e proteger nosso país e produtores das incertezas geopolíticas. Vamos continuar neste caminho, fortalecendo a diplomacia comercial, promovendo a imagem do agronegócio e reforçando a atuação dos adidos agrícolas em mercados estratégicos, além de ampliar as missões comerciais.\n\nReafirmamos nosso compromisso em fortalecer a pecuária sustentável. Vamos dar sequência ao ousado programa de recuperação de pastagens degradadas, ampliando a eficiência produtiva e a sustentabilidade da pecuária. Continuaremos apoiando o melhoramento genético do rebanho e a nutrição animal de precisão para reduzir o ciclo de abate e as emissões de gases de efeito estufa por quilo de carne produzida. Os produtores serão apoiados na implementação de sistemas de rastreabilidade individual do rebanho, do nascimento ao abate, para atender às exigências dos mercados internacionais."
+        }
+      ]
+    },
+    "flavio-bolsonaro": {
+      "candidate_name": "Flávio Bolsonaro",
+      "party": "PL",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe ampliar o Seguro Rural e trazer ferramentas de securitização e reorganização das dívidas do setor, dando ao produtor o horizonte de mais de um ano para planejar.",
+          "citations": [
+            {
+              "chunk_id": "e4f8d759d62d439d",
+              "literal_excerpt": "ampliar o Seguro Rural e trazer ferramentas de securitização e reorganização das dívidas do setor, dando ao produtor o horizonte de mais de um ano que ele precisa para planejar."
+            }
+          ]
+        },
+        {
+          "text": "O candidato pretende ampliar a capacidade de armazenamento das safras para garantir melhores preços ao produtor e oferta contínua à população.",
+          "citations": [
+            {
+              "chunk_id": "e4f8d759d62d439d",
+              "literal_excerpt": "ampliar a capacidade de armazenamento das safras, para garantir melhores preços ao produtor e oferta contínua à população"
+            }
+          ]
+        },
+        {
+          "text": "O candidato defende a produção nacional de fertilizantes, aproveitando as reservas de minerais do país, como o potássio e o fosfato, para garantir a autonomia do campo brasileiro e proteger a mesa do brasileiro.",
+          "citations": [
+            {
+              "chunk_id": "e4f8d759d62d439d",
+              "literal_excerpt": "apoiar a produção nacional de fertilizantes, aproveitando as reservas de minerais que o país possui, como o potássio e o fosfato, para que o campo brasileiro produza com mais autonomia e a mesa do brasileiro fique mais protegida."
+            }
+          ]
+        },
+        {
+          "text": "O candidato planeja simplificar as outorgas de irrigação e acelerar a regularização fundiária e a titulação do pequeno proprietário rural, retomando o ritmo de titulação acelerado no governo Bolsonaro.",
+          "citations": [
+            {
+              "chunk_id": "fa36246c2afb97e6",
+              "literal_excerpt": "simplificar as outorgas de irrigação e acelerar a regularização fundiária e a titulação do pequeno proprietário rural, retomando o ritmo de titulação que o governo Bolsonaro já havia acelerado"
+            }
+          ]
+        },
+        {
+          "text": "O candidato visa transformar o campo em fonte de energia limpa, implementando as metas do combustível sustentável de aviação previstas em lei a partir de 2027, com coordenação entre os ministérios da Agricultura e de Minas e Energia, e articulando o Plano Safra com incentivos à produção de biomassa.",
+          "citations": [
+            {
+              "chunk_id": "c24bbf7ee4df650f",
+              "literal_excerpt": "implementar as metas do combustível sustentável de aviação previstas em lei a partir de 2027, com coordenação permanente entre os ministérios da Agricultura e de Minas e Energia, e articular o Plano Safra com incentivos à produção de biomassa"
+            }
+          ]
+        },
+        {
+          "text": "O candidato propõe apoiar a produção nacional de fertilizantes, com os minerais que o Brasil possui, como o potássio e o fosfato, para garantir a produção do campo com mais autonomia e proteger a mesa do brasileiro.",
+          "citations": [
+            {
+              "chunk_id": "4ff550673980b666",
+              "literal_excerpt": "apoiar a produção nacional de fertilizantes, com os minerais que o Brasil possui, como o potássio e o fosfato, para que a mesa do brasileiro não dependa do que acontece do outro lado do mundo."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "e4f8d759d62d439d",
+          "page": 53,
+          "section": "**BRASIL QUE CRESCE** > **Agronegócio e Campo**",
+          "text": "_o que alimenta o Brasil e o mundo, e sustenta o emprego da lavoura à cidade_\n\nO agro brasileiro é a garantia da nossa segurança alimentar: é ele que alimenta o país e boa parte do mundo. Para seguir cumprindo esse papel, precisa de\n\nprevisibilidade para produzir. Vamos **ampliar o Seguro Rural** e trazer ferramentas de **securitização e reorganização das dívidas** do setor, dando ao produtor o horizonte de mais de um ano que ele precisa para planejar. Vamos **ampliar a capacidade de armazenamento das safras** , para garantir melhores preços ao produtor e oferta contínua à população, e buscar **soluções diplomáticas eficazes** contra sanções dos Estados Unidos, da China e da Europa aos produtos nacionais.\n\nSegurança alimentar também é não depender do exterior para produzir. O Brasil importa a maior parte dos fertilizantes que usa, e essa dependência fragiliza o produtor e pressiona o preço da comida. Vamos **apoiar a produção nacional de fertilizantes** , aproveitando as reservas de minerais que o país possui, como o potássio e o fosfato, para que o campo brasileiro produza com mais autonomia e a mesa do brasileiro fique mais protegida."
+        },
+        {
+          "chunk_id": "c24bbf7ee4df650f",
+          "page": 55,
+          "section": "**BRASIL QUE CRESCE** > **Agronegócio e Campo**",
+          "text": "**outorgas** , cujo prazo médio hoje é de 24 meses, desenvolver **polos de irrigação no Matopiba e no semiárido nordestino** e expandir a **água de reuso** para os períodos de estiagem.\n\nVamos também transformar o campo em fonte de energia limpa. Vamos **implementar as metas do combustível sustentável de aviação previstas em lei a partir de 2027** , com coordenação permanente entre os ministérios da Agricultura e de Minas e Energia, e **articular o Plano Safra com incentivos à produção de biomassa** .\n\nVamos consolidar o Cadastro Ambiental Rural e ampliar o pagamento por serviços ambientais para conservação e restauração, de modo que o produtor que preserva a vegetação nativa e recupera áreas degradadas seja reconhecido como parceiro da conservação, e não como suspeito."
+        },
+        {
+          "chunk_id": "fa36246c2afb97e6",
+          "page": 27,
+          "section": "**BRASIL SEM FILA** > **Menos burocracia no campo**",
+          "text": "_licença, outorga e título de propriedade sem espera_\n\nNo campo, a burocracia tem custo direto sobre a produção de alimentos. Uma outorga de irrigação leva hoje, em média, 24 meses para ser concedida: são dois anos em que a terra produz menos do que poderia. E o pequeno produtor que não tem o título da sua terra não consegue crédito, não pode investir e não tem a segurança de que aquilo que ele trabalha é dele.\n\nVamos **simplificar as outorgas de irrigação** e **acelerar a regularização fundiária e a titulação do pequeno proprietário rural** , retomando o ritmo de titulação que o governo Bolsonaro já havia acelerado, como detalhado no\n\nBrasil que Cresce. Quem trabalha a terra vai ter o papel que prova que ela é sua."
+        },
+        {
+          "chunk_id": "3107ee56502fd0d3",
+          "page": 58,
+          "section": "**BRASIL QUE CRESCE** > **Meio ambiente: o ativo verde do Brasil**",
+          "text": "produtor que preserva e cumpre a legislação ambiental deve ser reconhecido como **parceiro da conservação** , não como suspeito. Garantiremos o **uso responsável e sustentável dos recursos naturais** , com segurança jurídica e respeito às peculiaridades de cada região, e faremos da **tecnologia, da assistência técnica, da capacitação e do crédito** os instrumentos que transformam conservação em desenvolvimento e renda. Preservar tem que compensar para quem preserva."
+        },
+        {
+          "chunk_id": "4ff550673980b666",
+          "page": 32,
+          "section": "**BRASIL MAIS BARATO** > **Comida mais barata na prateleira**",
+          "text": "Cada real economizado no frete é um real a menos no preço do arroz, do feijão e da carne. É assim que a produção do campo vira comida acessível na mesa da cidade.\n\nComida barata também é segurança alimentar: um país que produz o próprio alimento não fica refém do preço lá de fora. Hoje, porém, o Brasil importa a maior parte dos fertilizantes que usa para produzir, e quando o preço dispara no exterior, é a comida que encarece aqui dentro. Vamos **apoiar a produção nacional de fertilizantes, com os minerais que o Brasil possui** , como o potássio e o fosfato, para que a mesa do brasileiro não dependa do que acontece do outro lado do mundo. Garantir que o Brasil produza o que come é garantir comida na mesa a preço justo."
+        },
+        {
+          "chunk_id": "82e1d4a2fcab3c5e",
+          "page": 54,
+          "section": "**BRASIL QUE CRESCE** > **Agronegócio e Campo**",
+          "text": "A terra também precisa ter dono claro, e nós já provamos que sabemos entregar isso. No governo Bolsonaro, foram emitidos mais de 450 mil documentos de titulação de imóveis rurais, mais do que nos dez anos anteriores somados. Vamos retomar esse ritmo e promover **ampla regularização e titulação do pequeno proprietário rural** , para que quem trabalha a terra tenha o documento que prova que ela é sua, possa acessar crédito e investir com segurança. E traremos **segurança jurídica sólida, irreversível e sem margem para relativizações do direito de propriedade** , porque ninguém planta e investe no que teme perder.\n\nO campo também precisa de gente para trabalhar. Em muitas regiões, falta mão de obra para a lavoura, sobretudo nos períodos de colheita, enquanto milhões de brasileiros procuram uma oportunidade de trabalho e renda. Vamos aproximar as duas pontas, **com qualificação e intermediação que**\n\n**liguem quem busca trabalho a quem precisa de trabalhador no campo** . E vamos dar segurança a quem depende de um programa social para aceitar esse trabalho sem medo: quem consegue um emprego, ainda que temporário, poderá voltar ao benefício se precisar, como detalha o Brasil que Prospera. Assim, o trabalho no campo deixa de ser um risco para a família e passa a ser um caminho de renda e dignidade.\n\nNa irrigação, vamos **ampliar significativamente a área irrigada do país** , que hoje aproveita apenas uma fração do seu enorme potencial, **simplificar as**"
+        }
+      ]
+    },
+    "zema": {
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
+      "covered": true,
+      "statements": [
+        {
+          "text": "Ampliar o acesso dos produtores rurais a tecnologia e assistência técnica.",
+          "citations": [
+            {
+              "chunk_id": "b34ccac302a148dc",
+              "literal_excerpt": "Melhorar o ambiente econômico nacional para permitir que produtores acessem tecnologias modernas e ampliar a oferta de assistência técnica qualificada"
+            }
+          ]
+        },
+        {
+          "text": "Regularizar os títulos de propriedade em todas as regiões brasileiras.",
+          "citations": [
+            {
+              "chunk_id": "7a7af5bb44833526",
+              "literal_excerpt": "Estruturar um programa federal de apoio técnico aos estados e municípios para a regularização fundiária urbana e rural"
+            }
+          ]
+        },
+        {
+          "text": "Regularizar títulos de propriedades rurais.",
+          "citations": [
+            {
+              "chunk_id": "093221e47a17645d",
+              "literal_excerpt": "Priorizar a emissão ágil de títulos de propriedade rural para dar segurança aos proprietários"
+            }
+          ]
+        },
+        {
+          "text": "Facilitar a venda dos produtos do agro brasileiro com o mundo.",
+          "citations": [
+            {
+              "chunk_id": "4657bdcb72074c2e",
+              "literal_excerpt": "Abrir mercados com novos países e retirar barreiras que limitam o acesso do agro brasileiro ao comércio internacional"
+            }
+          ]
+        },
+        {
+          "text": "Promover a imagem internacional do agro brasileiro como responsável pela segurança alimentar, energética e ambiental do mundo.",
+          "citations": [
+            {
+              "chunk_id": "4383eb315f4542fc",
+              "literal_excerpt": "Promover ativamente os produtos brasileiros junto a governos e consumidores do mundo todo, destacando os avanços reais do agro em produtividade, sustentabilidade e rastreabilidade"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "b34ccac302a148dc",
+          "page": 44,
+          "section": "**_ROMEU ZEMA_** > IMPULSIONAR A PRODUTIVIDADE DA AGROINDÚSTRIA > **Ampliar o acesso dos produtores rurais a tecnologia e assistência técnica:**",
+          "text": "Melhorar o ambiente econômico nacional para permitir que produtores acessem tecnologias modernas e ampliar a oferta de assistência técnica qualificada, adotando medidas como o condicionamento dos repasses às EMATERs ao cumprimento de metas de produtividade para que os avanços do agro cheguem também aos pequenos e médios produtores."
+        },
+        {
+          "chunk_id": "3d79d73d8bc3b437",
+          "page": 1,
+          "section": "",
+          "text": "IMPLACAVEL Propostas concretas para os maiores problemas do país ����� ����������"
+        },
+        {
+          "chunk_id": "7a7af5bb44833526",
+          "page": 65,
+          "section": "**_ROMEU ZEMA_** > COMBATER FRAUDES E MELHORAR O FUNCIONAMENTO DOS PROGRAMAS SOCIAIS > GARANTIR QUE O BRASILEIRO MORE COM DIGNIDADE > **Regularizar os títulos de propriedade em todas as regiões brasileiras:**",
+          "text": "Estruturar um programa federal de apoio técnico aos estados e municípios para a regularização fundiária urbana e rural, garantindo a entrega de títulos de propriedade às famílias que vivem em residências ainda sem documentação por excesso de burocracia."
+        },
+        {
+          "chunk_id": "4383eb315f4542fc",
+          "page": 45,
+          "section": "**_ROMEU ZEMA_** > APROXIMAR O AGRONEGÓCIO E O MEIO AMBIENTE > **Fortalecer a imagem internacional do agro brasileiro como responsável pela segurança alimentar, energética e ambiental do mundo:**",
+          "text": "Promover ativamente os produtos brasileiros junto a governos e consumidores do mundo todo, destacando os avanços reais do agro em produtividade, sustentabilidade e rastreabilidade, com ênfase em tecnologias sustentáveis desenvolvidas no Brasil."
+        },
+        {
+          "chunk_id": "4657bdcb72074c2e",
+          "page": 44,
+          "section": "**_ROMEU ZEMA_** > IMPULSIONAR A PRODUTIVIDADE DA AGROINDÚSTRIA > **Facilitar a venda dos produtos do agro brasileiro com o mundo:**",
+          "text": "Abrir mercados com novos países e retirar barreiras que limitam o acesso do agro brasileiro ao comércio internacional , reconhecendo os padrões sanitários e ambientais adotados pelo setor produtivo nacional para acelerar suas exportações."
+        },
+        {
+          "chunk_id": "093221e47a17645d",
+          "page": 46,
+          "section": "**_ROMEU ZEMA_** > DEFENDER A PROPRIEDADE RURAL > **Regularizar títulos de propriedades rurais:**",
+          "text": "Priorizar a emissão ágil de títulos de propriedade rural para dar segurança aos proprietários e conferir maior clareza ao poder público sobre a situação das terras brasileiras."
+        }
+      ]
+    }
+  }
+}

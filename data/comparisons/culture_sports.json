@@ -1,0 +1,279 @@
+{
+  "theme": "culture_sports",
+  "theme_name": "Cultura e Esporte",
+  "description": "Fomento à produção cultural, patrimônio histórico, economia criativa, incentivo ao esporte de base e de alto rendimento e lazer.",
+  "generated_at": "2026-11-05T00:02:13.486832",
+  "model": "qwen2.5:7b-instruct",
+  "prompt_version": "1.0.0",
+  "candidates": {
+    "lula": {
+      "candidate_name": "Lula",
+      "party": "PT",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato Lula propõe fortalecer a cultura como um direito fundamental e vetor do desenvolvimento econômico e social, aperfeiçoando e implementando de forma transparente e democrática os principais instrumentos de fomento à cultura, como a Lei Aldir Blanc e a Lei Rouanet.",
+          "citations": [
+            {
+              "chunk_id": "c8757042b4a7c84d_67",
+              "literal_excerpt": "Os principais instrumentos de fomento – Lei Aldir Blanc e Lei Rouanet – serão aperfeiçoados e implementados de forma transparente e democrática, para apoiar todas as artes."
+            }
+          ]
+        },
+        {
+          "text": "Ele também planeja avançar na desconcentração regional e para todas as formas de manifestação cultural, fortalecendo a diversidade cultural e as instâncias de participação social na elaboração, desenvolvimento e acompanhamento das políticas culturais.",
+          "citations": [
+            {
+              "chunk_id": "c8757042b4a7c84d_67",
+              "literal_excerpt": "Para isto, serão ainda mais fortalecidas as instâncias de participação social na elaboração, desenvolvimento e acompanhamento das políticas culturais, como o Conselho Nacional de Política Cultural e os Comitês de Cultura Estaduais."
+            }
+          ]
+        },
+        {
+          "text": "O candidato também planeja fortalecer a proteção dos direitos autorais e da propriedade intelectual, especialmente na cultura digital, e trabalhar pela aprovação de lei do direito autoral em ambiente digital e a regulamentação da inteligência artificial.",
+          "citations": [
+            {
+              "chunk_id": "45ed2b73e02e1e6d_70",
+              "literal_excerpt": "Trabalharemos pela aprovação de lei do direito autoral em ambiente digital e a regulamentação da inteligência artificial, para que músicos, autores e artistas sejam pagos quando as plataformas usarem conteúdo brasileiro."
+            }
+          ]
+        },
+        {
+          "text": "Ele pretende estimular o empreendedorismo cultural, a inovação e a formação profissional para gerar empregos e ampliar oportunidades econômicas no setor cultural, incluindo a oferta de vagas em cursos técnicos e profissionalizantes de formação e qualificação artística.",
+          "citations": [
+            {
+              "chunk_id": "45ed2b73e02e1e6d_70",
+              "literal_excerpt": "Estimularemos o empreendedorismo cultural, a inovação e a formação profissional para gerar empregos e ampliar oportunidades econômicas no setor cultural, ampliando o acesso a crédito para iniciativas de economia criativa. Fomentaremos a oferta de vagas em cursos técnicos e profissionalizantes de formação e qualificação artística Técnica e Cultural."
+            }
+          ]
+        },
+        {
+          "text": "O candidato também planeja fortalecer a diplomacia cultural e a internacionalização da produção brasileira, ampliando a presença de artistas e obras nacionais no exterior e apoiando fazedores de cultura brasileiros em outros países e imigrantes no Brasil.",
+          "citations": [
+            {
+              "chunk_id": "45ed2b73e02e1e6d_70",
+              "literal_excerpt": "Continuaremos a fortalecer a diplomacia cultural e a internacionalização da produção brasileira, ampliando a presença de artistas e obras nacionais no exterior e apoiando fazedores de cultura brasileiros em outros países e imigrantes no Brasil."
+            }
+          ]
+        },
+        {
+          "text": "Ele também planeja sediar a Copa do Mundo de Futebol Feminino pela primeira vez na América do Sul, em 8 capitais brasileiras, com o objetivo de promover o Brasil no exterior e estimular a prática do futebol feminino no país.",
+          "citations": [
+            {
+              "chunk_id": "5a34d6fd858b3731_72",
+              "literal_excerpt": "Continuaremos trabalhando para o sucesso do evento, que ocorrerá em 8 capitais brasileiras, e que tem o potencial de promover ainda mais o Brasil no exterior, estimulando também a atividade turística. Sediar o evento terá também o efeito de estimular ainda mais a prática do futebol feminino no Brasil."
+            }
+          ]
+        },
+        {
+          "text": "O candidato Lula também planeja implementar a Universidade do Esporte, para formar quadros técnicos e democratizar o acesso ao esporte, além de instituir a rede nacional de pesquisa, inovação e tecnologia do esporte.",
+          "citations": [
+            {
+              "chunk_id": "5a34d6fd858b3731_72",
+              "literal_excerpt": "A Universidade do Esporte foi aprovada pelo Congresso Nacional. No próximo mandato, temos a tarefa de implementar a universidade, para formar quadros técnicos e democratizar o acesso ao esporte e instituiremos a rede nacional de pesquisa, inovação e tecnologia do esporte."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "bb030c29b5bf0237_66",
+          "page": 40,
+          "section": "Índice > **Gestão e Modernização do Estado** > **6. Ampliar o acesso à cultura e ao esporte como Vetores de Transformação Social**",
+          "text": "A cultura é elemento essencial da identidade nacional e uma das principais fontes de riqueza simbólica, social e econômica do Brasil. A diversidade cultural brasileira constitui patrimônio imaterial de valor inestimável, fortalece a cidadania, a coesão social a projeção internacional do país, impulsiona a economia e promove o desenvolvimento territorial.\n\nAs atividades de esporte também são expressões da cultura brasileira e instrumentos de desenvolvimento humano, inclusão social e dinamização econômica."
+        },
+        {
+          "chunk_id": "8775aa43b5dcb62e_73",
+          "page": 44,
+          "section": "Índice > **Esporte**",
+          "text": "No atual mandato, começamos a implantação de Arenas Brasil em todos os estados com o Novo PAC, apoiamos 500 unidades por todo o Brasil. Ampliaremos este apoio no novo mandato, para assegurar acesso às práticas esportivas em todo o território nacional.\n\nQueremos um país que reconheça a cultura, a economia criativa, e o esporte como forças estratégicas do desenvolvimento nacional, capazes de gerar trabalho, renda, inovação, pertencimento, qualidade de vida e desenvolvimento em todos os territórios brasileiros."
+        },
+        {
+          "chunk_id": "5a34d6fd858b3731_72",
+          "page": 43,
+          "section": "Índice > **Esporte**",
+          "text": "O atual governo Lula reconstruiu o papel do Estado nas políticas de esporte. Além da recriação do Ministério, com capacidade para formular e implementar políticas públicas eficazes, retomou políticas e reorganizou a legislação do setor, com a aprovação da Nova Lei de Incentivo ao Esporte e a Lei Geral do Esporte.\n\nO Bolsa Atleta teve o valor das bolsas reajustado pela primeira vez desde sua criação e alcançou o maior número de atletas da história – 11 mil contemplados em 2026. Vamos continuar ampliando e fortalecendo o programa, além de manter o patrocínio das empresas estatais para assegurar que no próximo ciclo olímpico e paralímpico avancemos ainda mais na conquista de bons resultados e medalhas. O esporte de alto rendimento continuará sendo apoiado no próximo mandato de Lula.\n\nNo próximo mandato, realizaremos a Copa do Mundo de Futebol Feminino, que ocorrerá pela primeira vez na América do Sul. Continuaremos trabalhando para o sucesso do evento, que ocorrerá em 8 capitais brasileiras, e que tem o potencial de promover ainda mais o Brasil no exterior, estimulando também a atividade turística. Sediar o evento terá também o efeito de estimular ainda mais a prática do futebol feminino no Brasil.\n\nA Universidade do Esporte foi aprovada pelo Congresso Nacional. No próximo mandato, temos a tarefa de implementar a universidade, para formar quadros técnicos e democratizar o acesso ao esporte e instituiremos a rede nacional de pesquisa, inovação e tecnologia do esporte.\n\n**43**"
+        },
+        {
+          "chunk_id": "6d8fd29756b46262_1",
+          "page": 3,
+          "section": "Índice",
+          "text": "|**DIRETRIZES**<br>**PARA**<br>**O**<br>**PROGRAMA**<br>**DE**<br>**TRANSFORMAÇÃO**<br>**DO**|**BRASIL:**|\n|---|---|\n|**UM PAÍS SOBERANO, DEMOCRÁTICO, DESENVOLVIDO SUSTENTÁVEL E CRIATIVO .......................**|**.............. 6**|\n|**COMPROMISSO COM O PROJETO DE NAÇÃO ....................................................................................**|**..............6**|\n|1. FORTALECER A DEMOCRACIA, A PARTICIPAÇÃO SOCIAL E MODERNIZAR O ESTADO .................................|................. 15|\n|2. COMBATER AS DESIGUALDADES ............................................................................................................................................................|...................18|\n|3. PROTEGER A VIDA COM UMA SEGURANÇA PÚBLICA MAIS EFICIENTE E INTEGRADA ...............................|.................26|\n|4. GARANTIR O DIREITO À EDUCAÇÃO PARA TRANSFORMAR VIDAS E O PAÍS .........................................................|.................30|\n|5. FORTALECER A SAÚDE COM EQUIDADE, INOVAÇÃO E SOBERANIA .............................................................................|.................34|\n|6. AMPLIAR O ACESSO À CULTURA E AO ESPORTE COMO VETORES DE TRANSFORMAÇÃO SOCIAL .|.................40|\n|7. FORTALECER O DIREITO À CIDADE ..........................................................................................................................................................|..................44|\n|8. PROMOVER UMA ECONOMIA MAIS SUSTENTÁVEL, PRODUTIVA E DIGITAL, PARA TODAS E TODOS|................47|\n|9. SEGURANÇA ALIMENTAR E PRODUÇÃO AGRÍCOLA .................................................................................................................|.................58|"
+        },
+        {
+          "chunk_id": "c8757042b4a7c84d_67",
+          "page": 40,
+          "section": "Índice > **Cultura**",
+          "text": "A cultura é uma dimensão estratégica da nossa luta pela democracia, pela soberania, pela justiça social e pela sustentabilidade ambiental. A cultura é o campo privilegiado da disputa de valores, visões de mundo e o lócus onde fermentarão as condições necessárias para a consolidação de um projeto de nação que considere todos os brasileiros e brasileiras e que seja sustentável em relação à natureza.\n\nO governo Lula reposicionou a cultura, restabelecendo o diálogo com a sociedade e fortalecendo a cooperação federativa. A recriação do Ministério da Cultura foi um dos passos fundamentais para reafirmar a cultura como um direito fundamental e vetor do desenvolvimento econômico e social. Aprovamos a Lei do Sistema Nacional de Cultura e modernizamos todos os instrumentos de fomento. Os recursos para financiar as atividades culturais nunca foram tão expressivos.\n\nNo quarto mandato do presidente Lula, vamos dar sequência à revolução na política de fomento à cultura brasileira. Os principais instrumentos de fomento – Lei Aldir Blanc e Lei Rouanet – serão aperfeiçoados e implementados de forma\n\n**40**\n\ntransparente e democrática, para apoiar todas as artes. Vamos avançar ainda mais na desconcentração regional e para todas as formas de manifestação cultural, fortalecendo nossa diversidade cultural. Para isto, serão ainda mais fortalecidas as instâncias de participação social na elaboração, desenvolvimento e acompanhamento das políticas culturais, como o Conselho Nacional de Política Cultural e os Comitês de Cultura Estaduais."
+        },
+        {
+          "chunk_id": "45ed2b73e02e1e6d_70",
+          "page": 42,
+          "section": "Índice > **Cultura**",
+          "text": "Ao mesmo tempo, fortaleceremos a proteção dos direitos autorais e da propriedade intelectual. Na cultura digital, ampliaremos as condições de criação, produção e difusão, com acesso a tecnologias e plataformas. Trabalharemos pela aprovação de lei do direito autoral em ambiente digital e a regulamentação da inteligência artificial, para que músicos, autores e artistas sejam pagos quando as plataformas usarem conteúdo brasileiro. Quem cria não pode ser o único a não ganhar.\n\nContinuaremos a fortalecer a diplomacia cultural e a internacionalização da produção brasileira, ampliando a presença de artistas e obras nacionais no exterior e apoiando fazedores de cultura brasileiros em outros países e imigrantes no Brasil.\n\nEstimularemos o empreendedorismo cultural, a inovação e a formação profissional para gerar empregos e ampliar oportunidades econômicas no setor cultural, ampliando o acesso a crédito para iniciativas de economia criativa. Fomentaremos a oferta de vagas em cursos técnicos e profissionalizantes de formação e qualificação artística Técnica e Cultural.\n\nSancionamos o Marco Legal dos Games, que reconhece e equipara os games a criações culturais. Com isto, esta importante indústria passa a acessar os mecanismos de fomento da Lei Rouanet e da Lei do Audiovisual. Criamos uma classificação específica para o setor na CNAE e, em março/2026, incluímos o setor na Classificação Brasileira de Ocupações, para incentivar a formalização dos gamers. Seguiremos apoiando este setor estratégico, um braço da economia criativa, que gera emprego, em especial para jovens, e projeção internacional, que pode mobilizar investimentos bilionários no país.\n\n**42**"
+        }
+      ]
+    },
+    "flavio-bolsonaro": {
+      "candidate_name": "Flávio Bolsonaro",
+      "party": "PL",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe aperfeiçoar as bolsas esportivas e trazer a iniciativa privada para o patrocínio, em parceria com clubes, faculdades e universidades, além de incentivar o uso de tecnologia e ciência de dados por meio de editais para confederações e clubes.",
+          "citations": [
+            {
+              "chunk_id": "95ae203951682fe7",
+              "literal_excerpt": "vamos aperfeiçoar as bolsas esportivas e, sobretudo, trazer a iniciativa privada para o patrocínio, em parceria com clubes, faculdades e universidades. Vamos incentivar o uso de tecnologia e ciência de dados por meio de editais para confederações e clubes"
+            }
+          ]
+        },
+        {
+          "text": "O candidato defende a proteção do esporte feminino, assegurando que a categoria feminina, da base ao alto rendimento, seja disputada por atletas do sexo feminino, protegendo a mulher e a lisura da competição de agendas ideológicas.",
+          "citations": [
+            {
+              "chunk_id": "95ae203951682fe7",
+              "literal_excerpt": "Vamos assegurar que a categoria feminina, da base ao alto rendimento, seja disputada por atletas do sexo feminino, protegendo a mulher e a lisura da competição de agendas ideológicas."
+            }
+          ]
+        },
+        {
+          "text": "O candidato propõe criar o Programa Escola de Campeões, com parcerias públicoprivadas para levar o esporte competitivo às escolas, além de fomentar a inclusão de pessoas com deficiência pelo esporte, com detecção de talentos paralímpicos desde a base e mais autonomia para as entidades paralímpicas.",
+          "citations": [
+            {
+              "chunk_id": "84f847c105cf1bd1",
+              "literal_excerpt": "Vamos criar o Programa Escola de Campeões, com parcerias públicoprivadas para levar o esporte competitivo às escolas, muito além da aula de educação física: times escolares, treinos no contraturno e competições municipais e estaduais."
+            },
+            {
+              "chunk_id": "84f847c105cf1bd1",
+              "literal_excerpt": "Vamos fomentar a inclusão de pessoas com deficiência pelo esporte, com detecção de talentos paralímpicos desde a base e mais autonomia para as entidades paralímpicas, tratando o paradesporto como via de reabilitação, inserção profissional e superação."
+            }
+          ]
+        },
+        {
+          "text": "No âmbito da cultura, o candidato propõe a preservação do patrimônio histórico, aperfeiçoamento das leis de incentivo, corrigindo distorções e favorecendo o desenvolvimento de outros polos regionais, valorizando as tradições brasileiras e levando a arte para perto do público em todo o país, sem subordiná-la a agendas políticas.",
+          "citations": [
+            {
+              "chunk_id": "7a46394d422de94e",
+              "literal_excerpt": "O Brasil tem uma formação única. A miscigenação e a construção de um país de imigrantes e de múltiplas culturas são motivos de orgulho, e é essa memória que celebraremos, com a preservação do nosso patrimônio histórico, dos centros históricos às obras e acervos que contam quem somos, hoje deteriorados por falta de cuidado."
+            },
+            {
+              "chunk_id": "7a46394d422de94e",
+              "literal_excerpt": "Na Cultura, valorizaremos as tradições brasileiras e aperfeiçoaremos as leis de incentivo, corrigindo distorções e favorecendo o desenvolvimento de outros polos regionais. Com isso, alcançaremos os artistas de grande mérito artístico, porém de pouca projeção, hoje esquecidos pelo modelo atual. Levaremos a arte para perto do público em todo o país, sem subordiná-la a agendas políticas, nos norteando pela transparência, pela liberdade de expressão e pela distinção entre cultura e entretenimento comercial."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "95ae203951682fe7",
+          "page": 40,
+          "section": "**BRASIL QUE PREPARA** > **Esporte que forma**",
+          "text": "No **alto rendimento** , vamos aperfeiçoar as **bolsas esportivas** e, sobretudo, trazer a **iniciativa privada para o patrocínio** , em parceria com clubes, faculdades e universidades. Vamos incentivar o uso de **tecnologia e ciência de dados** por meio de editais para confederações e clubes, e fortalecer a preparação para os Jogos Olímpicos e Paralímpicos com foco em eficiência e parceria com o setor privado.\n\nO esporte feminino foi criado justamente para dar às mulheres um espaço de competição justo. Vamos protegê-lo. Nos últimos anos, confederações internacionais reviram suas regras ao reconhecer que atletas que não nasceram do sexo feminino mantêm, mesmo após tratamento hormonal, vantagens de envergadura, densidade óssea e musculatura que a mulher não\n\ntem como equiparar. Permitir essa desigualdade é punir justamente a atleta que treina a vida inteira, abre mão da família e se dedica ao alto rendimento. **Vamos assegurar que a categoria feminina, da base ao alto rendimento, seja disputada por atletas do sexo feminino** , protegendo a mulher e a lisura da competição de agendas ideológicas."
+        },
+        {
+          "chunk_id": "7a46394d422de94e",
+          "page": 41,
+          "section": "**BRASIL QUE PREPARA** > **Cultura que valoriza nossas raízes**",
+          "text": "_menos concentração, mais Brasil na cultura_\n\nO Brasil tem uma formação única. A miscigenação e a construção de um país de imigrantes e de múltiplas culturas são motivos de orgulho, e é essa memória que celebraremos, com a **preservação do nosso patrimônio histórico** , dos centros históricos às obras e acervos que contam quem somos, hoje deteriorados por falta de cuidado.\n\nNa Cultura, valorizaremos as tradições brasileiras e **aperfeiçoaremos as leis de incentivo, corrigindo distorções e favorecendo o desenvolvimento de outros polos regionais** . Com isso, alcançaremos os artistas de grande mérito artístico, porém de pouca projeção, hoje esquecidos pelo modelo atual. Levaremos a arte para perto do público em todo o país, sem subordiná-la a agendas políticas, nos norteando pela transparência, pela liberdade de expressão e pela distinção entre cultura e entretenimento comercial."
+        },
+        {
+          "chunk_id": "84f847c105cf1bd1",
+          "page": 40,
+          "section": "**BRASIL QUE PREPARA** > **Esporte que forma**",
+          "text": "_quadra cheia é sala de aula cheia_\n\nO esporte é uma das ferramentas mais poderosas que existem para formar um jovem, e uma das mais desperdiçadas pelo poder público. Ele ensina disciplina, resiliência, trabalho em equipe e mérito, tira a criança da rua e do celular, dá saúde ao corpo e à mente e, para alguns, abre a porta de uma profissão. Nós tratamos o esporte como o que ele é: instrumento de liberdade individual, disciplina, superação e oportunidade real, com foco na formação de caráter e na saúde mental do jovem. E, para chegar a mais gente, vamos romper com a dependência do dinheiro público centralizado, ampliando as parcerias com a iniciativa privada, os estados e os municípios.\n\nVamos criar o **Programa Escola de Campeões** , com parcerias públicoprivadas para levar o esporte competitivo às escolas, muito além da aula de educação física: times escolares, treinos no contraturno e competições municipais e estaduais. O programa é também uma **arma contra a evasão escolar e a repetência** : o aluno que treina, que joga pelo time da escola e que sonha com a próxima competição é o aluno que continua estudando. A quadra puxa a sala de aula.\n\nVamos fomentar a inclusão de pessoas com deficiência pelo esporte, com detecção de talentos paralímpicos desde a base e mais autonomia para as entidades paralímpicas, tratando o paradesporto como via de reabilitação, inserção profissional e superação."
+        },
+        {
+          "chunk_id": "260b0abacb700daf",
+          "page": 10,
+          "section": "**APRESENTAÇÃO** > **A jornada do cidadão**",
+          "text": "<!-- Start of picture text -->\npatriménio<br>Conquista<br>Brasil que Prospera<br>Ferramentas<br>Brasil que Prepara<br>Renda<br>Brasil Mais Barato<br>Tempo<br>Brasil sem Fila<br>Protegao<br>Brasil sem Medo<br>Fortalecer as mulheres é fortalecer a familia<br>Brasil por Elas, presente em toda a jornada<br>O pais que sustenta a subida<br>\\ _ Brasil que Cresce: infraestrutura, energia, agro, tecnologia e o Brasil no mundo J<br>Regras estaveis Contas em ordem<br>Brasil que Cumpre a Constituic¢éo Brasil que Nao Volta Atras<br><!-- End of picture text -->"
+        },
+        {
+          "chunk_id": "47fcb5f74d8caa3c",
+          "page": 59,
+          "section": "**BRASIL QUE CRESCE** > **Turismo: uma vocação que rende**",
+          "text": "_o que o Brasil tem de sobra e aproveita de menos_\n\nO Brasil tem no turismo uma vocação natural e uma de suas maiores riquezas: praias, florestas, patrimônio histórico e cultural, festas e belezas que o mundo inteiro quer conhecer. Mesmo assim, aproveitamos apenas uma fração desse potencial. Toda a infraestrutura que este plano já prevê, dos aeroportos e rodovias às ferrovias, como o Trem do Nordeste, trabalha a favor do turismo: são as vias que levam o visitante mais longe, com mais facilidade e menor custo. Vamos somar a isso a promoção do destino Brasil e a valorização das\n\nvocações de cada região, para que o turismo gere renda e emprego, sobretudo nas cidades do interior e nas regiões que mais precisam de oportunidade.\n\nMas nada disso se sustenta sem segurança. Um país que quer receber o turista, brasileiro e estrangeiro, precisa ser um país seguro, porque ninguém visita, investe ou volta a um lugar onde não se sente protegido. Por isso as ações do Brasil sem Medo, prioridade deste plano, são também a base para o turismo florescer: segurança e turismo caminham juntos."
+        },
+        {
+          "chunk_id": "d616befd7ba71c0a",
+          "page": 35,
+          "section": "**BRASIL QUE PREPARA** > **Ensinar de verdade**",
+          "text": "**Apoiamos a escola em tempo integral** , para que a criança tenha mais tempo de aprendizado, reforço e atividades formativas, e não fique entregue à própria sorte no contraturno. Manteremos as escolas abertas nas férias com o **Escola**\n\n**nas Férias** , oferecendo esporte, arte, música e literatura em vez de deixar a criança ociosa. E onde faltar vaga na rede pública, a família receberá um **voucher educacional** para matricular o filho em outra escola, porque a prioridade é a criança aprender, não a defesa de um sistema que falhou com ela."
+        }
+      ]
+    },
+    "zema": {
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe apoiar estados e municípios na estruturação de rotas culturais, gastronômicas e patrimoniais que integrem cultura, turismo e economia criativa como vetores de desenvolvimento regional.",
+          "citations": [
+            {
+              "chunk_id": "2842848b6f3ecd47",
+              "literal_excerpt": "Apoiar estados e municípios na estruturação de rotas culturais, gastronômicas e patrimoniais que integrem cultura, turismo e economia criativa como vetores de desenvolvimento regional, com apoio técnico federal, redução de barreiras regulatórias e protagonismo do setor privado na atração de investimentos e na gestão das iniciativas."
+            }
+          ]
+        },
+        {
+          "text": "O candidato defende a cultura e o turismo como ativos econômicos importantes, destacando a indústria criativa e o turismo como geradores de emprego e renda.",
+          "citations": [
+            {
+              "chunk_id": "aff8611b2a802618",
+              "literal_excerpt": "A cultura é a expressão da liberdade e da identidade do brasileiro, e o turismo é a porta pela qual o Brasil se apresenta ao mundo. Juntos, formam um dos maiores ativos econômicos do país. A indústria criativa já representa 3,59% do PIB, movimenta cerca de R$393 bilhões por ano e emprega 1,26 milhão de profissionais formais. O turismo movimenta R$207 bilhões, mas ainda representa menos de 2% do PIB em um país com praias, florestas, parques e patrimônio histórico capazes de atrair investimentos e visitantes de todo o mundo."
+            }
+          ]
+        },
+        {
+          "text": "O candidato propõe modernizar a gestão de instituições federais ligadas à cultura, fortalecendo sua capacidade técnica, sua transparência e sua atuação na realização e atração de investimentos para equipamentos e eventos culturais.",
+          "citations": [
+            {
+              "chunk_id": "6e8a902313a24d97",
+              "literal_excerpt": "Modernizar a gestão de instituições federais ligadas à cultura, fortalecendo sua capacidade técnica, sua transparência e sua atuação na realização e atração de investimentos para equipamentos e eventos culturais."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "2842848b6f3ecd47",
+          "page": 70,
+          "section": "**_ROMEU ZEMA_** > GERAR EMPREGO E RENDA POR MEIO DA CULTURA > **Tratar a cultura como vetor de desenvolvimento econômico:**",
+          "text": "Apoiar estados e municípios na estruturação de rotas culturais, gastronômicas e patrimoniais que integrem cultura, turismo e economia criativa como vetores de desenvolvimento regional, com apoio técnico federal, redução de barreiras regulatórias e protagonismo do setor privado na atração de investimentos e na gestão das iniciativas."
+        },
+        {
+          "chunk_id": "aff8611b2a802618",
+          "page": 69,
+          "section": "**_ROMEU ZEMA_** > CUIDAR DO BRASILEIRO POR MEIO DO ESPORTE > CULTURA E TURISMO",
+          "text": "A cultura é a expressão da liberdade e da identidade do brasileiro, e o turismo é a porta pela qual o Brasil se apresenta ao mundo. Juntos, formam um dos maiores ativos econômicos do país. A indústria criativa já representa 3,59% do PIB, movimenta cerca de R$393 bilhões por ano e emprega 1,26 milhão de profissionais formais. O turismo movimenta R$207 bilhões, mas ainda representa menos de 2% do PIB em um país com praias, florestas, parques e patrimônio histórico capazes de atrair investimentos e visitantes de todo o mundo.\n\nMesmo assim, o Brasil insiste em tratar a cultura como bandeira ideológica e o turismo como pauta secundária. O resultado aparece dos dois lados: o patrimônio é negligenciado, o financiamento é ineficiente e mal direcionado, com a Lei Rouanet concentrando renúncias fiscais em grandes produtores que poderiam se sustentar por conta própria, enquanto mecanismos como a Lei Aldir Blanc ampliam a dependência do orçamento público sem avaliação de resultados.\n\nQuanto ao turismo, o Brasil recebe apenas 6,7 milhões de turistas internacionais por ano, número irrisório comparado aos 45 milhões do México ou aos 32 milhões da Tailândia, enquanto quase metade dos parques nacionais brasileiros permanecem fechados ou sem controle de visitação."
+        },
+        {
+          "chunk_id": "2dc6a03588c34bdd",
+          "page": 67,
+          "section": "**_ROMEU ZEMA_** > PROTEGER AS PESSOAS EM SITUAÇÃO DE VULNERABILIDADE > ESPORTE",
+          "text": "O Brasil lidera o Global Soft Power Index, na categoria de esportes. Contudo, faltam gestão eficiente e incentivos adequados para transformar esses investimentos em bem-estar para a população e preparar o país para a alta performance. O problema começa na forma como os recursos públicos são usados. Em 2024, 74% da verba do Ministério do Esporte veio de emendas parlamentares, distribuídas sem critério de qualidade do gasto ou alinhamento com uma agenda nacional de esporte. Da mesma forma, programas como o Bolsa Atleta e a Lei de Incentivo ao Esporte movimentam mais de R$1 bilhão por ano, mas poderiam gerar mais resultados.\n\nAlém disso, a gestão do esporte no Brasil segue desconectada de uma estratégia clara de uso do esporte como meio para alcançar objetivos sociais relevantes. O governo mantém cerca de 66% das escolas públicas sem quadra esportiva, e a falta de integração entre as políticas de esporte e saúde agrava o problema, em um país em que 40% da população adulta é insuficientemente ativa e, por isso , mais suscetível a doenças provocadas por sedentarismo."
+        },
+        {
+          "chunk_id": "ace15ff8443a673e",
+          "page": 67,
+          "section": "**_ROMEU ZEMA_** > PROTEGER AS PESSOAS EM SITUAÇÃO DE VULNERABILIDADE > ESPORTE > USAR O ESPORTE COMO MOTOR DE DESENVOLVIMENTO > **Atrair investimentos privados para desenvolver o esporte nacional e gerar empregos:**",
+          "text": "Ampliar a capacidade de confederações e federações esportivas de atrair investimentos privados, gerar empregos e dinamizar as economias locais, reduzindo a dependência de subsídios públicos nas áreas em que o esporte tem potencial para captação privada."
+        },
+        {
+          "chunk_id": "fdc08c483ffdf0e6",
+          "page": 69,
+          "section": "**_ROMEU ZEMA_** > CUIDAR DO BRASILEIRO POR MEIO DO ESPORTE > CULTURA E TURISMO",
+          "text": "A conta é paga pelo país inteiro: patrimônio que se perde, identidade que se enfraquece e bilhões em oportunidades que não se convertem em emprego e renda. Cultura e turismo não podem seguir reféns do Estado e da ideologia. É preciso protegê-los como patrimônio e atividade econômica, destravar o investimento privado, profissionalizar a gestão e usar esses setores para gerar emprego, renda e projeção do Brasil no mundo. Para isso, apresentamos soluções em cinco eixos centrais:"
+        },
+        {
+          "chunk_id": "6e8a902313a24d97",
+          "page": 70,
+          "section": "**_ROMEU ZEMA_** > PROTEGER O PATRIMÔNIO HISTÓRICO E CULTURAL > **Melhorar a governança dos organismos nacionais de cultura:**",
+          "text": "Modernizar a gestão de instituições federais ligadas à cultura, fortalecendo sua capacidade técnica, sua transparência e sua atuação na realização e atração de investimentos para equipamentos e eventos culturais."
+        }
+      ]
+    }
+  }
+}

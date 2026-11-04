@@ -1,0 +1,174 @@
+{
+  "theme": "human_rights_minorities",
+  "theme_name": "Direitos Humanos e Minorias",
+  "description": "Promoção da igualdade, combate ao racismo e à violência contra a mulher, direitos de povos indígenas e pessoas com deficiência.",
+  "generated_at": "2026-11-05T00:06:42.738517",
+  "model": "qwen2.5:7b-instruct",
+  "prompt_version": "1.0.0",
+  "candidates": {
+    "lula": {
+      "candidate_name": "Lula",
+      "party": "PT",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato Lula propõe a proteção dos povos indígenas, garantindo a demarcação e desintrusão de terras, e assegurando políticas de educação indígena fundamentadas no respeito à autonomia dos povos indígenas, na interculturalidade, no multilinguismo e nas formas próprias de produção e difusão de conhecimentos. Além disso, ele planeja implantar a Universidade Indígena e manter esforços para a elevação da qualidade de vida e da preservação dos direitos dos povos indígenas, com atenção especial aos yanomamis.",
+          "citations": [
+            {
+              "chunk_id": "42443d112dd92084_33",
+              "literal_excerpt": "Persistiremos, assegurando que as políticas de educação escolar indígena estejam fundamentadas no respeito à autonomia dos povos indígenas, na interculturalidade, no multilinguismo e nas formas próprias de produção e difusão de conhecimentos. Vamos implantar plenamente a Universidade Indígena, criada em 2026."
+            }
+          ]
+        },
+        {
+          "text": "O candidato Lula reafirma o compromisso com a dignidade humana, democracia e inclusão, promovendo a igualdade de direitos para todas as pessoas, independentemente de origem, raça, etnia, gênero, orientação sexual, idade, crença ou condição social.",
+          "citations": [
+            {
+              "chunk_id": "e7477cec66160cb8_42",
+              "literal_excerpt": "Um país em que todas as pessoas, independentemente de origem, raça, etnia, gênero, orientação sexual, idade, crença ou condição social, possam desenvolver plenamente seu potencial e viver com dignidade."
+            }
+          ]
+        },
+        {
+          "text": "Ele também destaca a importância do combate às desigualdades por meio da justiça tributária, valorização do salário-mínimo, inclusão produtiva, educação, saúde e programas de transferência de renda.",
+          "citations": [
+            {
+              "chunk_id": "f0eb4ef388cfa26d_30",
+              "literal_excerpt": "O combate às desigualdades requer justiça tributária, fortalecimento do Estado de bem-estar social, valorização do salário-mínimo, inclusão produtiva, educação, saúde, programas eficientes de transferência de renda."
+            }
+          ]
+        },
+        {
+          "text": "O candidato Lula planeja manter, aperfeiçoar e ampliar as políticas de proteção social para quem mais necessita, incluindo a reorganização das redes de proteção para enfrentar a violência contra as mulheres e o fomento à autonomia das mulheres.",
+          "citations": [
+            {
+              "chunk_id": "f0eb4ef388cfa26d_30",
+              "literal_excerpt": "Reorganizamos as redes de proteção para enfrentar a violência contra as mulheres e de fomento à autonomia das mulheres."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "42443d112dd92084_33",
+          "page": 20,
+          "section": "Índice > **Gestão e Modernização do Estado** > **2. Combater as desigualdades**",
+          "text": "Reafirmamos igualmente o compromisso com a proteção dos povos indígenas, de seus territórios, culturas e modos de vida. Persistiremos, garantindo proteção a seus territórios, com ações para demarcação e desintrusão de terras sempre que necessárias. Persistiremos, assegurando que as políticas de educação escolar indígena estejam fundamentadas no respeito à autonomia dos povos indígenas, na interculturalidade, no multilinguismo e nas formas próprias de produção e difusão de conhecimentos. Vamos implantar plenamente a Universidade Indígena, criada em 2026. Manteremos nossos esforços para a elevação da qualidade de vida e da preservação dos direitos de todos os povos, com atenção especial aos yanomamis, submetidos na gestão anterior a um verdadeiro genocídio, cuja\n\n**20**\n\nreversão dos impactos ainda está em curso. A saúde indígena continuará merecendo atenção diferenciada, com os indígenas tendo participação efetiva em sua gestão.\n\nEnquanto as mulheres continuarem sendo discriminadas e vítimas de violência, o Brasil não será o país que queremos. É preciso ampliar as políticas de proteção às mulheres, combater o machismo, o sexismo e o feminicídio, promover a autonomia econômica, assegurar igualdade de oportunidades e garantir os direitos sexuais e reprodutivos."
+        },
+        {
+          "chunk_id": "e7477cec66160cb8_42",
+          "page": 26,
+          "section": "Índice > **Gestão e Modernização do Estado** > **2. Combater as desigualdades**",
+          "text": "Queremos um país que enfrente as desigualdades por meio da justiça tributária, da valorização do trabalho, da proteção social e da universalização do acesso à educação, à saúde, à renda e aos demais direitos fundamentais. Um país em que todas as pessoas, independentemente de origem, raça, etnia, gênero, orientação sexual, idade, crença ou condição social, possam desenvolver plenamente seu potencial e viver com dignidade. Um Brasil comprometido com a dignidade humana, democrático e inclusivo, que combata todas as formas de discriminação e assegure os direitos das mulheres, da população negra, dos povos indígenas e quilombolas, da população LGBTQIAP+, das pessoas com deficiência, dos povos do campo, das águas e das florestas, com amplo respeito às liberdades e aos direitos humanos."
+        },
+        {
+          "chunk_id": "f0eb4ef388cfa26d_30",
+          "page": 18,
+          "section": "Índice > **Gestão e Modernização do Estado** > **2. Combater as desigualdades**",
+          "text": "O combate às desigualdades requer justiça tributária, fortalecimento do Estado de bem-estar social, valorização do salário-mínimo, inclusão produtiva, educação, saúde, programas eficientes de transferência de renda. Por isso, devemos manter, aperfeiçoar e ampliar as políticas de proteção social para quem mais necessita.\n\n**18**\n\nEsse processo exige políticas públicas transversais e intersetoriais que enfrentem suas causas estruturais. Desde 2023, avançamos muito na reconstrução e criação de políticas para combater as desigualdades. Recriamos e expandimos o Bolsa Família. Reinstituímos a política de valorização do salário-mínimo, que assegurou ganhos reais para trabalhadores, aposentados e beneficiários do BPC. Reorganizamos o Estado para que segmentos historicamente excluídos voltassem a ter canais de interlocução. Voltamos a assegurar aos povos e comunidades tradicionais – indígenas, quilombolas e ribeirinhos – seus direitos, inclusive em relação a seus territórios. Reorganizamos as redes de proteção para enfrentar a violência contra as mulheres e de fomento à autonomia das mulheres. Aprovamos a reforma tributária do consumo e isentamos de imposto de renda todos os que ganham até R$ 5.000, compromisso assumido na campanha de 2022, marcos do início do processo de redução da regressividade do sistema tributário brasileiro."
+        },
+        {
+          "chunk_id": "bac6a8bdac2e0b08_48",
+          "page": 29,
+          "section": "Índice > **Gestão e Modernização do Estado** > **3. Proteger a vida com uma segurança pública mais eficiente e integrada**",
+          "text": "Reforçaremos a prevenção, a inteligência, a investigação e a repressão qualificada aos crimes financeiros e cibernéticos, assegurando a proteção dos direitos no ambiente digital. As ações priorizarão o combate à exploração sexual de crianças e adolescentes, à violência contra mulheres e pessoas LGBTQIAP+, ao racismo, às fraudes bancárias eletrônicas, aos crimes de alta tecnologia, aos crimes de ódio e aos delitos cibernéticos praticados contra o Estado brasileiro ou de caráter transnacional.\n\nFortaleceremos as políticas de prevenção à violência com foco na proteção da juventude negra e da expansão de programas de mediação comunitária e justiça restaurativa em parceria com estados e municípios. Apoiaremos e disseminaremos metodologias bem-sucedidas de prevenção da violência e promoção de direitos, inspiradas em experiências municipais e estaduais, fortalecendo a presença do Estado nos territórios mais vulneráveis.\n\n**29**\n\nConsolidaremos uma política migratória humanista e estratégica, assegurando a plena implementação da Política Nacional de Migrações, Refúgio e Apatridia (PNMRA), o acolhimento digno de migrantes e refugiados, o combate à xenofobia e a ampliação do acesso a direitos e serviços públicos."
+        },
+        {
+          "chunk_id": "c8fa8633bf3a8ad2_31",
+          "page": 19,
+          "section": "Índice > **Gestão e Modernização do Estado** > **2. Combater as desigualdades**",
+          "text": "Os indicadores mostram que avançamos. O índice de Gini, que mede o grau de desigualdade de renda, chegou ao menor patamar histórico. O Brasil alcançou, pela primeira vez na história, o nível de muito alto desenvolvimento humano, segundo o PNUD, e saímos do Mapa da Fome, segundo a FAO. Fizemos muito, mas há muito ainda a fazer para alcançarmos um Brasil mais igualitário.\n\nManteremos o combate ao racismo no centro de nossa estratégia de desenvolvimento, pois não é possível compreender nem superar as desigualdades brasileiras sem enfrentar a questão racial como dimensão estruturante da sociedade.\n\nVamos continuar engajados na implementação das deliberações da 5a Conferência Nacional de Promoção da Igualdade Racial (V CONAPIR), realizada em 2025, após um intervalo de sete anos. Avançaremos ainda mais na regulamentação do Estatuto da Igualdade Racial para a consolidação da equidade como política de Estado. As políticas de fomento à participação da população negra no funcionalismo público, especialmente nos espaços superiores da gestão governamental, terão continuidade, alinhadas à política de cotas no serviço público que aprimoramos no atual mandato.\n\nCom a política de cotas, a universidade brasileira mudou de rosto: entre os\n\n**19**\n\nestudantes de graduação que declaram cor ou raça, 45,5% identificam-se como pretos, pardos ou indígenas, e três em cada quatro ingressantes vêm da escola pública. Neste mandato, a política de cotas foi aperfeiçoada, com a inclusão de reserva para quilombolas."
+        },
+        {
+          "chunk_id": "a0ebd7dea050df0e_23",
+          "page": 14,
+          "section": "Índice > **COMPROMISSO COM O PROJETO DE NAÇÃO**",
+          "text": "Para produzir desenvolvimento, essas potencialidades precisam ser articuladas com planejamento democrático, inteligência estratégica e soberania nacional. Precisam estar integradas ao combate às discriminações, condição essencial para o desenvolvimento democrático do Brasil. Precisam caminhar junto com a reafirmação de nossa luta pela redução de todas as dimensões da desigualdade. Precisa assegurar a defesa da vida, garantindo segurança para a população brasileira.\n\nFizemos muito, e é preciso fazer ainda mais. E é por isso que queremos continuar governando o Brasil, porque a tarefa de realizar as reformas estruturais necessárias para o país atingir um novo patamar de civilidade e implementar um verdadeiro projeto nacional de desenvolvimento segue em curso.\n\n**14**"
+        }
+      ]
+    },
+    "flavio-bolsonaro": {
+      "candidate_name": "Flávio Bolsonaro",
+      "party": "PL",
+      "covered": false,
+      "statements": [],
+      "sources": []
+    },
+    "zema": {
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe garantir aos indígenas o direito de trabalhar e prosperar com o seu trabalho, regulamentando atividades econômicas nas suas terras.",
+          "citations": [
+            {
+              "chunk_id": "9f348d034a847c5b",
+              "literal_excerpt": "Garantir às comunidades indígenas o pleno direito de exploração econômica de suas terras, permitindo e regulamentando o exercício de atividades como agricultura, pecuária, extrativismo e turismo."
+            }
+          ]
+        },
+        {
+          "text": "O candidato defende a integração de políticas de primeira infância em diferentes setores, visando aprimorar a qualidade e o acesso à educação infantil.",
+          "citations": [
+            {
+              "chunk_id": "d0b56d5252eed026",
+              "literal_excerpt": "Coordenar uma estratégia nacional de integração da educação, saúde, assistência social e segurança pública pela primeira infância, apoiando estados e municípios com metas compartilhadas, integração de dados e acompanhamento permanente dos resultados."
+            },
+            {
+              "chunk_id": "3cdd101444d79eb4",
+              "literal_excerpt": "Aumentar o acesso à educação infantil, especialmente para famílias mais vulneráveis, por meio do fortalecimento das redes públicas e de parcerias com entidades privadas e comunitárias, com e sem fins lucrativos, priorizando a expansão com qualidade, a transparência no uso dos recursos e metas claras de atendimento, aprendizagem e desenvolvimento."
+            }
+          ]
+        },
+        {
+          "text": "O candidato aborda a proteção dos mais vulneráveis, incluindo crianças, idosos e pessoas com deficiência, visando combater a violência doméstica e o feminicídio.",
+          "citations": [
+            {
+              "chunk_id": "55d1983b8a9198c7",
+              "literal_excerpt": "A violência doméstica e o feminicídio seguem em patamares inaceitáveis."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "3d79d73d8bc3b437",
+          "page": 1,
+          "section": "",
+          "text": "IMPLACAVEL Propostas concretas para os maiores problemas do país ����� ����������"
+        },
+        {
+          "chunk_id": "d0b56d5252eed026",
+          "page": 51,
+          "section": "**_ROMEU ZEMA_** > OFERECER A MELHOR PRIMEIRA INFÂNCIA A TODAS AS CRIANÇAS > **Integrar as políticas de primeira infância de diferentes setores de forma coordenada e eficiente:**",
+          "text": "Coordenar uma estratégia nacional de integração da educação, saúde, assistência social e segurança pública pela primeira infância, apoiando estados e municípios com metas compartilhadas, integração de dados e acompanhamento permanente dos resultados."
+        },
+        {
+          "chunk_id": "55d1983b8a9198c7",
+          "page": 62,
+          "section": "**_ROMEU ZEMA_** > COMBATER AS INTERFERÊNCIAS EXCESSIVAS SOBRE O SETOR DA SAÚDE > DESENVOLVIMENTO SOCIAL",
+          "text": "Por fim, o Brasil ainda falha em proteger quem está mais exposto ao risco. Crianças, idosos e pessoas com deficiência dependem de uma rede de amparo que, na prática, muitas vezes não garante segurança e dignidade. A violência doméstica e o feminicídio seguem em patamares inaceitáveis.\n\nEnfrentar esse conjunto de problemas exige uma agenda que conecte proteção social, inclusão produtiva e moradia digna, além de serviços públicos capazes de proteger os mais vulneráveis. O assistencialismo sem uma porta de saída não resolve os problemas do país. O Brasil precisa de políticas que ofereçam uma oportunidade de autonomia, geração de renda e superação da pobreza. Por isso, para acabar com a pobreza no Brasil de forma definitiva, apresentamos soluções em cinco eixos centrais:"
+        },
+        {
+          "chunk_id": "3cdd101444d79eb4",
+          "page": 50,
+          "section": "**_ROMEU ZEMA_** > OFERECER A MELHOR PRIMEIRA INFÂNCIA A TODAS AS CRIANÇAS > **Ampliar a oferta de vagas em creches e pré-escolas com foco em qualidade e acesso, priorizando parcerias com o setor privado:**",
+          "text": "Aumentar o acesso à educação infantil, especialmente para famílias mais vulneráveis, por meio do fortalecimento das redes públicas e de parcerias com entidades privadas e comunitárias, com e sem fins lucrativos, priorizando a expansão com qualidade, a transparência no uso dos recursos e metas claras de atendimento, aprendizagem e desenvolvimento."
+        },
+        {
+          "chunk_id": "9f348d034a847c5b",
+          "page": 25,
+          "section": "**_ROMEU ZEMA_** > AMPLIAR A LIBERDADE DE TRABALHO > **Garantir aos indígenas o direito de trabalhar e prosperar com o seu trabalho:**",
+          "text": "Garantir às comunidades indígenas o pleno direito de exploração econômica de suas terras, permitindo e regulamentando o exercício de atividades como agricultura, pecuária, extrativismo e turismo."
+        },
+        {
+          "chunk_id": "5d95e0ccbd5ea6c7",
+          "page": 40,
+          "section": "**_ROMEU ZEMA_** > FORTALECER A GESTÃO POR RESULTADOS FOCADA NO CIDADÃO > **Aprimorar de forma contínua as políticas públicas:**",
+          "text": "Ampliar e dar consequência às avaliações de impacto das políticas públicas e programas governamentais, aplicando avaliações ex-ante e ex-post para todas as políticas e condicionando o orçamento aos resultados, visando expandir o que funciona e reformular ou encerrar o que não entrega."
+        }
+      ]
+    }
+  }
+}

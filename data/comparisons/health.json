@@ -1,0 +1,271 @@
+{
+  "theme": "health",
+  "theme_name": "Saúde",
+  "description": "Políticas públicas de saúde, Sistema Único de Saúde (SUS), hospitais, atenção primária, vacinação e profissionais de saúde.",
+  "generated_at": "2026-11-02T16:05:19.810225",
+  "model": "qwen2.5:7b-instruct",
+  "prompt_version": "1.0.0",
+  "candidates": {
+    "lula": {
+      "candidate_name": "Lula",
+      "party": "PT",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O SUS será fortalecido com a continuidade de ações iniciais, como a expansão do terceiro turno nos serviços de saúde e a ampliação de mutirões de atendimento.",
+          "citations": [
+            {
+              "chunk_id": "220a2752968fad20_61",
+              "literal_excerpt": "A expansão do terceiro turno nos serviços de saúde, o reforço das Carretas da Saúde e dos mutirões de atendimento seguirão como estratégias centrais para ampliar a oferta de consultas, exames e cirurgias em todo o país."
+            }
+          ]
+        },
+        {
+          "text": "A modernização tecnológica será continuada, com investimentos em equipamentos de alta tecnologia e serviços inteligentes.",
+          "citations": [
+            {
+              "chunk_id": "220a2752968fad20_61",
+              "literal_excerpt": "Continuaremos investindo para garantir à rede pública equipamentos modernos e em número suficiente para atender a população. Será nossa diretriz continuar ampliando e modernizando equipamentos de hemodinâmica, tomografia, ressonância magnética, radioterapia, PET-CT e salas completas de cirurgias, policlínicas e hospitais, investimentos já iniciados pelo Novo PAC. A modernização tecnológica iniciada no atual governo terá continuidade, com mais salas telessaúde, telecirurgia, cirurgia robótica e serviços e hospitais inteligentes."
+            }
+          ]
+        },
+        {
+          "text": "A atenção básica será fortalecida com a construção de novas unidades de saúde e a qualificação das equipes de saúde, especialmente as multiprofissionais.",
+          "citations": [
+            {
+              "chunk_id": "a33d1795585add8d_56",
+              "literal_excerpt": "Renovamos e ampliamos a frota do SAMU, doando 2.994 ambulâncias para estados e municípios. Seguiremos mantendo o apoio à expansão e qualificação das equipes de saúde da família, em especial as equipes multiprofissionais, que serão peça central no cuidado à uma população que envelhece com velocidade."
+            }
+          ]
+        },
+        {
+          "text": "A saúde das mulheres será priorizada, com a ampliação do acesso a exames e tratamentos, incluindo o diagnóstico precoce de cânceres e a distribuição gratuita de métodos contraceptivos modernos.",
+          "citations": [
+            {
+              "chunk_id": "8f365ef371436484_63",
+              "literal_excerpt": "Continuaremos reforçando a cobertura de exames e tratamento, incluindo o diagnóstico precoce dos cânceres de mama e do colo do útero, bem como os cuidados para mulheres que sofrem de endometriose e outras condições ginecológicas crônicas. Fortaleceremos o planejamento reprodutivo ampliando o acesso a métodos contraceptivos modernos e de longa duração, a serem distribuídos gratuitamente no SUS, como fizemos com o Implanom."
+            }
+          ]
+        },
+        {
+          "text": "O SUS será fortalecido com a integração de serviços, regulação do sistema, ampliação da rede hospitalar e equipamentos para reduzir filas de espera.",
+          "citations": [
+            {
+              "chunk_id": "274591848973cd96_60",
+              "literal_excerpt": "Começamos a enfrentar, no atual mandato, com o Agora tem Especialistas, um dos maiores desafios da saúde pública brasileira – garantir o acesso à atenção especializada, com qualidade e agilidade. Começamos a atuar de forma firme na integração entre serviços, na regulação do sistema, na ampliação da rede hospitalar e de equipamentos para reduzir filas para exames e tratamentos especializados."
+            }
+          ]
+        },
+        {
+          "text": "A inovação e a soberania no setor de saúde serão promovidas através da articulação com empresas nacionais e universidades, bem como do fortalecimento da pesquisa e desenvolvimento de insumos farmacêuticos.",
+          "citations": [
+            {
+              "chunk_id": "23c1b018f5d5810b_65",
+              "literal_excerpt": "Aprovamos a lei que institui a Estratégia Nacional de Saúde do Complexo Econômico-Industrial da Saúde. E, no próximo mandato, seguiremos mobilizando instituições públicas de saúde em articulação com empresas nacionais comprometidas com a inovação e com universidades e institutos de pesquisa. Continuaremos aperfeiçoando os instrumentos das PDPs para ampliar a absorção tecnológica, a inovação e o fortalecimento da indústria nacional. Fortaleceremos a pesquisa e o desenvolvimento de insumos farmacêuticos ativos (IFAS) a partir da biodiversidade brasileira, com destaque para o potencial da Amazônia, e ampliaremos o sequenciamento genômico voltado ao estudo de variantes associadas à resistência ou à susceptibilidade a doenças infecciosas e crônicas."
+            }
+          ]
+        },
+        {
+          "text": "A vacinação será mantida como prioridade, com ações nas escolas e a incorporação de novas vacinas ao calendário do SUS.",
+          "citations": [
+            {
+              "chunk_id": "1674950176e4e673_59",
+              "literal_excerpt": "A vacinação nas escolas seguirá como eixo prioritário para recuperar coberturas vacinais e avançar na prevenção de doenças e no controle de diferentes tipos de câncer, com destaque para o HPV. Fortaleceremos a vacinação contra a dengue para toda a população brasileira elegível, bem como a vacinação contra o Vírus Sincicial Respiratório (VSR), principal causador de bronquiolite em crianças pequenas. Continuaremos incorporando novas vacinas ao calendário do SUS, como fizemos com a Pneumo 20, para crianças e com a bronquiolite, para gestantes."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "a33d1795585add8d_56",
+          "page": 34,
+          "section": "Índice > **Gestão e Modernização do Estado** > **5. Fortalecer a saúde com equidade, inovação e soberania**",
+          "text": "Com Lula, o SUS voltou a estar ao lado do povo brasileiro. A atenção básica, como eixo estruturante do sistema, foi apoiada na expansão de serviços e na modernização e ampliação da infraestrutura. Na atenção especializada, começamos a enfrentar o desafio da redução do tempo de espera por consultas e tratamentos. Buscamos ampliar e democratizar o acesso a medicamentos e incorporar novas tecnologias ao sistema. Combatemos o negacionismo, defendendo a ciência e a vida, recuperando as coberturas vacinais.\n\nAvançamos muito, mas o SUS é um sistema que requer contínua evolução para assegurar, de fato, o direito universal à saúde. Este compromisso orientará as políticas a serem implementadas no novo mandato.\n\nNa atenção básica, com o Novo PAC, apoiamos a construção de 2.734 unidades básicas de saúde e adquirimos e distribuímos 10 mil combos com equipamentos. Renovamos e ampliamos a frota do SAMU, doando 2.994 ambulâncias para estados e municípios.\n\nSeguiremos mantendo o apoio à expansão e qualificação das equipes de saúde\n\n**34**\n\nda família, em especial as equipes multiprofissionais, que serão peça central no cuidado à uma população que envelhece com velocidade. Fortaleceremos instrumentos de indução e de financiamento para adoção de parâmetros de qualidade no atendimento, em especial em territórios de maior vulnerabilidade social."
+        },
+        {
+          "chunk_id": "220a2752968fad20_61",
+          "page": 37,
+          "section": "Índice > **Gestão e Modernização do Estado** > **5. Fortalecer a saúde com equidade, inovação e soberania**",
+          "text": "As ações do Agora Tem Especialistas serão ainda mais impulsionadas. A expansão do terceiro turno nos serviços de saúde, o reforço das Carretas da Saúde e dos mutirões de atendimento seguirão como estratégias centrais para ampliar a oferta de consultas, exames e cirurgias em todo o país. Daremos continuidade à parceria com hospitais privados para assegurar, em troca de créditos financeiros ou de dívidas, a oferta de exames e cirurgias para o SUS.\n\nContinuaremos investindo para garantir à rede pública equipamentos modernos e em número suficiente para atender a população. Será nossa diretriz continuar ampliando e modernizando equipamentos de hemodinâmica, tomografia,\n\n**37**\n\nressonância magnética, radioterapia, PET-CT e salas completas de cirurgias, policlínicas e hospitais, investimentos já iniciados pelo Novo PAC. A modernização tecnológica iniciada no atual governo terá continuidade, com mais salas telessaúde, telecirurgia, cirurgia robótica e serviços e hospitais inteligentes.\n\nAprimoraremos ainda mais a regulação do acesso à atenção especializada, garantindo maior transparência das filas e utilizando inteligência artificial, com fila única digital e ordenada pelo risco clínico, com transporte sanitário em todas as regiões de saúde."
+        },
+        {
+          "chunk_id": "274591848973cd96_60",
+          "page": 37,
+          "section": "Índice > **Gestão e Modernização do Estado** > **5. Fortalecer a saúde com equidade, inovação e soberania**",
+          "text": "Começamos a enfrentar, no atual mandato, com o Agora tem Especialistas, um dos maiores desafios da saúde pública brasileira – garantir o acesso à atenção especializada, com qualidade e agilidade. Começamos a atuar de forma firme na integração entre serviços, na regulação do sistema, na ampliação da rede hospitalar e de equipamentos para reduzir filas para exames e tratamentos especializados.\n\nOs resultados do Agora tem Especialistas mostram que o caminho está correto. Em 2025, foram 15 milhões de cirurgias, maior volume na história do SUS; 31,4 milhões de consultas e 45 milhões de exames, 141% e 40% a mais que em 2022, respectivamente. Em 52 municípios de 21 estados, as filas de espera foram zeradas para procedimentos de saúde da mulher, exames de imagem e oftalmologia.\n\nCom o Novo PAC, fizemos um investimento inédito na infraestrutura e equipamentos do SUS: 15 hospitais regionais e 13 universitários, 101 policlínicas, 60 máquinas de diagnóstico por imagem (ressonância magnética e tomografia), 146 kits de cirurgia geral e oftalmológica, 70 equipamentos para radioterapia e 3.300 veículos para transporte sanitária, mais uma novidade desse mandato."
+        },
+        {
+          "chunk_id": "8f365ef371436484_63",
+          "page": 38,
+          "section": "Índice > **Gestão e Modernização do Estado** > **5. Fortalecer a saúde com equidade, inovação e soberania**",
+          "text": "Permaneceremos comprometidos com a saúde integral das mulheres em todas as fases da vida. Continuaremos reforçando a cobertura de exames e tratamento, incluindo o diagnóstico precoce dos cânceres de mama e do colo do útero, bem como os cuidados para mulheres que sofrem de endometriose e outras condições ginecológicas crônicas. Fortaleceremos o planejamento reprodutivo ampliando o acesso a métodos contraceptivos modernos e de longa duração, a serem distribuídos gratuitamente no SUS, como fizemos com o Implanom. Fortaleceremos, também, o Programa Dignidade Menstrual, com acesso aos insumos essenciais para a saúde menstrual – absorventes e medicamentos. A maternidade segura continuará sendo um compromisso central do SUS, com\n\n**38**\n\nintensificação da redução da mortalidade materna e atenção específica para mulheres negras, que seguem as mais afetadas por óbitos evitáveis. O acesso oportuno ao parto, especialmente para mulheres de áreas rurais, do campo, da floresta e das águas também será fortalecido. Fortaleceremos o Samu para atuação integrada com a Rede Alyne, as casas de gestantes próximas às maternidades, ambulância perinatal e enfermeiras obstétricas na Amazônia Legal."
+        },
+        {
+          "chunk_id": "23c1b018f5d5810b_65",
+          "page": 39,
+          "section": "Índice > **Gestão e Modernização do Estado** > **5. Fortalecer a saúde com equidade, inovação e soberania**",
+          "text": "Aprovamos a lei que institui a Estratégia Nacional de Saúde do Complexo Econômico-Industrial da Saúde. E, no próximo mandato, seguiremos mobilizando instituições públicas de saúde em articulação com empresas nacionais comprometidas com a inovação e com universidades e institutos de pesquisa. Continuaremos aperfeiçoando os instrumentos das PDPs para ampliar a absorção tecnológica, a inovação e o fortalecimento da indústria nacional. Fortaleceremos a pesquisa e o desenvolvimento de insumos farmacêuticos ativos (IFAS) a partir da biodiversidade brasileira, com destaque para o potencial da Amazônia, e ampliaremos o sequenciamento genômico voltado ao estudo de variantes associadas à resistência ou à susceptibilidade a doenças infecciosas e crônicas.\n\n**39**\n\nA saúde é um direito de todos os brasileiros e brasileiras e um investimento estratégico para um Brasil soberano. Nosso compromisso com o fortalecimento do SUS público e universal é inalienável."
+        },
+        {
+          "chunk_id": "1674950176e4e673_59",
+          "page": 36,
+          "section": "Índice > **Gestão e Modernização do Estado** > **5. Fortalecer a saúde com equidade, inovação e soberania**",
+          "text": "Desde o primeiro dia do mandato, buscamos reverter o negacionismo em relação às vacinas e retomar a elevada cobertura vacinal que diferenciava, para melhor, o Brasil de grande parte do resto do mundo. O retrocesso foi revertido e ampliamos a cobertura em 15 das 16 principais vacinas infantis. A UNICEF mostrou que o Brasil foi o país que registrou um dos maiores avanços mundiais na recuperação da cobertura vacinal infantil entre 2023 e 2025.\n\nVamos manter todos os esforços para continuar ampliando o acesso e a adesão da população à vacinação em todo o território nacional, com campanhas nacionais e ações em locais de fácil acesso e grande visibilidade.\n\nA vacinação nas escolas seguirá como eixo prioritário para recuperar coberturas vacinais e avançar na prevenção de doenças e no controle de diferentes tipos de câncer, com destaque para o HPV. Fortaleceremos a vacinação contra a dengue\n\n**36**\n\npara toda a população brasileira elegível, bem como a vacinação contra o Vírus Sincicial Respiratório (VSR), principal causador de bronquiolite em crianças pequenas. Continuaremos incorporando novas vacinas ao calendário do SUS, como fizemos com a Pneumo 20, para crianças e com a bronquiolite, para gestantes."
+        }
+      ]
+    },
+    "flavio-bolsonaro": {
+      "candidate_name": "Flávio Bolsonaro",
+      "party": "PL",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O plano de governo do candidato Flávio Bolsonaro prevê a digitalização do SUS.",
+          "citations": [
+            {
+              "chunk_id": "d5a84682f20a4ccc",
+              "literal_excerpt": "Digitalização do SUS ............................................................. 26"
+            }
+          ]
+        },
+        {
+          "text": "O plano também prevê a ampliação do acesso a exames preventivos.",
+          "citations": [
+            {
+              "chunk_id": "35a439e02f688520",
+              "literal_excerpt": "Vamos ainda **ampliar o acesso a exames preventivos**"
+            }
+          ]
+        },
+        {
+          "text": "A proposta inclui o Programa de Atendimento aos Idosos, com atendimento facilitado e adequado a quem envelhece.",
+          "citations": [
+            {
+              "chunk_id": "35a439e02f688520",
+              "literal_excerpt": "Vamos criar o **Programa de Atendimento aos Idosos** , com atendimento facilitado e adequado a quem envelhece, para que o idoso não enfrente o mesmo percurso cansativo de sempre para se cuidar."
+            }
+          ]
+        },
+        {
+          "text": "O plano também menciona a prontuário eletrônico único.",
+          "citations": [
+            {
+              "chunk_id": "d5a84682f20a4ccc",
+              "literal_excerpt": "Prontuário eletrônico único ............................................. 25"
+            }
+          ]
+        },
+        {
+          "text": "A proposta inclui a telessaúde, que permite atendimento remoto.",
+          "citations": [
+            {
+              "chunk_id": "f3b9a41f1ef9f829",
+              "literal_excerpt": "Telessaúde ................................................................................ 38"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "d5a84682f20a4ccc",
+          "page": 7,
+          "section": "**ÍNDICE TEMÁTICO** > |**PACTO FEDERATIVO**| > **SAÚDE**",
+          "text": "|Agendamento ágil por inteligência artificial ............. 26|\n|---|\n|Digitalização do SUS ............................................................. 26|\n|Exames preventivos ............................................................. 37|\n|Horários ociosos da rede privada .................................. 37|\n|Hospitais universitários federais - modernização .. 37|\n|Imunização ............................................................................... 37|\n|Prevenção ................................................................................. 38|\n|Programa de atendimento aos idosos .......................... 37|\n|Prontuário eletrônico único ............................................. 25|\n|Remédio à domicílio ............................................................. 38|\n|Saúde da família ..................................................................... 37|\n|Saúde mental ........................................................................... 39|\n|Tabela SUS - Correção ......................................................... 37|\n|Telessaúde ................................................................................ 38<br>**GURANÇA JURÍDICA**|\n|Estado responsável ............................................................... 50|\n|Licenciamento Ambiental .................................................. 49|\n|Modernizar marcos regulatórios .................................... 50|\n|Negociado sobre o legislado ............................................. 44|"
+        },
+        {
+          "chunk_id": "35a439e02f688520",
+          "page": 37,
+          "section": "**BRASIL QUE PREPARA** > **Saúde que cuida antes de a doença chegar**",
+          "text": "_prevenir custa pouco; tratar tarde custa caro, e às vezes custa a vida_\n\nA saúde é a base de tudo o que este capítulo promete: criança doente não aprende, adulto doente não trabalha, e uma família com um enfermo grave vê o orçamento e os planos ruírem juntos. O Brasil sem Fila já trata de acabar com a espera e digitalizar o atendimento. Aqui, o compromisso é complementar: garantir que o brasileiro chegue ao médico e, mais do que isso, que cuide da saúde antes de adoecer.\n\nVamos garantir as condições para que seja possível a **correção efetiva da tabela SUS** . A lei de reajuste já existe, mas, presa ao orçamento, não enfrentou a defasagem que asfixia hospitais, santas casas e clínicas, sobretudo no interior. Vamos assegurar uma remuneração que cubra o custo real do atendimento, para que o dinheiro público seja justo com quem atende e o cidadão tenha atendimento até onde hoje falta. Vamos **ampliar a Estratégia Saúde da Família** , levando o cuidado para perto de casa, e criar o **Programa de Atendimento aos Idosos** , com atendimento facilitado e adequado a quem envelhece, para que o idoso não enfrente o mesmo percurso cansativo de sempre para se cuidar. Vamos ainda **ampliar o acesso a exames preventivos** e manter a **imunização e o incentivo à produção nacional de vacinas** , porque prevenir é sempre mais barato e mais humano do que tratar tarde."
+        },
+        {
+          "chunk_id": "14840fdbb9cd3f67",
+          "page": 5,
+          "section": "**ÍNDICE TEMÁTICO** > |**ECONOMIA**|",
+          "text": "|Agências reguladoras ........................................................... 69|\n|Avaliação de políticas públicas ........................................ 71|\n|CAIXA – banco da prosperidade ...................................... 46|\n|Combate à corrupção ........................................................... 70|\n|Dívida Pública .................................................................. 33, 71|\n|Equilíbrio fiscal ....................................................................... 71|\n|Estatais - Lei das Estatais ................................................... 70|\n|Estatais - recrutamento profissional ............................. 70|\n|Financiamento para infraestrutura ............................... 50|\n|Ganha, Ganha ........................................................................... 46|\n|Inflação no centro da meta ................................................ 33|\n|Minerais críticos ..................................................................... 55|\n|Orientação financeira ................................................... 19, 33|\n|Profissionalização da gestão pública ............................ 69|\n|Programa Nacional de Desestatização ......................... 70|\n|Redução de impostos .................................................... 30, 71|\n|Redução do custo do trabalho .......................................... 43|\n|Reforma Administrativa ..................................................... 69|\n|Reforma Tributária ........................................................ 30, 71|\n|Reformulação das regras fiscais ...................................... 71|\n|Revisão normativa infralegal ........................................... 69|\n|Tesouraço ................................................................................. 68|\n|Transparência ......................................................................... 71|"
+        },
+        {
+          "chunk_id": "f3b9a41f1ef9f829",
+          "page": 7,
+          "section": "**ÍNDICE TEMÁTICO** > |**PACTO FEDERATIVO**| > **TECNOLOGIA, INOVAÇÃO E ESTADO DIGITAL**",
+          "text": "|100% dos serviços públicos digitalizados .................. 25|\n|---|\n|Bônus de internet .................................................................. 18|\n|Conectividade - expansão .................................................. 24|\n|Digitalização do SUS ............................................................. 26|\n|Estratégia Nacional de Inteligência Artificial ............ 56|\n|Identidade digital única ...................................................... 25|\n|Inteligência artificial a serviço do cidadão ................. 25|\n|Internet - pacotes de conexão .......................................... 24|\n|Liberdade de criar e inovar ............................................... 56|\n|Patentes globais de IA .......................................................... 56|\n|Produtores de tecnologia ................................................... 56|\n|Proteção de dados ................................................................. 57|\n|Telessaúde ................................................................................ 38|"
+        },
+        {
+          "chunk_id": "afdfd9d1b96b834b",
+          "page": 6,
+          "section": "**ÍNDICE TEMÁTICO** > |**EMPREENDEDORISMO**| > **GESTÃO PÚBLICA**",
+          "text": "|100% dos serviços públicos digitalizados .................. 25|\n|---|\n|Agências reguladoras .......................................................... 69|\n|Combate à corrupção ........................................................... 70|\n|Corte de Ministérios ............................................................. 69|\n|Processo orçamentário ....................................................... 69|\n|Profissionalização da gestão pública ............................ 69|\n|Redução de despesas ........................................................... 69|\n|Reforma Administrativa ..................................................... 69|\n|Revisão normativa infralegal ........................................... 69|\n|Tesouraço ................................................................................. 68<br>**OSOS**|\n|Aplicativo de companhia e alerta ................................... 25|\n|Casa segura para envelhecer ............................................ 39|\n|Emprego .................................................................................... 44|\n|Instituições de longa permanência ................................ 39|\n|Programa de atendimento aos idosos .......................... 37|\n|Rede Nacional de Cuidado ................................................. 21|"
+        },
+        {
+          "chunk_id": "a10324c666617d43",
+          "page": 3,
+          "section": "**SUMÁRIO**",
+          "text": "|**ÍNDICE TEMÁTICO ................................................................................................................................................................ 5**|\n|---|\n|SAÚDE DIGITAL E PRONTUÁRIO ELETRÔNICO ÚNICO............................................................................................................................ 25|\n|INSSSEM FILA........................................................................................................................................................................................... 26|\n|DESBUROCRATIZAÇÃO PARA QUEM EMPREENDE.................................................................................................................................. 27|\n|MENOS BUROCRACIA NO CAMPO.............................................................................................................................................................. 27|\n|**BRASIL MAIS BARATO ....................................................................................................................................................... 29**|\n|MENOS IMPOSTO NO QUE VOCÊ CONSOME............................................................................................................................................. 30|\n|CONTA DE LUZ MAIS SIMPLES E MAIS BARATA....................................................................................................................................... 31|\n|COMIDA MAIS BARATA NA PRATELEIRA.................................................................................................................................................. 31|"
+        }
+      ]
+    },
+    "zema": {
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
+      "covered": true,
+      "statements": [
+        {
+          "text": "Fortalecer a Estratégia de Saúde da Família, de forma conectada à saúde digital, como porta de entrada do sistema de saúde, ampliando sua cobertura para que mais brasileiros tenham atendimento perto de casa e garantindo que os programas de vacinação alcancem todo o território nacional.",
+          "citations": [
+            {
+              "chunk_id": "13aac86fb44510ec",
+              "literal_excerpt": "Fortalecer a Estratégia de Saúde da Família, de forma conectada à saúde digital"
+            }
+          ]
+        },
+        {
+          "text": "Garantir acesso a internet de qualidade em todas as unidades públicas de saúde do país, para que o prontuário eletrônico, a telemedicina e os sistemas de gestão funcionem de forma efetiva.",
+          "citations": [
+            {
+              "chunk_id": "eda2d600a69033bd",
+              "literal_excerpt": "Garantir acesso a internet de qualidade em todas as unidades públicas de saúde do país"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "56860efad7c8a0ce",
+          "page": 60,
+          "section": "**_ROMEU ZEMA_** > GARANTIR ATENDIMENTO RÁPIDO E HUMANIZADO EM CLÍNICAS E HOSPITAIS PÚBLICOS > **Reduzir o tempo das filas dos atendimentos por meio de integração com clínicas e hospitais privados:**",
+          "text": "Reduzir as filas e o tempo de espera no SUS por meio de parcerias com clínicas e hospitais privados para realização de consultas, exames e cirurgias, com metas claras de atendimentos e qualidade dos serviços, aproveitando a capacidade ociosa dessas unidades de saúde privadas."
+        },
+        {
+          "chunk_id": "d0b56d5252eed026",
+          "page": 51,
+          "section": "**_ROMEU ZEMA_** > OFERECER A MELHOR PRIMEIRA INFÂNCIA A TODAS AS CRIANÇAS > **Integrar as políticas de primeira infância de diferentes setores de forma coordenada e eficiente:**",
+          "text": "Coordenar uma estratégia nacional de integração da educação, saúde, assistência social e segurança pública pela primeira infância, apoiando estados e municípios com metas compartilhadas, integração de dados e acompanhamento permanente dos resultados."
+        },
+        {
+          "chunk_id": "13aac86fb44510ec",
+          "page": 58,
+          "section": "**_ROMEU ZEMA_** > CUIDAR DO BRASILEIRO ANTES DE A DOENÇA CHEGAR > **Ampliar a cobertura da atenção primária por meio da Estratégia de Saúde da Família e de programas de vacinação:**",
+          "text": "Fortalecer a Estratégia de Saúde da Família, de forma conectada à saúde digital, como porta de entrada do sistema de saúde, ampliando sua cobertura para que mais brasileiros tenham atendimento perto de casa e garantindo que os programas de vacinação alcancem todo o território nacional."
+        },
+        {
+          "chunk_id": "d3d876adab75fae2",
+          "page": 59,
+          "section": "**_ROMEU ZEMA_** > CUIDAR DO BRASILEIRO ANTES DE A DOENÇA CHEGAR > **Promover hábitos saudáveis entre a população para reduzir doenças:**",
+          "text": "Fortalecer a promoção de hábitos saudáveis, como atividade física, alimentação equilibrada, cuidado com a saúde mental e redução do consumo de álcool e tabaco, por meio de campanhas de conscientização e da integração entre as políticas de saúde, educação e assistência social, reduzindo o custo do sistema público no longo prazo."
+        },
+        {
+          "chunk_id": "aab06e702417b2b7",
+          "page": 59,
+          "section": "**_ROMEU ZEMA_** > GARANTIR ATENDIMENTO RÁPIDO E HUMANIZADO EM CLÍNICAS E HOSPITAIS PÚBLICOS > **Melhorar a coordenação e integração entre as unidades de urgência, clínicas especializadas e hospitais de diferentes municípios:**",
+          "text": "Organizar a rede de saúde de forma regionalizada, integrando unidades de urgência, clínicas especializadas e hospitais de diferentes municípios, com apoio de sistemas de inteligência artificial para otimizar a gestão das filas e direcionar cada paciente ao serviço mais adequado às suas necessidades."
+        },
+        {
+          "chunk_id": "eda2d600a69033bd",
+          "page": 58,
+          "section": "**_ROMEU ZEMA_** > ATRAIR E FORMAR AS MELHORES MENTES PARA A ECONOMIA DO FUTURO > SAÚDE > TRANSFORMAR A SAÚDE BRASILEIRA EM UMA SAÚDE DIGITAL > **Melhorar a conectividade nas unidades de saúde de todo o Brasil:**",
+          "text": "Garantir acesso a internet de qualidade em todas as unidades públicas de saúde do país, para que o prontuário eletrônico, a telemedicina e os sistemas de gestão funcionem de forma efetiva."
+        }
+      ]
+    }
+  }
+}
