@@ -10,7 +10,7 @@ from democracia.classify.dataset import load_indexed_chunks, load_theme_taxonomy
 from democracia.classify.model import load_heads
 from democracia.classify.train import create_synthetic_training_data, train_classifier_heads
 from democracia.indexing.embed import Embedder
-from democracia.indexing.store import upsert_chunks
+from democracia.indexing.store import get_client, get_collection, update_chunks_metadata
 from democracia.schemas import Chunk
 from democracia.settings import PROJECT_ROOT, settings
 
@@ -53,13 +53,33 @@ def apply_classification(
     if not target_chunks:
         return 0
 
-    own_embedder = False
-    if embedder is None:
-        embedder = Embedder(settings.embed_model, fp16=True)
-        own_embedder = True
+    client = get_client()
+    collection = get_collection(client)
 
-    texts_to_embed = [c.embedding_text or c.text for c in target_chunks]
-    embeddings_np = embedder.encode_documents(texts_to_embed, batch_size=32)
+    target_ids = [c.chunk_id for c in target_chunks]
+    id_to_embedding: dict[str, list[float]] = {}
+    batch_size = 1000
+    for i in range(0, len(target_ids), batch_size):
+        batch_ids = target_ids[i : i + batch_size]
+        res = collection.get(ids=batch_ids, include=["embeddings"])
+        docs_embeddings = res.get("embeddings")
+        if docs_embeddings is not None and len(docs_embeddings) > 0:
+            for cid, emb in zip(res["ids"], docs_embeddings, strict=False):
+                id_to_embedding[cid] = emb
+
+    missing_chunks = [c for c in target_chunks if c.chunk_id not in id_to_embedding]
+    own_embedder = False
+    if missing_chunks:
+        if embedder is None:
+            embedder = Embedder(settings.embed_model, fp16=True)
+            own_embedder = True
+        texts_to_embed = [c.embedding_text or c.text for c in missing_chunks]
+        encoded = embedder.encode_documents(texts_to_embed, batch_size=32)
+        for c, emb in zip(missing_chunks, encoded.tolist(), strict=False):
+            id_to_embedding[c.chunk_id] = emb
+
+    ordered_embeddings = [id_to_embedding[c.chunk_id] for c in target_chunks]
+    embeddings_np = np.array(ordered_embeddings, dtype=np.float32)
     embeddings_tensor = torch.tensor(embeddings_np, dtype=torch.float32)
 
     with torch.no_grad():
@@ -85,9 +105,9 @@ def apply_classification(
         for c in chunk_map.values():
             f.write(c.model_dump_json() + "\n")
 
-    upsert_chunks(target_chunks, embeddings_np.tolist())
+    update_chunks_metadata(target_chunks)
 
-    if own_embedder:
+    if own_embedder and embedder is not None:
         embedder.unload()
 
     logger.info("Successfully classified and updated %d chunks.", len(target_chunks))
