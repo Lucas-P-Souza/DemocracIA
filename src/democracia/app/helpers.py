@@ -47,7 +47,7 @@ def format_answer_markdown(answer: Answer) -> str:
 
 REWRITE_PROMPT = (
     "Você é um assistente que reescreve perguntas de acompanhamento em uma conversa "
-    "eleitoral para torná-las autônomas e autocontidas.\n\n"
+    "eleitoral para torná-las consultas de busca autônomas e autocontidas.\n\n"
     "HISTÓRICO DA CONVERSA:\n"
     "{history_str}\n\n"
     "NOVA PERGUNTA:\n"
@@ -55,6 +55,8 @@ REWRITE_PROMPT = (
     "INSTRUÇÕES:\n"
     "- Reescreva a nova pergunta substituindo pronomes e referências implícitas "
     "pelos nomes reais dos candidatos ou temas discutidos no histórico.\n"
+    "- Formule uma pergunta de busca objetiva e direta sobre as propostas oficiais do candidato.\n"
+    "- Nunca copie mensagens de erro ou justificativas de abstenção anteriores na nova consulta.\n"
     "- Mantenha a pergunta em português, concisa, neutra e sem adicionar informações externas.\n"
     "- Responda APENAS com a pergunta reescrita, sem explicações ou introduções."
 )
