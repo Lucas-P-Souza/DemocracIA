@@ -103,7 +103,6 @@ def main() -> None:
                 result = answer(
                     question=rewritten_query,
                     candidates=selected_candidates if selected_candidates else None,
-                    history=chat_history,
                     client=llm_client,
                     embedder=embedder,
                     reranker=reranker,
