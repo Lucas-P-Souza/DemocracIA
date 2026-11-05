@@ -112,12 +112,13 @@ def handle_chat(payload: ChatRequest) -> ChatResponse:
     )
 
     sources_out: list[SourcePayload] = []
-    seen_ids: set[str] = set()
+    chunk_to_source_index: dict[str, int] = {}
     for s in result.sources:
         cid = s.chunk.chunk_id
-        if cid in seen_ids:
+        if cid in chunk_to_source_index:
             continue
-        seen_ids.add(cid)
+        new_index = len(sources_out) + 1
+        chunk_to_source_index[cid] = new_index
         sources_out.append(
             SourcePayload(
                 chunk_id=cid,
@@ -134,6 +135,17 @@ def handle_chat(payload: ChatRequest) -> ChatResponse:
     for stmt in result.verified_statements:
         cand_slug = stmt.candidate or ""
         c_meta = candidates_meta.get(cand_slug)
+        citations_payload: list[dict[str, Any]] = []
+        for cit in stmt.citations:
+            s_idx = chunk_to_source_index.get(cit.chunk_id, 1)
+            citations_payload.append(
+                {
+                    "chunk_id": cit.chunk_id,
+                    "literal_excerpt": cit.literal_excerpt,
+                    "source_index": s_idx,
+                }
+            )
+
         verified_out.append(
             {
                 "candidate": cand_slug,
@@ -144,7 +156,7 @@ def handle_chat(payload: ChatRequest) -> ChatResponse:
                 ),
                 "party": c_meta.party_acronym if c_meta else "",
                 "text": stmt.text,
-                "citations": [c.model_dump() for c in stmt.citations],
+                "citations": citations_payload,
             }
         )
 
