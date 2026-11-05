@@ -97,7 +97,6 @@ def answer(
     top_k_per_candidate: int | None = None,
     embedder: Any = None,
     reranker: Any = None,
-    max_candidates: int = 3,
 ) -> Answer:
     k = top_k_per_candidate or settings.rerank_top_k_per_candidate
     llm = client or get_llm_client(component="chatbot")
@@ -137,19 +136,23 @@ def answer(
             sources=[],
         )
 
-    scored_eligible.sort(key=lambda x: x[1], reverse=True)
-    if len(scored_eligible) > max_candidates:
-        selected_candidates = scored_eligible[:max_candidates]
-    else:
-        selected_candidates = scored_eligible
-
+    cand_meta = {c.get("slug"): c for c in _load_candidates_metadata() if "slug" in c}
     all_verified: list[Statement] = []
     total_discarded = 0
     all_sources: list[RetrievedChunk] = []
 
-    for cand, _score, chunks in selected_candidates:
-        all_sources.extend(chunks)
-        messages = build_generation_messages(question, chunks, history=history)
+    for cand, _score, chunks in scored_eligible:
+        cand_info = cand_meta.get(cand, {})
+        ballot_name = cand_info.get("ballot_name") or cand_info.get("name") or cand
+        party = cand_info.get("party_acronym") or cand_info.get("party") or ""
+
+        messages = build_generation_messages(
+            question=question,
+            retrieved_chunks=chunks,
+            candidate_name=ballot_name,
+            candidate_party=party,
+            history=history,
+        )
 
         parsed: GeneratedAnswer | None = None
         for attempt in range(2):
@@ -169,7 +172,12 @@ def answer(
             continue
 
         verified, discarded = verify_answer(parsed, chunks)
-        all_verified.extend(verified)
+        for v in verified:
+            if not v.candidate:
+                v.candidate = cand
+        if verified:
+            all_verified.extend(verified)
+            all_sources.extend(chunks)
         total_discarded += discarded
 
     if not all_verified:

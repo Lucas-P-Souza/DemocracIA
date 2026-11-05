@@ -40,6 +40,8 @@ def format_context_chunk(item: RetrievedChunk) -> str:
 def build_generation_messages(
     question: str,
     retrieved_chunks: list[RetrievedChunk],
+    candidate_name: str | None = None,
+    candidate_party: str | None = None,
     history: list[dict[str, str]] | None = None,
 ) -> list[dict[str, str]]:
     messages: list[dict[str, str]] = [{"role": "system", "content": SYSTEM_PROMPT}]
@@ -54,11 +56,23 @@ def build_generation_messages(
     context_blocks = [format_context_chunk(c) for c in retrieved_chunks]
     context_str = "\n\n---\n\n".join(context_blocks)
 
+    cand_header = ""
+    target_name = candidate_name or (
+        retrieved_chunks[0].chunk.candidate if retrieved_chunks else "O candidato"
+    )
+    if candidate_name:
+        party_suffix = f" ({candidate_party})" if candidate_party else ""
+        cand_header = f"CANDIDATO EM ANÁLISE: {candidate_name}{party_suffix}\n\n"
+
     user_content = (
+        f"{cand_header}"
         f"CONTEXTO DOS PLANOS DE GOVERNO:\n\n{context_str}\n\n"
         f"PERGUNTA: {question}\n\n"
-        "Gere a resposta estruturada com as propostas concretas do candidato "
-        "conforme o esquema JSON solicitado."
+        f"DIRETRIZES DE RESPOSTA:\n"
+        f"1. Extraia no máximo 2 a 3 propostas concretas e objetivas do candidato sobre o tema.\n"
+        f"2. Inicie cada afirmação com o nome do candidato (ex: '{target_name} propõe...').\n"
+        f"3. O trecho literal ('literal_excerpt') deve ser fiel e objetivo (20 a 150 caracteres).\n"
+        f"Gere a resposta estruturada conforme o esquema JSON solicitado."
     )
     messages.append({"role": "user", "content": user_content})
 

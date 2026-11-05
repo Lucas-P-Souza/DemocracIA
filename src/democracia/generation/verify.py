@@ -43,7 +43,15 @@ def verify_answer(
                 valid_citations.append(citation)
 
         if valid_citations:
-            verified_statements.append(Statement(text=statement.text, citations=valid_citations))
+            first_chunk = chunks_by_id.get(valid_citations[0].chunk_id)
+            cand_slug = first_chunk.candidate if first_chunk else statement.candidate
+            verified_statements.append(
+                Statement(
+                    candidate=cand_slug,
+                    text=statement.text,
+                    citations=valid_citations,
+                )
+            )
         else:
             discarded_statements_count += 1
 
