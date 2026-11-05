@@ -23,7 +23,7 @@ def search(
     """Execute hybrid retrieval followed by optional cross-encoder reranking per candidate."""
     own_embedder = False
     if use_dense and embedder is None:
-        embedder = Embedder(settings.embed_model, fp16=True)
+        embedder = Embedder(settings.embed_model, device="cpu", fp16=False)
         own_embedder = True
 
     query_embedding: list[float] = []

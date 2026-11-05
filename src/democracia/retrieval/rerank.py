@@ -67,14 +67,14 @@ class Reranker:
 
         pairs = [(query, item.chunk.text) for item in items]
         try:
-            scores = self._model.predict(pairs, show_progress_bar=False)
+            scores = self._model.predict(pairs, batch_size=16, show_progress_bar=False)
         except torch.cuda.OutOfMemoryError:
             self.unload()
             self.device = "cpu"
             self.fp16 = False
             self._load()
             assert self._model is not None
-            scores = self._model.predict(pairs, show_progress_bar=False)
+            scores = self._model.predict(pairs, batch_size=16, show_progress_bar=False)
 
         for i, item in enumerate(items):
             item.rerank_score = float(scores[i])

@@ -39,14 +39,14 @@ _cached_reranker: Reranker | None = None
 def get_shared_embedder() -> Embedder:
     global _cached_embedder
     if _cached_embedder is None:
-        _cached_embedder = Embedder(settings.embed_model, fp16=True)
+        _cached_embedder = Embedder(settings.embed_model, device="cpu", fp16=False)
     return _cached_embedder
 
 
 def get_shared_reranker() -> Reranker:
     global _cached_reranker
     if _cached_reranker is None:
-        _cached_reranker = Reranker(settings.rerank_model, fp16=True)
+        _cached_reranker = Reranker(settings.rerank_model, device="cuda", fp16=True)
     return _cached_reranker
 
 
