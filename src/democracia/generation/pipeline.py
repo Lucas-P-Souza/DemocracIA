@@ -2,7 +2,10 @@ from __future__ import annotations
 
 import json
 import logging
+import re
+import unicodedata
 from collections.abc import Sequence
+from functools import lru_cache
 from typing import Any
 
 import yaml
@@ -19,15 +22,71 @@ from democracia.settings import settings
 logger = logging.getLogger(__name__)
 
 
-def _resolve_candidates(candidates: Sequence[str] | None) -> list[str]:
-    if candidates:
-        return list(candidates)
+def _normalize_token(text: str) -> str:
+    decomposed = unicodedata.normalize("NFKD", text)
+    stripped = "".join(c for c in decomposed if not unicodedata.combining(c))
+    return stripped.lower().strip()
+
+
+@lru_cache(maxsize=1)
+def _load_candidates_metadata() -> list[dict[str, Any]]:
     config_path = settings.data_dir.parent / "config" / "candidates.yaml"
     if config_path.exists():
         with open(config_path, encoding="utf-8") as f:
             data = yaml.safe_load(f) or {}
-            return [c["slug"] for c in data.get("candidates", [])]
+            return list(data.get("candidates", []))
     return []
+
+
+def _resolve_candidates(candidates: Sequence[str] | None) -> list[str]:
+    if candidates:
+        return list(candidates)
+    metadata = _load_candidates_metadata()
+    if metadata:
+        return [c["slug"] for c in metadata if "slug" in c]
+    return []
+
+
+def _detect_mentioned_candidates(
+    question: str,
+    available_candidates: Sequence[str],
+) -> list[str]:
+    metadata = _load_candidates_metadata()
+    if not metadata:
+        return []
+
+    norm_question = f" {_normalize_token(question)} "
+    available_set = set(available_candidates)
+    matched: list[str] = []
+
+    for item in metadata:
+        slug = item.get("slug", "")
+        if slug not in available_set:
+            continue
+
+        keywords: set[str] = set()
+        if slug:
+            keywords.add(slug.replace("-", " "))
+        name = item.get("name", "")
+        if name:
+            keywords.add(name)
+        ballot = item.get("ballot_name", "")
+        if ballot:
+            keywords.add(ballot)
+        for alias in item.get("aliases", []):
+            if alias:
+                keywords.add(alias)
+
+        for kw in keywords:
+            norm_kw = _normalize_token(kw)
+            if len(norm_kw) < 3:
+                continue
+            pattern = rf"(?:\b|\s){re.escape(norm_kw)}(?:\b|\s)"
+            if re.search(pattern, norm_question):
+                matched.append(slug)
+                break
+
+    return matched
 
 
 def answer(
@@ -38,10 +97,16 @@ def answer(
     top_k_per_candidate: int | None = None,
     embedder: Any = None,
     reranker: Any = None,
+    max_candidates: int = 3,
 ) -> Answer:
     k = top_k_per_candidate or settings.rerank_top_k_per_candidate
     llm = client or get_llm_client(component="chatbot")
     target_candidates = _resolve_candidates(candidates)
+
+    if len(target_candidates) > 1:
+        mentioned = _detect_mentioned_candidates(question, target_candidates)
+        if mentioned:
+            target_candidates = mentioned
 
     search_results = search(
         query=question,
@@ -51,7 +116,7 @@ def answer(
         reranker=reranker,
     )
 
-    eligible_by_candidate: dict[str, list[RetrievedChunk]] = {}
+    scored_eligible: list[tuple[str, float, list[RetrievedChunk]]] = []
     for cand, items in search_results.items():
         if not items:
             continue
@@ -60,9 +125,9 @@ def answer(
             default=None,
         )
         if best_score is not None and passes_gate(best_score, settings.gate_threshold):
-            eligible_by_candidate[cand] = items
+            scored_eligible.append((cand, best_score, items))
 
-    if not eligible_by_candidate:
+    if not scored_eligible:
         return Answer(
             question=question,
             abstain=True,
@@ -72,11 +137,17 @@ def answer(
             sources=[],
         )
 
+    scored_eligible.sort(key=lambda x: x[1], reverse=True)
+    if len(scored_eligible) > max_candidates:
+        selected_candidates = scored_eligible[:max_candidates]
+    else:
+        selected_candidates = scored_eligible
+
     all_verified: list[Statement] = []
     total_discarded = 0
     all_sources: list[RetrievedChunk] = []
 
-    for cand, chunks in eligible_by_candidate.items():
+    for cand, _score, chunks in selected_candidates:
         all_sources.extend(chunks)
         messages = build_generation_messages(question, chunks, history=history)
 

@@ -350,3 +350,86 @@ def test_build_generation_messages_prompt_version_and_guidelines() -> None:
     assert len(messages) == 2
     assert messages[0]["role"] == "system"
     assert "propostas concretas" in messages[1]["content"]
+
+
+def test_detect_mentioned_candidates() -> None:
+    from unittest.mock import patch
+
+    from democracia.generation.pipeline import _detect_mentioned_candidates
+
+    fake_metadata = [
+        {"slug": "lula", "ballot_name": "Lula", "aliases": ["Luiz Inácio"]},
+        {
+            "slug": "tarcisio-de-freitas",
+            "ballot_name": "Tarcísio de Freitas",
+            "aliases": ["Tarcísio"],
+        },
+        {
+            "slug": "flavio-bolsonaro",
+            "ballot_name": "Flávio Bolsonaro",
+            "aliases": ["Flávio", "Bolsonaro"],
+        },
+    ]
+
+    with patch(
+        "democracia.generation.pipeline._load_candidates_metadata", return_value=fake_metadata
+    ):
+        detected = _detect_mentioned_candidates(
+            "O que Lula e Tarcísio propõem?",
+            available_candidates=["lula", "tarcisio-de-freitas", "flavio-bolsonaro"],
+        )
+        assert set(detected) == {"lula", "tarcisio-de-freitas"}
+
+        detected_none = _detect_mentioned_candidates(
+            "Quais as propostas gerais para saúde?",
+            available_candidates=["lula", "tarcisio-de-freitas"],
+        )
+        assert detected_none == []
+
+
+def test_answer_caps_to_max_candidates() -> None:
+    from unittest.mock import patch
+
+    from democracia.generation.pipeline import answer
+
+    def _make_candidate_chunk(cand: str, score: float) -> list[RetrievedChunk]:
+        c = _make_retrieved_chunk(
+            f"chk_{cand}", f"Texto sobre tema do candidato {cand}", candidate=cand
+        )
+        c.rerank_score = score
+        return [c]
+
+    search_return = {
+        "c1": _make_candidate_chunk("c1", 0.95),
+        "c2": _make_candidate_chunk("c2", 0.90),
+        "c3": _make_candidate_chunk("c3", 0.85),
+        "c4": _make_candidate_chunk("c4", 0.80),
+        "c5": _make_candidate_chunk("c5", 0.75),
+    }
+
+    dummy_statement = GeneratedAnswer(
+        no_base=False,
+        statements=[
+            Statement(
+                text="Texto sobre tema do candidato",
+                citations=[
+                    Citation(
+                        chunk_id="chk_c1",
+                        literal_excerpt="Texto sobre tema do candidato",
+                    )
+                ],
+            )
+        ],
+    )
+    fake_client = FakeLLMClient(responses=[dummy_statement.model_dump_json()] * 5)
+
+    with patch("democracia.generation.pipeline.search", return_value=search_return):
+        result = answer(
+            "Quais as propostas para saúde?",
+            candidates=["c1", "c2", "c3", "c4", "c5"],
+            client=fake_client,
+            max_candidates=2,
+        )
+
+    assert len(fake_client.calls) == 2
+    assert result.abstain is False
