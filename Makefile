@@ -1,4 +1,4 @@
-.PHONY: setup lint test smoke ingest index eval app
+.PHONY: setup lint test smoke ingest index eval app web build-front
 
 setup:
 	uv sync
@@ -26,3 +26,10 @@ eval:
 
 app:
 	uv run streamlit run src/democracia/app/Home.py
+
+web:
+	uv run uvicorn democracia.api.app:app --host 0.0.0.0 --port 8000
+
+build-front:
+	cd frontend && npm install && npm run build
+

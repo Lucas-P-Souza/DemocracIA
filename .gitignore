@@ -12,3 +12,5 @@ data/models/
 data/cache/
 data/processed/
 data/eval_*/
+frontend/node_modules/
+frontend/dist/
