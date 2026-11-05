@@ -44,7 +44,6 @@ export const CompareView: React.FC<CompareViewProps> = ({ candidates }) => {
     }
   };
 
-  const selectTop3 = () => setSelectedCandidates(["lula", "flavio-bolsonaro", "zema"]);
   const selectAll = () => setSelectedCandidates(candidates.map((c) => c.slug));
   const clearAll = () => setSelectedCandidates([]);
 
@@ -95,9 +94,6 @@ export const CompareView: React.FC<CompareViewProps> = ({ candidates }) => {
               2. Candidatos ({selectedCandidates.length}/{candidates.length}):
             </label>
             <div className="flex items-center gap-1.5 text-xs">
-              <button onClick={selectTop3} className="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 text-slate-600 dark:text-slate-300">
-                Top 3
-              </button>
               <button onClick={selectAll} className="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 text-slate-600 dark:text-slate-300">
                 Todos
               </button>

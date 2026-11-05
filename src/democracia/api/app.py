@@ -128,12 +128,32 @@ def handle_chat(payload: ChatRequest) -> ChatResponse:
             )
         )
 
+    verified_out: list[dict[str, Any]] = []
+    candidates_meta = {c.slug: c for c in list_candidates()}
+
+    for stmt in result.verified_statements:
+        cand_slug = stmt.candidate or ""
+        c_meta = candidates_meta.get(cand_slug)
+        verified_out.append(
+            {
+                "candidate": cand_slug,
+                "candidate_name": (
+                    c_meta.ballot_name or c_meta.name
+                    if c_meta
+                    else cand_slug.replace("-", " ").title()
+                ),
+                "party": c_meta.party_acronym if c_meta else "",
+                "text": stmt.text,
+                "citations": [c.model_dump() for c in stmt.citations],
+            }
+        )
+
     return ChatResponse(
         original_question=question,
         rewritten_question=rewritten,
         abstain=result.abstain,
         abstain_reason=result.abstain_reason,
-        verified_statements=[s.model_dump() for s in result.verified_statements],
+        verified_statements=verified_out,
         discarded_statements_count=result.discarded_statements_count,
         sources=sources_out,
     )

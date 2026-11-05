@@ -387,7 +387,7 @@ def test_detect_mentioned_candidates() -> None:
         assert detected_none == []
 
 
-def test_answer_caps_to_max_candidates() -> None:
+def test_answer_processes_all_eligible_candidates() -> None:
     from unittest.mock import patch
 
     from democracia.generation.pipeline import answer
@@ -403,8 +403,6 @@ def test_answer_caps_to_max_candidates() -> None:
         "c1": _make_candidate_chunk("c1", 0.95),
         "c2": _make_candidate_chunk("c2", 0.90),
         "c3": _make_candidate_chunk("c3", 0.85),
-        "c4": _make_candidate_chunk("c4", 0.80),
-        "c5": _make_candidate_chunk("c5", 0.75),
     }
 
     dummy_statement = GeneratedAnswer(
@@ -421,15 +419,14 @@ def test_answer_caps_to_max_candidates() -> None:
             )
         ],
     )
-    fake_client = FakeLLMClient(responses=[dummy_statement.model_dump_json()] * 5)
+    fake_client = FakeLLMClient(responses=[dummy_statement.model_dump_json()] * 3)
 
     with patch("democracia.generation.pipeline.search", return_value=search_return):
         result = answer(
             "Quais as propostas para saúde?",
-            candidates=["c1", "c2", "c3", "c4", "c5"],
+            candidates=["c1", "c2", "c3"],
             client=fake_client,
-            max_candidates=2,
         )
 
-    assert len(fake_client.calls) == 2
+    assert len(fake_client.calls) == 3
     assert result.abstain is False

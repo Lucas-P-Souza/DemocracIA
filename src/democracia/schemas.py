@@ -62,6 +62,7 @@ class Citation(BaseModel):
 
 
 class Statement(BaseModel):
+    candidate: str | None = None
     text: str
     citations: list[Citation]
 

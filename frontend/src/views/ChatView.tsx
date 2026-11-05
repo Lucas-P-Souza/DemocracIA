@@ -327,24 +327,60 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
   );
 };
 
-function renderStatementsByCandidate(statements: any[], _candidates: Candidate[]) {
+function renderStatementsByCandidate(statements: any[], candidates: Candidate[]) {
   if (!statements || statements.length === 0) return null;
 
+  const grouped: Record<string, any[]> = {};
+  for (const stmt of statements) {
+    const slug = stmt.candidate || "geral";
+    if (!grouped[slug]) grouped[slug] = [];
+    grouped[slug].push(stmt);
+  }
+
   return (
-    <ul className="space-y-2">
-      {statements.map((stmt, idx) => (
-        <li key={idx} className="flex items-start gap-2 text-slate-800 dark:text-slate-200">
-          <span className="text-emerald-600 font-bold">•</span>
-          <div>
-            <span>{stmt.text}</span>
-            {stmt.citations && stmt.citations.length > 0 && (
-              <span className="ml-1.5 text-xs text-emerald-600 font-semibold bg-emerald-50 dark:bg-emerald-950/60 px-1.5 py-0.5 rounded border border-emerald-200 dark:border-emerald-800">
-                {stmt.citations.map((_c: any, cIdx: number) => `[${cIdx + 1}]`).join("")}
-              </span>
-            )}
+    <div className="space-y-3.5">
+      {Object.entries(grouped).map(([slug, stmts]) => {
+        const cand = candidates.find((c) => c.slug === slug);
+        const displayName =
+          stmts[0]?.candidate_name ||
+          cand?.ballot_name ||
+          cand?.name ||
+          slug.replace(/-/g, " ").toUpperCase();
+        const party = stmts[0]?.party || cand?.party_acronym || "";
+
+        return (
+          <div
+            key={slug}
+            className="p-3.5 bg-slate-50 dark:bg-slate-800/70 rounded-xl border border-slate-200/80 dark:border-slate-700/60"
+          >
+            <div className="flex items-center gap-2 mb-2 font-bold text-xs text-slate-800 dark:text-slate-100">
+              <span className="w-2 h-2 rounded-full bg-emerald-500" />
+              <span>{displayName}</span>
+              {party && (
+                <span className="text-[10px] px-1.5 py-0.5 rounded bg-emerald-100 dark:bg-emerald-950/80 text-emerald-800 dark:text-emerald-300 font-semibold border border-emerald-200 dark:border-emerald-800">
+                  {party}
+                </span>
+              )}
+            </div>
+
+            <ul className="space-y-2">
+              {stmts.map((stmt, sIdx) => (
+                <li key={sIdx} className="flex items-start gap-2 text-xs text-slate-700 dark:text-slate-200">
+                  <span className="text-emerald-600 font-bold">•</span>
+                  <div>
+                    <span>{stmt.text}</span>
+                    {stmt.citations && stmt.citations.length > 0 && (
+                      <span className="ml-1.5 text-[10px] text-emerald-600 dark:text-emerald-400 font-semibold bg-emerald-50 dark:bg-emerald-950/50 px-1.5 py-0.5 rounded border border-emerald-200 dark:border-emerald-800">
+                        {stmt.citations.map((_c: any, cIdx: number) => `[${cIdx + 1}]`).join("")}
+                      </span>
+                    )}
+                  </div>
+                </li>
+              ))}
+            </ul>
           </div>
-        </li>
-      ))}
-    </ul>
+        );
+      })}
+    </div>
   );
 }
