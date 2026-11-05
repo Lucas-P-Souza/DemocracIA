@@ -2,7 +2,7 @@
   "theme": "foreign_policy_defense",
   "theme_name": "Política Externa e Defesa",
   "description": "Relações internacionais, diplomacia, comércio exterior, soberania nacional e modernização das Forças Armadas.",
-  "generated_at": "2026-11-05T00:04:39.226237",
+  "generated_at": "2026-11-05T03:25:48.398000",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "1.0.0",
   "candidates": {
@@ -12,48 +12,111 @@
       "covered": true,
       "statements": [
         {
-          "text": "O candidato Lula propõe aprofundar o Mercosul e os espaços de integração regional, especialmente nas áreas de infraestrutura, defesa, segurança pública, energia e saúde, visando consolidar o Mercosul como principal plataforma de integração econômica, produtiva, política e social da América do Sul.",
+          "text": "Defendemos uma política de defesa baseada na autonomia estratégica, na inovação tecnológica, na integração entre defesa e desenvolvimento e na combinação entre persuasão diplomática e capacidade de dissuasão, o que exige um orçamento nacional consoante a essas necessidades e responsabilidades.",
           "citations": [
             {
-              "chunk_id": "3a06f17905262557_129",
-              "literal_excerpt": "Aprofundaremos a integração em infraestrutura, priorizando redes multimodais, com destaque para as conexões com o Pacífico e o Caribe. Promoveremos um mercado comum sul-americano de energia, com interconexões e coordenação regulatória. Consolidaremos a Amazônia como eixo estratégico da integração regional fortalecendo a Organização do Tratado de Cooperação Amazônica (OTCA) na bioeconomia, na ciência, no financiamento verde e no combate coordenado aos ilícitos transnacionais."
+              "chunk_id": "72f284ba55f063f6_92",
+              "literal_excerpt": "Defendemos uma política de defesa baseada na autonomia estratégica, na inovação tecnológica, na integração entre defesa e desenvolvimento e na combinação entre persuasão diplomática e capacidade de dissuasão, o que exige um orçamento nacional consoante a essas necessidades e responsabilidades."
             }
           ]
         },
         {
-          "text": "O candidato Lula reafirma a independência nacional e a prevalência dos direitos humanos na política externa, buscando evitar retrocessos na garantia de direitos e proteger as brasileiras e os brasileiros no exterior.",
+          "text": "Fortaleceremos a Base Industrial e Tecnológica de Defesa, de modo a assegurar maior autonomia nacional nesse campo e estimular inovações com impactos positivos sobre o conjunto da economia.",
           "citations": [
             {
-              "chunk_id": "30b051a976778171_128",
-              "literal_excerpt": "Seguiremos reafirmando os princípios constitucionais que orientam a política externa brasileira — independência nacional, prevalência dos direitos humanos, autodeterminação dos povos, não-intervenção, igualdade entre os Estados, defesa da paz, solução pacífica dos conflitos, repudio ao terrorismo e ao racismo, cooperação entre os povos para o progresso da humanidade e concessão de asilo político —, porque acreditamos em um país com autonomia para decidir seus próprios rumos, livre de interferências externas e comprometido com a paz, a cooperação e o direito internacional."
+              "chunk_id": "72f284ba55f063f6_92",
+              "literal_excerpt": "Fortaleceremos a Base Industrial e Tecnológica de Defesa, de modo a assegurar maior autonomia nacional nesse campo e estimular inovações com impactos positivos sobre o conjunto da economia."
             }
           ]
         },
         {
-          "text": "O candidato Lula enfatiza a importância da defesa cibernética, protegendo infraestruturas críticas e bases de dados governamentais, desenvolvendo tecnologias próprias e reduzindo a dependência externa em áreas estratégicas.",
+          "text": "Aprofundaremos a integração em infraestrutura, priorizando redes multimodais, com destaque para as conexões com o Pacífico e o Caribe.",
           "citations": [
             {
-              "chunk_id": "6a3a37c85b73f859_126",
-              "literal_excerpt": "Reforçaremos a defesa cibernética, protegendo infraestruturas críticas e bases de dados governamentais, desenvolvendo tecnologias próprias e reduzindo a dependência externa em áreas estratégicas."
+              "chunk_id": "f1e47266c1104bdf_95",
+              "literal_excerpt": "Aprofundaremos a integração em infraestrutura, priorizando redes multimodais, com destaque para as conexões com o Pacífico e o Caribe."
             }
           ]
         },
         {
-          "text": "O candidato Lula destaca a importância da Base Industrial e Tecnológica de Defesa para a autonomia estratégica do Brasil, fortalecendo a produção de equipamentos essenciais à defesa do país e estimulando inovações com impactos positivos sobre a economia.",
+          "text": "Consolidaremos o Mercosul como principal plataforma de integração econômica, produtiva, política e social da América do Sul.",
           "citations": [
             {
-              "chunk_id": "a9db7ad47bcf6c9a_125",
-              "literal_excerpt": "Fortaleceremos a Base Industrial e Tecnológica de Defesa, de modo a assegurar maior autonomia nacional nesse campo e estimular inovações com impactos positivos sobre o conjunto da economia. Sua importância é estratégica, por estar vinculada à produção de equipamentos essenciais à defesa do país, mas também econômica, já que envolve o domínio de tecnologias sensíveis, a geração de empregos de alta qualificação e a ampliação de exportações de maior valor agregado."
+              "chunk_id": "f1e47266c1104bdf_95",
+              "literal_excerpt": "Consolidaremos o Mercosul como principal plataforma de integração econômica, produtiva, política e social da América do Sul."
+            }
+          ]
+        },
+        {
+          "text": "Promoveremos um mercado comum sul-americano de energia, com interconexões e coordenação regulatória.",
+          "citations": [
+            {
+              "chunk_id": "f1e47266c1104bdf_95",
+              "literal_excerpt": "Promoveremos um mercado comum sul-americano de energia, com interconexões e coordenação regulatória."
+            }
+          ]
+        },
+        {
+          "text": "Manteremos uma política externa universalista e ampliaremos os esforços de cooperação e negociação com todas as regiões do mundo, diversificando nossas parcerias estratégicas.",
+          "citations": [
+            {
+              "chunk_id": "f1e47266c1104bdf_95",
+              "literal_excerpt": "Manteremos uma política externa universalista e ampliaremos os esforços de cooperação e negociação com todas as regiões do mundo, diversificando nossas parcerias estratégicas."
+            }
+          ]
+        },
+        {
+          "text": "Investiremos em novos acordos comerciais e na abertura de novos mercados para nossos bens e serviços, de modo a continuar enfrentando agressões comerciais e a defender os interesses do país com base nas normas internacionais e no multilateralismo.",
+          "citations": [
+            {
+              "chunk_id": "f1e47266c1104bdf_95",
+              "literal_excerpt": "Investiremos em novos acordos comerciais e na abertura de novos mercados para nossos bens e serviços, de modo a continuar enfrentando agressões comerciais e a defender os interesses do país com base nas normas internacionais e no multilateralismo."
+            }
+          ]
+        },
+        {
+          "text": "Manteremos o empenho na construção de uma ordem mundial mais justa e equilibrada, livre da lógica da submissão, das imposições unilaterais e dos esquemas obsoletos de uma nova Guerra Fria.",
+          "citations": [
+            {
+              "chunk_id": "f1e47266c1104bdf_95",
+              "literal_excerpt": "Manteremos o empenho na construção de uma ordem mundial mais justa e equilibrada, livre da lógica da submissão, das imposições unilaterais e dos esquemas obsoletos de uma nova Guerra Fria."
+            }
+          ]
+        },
+        {
+          "text": "Promoveremos mecanismos permanentes de cooperação com a União Africana e a Associação de Nações do Sudeste Asiático (ASEAN).",
+          "citations": [
+            {
+              "chunk_id": "f1e47266c1104bdf_95",
+              "literal_excerpt": "Promoveremos mecanismos permanentes de cooperação com a União Africana e a Associação de Nações do Sudeste Asiático (ASEAN)."
             }
           ]
         }
       ],
       "sources": [
         {
+          "chunk_id": "72f284ba55f063f6_92",
+          "page": 77,
+          "section": "Índice > **Micro, pequenas e médias empresas** > **13. Defender a soberania nacional e o protagonismo internacional do Brasil**",
+          "text": "O mundo contemporâneo vivencia o ressurgimento do unilateralismo, do protecionismo e de conflitos sem precedentes desde a Segunda Guerra Mundial. Em um cenário de tensões geopolíticas crescentes e quebras das regras de convivência internacional, o Brasil deve reafirmar sua soberania e preservar sua\n\n**77**\n\ncapacidade de fazer escolhas políticas e econômicas de forma independente, à luz de seus interesses, sem qualquer tipo de subordinação estratégica\n\nNeste cenário, política externa e defesa nacional são dimensões complementares de uma mesma estratégia voltada à proteção dos interesses do Brasil.\n\nNão há projeção internacional soberana sem capacidade de defesa. Defendemos uma política de defesa baseada na autonomia estratégica, na inovação tecnológica, na integração entre defesa e desenvolvimento e na combinação entre persuasão diplomática e capacidade de dissuasão, o que exige um orçamento nacional consoante a essas necessidades e responsabilidades.\n\nA defesa nacional exige Forças Armadas bem equipadas e uma indústria de defesa sólida, capazes de proteger o território brasileiro e seus recursos naturais diante de ameaças externas. Por isso, fortaleceremos a Base Industrial e Tecnológica de Defesa, de modo a assegurar maior autonomia nacional nesse campo e estimular inovações com impactos positivos sobre o conjunto da economia. Sua importância é estratégica, por estar vinculada à produção de equipamentos essenciais à defesa do país, mas também econômica, já que envolve o domínio de tecnologias sensíveis, a geração de empregos de alta qualificação e a ampliação de exportações de maior valor agregado.\n\nRetomamos o investimento na capacitação tecnológica de nossas Forças Armadas e o fortalecimento da política de defesa nacional. Aprovamos nova legislação orçamentária que assegura previsibilidade e continuidade para os investimentos em defesa, o que garante continuidade dos projetos e fortalece a Base Industrial e Tecnológica de Defesa como vetor de inovação, geração de empregos qualificados, exportações e neoindustrialização."
+        },
+        {
           "chunk_id": "a9db7ad47bcf6c9a_125",
           "page": 77,
           "section": "Índice > **Micro, pequenas e médias empresas** > **13. Defender a soberania nacional e o protagonismo internacional do Brasil**",
           "text": "O mundo contemporâneo vivencia o ressurgimento do unilateralismo, do protecionismo e de conflitos sem precedentes desde a Segunda Guerra Mundial. Em um cenário de tensões geopolíticas crescentes e quebras das regras de convivência internacional, o Brasil deve reafirmar sua soberania e preservar sua\n\n**77**\n\ncapacidade de fazer escolhas políticas e econômicas de forma independente, à luz de seus interesses, sem qualquer tipo de subordinação estratégica\n\nNeste cenário, política externa e defesa nacional são dimensões complementares de uma mesma estratégia voltada à proteção dos interesses do Brasil.\n\nNão há projeção internacional soberana sem capacidade de defesa. Defendemos uma política de defesa baseada na autonomia estratégica, na inovação tecnológica, na integração entre defesa e desenvolvimento e na combinação entre persuasão diplomática e capacidade de dissuasão, o que exige um orçamento nacional consoante a essas necessidades e responsabilidades.\n\nA defesa nacional exige Forças Armadas bem equipadas e uma indústria de defesa sólida, capazes de proteger o território brasileiro e seus recursos naturais diante de ameaças externas. Por isso, fortaleceremos a Base Industrial e Tecnológica de Defesa, de modo a assegurar maior autonomia nacional nesse campo e estimular inovações com impactos positivos sobre o conjunto da economia. Sua importância é estratégica, por estar vinculada à produção de equipamentos essenciais à defesa do país, mas também econômica, já que envolve o domínio de tecnologias sensíveis, a geração de empregos de alta qualificação e a ampliação de exportações de maior valor agregado."
+        },
+        {
+          "chunk_id": "92f9feb65c677bc0_94",
+          "page": 79,
+          "section": "Índice > **Micro, pequenas e médias empresas** > **13. Defender a soberania nacional e o protagonismo internacional do Brasil**",
+          "text": "O Brasil voltou a ser ouvido e respeitado no mundo. Restauramos políticas que sempre nos diferenciaram, como o combate ao desmatamento na Amazônia, o enfrentamento ao aquecimento global, a defesa e a proteção de refugiados, o compromisso com a paz. Sediamos, com sucesso, eventos internacionais, como a COP 30, a 17a Cúpula dos BRICS, a 19a Cúpula de Chefes de Estado do G20. Propusemos a criação de mecanismos inovadores como a Aliança Global contra a Fome e a Pobreza e o Fundo Florestas Tropicais para Sempre (TFFF). Nossa diplomacia comercial permitiu abrir 656 novos mercados para os produtos brasileiros e a conclusão de acordos do Mercosul com a União Europeia, EFTA e Singapura. E o Brasil foi reinserido na rota do turismo internacional, com recordes de estrangeiros vindo visitar nosso País.\n\nSeguiremos reafirmando os princípios constitucionais que orientam a política externa brasileira — independência nacional, prevalência dos direitos humanos, autodeterminação dos povos, não-intervenção, igualdade entre os Estados, defesa da paz, solução pacífica dos conflitos, repudio ao terrorismo e ao racismo, cooperação entre os povos para o progresso da humanidade e concessão de asilo político —, porque acreditamos em um país com autonomia para decidir seus\n\n**79**\n\npróprios rumos, livre de interferências externas e comprometido com a paz, a cooperação e o direito internacional."
+        },
+        {
+          "chunk_id": "f1e47266c1104bdf_95",
+          "page": 80,
+          "section": "Índice > **Micro, pequenas e médias empresas** > **13. Defender a soberania nacional e o protagonismo internacional do Brasil**",
+          "text": "Na política externa, o Brasil deverá ser cada vez mais independente, ativo e comprometido com a integração regional e com a afirmação da América do Sul e do Caribe como zona de paz. A integração sul-americana é o primeiro círculo de projeção estratégica do Brasil. Seguiremos aprofundando o Mercosul e os espaços de integração regional, especialmente nas áreas de infraestrutura, defesa, segurança pública, energia e saúde. Consolidaremos o Mercosul como principal plataforma de integração econômica, produtiva, política e social da América do Sul. Aprofundaremos a integração em infraestrutura, priorizando redes multimodais, com destaque para as conexões com o Pacífico e o Caribe. Promoveremos um mercado comum sul-americano de energia, com interconexões e coordenação regulatória. Consolidaremos a Amazônia como eixo estratégico da integração regional fortalecendo a Organização do Tratado de Cooperação Amazônica (OTCA) na bioeconomia, na ciência, no financiamento verde e no combate coordenado aos ilícitos transnacionais.\n\nManteremos uma política externa universalista e ampliaremos os esforços de cooperação e negociação com todas as regiões do mundo, diversificando nossas parcerias estratégicas. Investiremos em novos acordos comerciais e na abertura de novos mercados para nossos bens e serviços, de modo a continuar enfrentando agressões comerciais e a defender os interesses do país com base nas normas internacionais e no multilateralismo.\n\nManteremos o empenho na construção de uma ordem mundial mais justa e equilibrada, livre da lógica da submissão, das imposições unilaterais e dos esquemas obsoletos de uma nova Guerra Fria. O Brasil defenderá relações internacionais fundadas na reciprocidade, na cooperação pacífica e no respeito entre as nações.\n\nAprofundaremos as relações com a África, reconhecendo sua crescente importância na ordem internacional e os laços históricos e culturais que unem o Brasil ao continente africano. Consolidaremos o Atlântico Sul como região de paz, cooperação e desenvolvimento e fortaleceremos a Comunidade dos Países de Língua Portuguesa (CPLP). Promoveremos mecanismos permanentes de\n\n**80**\n\ncooperação com a União Africana e a Associação de Nações do Sudeste Asiático (ASEAN)."
         },
         {
           "chunk_id": "3a06f17905262557_129",
@@ -66,24 +129,6 @@
           "page": 79,
           "section": "Índice > **Micro, pequenas e médias empresas** > **13. Defender a soberania nacional e o protagonismo internacional do Brasil**",
           "text": "Seguiremos reafirmando os princípios constitucionais que orientam a política externa brasileira — independência nacional, prevalência dos direitos humanos, autodeterminação dos povos, não-intervenção, igualdade entre os Estados, defesa da paz, solução pacífica dos conflitos, repudio ao terrorismo e ao racismo, cooperação entre os povos para o progresso da humanidade e concessão de asilo político —, porque acreditamos em um país com autonomia para decidir seus\n\n**79**\n\npróprios rumos, livre de interferências externas e comprometido com a paz, a cooperação e o direito internacional."
-        },
-        {
-          "chunk_id": "ae4e38cee5fc80e9_132",
-          "page": 82,
-          "section": "Índice > **Micro, pequenas e médias empresas** > **13. Defender a soberania nacional e o protagonismo internacional do Brasil**",
-          "text": "Reforçaremos os compromissos internacionais do Brasil em matéria de direitos humanos e igualdade de gênero e raça, trabalhando para evitar retrocessos na garantia de direitos.\n\nValorizaremos e protegeremos as brasileiras e os brasileiros no exterior, fortalecendo a assistência e a proteção consular, ampliando os mecanismos de participação da diáspora e reconhecendo seu papel como elo cultural, econômico e afetivo entre o Brasil e o mundo.\n\n**82**\n\nFaremos firme oposição a qualquer tentativa de subordinar o Brasil a interesses estrangeiros ou de reduzir nosso país a uma posição de dependência geopolítica. Rejeitamos a visão daqueles que aceitam, com servilismo, a renúncia à soberania nacional em nome de alinhamentos automáticos e ideologias fracassadas.\n\nDefenderemos os interesses do Brasil e do povo brasileiro com firmeza, responsabilidade e altivez. Para nós, soberania não é palavra de ocasião: é princípio permanente e inegociável.\n\n**Lula encarna, como poucos, a defesa da soberania do Brasil e a esperança teimosa de um povo que não abre mão de seu próprio destino.**\n\n**83**\n\n<!-- Start of picture text -->"
-        },
-        {
-          "chunk_id": "6a3a37c85b73f859_126",
-          "page": 78,
-          "section": "Índice > **Micro, pequenas e médias empresas** > **13. Defender a soberania nacional e o protagonismo internacional do Brasil**",
-          "text": "Retomamos o investimento na capacitação tecnológica de nossas Forças Armadas e o fortalecimento da política de defesa nacional. Aprovamos nova legislação orçamentária que assegura previsibilidade e continuidade para os investimentos em defesa, o que garante continuidade dos projetos e fortalece a Base Industrial e Tecnológica de Defesa como vetor de inovação, geração de empregos qualificados, exportações e neoindustrialização.\n\nCom o Novo PAC, o Brasil tem alavancado fortemente os investimentos na área de Defesa. Desde 2023 já foram executados R$ 20,4 bilhões em projetos estratégicos. Entregamos 7 caças gripens-F-39, tendo sido produzida a primeira aeronave em solo brasileiro este ano. Adquirimos 3 cargueiros KC-390 fabricados no país. Estamos construindo 4 fragatas, a primeira já em operação. Produzimos 226 viaturas blindadas.\n\n**78**\n\nReforçaremos a defesa cibernética, protegendo infraestruturas críticas e bases de dados governamentais, desenvolvendo tecnologias próprias e reduzindo a dependência externa em áreas estratégicas.\n\nFortaleceremos a Inteligência de Estado como instrumento de proteção da soberania, da capacidade decisória e da segurança nacional diante de ameaças geopolíticas, tecnológicas, cibernéticas e do crime organizado transnacional. A atividade será exercida em caráter civil, subordinada ao Estado Democrático de Direito, à neutralidade político-partidária, aos direitos fundamentais e ao controle democrático, rejeitando seu uso para fins de perseguição política."
-        },
-        {
-          "chunk_id": "20dfa0a882846578_127",
-          "page": 79,
-          "section": "Índice > **Micro, pequenas e médias empresas** > **13. Defender a soberania nacional e o protagonismo internacional do Brasil**",
-          "text": "Protegeremos as fronteiras, a Amazônia e a Amazônia Azul. Fortaleceremos a vigilância territorial, a proteção dos recursos naturais e o combate ao crime organizado transnacional. As regiões de fronteira serão tratadas como espaços estratégicos de integração e desenvolvimento, com maior presença do Estado, infraestrutura, serviços públicos e cooperação com os países vizinhos.\n\nO Brasil voltou a ser ouvido e respeitado no mundo. Restauramos políticas que sempre nos diferenciaram, como o combate ao desmatamento na Amazônia, o enfrentamento ao aquecimento global, a defesa e a proteção de refugiados, o compromisso com a paz. Sediamos, com sucesso, eventos internacionais, como a COP 30, a 17a Cúpula dos BRICS, a 19a Cúpula de Chefes de Estado do G20. Propusemos a criação de mecanismos inovadores como a Aliança Global contra a Fome e a Pobreza e o Fundo Florestas Tropicais para Sempre (TFFF). Nossa diplomacia comercial permitiu abrir 656 novos mercados para os produtos brasileiros e a conclusão de acordos do Mercosul com a União Europeia, EFTA e Singapura. E o Brasil foi reinserido na rota do turismo internacional, com recordes de estrangeiros vindo visitar nosso País."
         }
       ]
     },
@@ -93,29 +138,38 @@
       "covered": true,
       "statements": [
         {
-          "text": "A proposta do candidato Flávio Bolsonaro é uma diplomacia guiada pelo profissionalismo e pragmatismo, não pela ideologia.",
+          "text": "A proposta do candidato Flávio Bolsonaro é uma diplomacia guiada pelo profissionalismo e pelo pragmatismo, não pela ideologia.",
           "citations": [
             {
               "chunk_id": "bdc209d6d41b859a",
-              "literal_excerpt": "A diplomacia voltará a ser conduzida pela competência técnica que sempre marcou seus quadros, e o Brasil voltará a privilegiar os parceiros interessados no ganho mútuo do comércio, sem escolher amigos por afinidade ideológica."
+              "literal_excerpt": "Nossa proposta é o oposto: uma diplomacia guiada pelo profissionalismo e pelo pragmatismo, não pela ideologia."
             }
           ]
         },
         {
-          "text": "O Brasil buscará reverter relações tensas com países tradicionais, como Argentina, Estados Unidos e Israel, com foco no interesse nacional.",
+          "text": "O Itamaraty voltará a ser conduzido pela competência técnica que sempre marcou seus quadros.",
           "citations": [
             {
               "chunk_id": "bdc209d6d41b859a",
-              "literal_excerpt": "Vamos reverter esse quadro com profissionalismo e foco no interesse do Brasil. Negociaremos com todos os que interessam ao Brasil, da China à União Europeia, dos Estados Unidos aos mercados asiáticos, porque o que orienta a nossa diplomacia é o interesse do produtor e do trabalhador brasileiro, não a simpatia ou a antipatia por este ou aquele governo."
+              "literal_excerpt": "O Itamaraty voltará a ser conduzido pela competência técnica que sempre marcou seus quadros, e o Brasil voltará a privilegiar os parceiros interessados no ganho mútuo do comércio, sem escolher amigos por afinidade ideológica."
             }
           ]
         },
         {
-          "text": "O Brasil buscará ser um destino global de investimento em transição energética, com foco em biocombustíveis, energia solar, eólica e hidrogênio verde.",
+          "text": "O Brasil buscará reverter relações tensas com países tradicionais como Argentina, Estados Unidos e Israel, focando no interesse nacional.",
           "citations": [
             {
-              "chunk_id": "10869e7fa40a2d48",
-              "literal_excerpt": "Nossa meta para 2030 é posicionar o Brasil entre os principais destinos mundiais de investimento em transição energética, tendo os biocombustíveis, a energia solar, a eólica e o hidrogênio verde como alavancas e a diplomacia como instrumento permanente."
+              "chunk_id": "f59da0793797ee01_123",
+              "literal_excerpt": "Nos últimos anos, as relações com países como Argentina, Estados Unidos e Israel foram levadas ao limite do rompimento. Vamos reverter esse quadro com profissionalismo e foco no interesse do Brasil."
+            }
+          ]
+        },
+        {
+          "text": "A diplomacia brasileira buscará abrir mercados para produtores nacionais, atrair investimentos e garantir respeito pelo poder econômico do país.",
+          "citations": [
+            {
+              "chunk_id": "bdc209d6d41b859a",
+              "literal_excerpt": "Defender a soberania de verdade não é fazer discurso: é abrir mercados para quem produz aqui, atrair investimento e garantir que o Brasil seja respeitado por sua força econômica e por sua seriedade, não por bravata."
             }
           ]
         },
@@ -123,22 +177,32 @@
           "text": "O Brasil buscará fortalecer as multinacionais brasileiras, ampliando sua presença internacional.",
           "citations": [
             {
-              "chunk_id": "10869e7fa40a2d48",
-              "literal_excerpt": "E vamos fortalecer as multinacionais brasileiras, ampliando sua presença internacional pela abertura econômica, pela adesão às regras da OCDE e por acordos comerciais de ganho mútuo."
+              "chunk_id": "55a810d521d008fc_125",
+              "literal_excerpt": "E vamos **fortalecer as multinacionais brasileiras** , ampliando sua presença internacional pela abertura econômica, pela adesão às regras da OCDE e por acordos comerciais de ganho mútuo."
             }
           ]
         },
         {
-          "text": "O Brasil buscará proteger sua soberania através da defesa do interesse nacional e da segurança interna.",
+          "text": "O Brasil buscará integrar-se aos principais polos econômicos e tecnológicos do mundo, através de acordos comerciais e de adesão à OCDE.",
           "citations": [
             {
-              "chunk_id": "7638173d864ca1b9",
-              "literal_excerpt": "Soberania é a capacidade de uma nação governar a si própria, fazer suas leis e cuidar do seu território. Ela se exerce na prática, com ações concretas, e não repetindo a palavra 'soberania' a todo momento."
+              "chunk_id": "22415cff0aa14fcc_124",
+              "literal_excerpt": "Um país que produz precisa vender ao mundo e atrair quem queira investir aqui, sem se tornar refém de ninguém. Nosso projeto equilibra a **abertura comercial** com o papel do Estado de **evitar a dependência excessiva em áreas críticas** , como as cadeias de suprimentos e de tecnologia."
+            },
+            {
+              "chunk_id": "22415cff0aa14fcc_124",
+              "literal_excerpt": "O passo mais urgente é **retomar o cronograma interrompido de adesão à OCDE** , incluindo o **fim gradual do IOF sobre o câmbio** , que é condição obrigatória do processo."
             }
           ]
         }
       ],
       "sources": [
+        {
+          "chunk_id": "0efb0caa52372db8_122",
+          "page": 61,
+          "section": "**BRASIL QUE CRESCE** > **preservar e prosperar podem caminhar juntos.**",
+          "text": "**Soberania com profissionalismo, não com ideologia**\n\n_soberania se exerce na prática, não no discurso_\n\nSoberania é a capacidade de uma nação governar a si própria, fazer suas leis e cuidar do seu território. Ela se exerce na prática, com ações concretas, e não repetindo a palavra \"soberania\" a todo momento. Nos últimos anos, a política externa brasileira trocou o interesse nacional pela ideologia, protegendo regimes propensos ao terror e seus criminosos.\n\nE a soberania não começa longe, começa dentro de casa. De nada adianta um país erguer a voz contra inimigos distantes se não protege o próprio cidadão na esquina de casa, do assaltante, do traficante, do medo que tira a liberdade de andar na rua. O brasileiro quer viver em paz no seu bairro e na sua cidade, e garanti-la é a prioridade do Brasil sem Medo. Um país só se faz respeitar no mundo quando protege primeiro os seus, e quem não garante a segurança aqui dentro não tem autoridade para falar em soberania lá fora.\n\nO governo recebeu com honras o ditador venezuelano Nicolás Maduro, fraudador do processo eleitoral e preso por narcotráfico e narcoterrorismo. Lula autorizou a atracação de navios de guerra iranianos em portos brasileiros,\n\napesar da posição contrária de parceiros históricos, e no ano seguinte, enviou o vice-presidente da República à posse de líder do regime iraniano, marcada pela ausência de lideranças democráticas do Ocidente. Na bagagem, o governo brasileiro trouxe uma emblemática foto ao lado de lideranças terroristas, mortas poucos dias depois. Muito alinhamento ideológico, nenhum retorno para o Brasil: nem comércio, nem investimento, nem respeito.\n\nNossa proposta é o oposto: uma diplomacia guiada pelo profissionalismo e pelo pragmatismo, não pela ideologia. O Itamaraty voltará a ser conduzido pela competência técnica que sempre marcou seus quadros, e o Brasil voltará a privilegiar os parceiros interessados no ganho mútuo do comércio, sem escolher amigos por afinidade ideológica."
+        },
         {
           "chunk_id": "bdc209d6d41b859a",
           "page": 62,
@@ -146,10 +210,16 @@
           "text": "apesar da posição contrária de parceiros históricos, e no ano seguinte, enviou o vice-presidente da República à posse de líder do regime iraniano, marcada pela ausência de lideranças democráticas do Ocidente. Na bagagem, o governo brasileiro trouxe uma emblemática foto ao lado de lideranças terroristas, mortas poucos dias depois. Muito alinhamento ideológico, nenhum retorno para o Brasil: nem comércio, nem investimento, nem respeito.\n\nNossa proposta é o oposto: uma diplomacia guiada pelo profissionalismo e pelo pragmatismo, não pela ideologia. O Itamaraty voltará a ser conduzido pela competência técnica que sempre marcou seus quadros, e o Brasil voltará a privilegiar os parceiros interessados no ganho mútuo do comércio, sem escolher amigos por afinidade ideológica.\n\nNão trataremos como adversários os nossos parceiros mais importantes e tradicionais. Nos últimos anos, as relações com países como Argentina, Estados Unidos e Israel foram levadas ao limite do rompimento. Vamos reverter esse quadro com profissionalismo e foco no interesse do Brasil. Negociaremos com todos os que interessam ao Brasil, da China à União Europeia, dos Estados Unidos aos mercados asiáticos, porque o que orienta a nossa diplomacia é o interesse do produtor e do trabalhador brasileiro, não a simpatia ou a antipatia por este ou aquele governo.\n\nDefender a soberania de verdade não é fazer discurso: é abrir mercados para quem produz aqui, atrair investimento e garantir que o Brasil seja respeitado por sua força econômica e por sua seriedade, não por bravata."
         },
         {
-          "chunk_id": "10869e7fa40a2d48",
+          "chunk_id": "55a810d521d008fc_125",
           "page": 63,
           "section": "**BRASIL QUE CRESCE** > **Brasil no mundo**",
-          "text": "Vamos executar um **plano nacional de integração às cadeias globais de valor** , com apoio real para o setor produtivo ganhar produtividade, tendo como prioridade a **agroindústria avançada, os minerais críticos, a saúde e a economia digital** , e apoiar a **internacionalização das pequenas e médias empresas via BNDES e Apex-Brasil** , para que o produto brasileiro chegue mais longe. Nossa **energia limpa e a sustentabilidade** são vantagens competitivas que sustentam essa projeção: nossa meta para 2030 é posicionar\n\no **Brasil entre os principais destinos mundiais de investimento em transição energética** , tendo os biocombustíveis, a energia solar, a eólica e o hidrogênio verde como alavancas e a diplomacia como instrumento permanente. E vamos **fortalecer as multinacionais brasileiras** , ampliando sua presença internacional pela abertura econômica, pela adesão às regras da OCDE e por acordos comerciais de ganho mútuo. País integrado ao mundo é país que atrai investimento, e investimento é emprego que chega à ponta.\n\nNossas ações concentrarão esforços no combate ao crime organizado e outras ameaças à **segurança e defesa nacional** . Incentivaremos amplo espectro de tecnologias disponíveis, com foco em inovação como drones e inteligência artificial. Os investimentos nas Forças Armadas devem ser condizentes com a inserção de um país que é membro de diferentes blocos e grupos de nações, voltados ao enfrentamento de desafios políticos e econômicos globais."
+          "text": "o **Brasil entre os principais destinos mundiais de investimento em transição energética** , tendo os biocombustíveis, a energia solar, a eólica e o hidrogênio verde como alavancas e a diplomacia como instrumento permanente. E vamos **fortalecer as multinacionais brasileiras** , ampliando sua presença internacional pela abertura econômica, pela adesão às regras da OCDE e por acordos comerciais de ganho mútuo. País integrado ao mundo é país que atrai investimento, e investimento é emprego que chega à ponta.\n\nNossas ações concentrarão esforços no combate ao crime organizado e outras ameaças à **segurança e defesa nacional** . Incentivaremos amplo espectro de tecnologias disponíveis, com foco em inovação como drones e inteligência artificial. Os investimentos nas Forças Armadas devem ser condizentes com a inserção de um país que é membro de diferentes blocos e grupos de nações, voltados ao enfrentamento de desafios políticos e econômicos globais."
+        },
+        {
+          "chunk_id": "f59da0793797ee01_123",
+          "page": 62,
+          "section": "**BRASIL QUE CRESCE** > **preservar e prosperar podem caminhar juntos.**",
+          "text": "Não trataremos como adversários os nossos parceiros mais importantes e tradicionais. Nos últimos anos, as relações com países como Argentina, Estados Unidos e Israel foram levadas ao limite do rompimento. Vamos reverter esse quadro com profissionalismo e foco no interesse do Brasil. Negociaremos com todos os que interessam ao Brasil, da China à União Europeia, dos Estados Unidos aos mercados asiáticos, porque o que orienta a nossa diplomacia é o interesse do produtor e do trabalhador brasileiro, não a simpatia ou a antipatia por este ou aquele governo.\n\nDefender a soberania de verdade não é fazer discurso: é abrir mercados para quem produz aqui, atrair investimento e garantir que o Brasil seja respeitado por sua força econômica e por sua seriedade, não por bravata."
         },
         {
           "chunk_id": "7638173d864ca1b9",
@@ -158,28 +228,801 @@
           "text": "**Soberania com profissionalismo, não com ideologia**\n\n_soberania se exerce na prática, não no discurso_\n\nSoberania é a capacidade de uma nação governar a si própria, fazer suas leis e cuidar do seu território. Ela se exerce na prática, com ações concretas, e não repetindo a palavra \"soberania\" a todo momento. Nos últimos anos, a política externa brasileira trocou o interesse nacional pela ideologia, protegendo regimes propensos ao terror e seus criminosos.\n\nE a soberania não começa longe, começa dentro de casa. De nada adianta um país erguer a voz contra inimigos distantes se não protege o próprio cidadão na esquina de casa, do assaltante, do traficante, do medo que tira a liberdade de andar na rua. O brasileiro quer viver em paz no seu bairro e na sua cidade, e garanti-la é a prioridade do Brasil sem Medo. Um país só se faz respeitar no mundo quando protege primeiro os seus, e quem não garante a segurança aqui dentro não tem autoridade para falar em soberania lá fora.\n\nO governo recebeu com honras o ditador venezuelano Nicolás Maduro, fraudador do processo eleitoral e preso por narcotráfico e narcoterrorismo. Lula autorizou a atracação de navios de guerra iranianos em portos brasileiros,"
         },
         {
-          "chunk_id": "a37e435be4a5967d",
-          "page": 13,
-          "section": "**BRASIL SEM MEDO**",
-          "text": "_A soberania começa na porta da sua casa_\n\nNenhuma família vive, trabalha ou prospera sob o domínio do medo. Antes de qualquer outra coisa, o brasileiro precisa poder deixar o filho ir à escola, abrir a porta do comércio de manhã e voltar para casa à noite sem rezar para chegar inteiro. Segurança não é um tema entre outros: é a condição para todos os demais. Sem ela, não há emprego que vingue, negócio que abra, criança brincando na rua nem futuro que se construa.\n\nPor isso a jornada deste Plano começa aqui, devolvendo o Brasil às mãos de quem trabalha e tirando-o do controle do crime. O que se segue não é discurso: é um conjunto de medidas duras, concretas e aplicáveis desde o primeiro dia, para que quem volte a mandar no Brasil seja a lei."
-        },
-        {
-          "chunk_id": "9f8a3481154c9e76",
+          "chunk_id": "22415cff0aa14fcc_124",
           "page": 62,
           "section": "**BRASIL QUE CRESCE** > **Brasil no mundo**",
-          "text": "_país integrado ao mundo é país que atrai investimento e emprego_\n\nUm país que produz precisa vender ao mundo e atrair quem queira investir aqui, sem se tornar refém de ninguém. Nosso projeto equilibra a **abertura comercial** com o papel do Estado de **evitar a dependência excessiva em áreas críticas** , como as cadeias de suprimentos e de tecnologia. É uma diplomacia que reconhece o peso de atores que vão além dos Estados, e que trabalha para **aprofundar a inserção do Brasil junto aos principais polos econômicos e tecnológicos do mundo** e para **avançar em acordos que ampliem mercados e reduzam vulnerabilidades** .\n\nO passo mais urgente é **retomar o cronograma interrompido de adesão à OCDE** , incluindo o **fim gradual do IOF sobre o câmbio** , que é condição obrigatória do processo. A adesão à OCDE é mais do que um selo: ela exige **convergência das nossas normas aos padrões internacionais** , melhora a **governança das empresas estatais** , reduz a corrupção e integra o Brasil às melhores práticas globais. Retomar esse referencial permitirá, inclusive, **superar a relativização da Lei das Estatais** conduzida em 2023 por decisão judicial, devolvendo segurança e previsibilidade a quem investe. E vamos nos preparar para uma **abertura comercial** que dê ao setor produtivo acesso a **bens de capital, tecnologia e insumos importados** , num ambiente de concorrência que reduz preços e melhora a oferta ao consumidor."
-        },
-        {
-          "chunk_id": "93a9f4ab929990ec",
-          "page": 58,
-          "section": "**BRASIL QUE CRESCE** > **Meio ambiente: o ativo verde do Brasil**",
-          "text": "_Amazônia: soberania e oportunidade._ A Amazônia ocupa posição estratégica para o Brasil e para o mundo, mas pertence, antes de tudo, **aos brasileiros** . Sua proteção será conduzida com **soberania, presença do Estado e oportunidade para quem vive na região** . Vamos **fortalecer a fiscalização ambiental** , com prioridade para as áreas de maior pressão de desmatamento e queimadas, usando inteligência, satélite e atuação coordenada dos órgãos federais para identificar as áreas críticas com mais rapidez. Vamos **ampliar a cooperação com os países vizinhos** contra os crimes ambientais transfronteiriços e reforçar o combate às organizações criminosas envolvidas\n\nem desmatamento, extração ilegal de madeira, garimpo ilegal e ocupação irregular de terras públicas.\n\nO rigor da fiscalização será dirigido a quem comanda o crime organizado, não a quem vive na floresta. O morador da Amazônia, o ribeirinho, o pequeno produtor, o extrativista, não será tratado como criminoso por tirar da terra o seu sustento. A ele, o Estado deve orientação e apoio para o bom uso e preservação dos recursos naturais, e não a perseguição que hoje pesa sobre quem menos tem. Vamos acabar com a política que criminaliza o morador da floresta, substituindo a punição cega por um caminho de orientação, regularização e oportunidade."
+          "text": "_país integrado ao mundo é país que atrai investimento e emprego_\n\nUm país que produz precisa vender ao mundo e atrair quem queira investir aqui, sem se tornar refém de ninguém. Nosso projeto equilibra a **abertura comercial** com o papel do Estado de **evitar a dependência excessiva em áreas críticas** , como as cadeias de suprimentos e de tecnologia. É uma diplomacia que reconhece o peso de atores que vão além dos Estados, e que trabalha para **aprofundar a inserção do Brasil junto aos principais polos econômicos e tecnológicos do mundo** e para **avançar em acordos que ampliem mercados e reduzam vulnerabilidades** .\n\nO passo mais urgente é **retomar o cronograma interrompido de adesão à OCDE** , incluindo o **fim gradual do IOF sobre o câmbio** , que é condição obrigatória do processo. A adesão à OCDE é mais do que um selo: ela exige **convergência das nossas normas aos padrões internacionais** , melhora a **governança das empresas estatais** , reduz a corrupção e integra o Brasil às melhores práticas globais. Retomar esse referencial permitirá, inclusive, **superar a relativização da Lei das Estatais** conduzida em 2023 por decisão judicial, devolvendo segurança e previsibilidade a quem investe. E vamos nos preparar para uma **abertura comercial** que dê ao setor produtivo acesso a **bens de capital, tecnologia e insumos importados** , num ambiente de concorrência que reduz preços e melhora a oferta ao consumidor.\n\nVamos executar um **plano nacional de integração às cadeias globais de valor** , com apoio real para o setor produtivo ganhar produtividade, tendo como prioridade a **agroindústria avançada, os minerais críticos, a saúde e a economia digital** , e apoiar a **internacionalização das pequenas e médias empresas via BNDES e Apex-Brasil** , para que o produto brasileiro chegue mais longe. Nossa **energia limpa e a sustentabilidade** são vantagens competitivas que sustentam essa projeção: nossa meta para 2030 é posicionar"
         }
       ]
     },
     "zema": {
       "candidate_name": "Romeu Zema",
       "party": "NOVO",
+      "covered": false,
+      "statements": [],
+      "sources": []
+    },
+    "ronaldo-caiado": {
+      "candidate_name": "Ronaldo Caiado",
+      "party": "PSD",
+      "covered": true,
+      "statements": [
+        {
+          "text": "Definir uma estratégia nacional de inserção internacional aprovada em conselho de governo e debatida com o Congresso, o setor produtivo, a academia e a sociedade.",
+          "citations": [
+            {
+              "chunk_id": "3563a9c05685cfd3_632",
+              "literal_excerpt": "Definir uma estratégia nacional de inserção internacional aprovada em conselho de governo e debatida com o Congresso, o setor produtivo, a academia e a sociedade."
+            }
+          ]
+        },
+        {
+          "text": "Integrar a política externa à estratégia nacional de desenvolvimento, com articulação permanente entre o Itamaraty e as políticas econômica, industrial, tecnológica, de infraestrutura, energia, agricultura, educação e segurança.",
+          "citations": [
+            {
+              "chunk_id": "aab0d51e87ec21e5_633",
+              "literal_excerpt": "Integrar a política externa à estratégia nacional de desenvolvimento, com articulação permanente entre o Itamaraty e as políticas econômica, industrial, tecnológica, de infraestrutura, energia, agricultura, educação e segurança."
+            }
+          ]
+        },
+        {
+          "text": "A rede diplomática atuará de forma ainda mais próxima do setor produtivo, identificando oportunidades, removendo barreiras e apoiando a internacionalização das empresas brasileiras.",
+          "citations": [
+            {
+              "chunk_id": "aab0d51e87ec21e5_633",
+              "literal_excerpt": "A rede diplomática atuará de forma ainda mais próxima do setor produtivo, identificando oportunidades, removendo barreiras e apoiando a internacionalização das empresas brasileiras."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "cca767f46b8a19f7_337",
+          "page": 43,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Propostas para 2027–2030** > **1. Política industrial como política de Estado**",
+          "text": "- Integrar todas as políticas de inovação, financiamento, ciência e tecnologia e comércio exterior - inclusive com modernização dos mecanismos de defesa comercial amparados nos compromissos de ESG – sob uma única estratégia nacional."
+        },
+        {
+          "chunk_id": "551317c0e9a7c276_862",
+          "page": 97,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Propostas para 2027–2030** > **1. Estratégia Nacional de Turismo 2035**",
+          "text": "Construir plano decenal com metas para chegadas internacionais, receita cambial, viagens domésticas, permanência, gasto, emprego formal, investimento e dispersão regional. Integrar turismo a infraestrutura, segurança, cultura, meio ambiente, esporte e política externa, com monitoramento anual e revisão por evidências."
+        },
+        {
+          "chunk_id": "9e451f3e545711ae_647",
+          "page": 74,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Propostas para 2027–2030** > **16. Brasileiros no exterior, serviços consulares e diáspora**",
+          "text": "Modernizar consulados e serviços digitais, ampliar a assistência e a capacidade de resposta a crises e valorizar a diáspora como rede de comércio, ciência e investimento. Organizar a migração com documentação, integração, segurança e cooperação internacional."
+        },
+        {
+          "chunk_id": "aab0d51e87ec21e5_633",
+          "page": 73,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Propostas para 2027–2030** > **2. Diplomacia a serviço do desenvolvimento e da competitividade**",
+          "text": "Integrar a política externa à estratégia nacional de desenvolvimento, com articulação permanente entre o Itamaraty e as políticas econômica, industrial, tecnológica, de infraestrutura, energia, agricultura, educação e segurança. A rede diplomática atuará de forma ainda mais próxima do setor produtivo, identificando oportunidades, removendo barreiras e apoiando a internacionalização das empresas brasileiras."
+        },
+        {
+          "chunk_id": "3563a9c05685cfd3_632",
+          "page": 72,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Propostas para 2027–2030** > **1. Política externa como política de Estado**",
+          "text": "Definir uma estratégia nacional de inserção internacional aprovada em conselho de governo e debatida com o Congresso, o setor produtivo, a academia e a sociedade. As prioridades transcenderão ciclos políticos e\n\neleitorais, preservando a tradição profissional da diplomacia brasileira e evitando que a atuação internacional do país seja capturada pela polarização interna."
+        },
+        {
+          "chunk_id": "0c03f1bee57e398e_396",
+          "page": 45,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Propostas para 2027–2030** > **10. Produzir mais no Brasil e competir no mundo**",
+          "text": "- Promover acordos internacionais voltados ao comércio, à inovação e à tecnologia."
+        }
+      ]
+    },
+    "renan-santos": {
+      "candidate_name": "Renan Santos",
+      "party": "MISSÃO",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe adotar o pragmatismo como princípio de política externa, rejeitando alinhamento ideológico automático com os EUA e ideologismo de esquerda, estabelecendo uma Estratégia Internacional institucionalizada.",
+          "citations": [
+            {
+              "chunk_id": "f52a9f2812353eb7_257",
+              "literal_excerpt": "Adoção do pragmatismo como princípio de política externa rejeita tanto o alinhamento ideológico automático com os EUA quanto o ideologismo de esquerda, estabelecendo em seu lugar uma Estratégia Internacional institucionalizada que persista além de mudanças de governo, garantindo continuidade e previsibilidade nas relações exteriores;"
+            }
+          ]
+        },
+        {
+          "text": "O candidato propõe fortalecer a Base Industrial de Defesa (BID) para expandir a capacidade produtiva e tecnológica do setor de defesa brasileiro, integrá-lo com a política externa e segurança regional, investir em ciberdefesa e tecnologias emergentes, e criar modelos de financiamento sustentável.",
+          "citations": [
+            {
+              "chunk_id": "09d565374bc233c9_264",
+              "literal_excerpt": "Proposta de fortalecimento da Base Industrial de Defesa (BID) visa expandir a capacidade produtiva e tecnológica do setor de defesa brasileiro, integrá-la com a política externa e segurança regional, investir em ciberdefesa e tecnologias emergentes, e criar modelos de financiamento sustentável;"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "9a66cad85ad51ce8_253",
+          "page": 45,
+          "section": "**REFORMAS DE BASE** > O terceiro é > **PROPOSTAS E SOLUÇÕES DA MISSÃO**",
+          "text": "O objetivo deste capítulo é apresentar um conjunto estruturado de propostas que formam um projeto estratégico integrado em que cada dimensão (militar, diplomática, econômica, territorial e institucional) reforça as outras. As 13 propostas estratégicas principais abordam especificamente os desafios identificados: o vácuo de liderança no Sul Global, o colapso da soberania territorial pela captura do narcotráfico, a subordinação a grandes potências, a fragilidade das instituições democráticas e a vulnerabilidade econômica causada pela dependência do dólar. Juntas, essas propostas constituem um roteiro para a retomada da autonomia estratégica brasileira e o exercício de uma liderança regional genuína baseada em pragmatismo institucional, não em ideologia conjuntural."
+        },
+        {
+          "chunk_id": "bf9455da79972a10_268",
+          "page": 47,
+          "section": "**REFORMAS DE BASE** > Como não existe soberania sem indústria militar forte, também propomos",
+          "text": "Esse novo contrato exige que as instituições democráticas brasileiras se reorganizem em torno de objetivos estratégicos de longo prazo, transcendendo disputas ideológicas conjunturais e criando consensos sobre a necessidade de defesa da soberania, integração regional e posicionamento pragmático no cenário global. As 13 propostas formam um sistema coerente, em que juntas elas visam converter o Brasil de uma potência fragmentada e vulnerável em uma potência estratégica verdadeira, capaz de exercer liderança no Sul Global e garantir sua própria soberania."
+        },
+        {
+          "chunk_id": "09d565374bc233c9_264",
+          "page": 46,
+          "section": "**REFORMAS DE BASE** > Como não existe soberania sem indústria militar forte, também propomos",
+          "text": "- **11** Proposta de fortalecimento da Base Industrial de Defesa (BID) visa expandir a capacidade produtiva e tecnológica do setor de defesa brasileiro, integrá-la com a política externa e segurança regional, investir em ciberdefesa e tecnologias emergentes, e criar modelos de financiamento sustentável;"
+        },
+        {
+          "chunk_id": "b8b4a3336b2b0257_266",
+          "page": 46,
+          "section": "**REFORMAS DE BASE** > Como não existe soberania sem indústria militar forte, também propomos",
+          "text": "Essas últimas propostas (segurança de fronteiras, capacidade industrial de defesa e poder nuclear) são os pilares que permitem que o Brasil exerça liderança regional sem subordinação. Integrada a todas essas dimensões, emerge a:"
+        },
+        {
+          "chunk_id": "3f3d235e821629d8_237",
+          "page": 44,
+          "section": "**REFORMAS DE BASE** > As propostas para esses níveis incluem > **O PROBLEMA**",
+          "text": "Brasil enfrenta um cenário geopolítico complexo marcado por diversos desafios estruturais que comprometem sua capacidade de projeção global. Por isso, a Missão, em seu atual caderno de propostas O e discussões ( _O Livro Amarelo_ ), criou um extenso plano geopolítico, que não estará restrito a um governo de turno. Pretendemos inaugurar uma doutrina de política externa. O primeiro deles é:"
+        },
+        {
+          "chunk_id": "f52a9f2812353eb7_257",
+          "page": 46,
+          "section": "**REFORMAS DE BASE** > A estratégia proposta começa com",
+          "text": "- **4** Adoção do pragmatismo como princípio de política externa rejeita tanto o alinhamento ideológico automático com os EUA quanto o ideologismo de esquerda, estabelecendo em seu lugar uma Estratégia Internacional institucionalizada que persista além de mudanças de governo, garantindo continuidade e previsibilidade nas relações exteriores;"
+        }
+      ]
+    },
+    "pablo-marcal": {
+      "candidate_name": "Pablo Marçal",
+      "party": "PRTB",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato busca reforçar o papel da América Latina no arranjo global e criar um novo eixo geopolítico Sul-Sul, com foco na integração industrial e estratégia de complementariedade comercial.",
+          "citations": [
+            {
+              "chunk_id": "4ff310693c85c205_89",
+              "literal_excerpt": "Integração industrial<br>Estratégia de complementariedade<br>comercial"
+            }
+          ]
+        },
+        {
+          "text": "O candidato defende a criação de um novo eixo geopolítico Sul-Sul, com foco na integração industrial e estratégia de complementariedade comercial.",
+          "citations": [
+            {
+              "chunk_id": "4ff310693c85c205_89",
+              "literal_excerpt": "Integração industrial<br>Estratégia de complementariedade<br>comercial"
+            }
+          ]
+        },
+        {
+          "text": "O candidato propõe a implementação de uma nova política industrial, modernização dos portos e adensamento da cadeia de suprimento de exportação.",
+          "citations": [
+            {
+              "chunk_id": "7a710d11c5c9e3dd_75",
+              "literal_excerpt": "Lançar a Nova Política Industrial Janela única portuária Brasileira Modernização dos corredores de Posicionar o Brasil como destino Adensar cadeia de suprimento de exportação preferencial do turismo global partes, pecas e componentes"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "dcca82c6cc1ac8b1_72",
+          "page": 23,
+          "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES** > **MISSÃO 5:** Modernizar os fundamentos produtivos brasileiros",
+          "text": "**Objetivo:** Reposicionar o Brasil entre as nações mais influentes do mundo **Estratégia:** Recuperar a competitividade nacional e aumentar a produtividade\n\n**Infraestrutura Energia Petróleo e Gás Mineração** Lançar o Plano Nacional de Garantir segurança energética de Elaborar modelo de exploração da Novo marco de minerais críticos Infraestrutura Integrada longo prazo Margem Equatorial Destravar o potencial de Modernizar modelo de concessão Incentivar produção de energia a crescimento mineral brasileiro de infraestrutura partir de resíduos, waste to energy Programa Nacional de Terras Raras (WTE) Promover a finalização das mais de 20 mil obras públicas federais **Automotivo** inacabadas **Água Semicondutores** Modernizar modelo de concessão Programa Brasil Mobilidade 2035 de infraestrutura Infraestrutura hídrica estratégica Estratégia Nacional de Revogar normas complexas Microeletrônica Universalizar o acesso a agua e **Ferrovias** Política nacional para híbridos flex Parcerias internacionais para esgoto transferência tecnológica **Defesa** Integração ferroviária nacional **Rodovias Aeroportos** Corredor Norte-Sul completo Modernização tecnológica das Integração ferroviária Concessão e duplicação de eixos Forças Armadas Ampliação da conectividade agroindustrial estratégicos Definição do claro papel das Forcas regional Armadas no desenvolvimento e proteção da nação\n\n**Objetivo:** Reposicionar o Brasil entre as nações mais influentes do mundo **Estratégia:** Recuperar a competitividade nacional e aumentar a produtividade\n\n**Agronegócio**"
+        },
+        {
+          "chunk_id": "4ff310693c85c205_89",
+          "page": 26,
+          "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES** > **MISSÃO 7:** Posicionar o Brasil entre as potencias globais > **América Latina**",
+          "text": "|Ressignificar relacionamento do|Retomada do convívio diplomático|Diversificação de mercados|\n|---|---|---|\n|Brasil com seus vizinhos|e de colaboração|Desenhar estratégia Brasil-Índia|\n|Dobrar fluxo comercial na região<br>|Cooperação em IA e<br>semicondutores|<br>Ampliação do comércio com ASEAN|\n|Harmonização regulatória regional|Ampliação de investimentos|Atração de cadeias produtivas|\n|Reconhecimento mútuo de|<br>produtivos|deslocadas da China|\n|certificações|Expansão de P&D conjunto|Atualizar modelo de relacionamento|\n|Integração logística regional|Desenvolvimento de uma agenda|diplomático e comercial com a China|\n|Apoio a cadeia do turismo|estratégica para minerais raros,<br>energia limpa, tecnologia e|**África**|\n|Trocas culturais e diplomáticas|agronegócio||\n|entre os países|||\n|Fortalecer o papel da América|**Europa**|Criar novo eixo geopolitico Sul-Sul|\n|Latina no arranjo global||Implementar novo modelo|\n|Integração industrial<br>Estratégia de complementariedade<br>comercial|Destravar o potencial do Acordo<br>Mercosul-Uniao Europeia<br>Cooperação em hidrogênio verde|estratégico de integração Brasil –<br>África|\n||Parcerias industriais avançadas||"
+        },
+        {
+          "chunk_id": "52619c9b86388bdf_76",
+          "page": 25,
+          "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES** > **MISSÃO 6:** Garantir paz, harmonia e convívio social",
+          "text": "**Objetivo:** Assegurar serviço de segurança pública eficiente para todos os brasileiros **Estratégia:** Garantir liberdade, propriedade e paz social"
+        },
+        {
+          "chunk_id": "7a710d11c5c9e3dd_75",
+          "page": 24,
+          "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES** > **MISSÃO 5:** Modernizar os fundamentos produtivos brasileiros > **Portos**",
+          "text": "Dobrar fluxo turístico internacional Lançar a Nova Política Industrial Janela única portuária Brasileira Modernização dos corredores de Posicionar o Brasil como destino Adensar cadeia de suprimento de exportação preferencial do turismo global partes, pecas e componentes Isenção de visto para mercados Apoiar a competitividade de estratégicos industrias de forte capital e de Programa Nacional de Aviação mão de obra intensiva Regional **Habitação** Dobrar conectividade internacional Intensificar campanhas de marketing Programa de Liberdade para nacional e internacional para tornar Adquirir Residência (LAR) para as cinco regiões do país mais adequar e corrigir as imperfeições conhecidas e desejadas pelos visitantes dos programas habitacionais"
+        },
+        {
+          "chunk_id": "8041a4bcb7b401d2_88",
+          "page": 26,
+          "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES** > **MISSÃO 7:** Posicionar o Brasil entre as potencias globais",
+          "text": "**Objetivo:** Ocupar o espaço naturalmente reservado ao Brasil na arena global em função dos nossos diferenciais competitivos **Estratégia:** Inserir o Brasil entre as principais economias e lideranças mundiais"
+        },
+        {
+          "chunk_id": "a9cd0ca84b4baa41_90",
+          "page": 26,
+          "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES** > **MISSÃO 7:** Posicionar o Brasil entre as potencias globais > **Comércio Exterior**",
+          "text": "Implementar foco comercial no papel do Itamaraty Dobrar as exportações brasileiras Janela Única de Comércio Exterior Ampliar a atuação da Agência Brasileira de Promoção de Exportações e Investimentos – APEX Brasil"
+        }
+      ]
+    },
+    "leonardo-avalanche": {
+      "candidate_name": "Leonardo Avalanche",
+      "party": "PRTB",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe um aumento real e substancial do orçamento de defesa, com equipamento moderno para as três Forças — substituição de armamento e frota defasados, ampliação de capacidade de vigilância de fronteira e da Amazônia Azul, e modernização tecnológica.",
+          "citations": [
+            {
+              "chunk_id": "8febe0cce1d59337_58",
+              "literal_excerpt": "aumento real e substancial do orçamento de defesa, com equipamento moderno pras três Forças — substituição de armamento e frota defasados, ampliação de capacidade de vigilância de fronteira e da Amazônia Azul, e modernização tecnológica"
+            }
+          ]
+        },
+        {
+          "text": "O candidato defende a valorização dos militares e mais investimento na carreira militar como profissão.",
+          "citations": [
+            {
+              "chunk_id": "8febe0cce1d59337_58",
+              "literal_excerpt": "valorização de quem serve o país fardado e mais investimento na carreira militar como profissão"
+            }
+          ]
+        },
+        {
+          "text": "O candidato argumenta que o Brasil precisa investir na própria capacidade de defesa para negociar de igual para igual com qualquer potência.",
+          "citations": [
+            {
+              "chunk_id": "598cc078aa759c6b_59",
+              "literal_excerpt": "Forças Armadas fortes protegem fronteira, população e os interesses estratégicos do Brasil no mundo — e um país que investe na própria capacidade de defesa é um país que negocia de igual pra igual com qualquer potência"
+            }
+          ]
+        },
+        {
+          "text": "O candidato enfatiza a importância de equipar as Forças Armadas para proteger o território e os interesses estratégicos do Brasil.",
+          "citations": [
+            {
+              "chunk_id": "8bc02e29c31b1e30_56",
+              "literal_excerpt": "o Brasil tem hoje cerca de 360 mil militares na ativa, mais uma reserva mobilizável de cerca de 1,3 milhão — um efetivo grande, que coloca o país em 15o lugar do mundo em tropa ativa. Só que esse número não se traduz em poder de defesa real: no equipamento que realmente importa, o Brasil despenca no ranking mundial"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "8febe0cce1d59337_58",
+          "page": 29,
+          "section": "**IPVA de R$ 50 por Mês** > **Equipar as Forças Armadas**",
+          "text": "marítima de onde vêm 85% do petróleo e 75% do gás natural do país, e por onde passa 95% do comércio exterior brasileiro. Tem 12% de toda a água doce disponível no planeta. Tem a maior reserva mundial de nióbio, além de terras raras, lítio e outros minerais estratégicos essenciais pra tecnologia de ponta. Tem a maior biodiversidade do mundo, com potencial farmacêutico e biotecnológico ainda pouco explorado. Nenhum desses patrimônios se protege sozinho — proteger riqueza estratégica é, também, capacidade de defesa real.\n\n**_Pra quem não é da área:_** _nióbio é um metal usado em aço de alta resistência, eletrônico e componente aeroespacial. Terras raras são um grupo de minerais essenciais pra celular, bateria de carro elétrico e equipamento militar de precisão. Lítio é a matéria-prima central das baterias modernas, da bateria de celular ao carro elétrico._\n\n**Na prática:** aumento real e substancial do orçamento de defesa, com **equipamento moderno pras três Forças** — substituição de armamento e frota defasados, ampliação de capacidade de vigilância de fronteira e da Amazônia Azul, e modernização tecnológica —, além de valorização de quem serve o país fardado e mais investimento na carreira militar como profissão. Na prática, isso muda três coisas concretas pro Brasil: (1) **poder de negociação internacional** — país que não pode se defender negocia em desvantagem em qualquer mesa, de comércio a fronteira; (2) **proteção de ativo econômico real** — petróleo da Amazônia Azul, mineral estratégico e riqueza pesqueira só rendem receita ao Brasil se o Brasil conseguir de fato monitorar e proteger essas áreas; (3) **indústria nacional de defesa** — modernizar Forças Armadas com produção própria (não só compra no exterior) gera emprego qualificado e tecnologia que se espalha pra outros setores da economia, do mesmo jeito que aconteceu historicamente em todo país que investiu pesado nisso."
+        },
+        {
+          "chunk_id": "8bc02e29c31b1e30_56",
+          "page": 28,
+          "section": "**IPVA de R$ 50 por Mês** > **Equipar as Forças Armadas**",
+          "text": "_Soberania nacional não se terceiriza_\n\n**Soberania não se pede emprestada. Um país só decide o próprio destino quando tem capacidade real de se defender.**\n\nEnquanto outros países aumentaram o investimento em defesa nos últimos anos, o Brasil fez o oposto: em vez de acompanhar essa tendência, **reduziu o orçamento das Forças Armadas em quase 35% em termos reais** ao longo dos últimos 14 anos. O resultado é um país cada vez menos preparado pra proteger fronteira, riqueza natural e interesse estratégico próprio — e cada vez mais dependente de terceiros pra garantir que ninguém avance sobre o que é nosso.\n\n**A situação atual:** o Brasil tem hoje cerca de **360 mil militares na ativa** , mais uma reserva mobilizável de cerca de 1,3 milhão — um **efetivo grande** , que coloca o país em 15o lugar do mundo em tropa ativa. Só que esse número não se traduz em poder de defesa real: no equipamento que realmente importa, o Brasil despenca no ranking mundial — **40o lugar em tanques, 43o em aviões de combate, 23o em embarcações de Marinha** . É um país com muita gente fardada e pouquíssimo armamento moderno pra equipar essa gente.\n\n**O que os Estados Unidos enxergam, e o Brasil insiste em não ver:** o território americano é apenas cerca de 10% maior que o brasileiro — uma diferença pequena. Mesmo assim, os Estados Unidos investem cerca de **US$ 1 trilhão por ano em defesa, quase 40 vezes mais que o Brasil** , e esse valor só tem crescido nos últimos anos — a meta é chegar a US$ 1,5 trilhão já em 2027. Se até a maior potência militar do planeta continua aumentando o investimento em defesa ano após ano, por que o Brasil, que tem condição financeira pra isso, caminhou na direção contrária na última década e meia?"
+        },
+        {
+          "chunk_id": "598cc078aa759c6b_59",
+          "page": 29,
+          "section": "**IPVA de R$ 50 por Mês** > **Equipar as Forças Armadas**",
+          "text": "**Por que funciona:** soberania não se terceiriza. Forças Armadas fortes protegem fronteira, população e os interesses estratégicos do Brasil no mundo — e um país que investe na própria capacidade de defesa é um país que **negocia de igual pra igual com qualquer potência** , sem depender da caridade ou da paciência alheia. A lógica é simples e usada por toda grande potência do mundo hoje, inclusive as que mais aumentaram investimento militar recentemente: capacidade de defesa não é sobre atacar ninguém, é sobre dissuasão — um país bem equipado tem menos chance de ser testado por qualquer adversário, exatamente porque fica claro que o custo de qualquer agressão seria alto demais. Um Brasil que se equipa à altura do que já tem de riqueza natural e de tamanho territorial é um Brasil que finalmente decide o próprio destino."
+        },
+        {
+          "chunk_id": "3a712398e017bb7c_81",
+          "page": 40,
+          "section": "**IPVA de R$ 50 por Mês** > **Segurança da Mulher** > **Tolerância Zero à Exploração Sexual Infantil**",
+          "text": "WhatsApp e Telegram. Hoje, quando esse conteúdo é identificado, a plataforma recebe notificação e tem prazo — que na prática já chegou a levar cerca de 15 dias — pra remover. **Isso vai acabar.** No nosso governo, assim que houver identificação confiável desse tipo de material, o site, perfil ou canal **sai do ar imediatamente** , sem prazo de defesa prévio. Depois da queda, cabe ao site provar que removeu completamente o conteúdo e que criou segurança rígida o suficiente pra impedir nova circulação, pra só então pedir reativação — e mesmo assim, **a multa aplicada não é isenta em hipótese nenhuma** . Essa multa será milionária, escalonada pelo volume e tempo de circulação do conteúdo, e vai incidir sobre qualquer site, brasileiro ou estrangeiro, que hospedar, distribuir ou lucrar com esse tipo de material dentro do território brasileiro — pra que qualquer plataforma pense trinta vezes antes de deixar esse tipo de conteúdo passar, e invista pesado em segurança rígida pra nunca mais permitir esse tipo de circulação. O valor arrecadado será revertido, por lei, diretamente pro financiamento dos programas de acompanhamento das crianças vítimas. A posição do nosso governo é definitiva: **nenhum site que explore sexualmente criança brasileira vai voltar a operar no país** . Não é uma meta a se buscar — é uma diretriz de Estado, sem exceção e sem tolerância."
+        },
+        {
+          "chunk_id": "464edd444148d13d_2",
+          "page": 2,
+          "section": "**APRESENTAÇÃO** > **Um Compromisso com o Brasil**",
+          "text": "O Brasil atravessa um momento decisivo de sua história. País de dimensão continental, de riqueza natural extraordinária e de um povo reconhecido mundialmente pela capacidade de trabalho e superação, o Brasil segue, ainda assim, aquém do que sua grandeza permite. Falta ao país aquilo que nenhuma nação verdadeiramente desenvolvida abre mão: **planejamento sério, execução responsável e compromisso genuíno** com quem trabalha, produz e sustenta a nação todos os dias.\n\nEste Plano de Governo nasce do reconhecimento da distância entre o potencial brasileiro e a realidade vivida por milhões de famílias. Cada proposta aqui reunida faz parte de um mesmo projeto de reconstrução nacional, que trata com a mesma seriedade a segurança pública, a economia, a educação, a saúde, a proteção à mulher e à criança, a defesa nacional e o meio ambiente.\n\nAs dezenove propostas reunidas neste documento foram construídas a partir de estudo técnico, de experiência internacional já comprovada e da escuta direta das principais demandas da sociedade brasileira. Cada uma delas representa um compromisso concreto: **transformar diagnóstico em ação, e ação em resultado mensurável** para o povo brasileiro.\n\nGovernar o Brasil exige mais do que boa intenção — exige método, disciplina, coragem institucional e, acima de tudo, responsabilidade com o mandato que se pretende exercer. É esse o espírito que orienta cada página deste documento, construído e assumido em conjunto com o Partido Renovador Trabalhista Brasileiro (PRTB).\n\nEsse compromisso se sustenta sobre três pilares que atravessam a história do nosso povo e continuam vivos em cada família brasileira: **Deus, pátria e família** . É a fé que sustenta o brasileiro nos momentos mais difíceis, é o amor à pátria que nos une diante das diferenças, e é a família que forma o caráter de cada geração. Nenhum projeto de governo é sério se não parte desses valores.\n\nO Brasil é diverso em região, em crença, em opinião — mas somos, antes de tudo, um só povo e uma só nação. É esse espírito de unidade, acima de qualquer divisão, que este plano de governo busca representar: um Brasil que se reconstrói junto, sem deixar ninguém pra trás."
+        },
+        {
+          "chunk_id": "1622c628dc6cc616_10",
+          "page": 5,
+          "section": "**Imposto Único de 3,5%** > **Comparação internacional — carga tributária**",
+          "text": "|**País**<br>Brasil (atual)|**Carga tributária**<br>33% a 34% do PIB|**Estrutura**<br>Múltiplos tributos federais, estaduais<br>e municipais|\n|---|---|---|\n|Estados Unidos|Federal empresas: 21% · Estadual:<br>0-12% · Vendas: 7-8% (média)|Sistema federal segmentado por<br>estado|\n|Paraguai|Modelo \"10-10-10\": 10% IRE, 10% IVA,<br>10% IRPF|Sistema simplificado, alíquota única<br>por categoria|\n|**Brasil**<br>**(proposta**<br>**Avalanche)**|**3,5% único**|**Um**<br>**único**<br>**tributo,**<br>**sem**<br>**sobreposição**|"
+        }
+      ]
+    },
+    "clariana-barao": {
+      "candidate_name": "Clariana Barão",
+      "party": "CIDADANIA",
+      "covered": false,
+      "statements": [],
+      "sources": []
+    },
+    "edmilson-costa": {
+      "candidate_name": "Edmilson Costa",
+      "party": "PCB",
+      "covered": true,
+      "statements": [
+        {
+          "text": "A proposta do candidato inclui a estatização de toda a indústria bélica brasileira, incluindo a Avibrás e a Taurus, como ativos estratégicos.",
+          "citations": [
+            {
+              "chunk_id": "2c9d4eff77f98041_35",
+              "literal_excerpt": "Estatização de toda indústria bélica brasileira, começando pela Avibrás e pela Taurus, pois trata-se de ativos estratégicos."
+            }
+          ]
+        },
+        {
+          "text": "O candidato propõe a retomada da base de Alcântara e a revogação do contrato de entrega das terras raras, com o monopólio estatal das terras raras e minerais críticos.",
+          "citations": [
+            {
+              "chunk_id": "2c9d4eff77f98041_35",
+              "literal_excerpt": "Retomada da base de Alcântara e revogação do contrato de entrega das terras raras, com monopólio estatal das terras raras e minerais críticos."
+            }
+          ]
+        },
+        {
+          "text": "O fim de todos os acordos militares com os EUA e o fim do serviço militar obrigatório são medidas propostas pelo candidato.",
+          "citations": [
+            {
+              "chunk_id": "2c9d4eff77f98041_35",
+              "literal_excerpt": "Fim de todos os acordos militares com os EUA. Fim do serviço militar obrigatório."
+            }
+          ]
+        },
+        {
+          "text": "A prioridade das forças armadas será na defesa das fronteiras, apoio aos programas de infraestrutura e indústria, utilizando a força de trabalho do ITA e instituições semelhantes.",
+          "citations": [
+            {
+              "chunk_id": "2c9d4eff77f98041_35",
+              "literal_excerpt": "A prioridade de atuação das forças armadas será na defesa das fronteiras no apoio aos programas de infraestrutura e indústria, utilizando a força de trabalho do ITA e instituições semelhantes."
+            }
+          ]
+        },
+        {
+          "text": "A proposta do candidato inclui a redução da discrepância de contingente entre o exército e as duas outras forças, além do fim da Justiça Militar (que estará ativa somente em tempos de guerra).",
+          "citations": [
+            {
+              "chunk_id": "2c9d4eff77f98041_35",
+              "literal_excerpt": "Redução da discrepância de contingente entre o exército e as duas outras forças. Fim da Justiça Militar (estará ativa somente em tempos de guerra)."
+            }
+          ]
+        },
+        {
+          "text": "O candidato defende a criação de uma organização de Países Exportadores de Energia, Petróleo e Riquezas Minerais em âmbito latino-americano e africano, para proteger os interesses dessas regiões frente às investidas imperialistas.",
+          "citations": [
+            {
+              "chunk_id": "cfdeacf5de23d355_37",
+              "literal_excerpt": "Defendemos: o estabelecimento de relações diplomáticas plenas com Estados de fato: Autoridade Nacional Palestina, Frente Polisário, etc; a defesa do fim da OTAN em todos os fóruns internacionais; relações diplomáticas e econômicas com os países em África levando em conta as vantagens mútuas, trabalhando para quebrar a relação subimperialista da burguesia brasileira com esses países; a criação de uma organização de Países Exportadores de Energia, Petróleo e Riquezas Minerais em âmbito latino-americano e africano, para proteger os interesses dessas regiões frente às investidas imperialistas."
+            }
+          ]
+        },
+        {
+          "text": "O governo do poder popular fortalecerá todos os processos de integração, tanto regionais quanto internacionais, reafirmará a soberania dos povos e prestará ativa solidariedade a Cuba, Palestina, Venezuela, Irã, Saara Ocidental e todos os povos em luta contra o imperialismo.",
+          "citations": [
+            {
+              "chunk_id": "7639349fce5c4252_15",
+              "literal_excerpt": "Diante da atual agressividade do imperialismo, o governo do poder popular fortalecerá todos os processos de integração, tanto regionais quanto internacionais, reafirmará a soberania dos povos e prestará ativa solidariedade a Cuba, Palestina, Venezuela, Irã, Saara Ocidental e todos os povos em luta contra o imperialismo."
+            }
+          ]
+        },
+        {
+          "text": "O candidato propõe a realização de parcerias comerciais estratégicas priorizando o desenvolvimento industrial e tecnológico, assim como a retenção das riquezas e lucros em nosso país.",
+          "citations": [
+            {
+              "chunk_id": "7639349fce5c4252_15",
+              "literal_excerpt": "Propomos a realização de parcerias comerciais estratégicas priorizando o desenvolvimento industrial e tecnológico, assim como a retenção das riquezas e lucros em nosso país."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "2c9d4eff77f98041_35",
+          "page": 15,
+          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **19 – Uma nova política de Defesa**",
+          "text": "As Forças Armadas têm se constituído num bastião das classes dominantes e dos interesses do imperialismo, com uma formação antipopular e antidemocrática, voltada muito mais para o combate ao chamado “inimigo interno” do que para a defesa da soberania nacional. Por isso, nosso programa propõe uma reestruturação profunda nos comandos hierárquicos das três forças e uma nova política de formação militar, com uma nova orientação para as escolas de formação de oficiais e sargentos, voltada para os interesses nacionais e populares. Estatização de toda indústria bélica brasileira, começando pela Avibrás e pela Taurus, pois trata-se de ativos estratégicos. Retomada da base de Alcântara e revogação do contrato de entrega das terras raras, com monopólio estatal das terras raras e minerais críticos. Fim de todos os acordos militares com os EUA. Fim do serviço militar obrigatório. A prioridade de atuação das forças armadas será na defesa das fronteiras no apoio aos programas de infraestrutura e indústria, utilizando a força de trabalho do ITA e instituições semelhantes. Fim dos concursos para oficiais, ingresso único na carreira militar, diminuindo as diferenças de classe. Redução da discrepância de contingente entre o exército e as duas outras forças. Fim da Justiça Militar (estará ativa somente em tempos de guerra)."
+        },
+        {
+          "chunk_id": "7639349fce5c4252_15",
+          "page": 8,
+          "section": "**2. NA ECONOMIA:** > **5. NAS RELAÇÕES INTERNACIONAIS:**",
+          "text": "A quinta das grandes transformações do governo do poder popular vai afirmar o internacionalismo e a autodeterminação dos povos. Diante da atual agressividade do imperialismo, o governo do poder popular fortalecerá todos os processos de integração, tanto regionais quanto internacionais, reafirmará a soberania dos povos e prestará ativa solidariedade a Cuba, Palestina, Venezuela, Irã, Saara Ocidental e todos os povos em luta contra o imperialismo. O governo do poder popular atuará visando a construção de uma nova ordem internacional, baseada na cooperação, na autodeterminação dos povos, no internacionalismo proletário, na paz entre as nações, e nas relações mutuamente vantajosos entre todas os países, com a promoção de esforços no sentido da criação de espaços comuns de integração voltados a estreitar os vínculos econômicos, sociais, culturais e de comunicação entre os povos da América Latina, a partir do fortalecimento de iniciativas como a ALBA e UNASUL. O governo do poder popular atuará visando a construção de uma nova ordem internacional, baseada na cooperação, na paz entre as nações, e nas relações mutuamente vantajosos entre todas os países. Propomos a realização de parcerias comerciais estratégicas priorizando o desenvolvimento industrial e tecnológico, assim como a retenção das riquezas e lucros em nosso país."
+        },
+        {
+          "chunk_id": "cfdeacf5de23d355_37",
+          "page": 15,
+          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **21 - Solidariedade internacional e combate ao imperialismo**",
+          "text": "Promoveremos o forte combate e a denúncia às investidas imperialistas da OTAN, OEA e Cúpula das Américas contra os povos. Defendemos: o estabelecimento de relações diplomáticas plenas com Estados de fato: Autoridade Nacional Palestina, Frente Polisário, etc; a defesa do fim da OTAN em todos os fóruns internacionais; relações diplomáticas e econômicas com os países em África levando em conta as vantagens mútuas, trabalhando para quebrar a relação subimperialista da burguesia brasileira com esses países; a criação de uma organização de Países Exportadores de Energia, Petróleo e Riquezas Minerais em âmbito latino-americano e africano, para proteger os interesses dessas regiões frente às investidas imperialistas. Rompimento imediato de todas as relações econômicas e diplomáticas com o estado sionista de Israel. Defenderemos o\n\nfim da OTAN, do conselho de segurança da ONU e demais instituições imperialistas em todos os fóruns internacionais."
+        },
+        {
+          "chunk_id": "693f5cfbdcf32581_28",
+          "page": 12,
+          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **13 – Segurança dos Direitos no lugar da velha “Segurança Pública”**",
+          "text": "A segurança pública será desmilitarizada e reorganizada sob o marco civil, com controle social substituindo uma política e um ministério de segurança pública para uma política de segurança dos direitos, com base na criminologia crítica e no acúmulo político e programático dos movimentos negros e populares. Expropriação do sistema financeiro, pois é a “Faria Lima” quem financia o crime organizado. Adoção das 16 medidas contra o encarceramento em massa do IBCCRIM. Implementação da política de cotas raciais em todos os concursos públicos federais e estaduais das forças de segurança. Descriminalização do uso de drogas, com legalização da maconha a curto prazo. Ocupação dos territórios dominados pelo crime organizado com centros culturais, escolas públicas de qualidade, unidades de saúde, faculdades públicas, saneamento\n\nbásico, internet e energia, e demais serviços públicos. As forças armadas priorizarão o cuidado das fronteiras, em conjunto com a polícia federal e demais órgãos de inteligência. Proibição das BETs com a expropriação dos seus ativos."
+        },
+        {
+          "chunk_id": "03bcecd170cbb281_21",
+          "page": 10,
+          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **6 – Educação pública de qualidade para toda a população**",
+          "text": "Educação 100% pública e gratuita, com a estatização do sistema privado de ensino. Ampliação dos Institutos Federais e as Escolas Técnicas. Programa de valorização dos profissionais da educação. Fim do vestibular e ampliação das cotas. Piso Salarial Profissional Nacional como vencimento básico do primeiro nível da carreira de professores e professoras da educação básica. Fim das escolas cívico-militares. Defesa de uma educação laica e socialmente referenciada e de políticas de ciência e tecnologia em prol de um projeto popular de soberania nacional. Aumento da dotação orçamentária para a promoção do desenvolvimento científico e tecnológico realizado a partir das universidades, instituições públicas e empresas estatais. Expansão dos programas de bolsas de mestrado e doutorado e de apoio à pesquisa, para o atendimento prioritário das demandas da classe trabalhadora, como meio ambiente, desenvolvimento urbano, tecnologias de saúde e produção de medicamentos, estudos sociais, artes, formação de professores/as e outros. Investimentos robustos no CEITEC (Centro Nacional de Tecnologia Eletrônica Avançada), única fábrica de chips semicondutores da América Latina. O Conselho Administrativo do CEITEC terá representação majoritária dos trabalhadores em geral e dos trabalhadores da empresa. Política de reindustrialização e criação de Big Techs públicas e nacionais, articulada com o monopólio estatal e soberano das terras raras e minerais críticos."
+        },
+        {
+          "chunk_id": "bb59e6a6f01c9157_23",
+          "page": 11,
+          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **<mark>8 – Transportes públicos para todas e todos</mark>**",
+          "text": "<mark>Estatização completa do sistema de transportes em grande escala, sob o controle de Conselhos Populares: serão reestatizados portos, aeroportos, ferrovias e rodovias. Modernização e ampliação da malha ferroviária e hidroviária nacional, reduzindo o custo do transporte das mercadorias e racionalizando os fluxos comerciais no interior do país. Estímulo à encampação pública pelos municípios de todo o transporte de passageiros nas cidades, centralizando e renovando a estrutura de transporte, com a modernização e ampliação da frota de ônibus, a produção de veículos leves sobre trilhos, ampliação dos metrôs, trens e barcas, especialmente nas grandes metrópoles, de forma a garantir a tarifa zero para toda a população.</mark>"
+        }
+      ]
+    },
+    "hertz-dias": {
+      "candidate_name": "Hertz Dias",
+      "party": "PSTU",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe enfrentar os capitalistas e o imperialismo em defesa da soberania nacional, rejeitando alianças com potências imperialistas como EUA, China e União Europeia.",
+          "citations": [
+            {
+              "chunk_id": "58b415cac4b2a0d9_6",
+              "literal_excerpt": "A candidatura de Flávio Bolsonaro, assim como as outras alternativas de extrema direita, tem como projeto acelerar essa entrega do país."
+            },
+            {
+              "chunk_id": "c16296742db7ee6d_5",
+              "literal_excerpt": "As candidaturas do PT, do centrão e da extrema direita prometem, de forma vaga, melhorar a vida da população. Mas isso é simplesmente impossível mantendo o país dominado pelo imperialismo."
+            },
+            {
+              "chunk_id": "99f32bfd2a732153_7",
+              "literal_excerpt": "Não é possível falar em um país soberano sem problematizar uma ruptura com o imperialismo, isto é, com os países dominantes na atual divisão internacional do trabalho."
+            }
+          ]
+        },
+        {
+          "text": "O candidato defende a soberania nacional através da retomada e do controle de setores estratégicos hoje privatizados, como Petrobras e Vale.",
+          "citations": [
+            {
+              "chunk_id": "ab8da085a5c9ce80_52",
+              "literal_excerpt": "Defender uma Petrobras 100% estatal, sem entregar bilhões em lucros e dividendos a acionistas privados e estrangeiros, significa enfrentar bancos, Bolsa de Valores, imperialismo e grandes meios de comunicação."
+            },
+            {
+              "chunk_id": "1db004f8fd220a1e_58",
+              "literal_excerpt": "Queremos que a própria classe trabalhadora e seus aliados governem diretamente a sociedade, organizem a economia, controlem as riquezas do país e decidam os rumos políticos da nova sociedade."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "58b415cac4b2a0d9_6",
+          "page": 4,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Enfrentar os capitalistas e o imperialismo em defesa da soberania nacional > ENQUANTO A EXTREMA DIREITA ARTICULA ATAQUE COM TRUMP, PT NÃO É CONTRA O IMPERIALISMO",
+          "text": "A candidatura de Flávio Bolsonaro, assim como as outras alternativas de extrema direita, tem como projeto acelerar essa entrega do país. Flávio Bolsonaro, junto com sua família, articulou o tarifaço contra o Brasil em Washington, pediu ajuda a Trump nas eleições e chegou ao cúmulo de oferecer uma equipe de transição com o governo estadunidense caso vença as eleições. Ou seja, numa ação sem precedentes, ofereceu entregar formalmente a administração do Brasil a uma potência estrangeira imperialista. Ele não quer só aprofundar a dominação imperialista no Brasil, mas passar formalmente a administração do país às mãos do imperialismo.\n\nSeu programa é, desta forma, a entrega do Brasil aos EUA, sem abrir mão de um projeto autoritário que caracteriza o bolsonarismo.\n\nMas também é preciso dizer a verdade: o governo Lula não representa uma alternativa para romper com esse sistema. Apesar do discurso social, governa em aliança com grandes empresários, bancos, o grande agronegócio e centrão, mantendo a total submissão do país à rapina imperialista. Mantém o arcabouço fiscal e a agiotagem escandalosa do pagamento da dívida, preserva os lucros dos bilionários, concede subsídios às multinacionais e submete o país às exigências do imperialismo. Administra, assim, a crise do capitalismo brasileiro e a tremenda decadência do país sem enfrentar suas causas estruturais.\n\n**03**\n\nEnquanto o bolsonarismo promete entregar o Brasil aos EUA, o governo Lula negocia com Trump, como na questão das terras raras, mas mantém um leque de possibilidades para negociar nossas riquezas com outras potências, abrindo mão da soberania. Como o decadente imperialismo europeu, como vimos recentemente com o acordo Mercosul e União Europeia, em que o país acessa o mercado europeu com produtos primários, e se abre aos automóveis e demais produtos de alto valor agregado de países como Alemanha e França. Ou mesmo a China, uma potência em ascensão que avança sobre parte cada vez maior de nossa economia."
+        },
+        {
+          "chunk_id": "c16296742db7ee6d_5",
+          "page": 4,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Enfrentar os capitalistas e o imperialismo em defesa da soberania nacional",
+          "text": "As candidaturas do PT, do centrão e da extrema direita prometem, de forma vaga, melhorar a vida da população. Mas isso é simplesmente impossível mantendo o país dominado pelo imperialismo. E enfrentar as grandes potências capitalistas é algo que não vão fazer, seja porque não é seu projeto, seja porque são aliadas a uma burguesia nacional que tem em seu DNA a submissão, e, como projeto, se perpetuar enquanto sócia-menor do imperialismo, satisfazendo-se com as migalhas que caem da mesa dos poderosos.\n\nOs sucessivos ataques imperialistas de Trump à América Latina, que no Brasil se concretizaram no tarifaço, apoiado na extrema direita bolsonarista, é um exemplo inconteste disso. Mesmo os setores mais afetados com a taxação do governo dos EUA suplicam para que não haja, por parte do governo Lula, qualquer retaliação ou política de reciprocidade. Confirmam, assim, seu papel intrinsecamente subserviente aos mandos de Trump e dos EUA. Uma burguesia covarde que prefere abrir mão da soberania de seu próprio país para garantir seus centavos.\n\nIsso significa que, se enfrentar o imperialismo é condição primordial para desatar os nós que fazem o país retroceder cada vez mais, e abrir a possibilidade de um real desenvolvimento do país, com uma reindustrialização que sirva à classe trabalhadora, é a própria classe trabalhadora, e os setores mais oprimidos da sociedade que podem encabeçar uma verdadeira luta anti-imperialista e conquistar a real soberania do Brasil."
+        },
+        {
+          "chunk_id": "99f32bfd2a732153_7",
+          "page": 5,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Enfrentar os capitalistas e o imperialismo em defesa da soberania nacional > NÃO É POSSÍVEL UMA REAL SOBERANIA SEM ROMPER COM O IMPERIALISMO",
+          "text": "Não é possível falar em um país soberano sem problematizar uma ruptura com o imperialismo, isto é, com os países dominantes na atual divisão internacional do trabalho.\n\nOs Estados Unidos e os países europeus, que dominam a cadeia de produção com maior valor agregado existente no Brasil, há décadas apenas extraem a riqueza produzida pela classe trabalhadora brasileira sem realizar nenhum investimento de maior monta. Parasitam nossos recursos e alimentam suas matrizes: eis a fuga de capitais que constantemente desvaloriza nossa moeda, exigindo que se queimem os royalties do petróleo e da mineração, bem como os excedentes do agronegócio e outros setores exportadores em meras operações cambiais.\n\nTampouco a China é uma alternativa. O gigante asiático tem priorizado adquirir empresas brasileiras em vez de construir novas, isto é, realizar a compra de ativos já existentes – fusões e aquisições –, sobretudo em setores como energia, mineração e infraestrutura. Nesses casos, o investimento estrangeiro entra no país apenas para trocar a propriedade do capital: nem uma nova unidade produtiva é criada, nem um emprego adicional surge, e a produção nacional não aumenta um só centavo. Mesmo quando novas instalações são abertas, como no caso da BYD, grande parte da cadeia produtiva permanece na China, cabendo ao Brasil apenas a etapa final de montagem. O resultado é que, à medida que empresas chinesas substituem outras no mercado automobilístico brasileiro, definham as empresas nacionais de autopeças, siderúrgicas e químicas que até então abasteciam as montadoras instaladas no país.\n\nDefender a soberania do Brasil, neste marco, significa garantir que as riquezas produzidas no país permaneçam sob controle nacional e sejam direcionadas às necessidades da população. Isso implica enfrentar os interesses do grande capital e dos monopólios estratégicos, inclusive por meio da retomada e do controle de setores fundamentais hoje privatizados."
+        },
+        {
+          "chunk_id": "ab8da085a5c9ce80_52",
+          "page": 29,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Por um governo socialista da classe trabalhadora e dos povos originários, quilombolas, mulheres e juventude pobre e negra, sem capitalistas",
+          "text": "As tarefas colocadas por este programa não são frases para um futuro distante. São necessidades reais da classe trabalhadora e dos setores oprimidos: emprego, salário, terra, moradia, transporte, saúde, educação, aposentadoria, soberania nacional, controle das riquezas do país, enfrentamento dos monopólios, fim da violência policial e reorganização da economia em função das necessidades da maioria da população.\n\nMas essas medidas, quando tomadas a sério e levadas à luta, chocam-se diretamente com os interesses que comandam o Brasil.\n\nDefender uma Petrobras 100% estatal, sem entregar bilhões em lucros e dividendos a acionistas privados e estrangeiros, significa enfrentar bancos, Bolsa de Valores, imperialismo e grandes meios de comunicação. Estatizar a Vale sob controle dos trabalhadores significa enfrentar mineradoras, acionistas, Judiciário, Congresso e\n\n**28**\n\ngovernos que protegem os monopólios. Colocar as terras raras, a energia e os setores estratégicos sob controle nacional significa enfrentar o capital estrangeiro e a burguesia brasileira associada aos imperialismos. Defender uma educação totalmente pública, sem fundações empresariais definindo a política educacional, significa enfrentar o poder econômico dentro do próprio Estado.\n\nDa mesma forma, exigir o fim da matança e do encarceramento em massa da juventude pobre e negra, a desmilitarização da PM, a eleição de delegados pelas comunidades e o controle popular da segurança significa enfrentar o braço armado do Estado burguês nas periferias, assim como as relações entre repressão, milícias, tráfico, poder econômico e poder político.\n\nAs lutas começam muitas vezes separadas: contra o aumento de tarifas de transporte, contra a privatização de um rio, uma greve por salário, uma ocupação por moradia, uma luta contra privatizações, contra chacinas policiais, contra demissões ou pela defesa da educação pública. Mas, quando essas lutas começam a se encontrar e a se ampliar, surgem obstáculos cada vez maiores, mas também tomamos consciência da força que tem a classe trabalhadora mobilizada, unificada e organizada. Os monopólios, o imperialismo e seus aparatos entram em cena para bloquear qualquer mudança profunda."
+        },
+        {
+          "chunk_id": "1db004f8fd220a1e_58",
+          "page": 33,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Por um governo socialista dos trabalhadores baseado na democracia operária",
+          "text": "Não queremos substituir a classe por uma burocracia. Queremos que a própria classe trabalhadora e seus aliados governem diretamente a sociedade, organizem a economia, controlem as riquezas do país e decidam os rumos políticos da nova sociedade.\n\nEsse processo inclui organizar a autodefesa dos trabalhadores e também disputar a base das Forças Armadas e das polícias, composta majoritariamente por filhos da própria classe trabalhadora, para que rompam com os comandos burgueses e se coloquem ao lado do povo.\n\nÉ esse o caminho necessário para conquistar plenamente as reivindicações da maioria da população, derrotar a extrema direita, enfrentar os monopólios e imperialismos e abrir caminho ao socialismo e à revolução latino-americana e internacional.\n\n**32**"
+        },
+        {
+          "chunk_id": "54c07a0ec9c4dd1f_8",
+          "page": 5,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Enfrentar os capitalistas e o imperialismo em defesa da soberania nacional > NÃO É POSSÍVEL UMA REAL SOBERANIA SEM ROMPER COM O IMPERIALISMO",
+          "text": "É a classe trabalhadora, em toda sua diversidade atual, incluindo trabalhadores formais e informais, de aplicativos, do campo e da cidade, o sujeito capaz de enfrentar o grande capital, o imperialismo e a burguesia nacional a eles associada. Seus aliados são os setores oprimidos, os povos indígenas, os camponeses, os pequenos proprietários e todos aqueles que sofrem com essa estrutura de dominação.\n\nO programa do PSTU, representado nestas eleições na candidatura de Hertz Dias à Presidência, com Vanessa Portugal vice, aponta que o caminho para uma verdadeira soberania, e desenvolvimento do país para atender as necessidades da classe trabalhadora, não passa pela conciliação de classes, com a direita, o centrão ou o próprio imperialismo. É sim o da organização, luta e da construção de instrumentos próprios da classe trabalhadora. Só desta forma será possível romper com o ciclo de dominação e da condição de colônia e semicolônia que, desde sempre, marcou a realidade brasileira.\n\n**04**"
+        }
+      ]
+    },
+    "rui-costa-pimenta": {
+      "candidate_name": "Rui Costa Pimenta",
+      "party": "PCO",
+      "covered": true,
+      "statements": [
+        {
+          "text": "Defesa da soberania e da unidade nacional, com o controle das organizações populares e dos índios sobre as riquezas do território amazônico e da sua exploração em benefício do povo.",
+          "citations": [
+            {
+              "chunk_id": "42eea2a85444af4c_92",
+              "literal_excerpt": "Defesa da soberania e da unidade nacional, com o controle das organizações populares e dos índios sobre as riquezas do território amazônico e da sua exploração em benefício do povo"
+            }
+          ]
+        },
+        {
+          "text": "Defender os povos que se levantam em todo o mundo contra o imperialismo, de armas nas mãos e pelos meios que sejam necessários, como a Palestina, o Irã e a Rússia.",
+          "citations": [
+            {
+              "chunk_id": "199e497fc38bc03b_100",
+              "literal_excerpt": "Defender os povos que se levantam em todo o mundo contra o imperialismo, de armas nas mãos e pelos meios que sejam necessários, como a Palestina, o Irã e a Rússia"
+            }
+          ]
+        },
+        {
+          "text": "Em defesa de Cuba, Nicarágua e Venezuela. Todo apoio à luta do povo boliviano contra o regime ditatorial. Abaixo a ingerência dos EUA e da OEA; fora o imperialismo da América Latina.",
+          "citations": [
+            {
+              "chunk_id": "7ea5db48c1038e7c_93",
+              "literal_excerpt": "Em defesa de Cuba, Nicarágua e Venezuela. Todo apoio à luta do povo boliviano contra o regime ditatorial. Abaixo a ingerência dos EUA e da OEA; fora o imperialismo da América Latina."
+            }
+          ]
+        },
+        {
+          "text": "Dissolução da polícia militar e de todo o aparato repressivo.",
+          "citations": [
+            {
+              "chunk_id": "4958164716bcedc4_68",
+              "literal_excerpt": "Dissolução da polícia militar e de todo o aparato repressivo"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "42eea2a85444af4c_92",
+          "page": 7,
+          "section": "**13 Fora o imperialismo da Amazônia e da América Latina** <mark>LI</mark>",
+          "text": "- Defesa da soberania e da unidade nacional, com o controle das organizações populares e dos índios sobre as riquezas do território amazônico e da sua exploração em benefício do povo"
+        },
+        {
+          "chunk_id": "199e497fc38bc03b_100",
+          "page": 7,
+          "section": "**15 Abaixo a política de conciliação. Por um governo dos trabalhadores** <mark>LI</mark>",
+          "text": "- Defender os povos que se levantam em todo o mundo contra o imperialismo, de armas nas mãos e pelos meios que sejam necessários, como a Palestina, o Irã e a Rússia"
+        },
+        {
+          "chunk_id": "b35d9d9e47bb7d1f_71",
+          "page": 6,
+          "section": "**04 Cancelar as privatizações e a destruição da economia nacional** <mark>LI</mark> > **10 Abaixo a repressão. Liberdade de expressão e direito de autodefesa**",
+          "text": "Pc<br><!-- End of picture text -->"
+        },
+        {
+          "chunk_id": "4958164716bcedc4_68",
+          "page": 5,
+          "section": "**04 Cancelar as privatizações e a destruição da economia nacional** <mark>LI</mark> > **10 Abaixo a repressão. Liberdade de expressão e direito de autodefesa**",
+          "text": "- Dissolução da polícia militar e de todo o aparato repressivo"
+        },
+        {
+          "chunk_id": "7ea5db48c1038e7c_93",
+          "page": 7,
+          "section": "**13 Fora o imperialismo da Amazônia e da América Latina** <mark>LI</mark>",
+          "text": "- Em defesa de Cuba, Nicarágua e Venezuela. Todo apoio à luta do povo boliviano contra o regime ditatorial. Abaixo a ingerência dos EUA e da OEA; fora o imperialismo da América Latina."
+        }
+      ]
+    },
+    "samara-martins": {
+      "candidate_name": "Samara Martins",
+      "party": "UP",
+      "covered": true,
+      "statements": [
+        {
+          "text": "A proposta do candidato Samara Martins é a adoção de uma política externa anti-imperialista, rompendo relações diplomáticas, militares e comerciais com o Estado Sionista de Israel enquanto perdurar o genocídio do povo palestino e o regime de Apartheid em Israel.",
+          "citations": [
+            {
+              "chunk_id": "49895b52d5a1ae3b_182",
+              "literal_excerpt": "• Solidariedade Internacionalista à Causa Palestina: Rompimento de relações diplomáticas, militares e comerciais com o Estado Sionista de Israel enquanto perdurar o genocídio do povo palestino e o regime de Apartheid em Israel;"
+            }
+          ]
+        },
+        {
+          "text": "O candidato propõe fortalecer a solidariedade internacional com outros povos que lutam pela sua libertação, como o povo da Venezuela, Cuba, Irã, Saara Ocidental, Iêmen, entre outros.",
+          "citations": [
+            {
+              "chunk_id": "49895b52d5a1ae3b_182",
+              "literal_excerpt": "• Fortalecer na arena internacional todos os povos que lutam pela sua libertação. Apoio aberto à luta do povo da Venezuela, Cuba, Irã, Saara Ocidental, Iêmen e demais povos do mundo contra o cerco e as sanções imperialistas;"
+            }
+          ]
+        },
+        {
+          "text": "A proposta inclui o rompimento de tratados de submissão militar e econômica aos Estados Unidos, OTAN ou China, e a defesa intransigente do direito à autodeterminação dos povos.",
+          "citations": [
+            {
+              "chunk_id": "49895b52d5a1ae3b_182",
+              "literal_excerpt": "• Política Externa AntiImperialista: Rompimento de tratados de submissão militar e econômica aos Estados Unidos, OTAN ou China. Defesa intransigente do direito à autodeterminação dos povos."
+            }
+          ]
+        },
+        {
+          "text": "O candidato também defende a solidariedade internacionalista à causa palestina, rompendo relações diplomáticas, militares e comerciais com Israel enquanto perdurar o genocídio do povo palestino e o regime de Apartheid em Israel.",
+          "citations": [
+            {
+              "chunk_id": "49895b52d5a1ae3b_182",
+              "literal_excerpt": "• Solidariedade Internacionalista à Causa Palestina: Rompimento de relações diplomáticas, militares e comerciais com o Estado Sionista de Israel enquanto perdurar o genocídio do povo palestino e o regime de Apartheid em Israel;"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "a8c7d522eccf8fc5_162",
+          "page": 57,
+          "section": "FIM DA ESPOLIAÇÃO IMPERIALISTA SOBRE A ECONOMIA NACIONAL",
+          "text": "**A UP defende a total independência econômica do Brasil frente aos países imperialistas, por isso, defende a transferência do comércio exterior para os órgãos do Estado.**\n\n**São necessárias a adoção de medidas que possam colocar os recursos humanos e naturais do nosso país ao serviço do desenvolvimento da vida do povo brasileiro. Propostas: • Proibição da remessa de qualquer recurso financeiro para o exterior sem autorização do Estado;**\n\n**• Rompimento de relações de dependência comercial, militar ou financeira com qualquer empresa ou Estado estrangeiro;**\n\n**A subordinação do Brasil ao grande**"
+        },
+        {
+          "chunk_id": "786d06a97c432229_131",
+          "page": 49,
+          "section": "DAS POLÍCIAS SEGURANÇA PÚBLICA E DESMILITARIZAÇÃO",
+          "text": "**Nesse sentido, nossas propostas são:**"
+        },
+        {
+          "chunk_id": "49895b52d5a1ae3b_182",
+          "page": 65,
+          "section": "FIM DA ESPOLIAÇÃO IMPERIALISTA SOBRE A ECONOMIA NACIONAL > - ef “ae a rr! **MEIO AMBIENTE, TRANSIÇÃO ECOLÓGICA E DEFESA DA NATUREZA**",
+          "text": "**Outro elemento que se apresenta na atual política externa do Brasil é a influência dos lobistas do sionismo no Itamaraty. Mesmo Israel cometendo os piores crimes contra a humanidade em Gaza, a pressão da grande mídia e de altos diplomatas brasileiros é por “moderação” e as atitudes do Brasil para isolar a ditadura de Israel são na prática inexistentes.**\n\n**A submissão ao imperialismo também se expressa na posição brasileira em relação ao criminoso bloqueio contra Cuba. De acordo com os sindicatos dos petroleiros, com uma semana de produção de petróleo seria possível garantir o abastecimento de combustível em Cuba por um ano.**\n\n**e à autodeterminação dos povos.**\n\n**Nesse sentido, queremos transformar radicalmente a estrutura e a política de relações internacionais do Brasil. Por isso, propomos:**\n\n**• Solidariedade Internacionalista à Causa Palestina: Rompimento de relações diplomáticas, militares e comerciais com o Estado Sionista de Israel enquanto perdurar o genocídio do povo palestino e o regime de Apartheid em Israel;**\n\n**• Fortalecer na arena internacional todos os povos que lutam pela sua libertação. Apoio aberto à luta do povo da Venezuela, Cuba, Irã, Saara Ocidental, Iêmen e demais povos do mundo contra o cerco e as sanções imperialistas;**\n\n**• Política Externa AntiImperialista: Rompimento de tratados de submissão militar e econômica aos Estados Unidos, OTAN ou China. Defesa intransigente do direito à autodeterminação dos povos.**\n\n**Mesmo assim, o atual governo federal e o Itamaraty se recusam a fazer um movimento no sentido de romper o bloqueio contra Cuba, tudo isso para atender ao interesse dos acionistas da Petrobras na Bolsa de Nova Iorque.**\n\n**Cada povo deve ter o direito de decidir livremente seu sistema político, econômico e social, controlar suas riquezas e construir seu próprio caminho de desenvolvimento, sem intervenções estrangeiras, ocupações militares, bloqueios ou imposições das grandes potências e dos monopólios internacionais.**\n\n**A verdadeira cooperação entre as nações deve se basear na igualdade, na soberania e no respeito à independência**"
+        },
+        {
+          "chunk_id": "7abea180719da35e_181",
+          "page": 64,
+          "section": "FIM DA ESPOLIAÇÃO IMPERIALISTA SOBRE A ECONOMIA NACIONAL > - ef “ae a rr! **MEIO AMBIENTE, TRANSIÇÃO ECOLÓGICA E DEFESA DA NATUREZA**",
+          "text": "<!-- Start of picture text -->\ni. ig |<br>£<br>4<br>‘<br>ait | GA se S AP<br>, ede ee ae<br>’ a f A hr \" i mi He L- . |<br>SOLIDARIEDADE<br>INTERNACIONALISTA<br><!-- End of picture text -->\n\n**Apoio à luta de todos os povos e países pela libertação da dominação capitalista e da espoliação imperialista. Defesa da soberania, independência e autodeterminação dos povos.**\n\n**Além das guerras e ocupações militares, a dominação imperialista se expressa por pressões econômicas, controle de recursos naturais, endividamento e relações internacionais profundamente desiguais.**\n\n**Segundo a ONU Comércio e Desenvolvimento (UNCTAD), a dívida externa dos países em desenvolvimento chegou a US$11,7 trilhões em**\n\n**2024, com cerca de US$1,6 trilhão destinado ao serviço dessa dívida naquele ano, retirando recursos que poderiam financiar saúde, educação, infraestrutura e desenvolvimento.**\n\n**As riquezas e recursos naturais dos países devem ser utilizados em benefício de seu próprio desenvolvimento e bem-estar. Apesar disso, as potências imperialistas seguem desrespeitando o que deveria ser um princípio do direito internacional.**\n\n**Os chamados acordos de livre comércio, como o firmado entre o Mercosul e a União Europeia, priorizam**\n\n<!-- Start of picture text -->\nVICE RAQUEL80<br><!-- End of picture text -->\n\n<!-- Start of picture text -->\nUpioe<br><!-- End of picture text -->\n\n**relações de dependência em relação ao capital imperialista internacional. O mesmo ocorre com o acordo que está em discussão com a China.**\n\n**O fascismo, por sua vez, quer colocar nosso país de joelhos para o imperialismo estadunidense, aceitando inclusive uma posição de subserviência descarada nos organismos internacionais.**"
+        },
+        {
+          "chunk_id": "6580d55be09dda29_148",
+          "page": 54,
+          "section": "DOS ESTATIZAÇÃO MEIOS DE TRANSPORTE COLETIVO",
+          "text": "**com muitos dos responsáveis pelas torturas, assassinatos e desaparecimentos impunes.**\n\n**Após a tentativa de golpe de 8 de janeiro de 2023, foi a primeira vez, no Brasil, que golpistas, entre eles Bolsonaro e membros da cúpula das Forças Armadas, foram presos por atentarem contra as liberdades democráticas. Essa vitória só foi possível graças às denúncias, manifestações, protestos e lutas travadas nos últimos anos pelo povo brasileiro e é uma prova de que as massas podem derrotar o fascismo.**\n\n**Em contraposição, a Câmara chegou a aprovar PEC da Impunidade, que buscava blindar parlamentares, mas, tiveram que recuar diante da pressão popular que ocupou as ruas para demonstrar que o povo é contra a anistia de fascista e blindagem de bandido político. Mas, ainda tramita no Congresso o PL da Anistia, que visa conceder perdão a envolvidos em atos golpistas, incluindo os ataques de 8 de janeiro.**\n\n**A impunidade de ontem, dos crimes da ditadura militar, inspira e encoraja, aqueles que anseiam e planejam novos golpes. Por isso, eles querem garantir impunidade para os responsáveis pelos ataques às instituições democráticas, enfraquecendo a responsabilização dos criminosos enquanto o povo segue sendo alvo da repressão e da violência do Estado.**\n\n**Nossas propostas:**\n\n**• Punição aos Crimes da Ditadura Militar Fascista (1964-1985): Revogação da interpretação da Lei de Anistia para torturadores e golpistas. Abertura total dos arquivos das Forças Armadas e identificação dos mortos e desaparecidos políticos;**\n\n**• Implementação das recomendações do relatório final da Comissão Nacional da Verdade (CNV), relacionadas à efetivação da justiça de transição, consolidação democrática e reparação às vítimas da ditadura militar brasileira;**\n\n**• Julgamento e Punição de Golpistas e Fascistas: Sem anistia para conspiradores, financiadores e agentes do estado que tentaram ou tentam impor golpes antidemocráticos, desmontar direitos ou promover atentados contra o povo;**"
+        },
+        {
+          "chunk_id": "03f4195361c7a527_41",
+          "page": 23,
+          "section": "**EDUCAÇÃO POPULAR E CIENTÍFICA**",
+          "text": "**• Investir em ciência e tecnologia com vistas a fortalecer a soberania econômica, criando mecanismos de maior participação e controle popular na agenda de pesquisa e nos seus resultados.**"
+        }
+      ]
+    },
+    "wilson-grassi": {
+      "candidate_name": "Veterinário Wilson Grassi",
+      "party": "DEMOCRATA",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato Wilson Grassi apoia a aprovação da Proposta de Emenda à Constituição no 55, de 2023, que destina no mínimo 2% do PIB à defesa e vincula ao menos 35% desse valor à modernização.",
+          "citations": [
+            {
+              "chunk_id": "27462db5d99602e8_351",
+              "literal_excerpt": "Apoiamos a aprovação da Proposta de Emenda à Constituição no 55, de 2023, que destina no mínimo 2% do PIB à defesa e vincula ao menos 35% desse valor à modernização."
+            }
+          ]
+        },
+        {
+          "text": "A elevação será gradual, distribuída ao longo do mandato, e não em salto único.",
+          "citations": [
+            {
+              "chunk_id": "27462db5d99602e8_351",
+              "literal_excerpt": "A elevação será gradual, distribuída ao longo do mandato, e não em salto único."
+            }
+          ]
+        },
+        {
+          "text": "O candidato defende a vinculação dos 35% à modernização, que impede a captura do aumento pela despesa corrente.",
+          "citations": [
+            {
+              "chunk_id": "27462db5d99602e8_351",
+              "literal_excerpt": "A resposta desta candidatura é o cronograma escalonado e a vinculação dos 35% à modernização, que impede a captura do aumento pela despesa corrente."
+            }
+          ]
+        },
+        {
+          "text": "O candidato apoia a PEC no 55/2023, que visa reestruturar o soldo das Forças Armadas.",
+          "citations": [
+            {
+              "chunk_id": "12471ceabd6c54d0_387",
+              "literal_excerpt": "Apoio à PEC no 55/2023; lei de reestruturação do soldo alterando a Lei no<br>15.167/2025;"
+            }
+          ]
+        },
+        {
+          "text": "O candidato propõe empregar as Forças Armadas na forma da Lei Complementar no 97/1999.",
+          "citations": [
+            {
+              "chunk_id": "12471ceabd6c54d0_387",
+              "literal_excerpt": "emprego das Forças Armadas na forma da Lei Complementar<br>no 97/1999;"
+            }
+          ]
+        },
+        {
+          "text": "O candidato defende a utilização de decreto de Garantia da Lei e da Ordem com prazo e área definidos.",
+          "citations": [
+            {
+              "chunk_id": "12471ceabd6c54d0_387",
+              "literal_excerpt": "decreto de Garantia da Lei e da Ordem com prazo e área<br>definidos;"
+            }
+          ]
+        },
+        {
+          "text": "O candidato apoia contratos plurianuais de projetos estratégicos.",
+          "citations": [
+            {
+              "chunk_id": "12471ceabd6c54d0_387",
+              "literal_excerpt": "contratos plurianuais de projetos estratégicos."
+            }
+          ]
+        },
+        {
+          "text": "O candidato propõe a criação de bases permanentes de fronteira em dois anos.",
+          "citations": [
+            {
+              "chunk_id": "12471ceabd6c54d0_387",
+              "literal_excerpt": "bases permanentes de<br>fronteira em dois anos;"
+            }
+          ]
+        },
+        {
+          "text": "O candidato defende a recomposição do soldo no primeiro ano.",
+          "citations": [
+            {
+              "chunk_id": "12471ceabd6c54d0_387",
+              "literal_excerpt": "Projeto de recomposição do soldo no primeiro ano;"
+            }
+          ]
+        },
+        {
+          "text": "O candidato defende a Base Industrial de Defesa com exigência de conteúdo nacional e meta de exportação.",
+          "citations": [
+            {
+              "chunk_id": "5784f0fde1f28c91_374",
+              "literal_excerpt": "- Base Industrial de Defesa com exigência de conteúdo nacional e meta de exportação, porque defesa que gera indústria se paga em parte e gera emprego qualificado."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "27462db5d99602e8_351",
+          "page": 49,
+          "section": "WILSON GRASSI > **PRAZO** > **Eixo 13 — Defesa nacional e guerra ao crime organizado** > **13.1 Piso constitucional de 2% do produto interno bruto**",
+          "text": "Apoiamos a aprovação da Proposta de Emenda à Constituição no 55, de 2023, que destina no mínimo 2% do PIB à defesa e vincula ao menos 35% desse valor à modernização. A emenda está parada no Congresso há três anos.\n\nA cláusula dos 35% é a parte que importa e a que menos se comenta. Sem ela, dobrar o orçamento apenas dobraria a folha, e o Brasil continuaria com tropa mal equipada e conta maior. Com ela, cada real adicional tem destino definido em equipamento, manutenção e projeto estratégico.\n\nA elevação será gradual, distribuída ao longo do mandato, e não em salto único. Há uma objeção séria a registrar: economistas como Bráulio Borges, do FGV IBRE, alertam que vincular percentual na Constituição reduz a flexibilidade fiscal e pode fazer o gasto militar crescer à custa de saúde e educação. A resposta desta candidatura é o cronograma escalonado e a vinculação dos 35% à modernização, que impede a captura do aumento pela despesa corrente."
+        },
+        {
+          "chunk_id": "12471ceabd6c54d0_387",
+          "page": 52,
+          "section": "WILSON GRASSI > **PRAZO** > **Eixo 13 — Defesa nacional e guerra ao crime organizado** > **13.6 O interesse brasileiro em toda negociação externa**",
+          "text": "|**INSTRUMENTO**|Apoio à PEC no 55/2023; lei de reestruturação do soldo alterando a Lei no<br>15.167/2025; emprego das Forças Armadas na forma da Lei Complementar<br>no 97/1999; decreto de Garantia da Lei e da Ordem com prazo e área<br>definidos; contratos plurianuais de projetos estratégicos.|\n|---|---|\n|**COMO MEDIR**|Orçamento de defesa em percentual do PIB e percentual efetivamente<br>aplicado em modernização; razão entre o menor e o maior soldo; taxa de<br>evasão de praças; apreensões de arma e droga na faixa de fronteira; índice<br>de disponibilidade de meios por Força.|\n|**PRAZO**|Projeto de recomposição do soldo no primeiro ano; bases permanentes de<br>fronteira em dois anos; trajetória de 2% do PIB concluída até o fim do<br>mandato.|"
+        },
+        {
+          "chunk_id": "b64faf99522afb53_3",
+          "page": 2,
+          "section": "WILSON GRASSI > SUED HAIDAR",
+          "text": "|**Sumário**|\n|---|\n|Carta ao eleitor........................................................................................................................**3**|\n|1. Como este plano está organizado.......................................................................................**4**|\n|2. Diagnóstico: as cinco travas................................................................................................**5**|\n|3. Método D35.........................................................................................................................**7**|\n|Eixo 1 — Reforma tributária: o Imposto Único Federal...........................................................**8**|\n|Eixo 2 — Trabalho, emprego e renda....................................................................................**19**|\n|Eixo 3 — Segurança pública..................................................................................................**21**|\n|Eixo 4 — Saúde Única...........................................................................................................**26**|\n|Eixo 5 — Proteção e direitos animais....................................................................................**29**|\n|Eixo 6 — Agropecuária, sanidade e comércio exterior..........................................................**31**|\n|Eixo 7 — Saúde: atenção primária e o fim da fila..................................................................**33**|\n|Eixo 8 — Educação e formação............................................................................................**35**|\n|Eixo 9 — Esporte: formar atleta, não só premiar medalha....................................................**37**|\n|Eixo 10 — Habitação: casa própria onde a pessoa escolhe morar.......................................**40**|\n|Eixo 11 — Estado digital, desburocratização e transparência...............................................**42**|\n|Eixo 12 — Infraestrutura, energia e meio ambiente..............................................................**44**|\n|Eixo 13 — Defesa nacional e guerra ao crime organizado....................................................**47**|\n|Eixo 14 — Pacto institucional e superação da polarização...................................................**51**|\n|15. Os primeiros cem dias.....................................................................................................**52**|\n|16. Painel de indicadores.......................................................................................................**54**|\n|17. Compromissos de transparência.....................................................................................**56**|"
+        },
+        {
+          "chunk_id": "ba02af7eb47fdfa6_408",
+          "page": 57,
+          "section": "WILSON GRASSI > **PRAZO** > **16. Painel de indicadores**",
+          "text": "|**Eixo**|**Indicador**|**Fonte**|\n|---|---|---|\n|Esporte|Atletas e paratletas bolsistas por modalidade e por<br>região|Ministério do Esporte|\n|Habitação|Déficit habitacional|Fundação João Pinheiro|\n|Habitação|Financiamentos concedidos com base em histórico<br>de aluguel|Caixa e Banco Central|\n|Educação|Pesquisadores em carreira e saldo de migração de<br>doutores|CNPq, Capes e RAIS|\n|Infraestrutura|Participação do modal ferroviário no transporte de<br>carga|ANTT e EPL|\n|Defesa|Orçamento de defesa em percentual do PIB e<br>parcela aplicada em modernização|Ministério da Defesa e<br>SIOP|\n|Defesa|Razão entre o menor e o maior soldo das Forças<br>Armadas|Tabela de soldos, Diário<br>Oficial|\n|Defesa|Apreensões de arma e droga na faixa de fronteira|Ministério da Defesa e<br>Polícia Federal|"
+        },
+        {
+          "chunk_id": "5784f0fde1f28c91_374",
+          "page": 51,
+          "section": "WILSON GRASSI > **PRAZO** > **Eixo 13 — Defesa nacional e guerra ao crime organizado** > **13.5 Investir melhor, e não apenas investir mais**",
+          "text": "- Base Industrial de Defesa com exigência de conteúdo nacional e meta de exportação, porque defesa que gera indústria se paga em parte e gera emprego qualificado."
+        },
+        {
+          "chunk_id": "7f3c588975eac968_388",
+          "page": 52,
+          "section": "WILSON GRASSI > **PRAZO** > **Eixo 13 — Defesa nacional e guerra ao crime organizado** > **13.6 O interesse brasileiro em toda negociação externa**",
+          "text": "— **52** —"
+        }
+      ]
+    },
+    "augusto-cury": {
+      "candidate_name": "Escritor Augusto Cury",
+      "party": "SOLIDARIEDADE",
       "covered": false,
       "statements": [],
       "sources": []

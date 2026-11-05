@@ -2,7 +2,7 @@
   "theme": "public_security",
   "theme_name": "Segurança Pública",
   "description": "Forças policiais, prevenção e combate ao crime organizado, sistema prisional, controle de fronteiras e redução da violência.",
-  "generated_at": "2026-11-04T23:37:41.126379",
+  "generated_at": "2026-11-05T01:45:38.157058",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "1.0.0",
   "candidates": {
@@ -12,65 +12,74 @@
       "covered": true,
       "statements": [
         {
-          "text": "O governo Lula propõe a criação do Ministério da Segurança Pública para coordenar políticas nacionais de segurança pública.",
+          "text": "O governo Lula propõe a criação do Ministério da Segurança Pública para coordenar as políticas nacionais de segurança pública.",
           "citations": [
             {
               "chunk_id": "6949e7e11a46a990_49",
-              "literal_excerpt": "Uma vez aprovada a PEC da Segurança Pública proposta pelo Executivo, criaremos o Ministério da Segurança Pública para coordenar, em articulação com estados e municípios, a execução das políticas nacionais de segurança pública no âmbito do Sistema Único de Segurança Pública (SUSP)."
+              "literal_excerpt": "Criaremos o Ministério da Segurança Pública para coordenar, em articulação com estados e municípios, a execução das políticas nacionais de segurança pública no âmbito do Sistema Único de Segurança Pública (SUSP)."
             }
           ]
         },
         {
-          "text": "A proposta inclui a modernização do Sistema de Inteligência de Segurança Pública e Justiça Criminal, incluindo a ampliação das Forças Integradas de Combate ao Crime Organizado (FICCOs).",
+          "text": "A proposta inclui a revisão das atribuições dos entes federados na área de segurança pública por meio de uma emenda constitucional.",
           "citations": [
             {
-              "chunk_id": "41df940d4d43d64b_45",
+              "chunk_id": "99b2da040a9d44f8_43",
+              "literal_excerpt": "Enviamos ao Congresso Nacional proposta de emenda constitucional para revisar as atribuições dos entes da Federação na área de segurança pública."
+            }
+          ]
+        },
+        {
+          "text": "O governo planeja fortalecer o Sistema Nacional de Segurança Pública, incluindo a implementação do Pacto Nacional de Execução Penal para o Enfrentamento ao Crime Organizado.",
+          "citations": [
+            {
+              "chunk_id": "99efd4f13a9dd418_34",
+              "literal_excerpt": "Instituiremos o Pacto Nacional de Execução Penal para o Enfrentamento ao Crime Organizado, fortalecendo a governança do sistema prisional e a cooperação entre União, estados e sistema de justiça."
+            }
+          ]
+        },
+        {
+          "text": "A proposta envolve a criação da Base Nacional de Celulares com Restrição para auxiliar na identificação de celulares associados a atividades criminosas.",
+          "citations": [
+            {
+              "chunk_id": "99efd4f13a9dd418_34",
+              "literal_excerpt": "Com a criação da Base Nacional de Celulares com Restrição, o programa passou a oferecer ao cidadão possibilidade de verificar, antes da compra, se o aparelho possui restrição."
+            }
+          ]
+        },
+        {
+          "text": "O governo planeja fortalecer o Programa Brasil Contra o Crime Organizado, com investimentos de R$ 10 bilhões do Fundo Nacional de Investimento em Infraestrutura Social (FIIS) para estados e municípios.",
+          "citations": [
+            {
+              "chunk_id": "2cf3c2d380ab848a_33",
+              "literal_excerpt": "Em cooperação com estados e municípios, vamos avançar no enfrentamento ao tráfico de armas, munições, acessórios e explosivos; asfixia financeira do crime organizado e das milícias; qualificação da investigação de homicídios; retomada de territórios; e fortalecimento da segurança no sistema prisional. O programa prevê R$ 10 bilhões do Fundo Nacional de Investimento em Infraestrutura Social (FIIS) para estados e municípios realizarem investimentos em equipamentos e infraestrutura."
+            }
+          ]
+        },
+        {
+          "text": "A proposta inclui a modernização do Sistema de Inteligência de Segurança Pública e Justiça Criminal (SINESP) e a Infoseg, além da ampliação das Forças Integradas de Combate ao Crime Organizado (FICCOs).",
+          "citations": [
+            {
+              "chunk_id": "2cf3c2d380ab848a_33",
               "literal_excerpt": "Consolidaremos o Sistema de Inteligência de Segurança Pública e Justiça Criminal, modernizaremos o SINESP e a Infoseg e ampliaremos as Forças Integradas de Combate ao Crime Organizado (FICCOs)."
             }
           ]
         },
         {
-          "text": "O plano prevê a implementação do Pacto Nacional de Execução Penal para o Enfrentamento ao Crime Organizado, com metas para o Plano Pena Justa.",
+          "text": "O governo planeja investir continuamente na urbanização de favelas e periferias, na requalificação de espaços públicos e na ampliação do acesso a serviços públicos essenciais para estimular atividades econômicas lícitas.",
           "citations": [
             {
-              "chunk_id": "744aa46168e73285_46",
-              "literal_excerpt": "Cumpriremos as metas do Plano Pena Justa e instituiremos o Pacto Nacional de Execução Penal para o Enfrentamento ao Crime Organizado, fortalecendo a governança do sistema prisional e a cooperação entre União, estados e sistema de justiça."
-            }
-          ]
-        },
-        {
-          "text": "A proposta envolve a criação do Programa Brasil Contra o Crime Organizado, com investimentos de R$ 10 bilhões do Fundo Nacional de Investimento em Infraestrutura Social (FIIS) para estados e municípios.",
-          "citations": [
-            {
-              "chunk_id": "d361489134b8e48d_44",
-              "literal_excerpt": "Em conjunto com os demais poderes, vamos continuar liderando o processo de estabelecimento de procedimentos jurídicos mais ágeis para punir esses crimes, além de medidas rígidas para barrar candidaturas de indivíduos ligados ao crime organizado. Fortaleceremos o Programa Brasil Contra o Crime Organizado, lançado em maio de 2026. Em cooperação com estados e municípios, vamos avançar no enfrentamento ao tráfico de armas, munições, acessórios e explosivos; asfixia financeira do crime organizado e das milícias; qualificação da investigação de homicídios; retomada de territórios; e fortalecimento da segurança no sistema prisional. O programa prevê R$ 10 bilhões do Fundo Nacional de Investimento em Infraestrutura Social (FIIS) para estados e municípios realizarem investimentos em equipamentos e infraestrutura."
-            }
-          ]
-        },
-        {
-          "text": "O plano inclui ações para fortalecer a presença do Estado no território, como investimentos na urbanização de favelas e periferias, requalificação de espaços públicos e ampliação do acesso a serviços públicos.",
-          "citations": [
-            {
-              "chunk_id": "41df940d4d43d64b_45",
+              "chunk_id": "2cf3c2d380ab848a_33",
               "literal_excerpt": "Com repressão qualificada aos grupos criminosos e participação ativa das comunidades locais, priorizaremos investimentos continuados na urbanização de favelas e periferias, na requalificação de espaços públicos e na ampliação do acesso a serviços públicos essenciais para estimular atividades econômicas lícitas e reduzir mercados explorados pelo crime organizado."
             }
           ]
         },
         {
-          "text": "A proposta envolve a manutenção de políticas de controle de armas e munições, incluindo aprimoramento dos mecanismos de rastreabilidade e fiscalização.",
+          "text": "A proposta envolve a manutenção de uma política de controle de armas e munições, com aprimoramento dos mecanismos de rastreabilidade e reforço na fiscalização da Polícia Federal e do Exército.",
           "citations": [
             {
-              "chunk_id": "41df940d4d43d64b_45",
+              "chunk_id": "2cf3c2d380ab848a_33",
               "literal_excerpt": "Aprimoraremos os mecanismos de rastreabilidade de armas e munições e reforçaremos a capacidade de fiscalização da Polícia Federal e do Exército sobre empresas de segurança privada, defesa pessoal e registros de caçadores, atiradores e colecionadores."
-            }
-          ]
-        },
-        {
-          "text": "O plano prevê a implementação do Programa Celular Seguro, com a criação da Base Nacional de Celulares com Restrição para verificar a integridade dos aparelhos antes da compra.",
-          "citations": [
-            {
-              "chunk_id": "5ccf3b3e35338534_47",
-              "literal_excerpt": "Continuaremos expandindo e aprimorando o Programa Celular Seguro, que já conta com mais de 4 milhões de usuários cadastrados. Com a criação da Base Nacional de Celulares com Restrição, o programa passou a oferecer ao cidadão possibilidade de verificar, antes da compra, se o aparelho possui restrição."
             }
           ]
         }
@@ -83,34 +92,34 @@
           "text": "A segurança é um direito de toda brasileira e de todo brasileiro e uma responsabilidade do Estado. O compromisso do governo Lula é proteger a vida, garantir a cidadania e assegurar a presença do Estado onde a violência e o crime organizado tentam impor o medo e controlar territórios.\n\nA segurança pública é prioridade nacional e exige coordenação federativa, integração de dados, inteligência, prevenção, repressão qualificada e políticas\n\n**26**\n\nbaseadas em evidências. O crime organizado deve ser enfrentado com firmeza, nos marcos da Constituição e do Estado Democrático de Direito, por meio da desarticulação de suas estruturas econômicas e financeiras.\n\nO enfrentamento da violência requer uma ação permanente e integrada do Estado, baseada em investigação, cooperação entre as instituições, controle das fronteiras e das redes de financiamento do crime, além de políticas de prevenção, redução das desigualdades e ampliação de oportunidades, especialmente para a juventude. É nesse contexto que deve avançar a construção de um Sistema Nacional de Segurança Pública mais articulado, capaz de combinar medidas imediatas com as reformas constitucionais e legais necessárias para superar o atual modelo fragmentado.\n\nEnviamos ao Congresso Nacional proposta de emenda constitucional para revisar as atribuições dos entes da Federação na área de segurança pública. Precisamos aprofundar a cooperação entre as instituições dos três níveis de governo e ampliar o escopo de ação do Poder Federal para podermos avançar ainda mais no enfrentamento à violência."
         },
         {
+          "chunk_id": "95f7e7ff2edaa140_32",
+          "page": 26,
+          "section": "Índice > **Gestão e Modernização do Estado** > **3. Proteger a vida com uma segurança pública mais eficiente e integrada**",
+          "text": "A segurança é um direito de toda brasileira e de todo brasileiro e uma responsabilidade do Estado. O compromisso do governo Lula é proteger a vida, garantir a cidadania e assegurar a presença do Estado onde a violência e o crime organizado tentam impor o medo e controlar territórios.\n\nA segurança pública é prioridade nacional e exige coordenação federativa, integração de dados, inteligência, prevenção, repressão qualificada e políticas\n\n**26**\n\nbaseadas em evidências. O crime organizado deve ser enfrentado com firmeza, nos marcos da Constituição e do Estado Democrático de Direito, por meio da desarticulação de suas estruturas econômicas e financeiras.\n\nO enfrentamento da violência requer uma ação permanente e integrada do Estado, baseada em investigação, cooperação entre as instituições, controle das fronteiras e das redes de financiamento do crime, além de políticas de prevenção, redução das desigualdades e ampliação de oportunidades, especialmente para a juventude. É nesse contexto que deve avançar a construção de um Sistema Nacional de Segurança Pública mais articulado, capaz de combinar medidas imediatas com as reformas constitucionais e legais necessárias para superar o atual modelo fragmentado.\n\nEnviamos ao Congresso Nacional proposta de emenda constitucional para revisar as atribuições dos entes da Federação na área de segurança pública. Precisamos aprofundar a cooperação entre as instituições dos três níveis de governo e ampliar o escopo de ação do Poder Federal para podermos avançar ainda mais no enfrentamento à violência.\n\nCom a Lei Antifacção, sancionada em 2026, ampliamos nossa capacidade de enfrentar o crime organizado, as milícias e as redes criminosas que alimentam mercados ilícitos, crimes financeiros, corrupção e violência. Manteremos a estratégia de asfixia financeira do crime organizado por meio de ações articuladas, que já permitiu, desde 2023, causar R$ 35,8 bilhões de prejuízos às organizações criminosas. Em conjunto com os demais poderes, vamos continuar liderando o processo de estabelecimento de procedimentos jurídicos mais ágeis para punir esses crimes, além de medidas rígidas para barrar candidaturas de indivíduos ligados ao crime organizado."
+        },
+        {
+          "chunk_id": "99efd4f13a9dd418_34",
+          "page": 28,
+          "section": "Índice > **Gestão e Modernização do Estado** > **3. Proteger a vida com uma segurança pública mais eficiente e integrada**",
+          "text": "A gestão do sistema prisional é estratégica para o enfrentamento ao crime organizado, a redução da reincidência e a garantia de direitos. Cumpriremos as metas do Plano Pena Justa e instituiremos o Pacto Nacional de Execução Penal para o Enfrentamento ao Crime Organizado, fortalecendo a governança do sistema prisional e a cooperação entre União, estados e sistema de justiça. Seguiremos apoiando Estados para implementar padrões nacionais de gestão, monitoramento e modernização das penitenciárias estaduais.\n\nFortaleceremos o sistema penitenciário federal, ampliando sua capacidade operacional e de isolamento de lideranças criminosas, e implantaremos um protocolo nacional de classificação e transferência de presos de alta periculosidade, baseado em critérios objetivos e evidências.\n\n**28**\n\nVamos fortalecer ainda mais as ações de segurança na Amazônia Legal, em cooperação federativa e consolidando o modelo das Forças Integradas de Combate ao Crime Organizado (FICCOs) como política de Estado. Manteremos as Forças Armadas presentes nas fronteiras amazônicas e na Pan-Amazônia, com patrulhamento fluvial e aéreo, inteligência policial e ambiental e cooperação com os países da Organização do Tratado de Cooperação Amazônica (OTCA). Daremos continuidade aos investimentos em radares, drones, sensores, imagens de satélite e centros integrados de comando e controle para fortalecer o monitoramento territorial, integrar a detecção do desmatamento às ações de segurança e incorporar o controle das rotas fluviais ao sistema nacional de enfrentamento ao crime ambiental. O combate à mineração ilegal continuará sendo prioridade estratégica, com investigação financeira obrigatória em todas as ações de desarticulação de organizações criminosas.\n\nContinuaremos expandindo e aprimorando o Programa Celular Seguro, que já conta com mais de 4 milhões de usuários cadastrados. Com a criação da Base Nacional de Celulares com Restrição, o programa passou a oferecer ao cidadão possibilidade de verificar, antes da compra, se o aparelho possui restrição. Vamos continuar intensificando o enfrentamento às redes de receptação, reduzindo também fraudes bancárias, golpes financeiros e outros crimes associados."
+        },
+        {
           "chunk_id": "6949e7e11a46a990_49",
           "page": 30,
           "section": "Índice > **Gestão e Modernização do Estado** > **3. Proteger a vida com uma segurança pública mais eficiente e integrada**",
           "text": "Uma vez aprovada a PEC da Segurança Pública proposta pelo Executivo, criaremos o Ministério da Segurança Pública para coordenar, em articulação com estados e municípios, a execução das políticas nacionais de segurança pública no âmbito do Sistema Único de Segurança Pública (SUSP). O Ministério fortalecerá a integração entre os entes federados, a inteligência estatal, o enfrentamento ao crime organizado, a prevenção da violência e a proteção dos direitos civis.\n\nA valorização e a qualificação dos profissionais de segurança pública são fundamentais para fortalecer a atuação policial, assegurar o uso legítimo da força e ampliar a confiança da população nas instituições. Construiremos, junto com os entes federados, programas no modelo de policiamento de proximidade, fortalecendo a relação entre polícias e comunidades. Ampliaremos o programa de estímulos para uso de câmeras corporais, com padrões nacionais para utilização, gestão e preservação das imagens. Estimularemos o fortalecimento dos mecanismos de controle interno e externo da atividade policial.\n\nQueremos um país em que todas as pessoas possam viver em paz e segurança, protegidas por instituições fortes, democráticas e comprometidas com os direitos humanos. Um país capaz de combater eficazmente o crime organizado e todas as formas de violência, assegurando a vida, a liberdade, a igualdade e a proteção da população em todo o território nacional."
         },
         {
+          "chunk_id": "2cf3c2d380ab848a_33",
+          "page": 27,
+          "section": "Índice > **Gestão e Modernização do Estado** > **3. Proteger a vida com uma segurança pública mais eficiente e integrada**",
+          "text": "Fortaleceremos o Programa Brasil Contra o Crime Organizado, lançado em maio de 2026. Em cooperação com estados e municípios, vamos avançar no enfrentamento ao tráfico de armas, munições, acessórios e explosivos; asfixia financeira do crime organizado e das milícias; qualificação da investigação de homicídios; retomada de territórios; e fortalecimento da segurança no sistema prisional. O programa prevê R$ 10 bilhões do Fundo Nacional de Investimento em\n\n**27**\n\nInfraestrutura Social (FIIS) para estados e municípios realizarem investimentos em equipamentos e infraestrutura.\n\nAs medidas de enfrentamento ao crime organizado, contudo, requerem também ações que consolidem a presença do Estado no território. Com repressão qualificada aos grupos criminosos e participação ativa das comunidades locais, priorizaremos investimentos continuados na urbanização de favelas e periferias, na requalificação de espaços públicos e na ampliação do acesso a serviços públicos essenciais para estimular atividades econômicas lícitas e reduzir mercados explorados pelo crime organizado.\n\nConsolidaremos o Sistema de Inteligência de Segurança Pública e Justiça Criminal, modernizaremos o SINESP e a Infoseg e ampliaremos as Forças Integradas de Combate ao Crime Organizado (FICCOs).\n\nA revogação dos decretos editados no governo anterior, que facilitavam o acesso a armas de fogo, foi uma medida acertada. Por isso, manteremos uma política de controle de armas e munições, fundamental para reduzir a violência e fortalecer uma política democrática de segurança pública. Aprimoraremos os mecanismos de rastreabilidade de armas e munições e reforçaremos a capacidade de fiscalização da Polícia Federal e do Exército sobre empresas de segurança privada, defesa pessoal e registros de caçadores, atiradores e colecionadores."
+        },
+        {
           "chunk_id": "41df940d4d43d64b_45",
           "page": 28,
           "section": "Índice > **Gestão e Modernização do Estado** > **3. Proteger a vida com uma segurança pública mais eficiente e integrada**",
           "text": "As medidas de enfrentamento ao crime organizado, contudo, requerem também ações que consolidem a presença do Estado no território. Com repressão qualificada aos grupos criminosos e participação ativa das comunidades locais, priorizaremos investimentos continuados na urbanização de favelas e periferias, na requalificação de espaços públicos e na ampliação do acesso a serviços públicos essenciais para estimular atividades econômicas lícitas e reduzir mercados explorados pelo crime organizado.\n\nConsolidaremos o Sistema de Inteligência de Segurança Pública e Justiça Criminal, modernizaremos o SINESP e a Infoseg e ampliaremos as Forças Integradas de Combate ao Crime Organizado (FICCOs).\n\nA revogação dos decretos editados no governo anterior, que facilitavam o acesso a armas de fogo, foi uma medida acertada. Por isso, manteremos uma política de controle de armas e munições, fundamental para reduzir a violência e fortalecer uma política democrática de segurança pública. Aprimoraremos os mecanismos de rastreabilidade de armas e munições e reforçaremos a capacidade de fiscalização da Polícia Federal e do Exército sobre empresas de segurança privada, defesa pessoal e registros de caçadores, atiradores e colecionadores."
-        },
-        {
-          "chunk_id": "744aa46168e73285_46",
-          "page": 28,
-          "section": "Índice > **Gestão e Modernização do Estado** > **3. Proteger a vida com uma segurança pública mais eficiente e integrada**",
-          "text": "A gestão do sistema prisional é estratégica para o enfrentamento ao crime organizado, a redução da reincidência e a garantia de direitos. Cumpriremos as metas do Plano Pena Justa e instituiremos o Pacto Nacional de Execução Penal para o Enfrentamento ao Crime Organizado, fortalecendo a governança do sistema prisional e a cooperação entre União, estados e sistema de justiça. Seguiremos apoiando Estados para implementar padrões nacionais de gestão, monitoramento e modernização das penitenciárias estaduais.\n\nFortaleceremos o sistema penitenciário federal, ampliando sua capacidade operacional e de isolamento de lideranças criminosas, e implantaremos um protocolo nacional de classificação e transferência de presos de alta periculosidade, baseado em critérios objetivos e evidências.\n\n**28**"
-        },
-        {
-          "chunk_id": "d361489134b8e48d_44",
-          "page": 27,
-          "section": "Índice > **Gestão e Modernização do Estado** > **3. Proteger a vida com uma segurança pública mais eficiente e integrada**",
-          "text": "Com a Lei Antifacção, sancionada em 2026, ampliamos nossa capacidade de enfrentar o crime organizado, as milícias e as redes criminosas que alimentam mercados ilícitos, crimes financeiros, corrupção e violência. Manteremos a estratégia de asfixia financeira do crime organizado por meio de ações articuladas, que já permitiu, desde 2023, causar R$ 35,8 bilhões de prejuízos às organizações criminosas. Em conjunto com os demais poderes, vamos continuar liderando o processo de estabelecimento de procedimentos jurídicos mais ágeis para punir esses crimes, além de medidas rígidas para barrar candidaturas de indivíduos ligados ao crime organizado.\n\nFortaleceremos o Programa Brasil Contra o Crime Organizado, lançado em maio de 2026. Em cooperação com estados e municípios, vamos avançar no enfrentamento ao tráfico de armas, munições, acessórios e explosivos; asfixia financeira do crime organizado e das milícias; qualificação da investigação de homicídios; retomada de territórios; e fortalecimento da segurança no sistema prisional. O programa prevê R$ 10 bilhões do Fundo Nacional de Investimento em\n\n**27**\n\nInfraestrutura Social (FIIS) para estados e municípios realizarem investimentos em equipamentos e infraestrutura."
-        },
-        {
-          "chunk_id": "5ccf3b3e35338534_47",
-          "page": 29,
-          "section": "Índice > **Gestão e Modernização do Estado** > **3. Proteger a vida com uma segurança pública mais eficiente e integrada**",
-          "text": "Vamos fortalecer ainda mais as ações de segurança na Amazônia Legal, em cooperação federativa e consolidando o modelo das Forças Integradas de Combate ao Crime Organizado (FICCOs) como política de Estado. Manteremos as Forças Armadas presentes nas fronteiras amazônicas e na Pan-Amazônia, com patrulhamento fluvial e aéreo, inteligência policial e ambiental e cooperação com os países da Organização do Tratado de Cooperação Amazônica (OTCA). Daremos continuidade aos investimentos em radares, drones, sensores, imagens de satélite e centros integrados de comando e controle para fortalecer o monitoramento territorial, integrar a detecção do desmatamento às ações de segurança e incorporar o controle das rotas fluviais ao sistema nacional de enfrentamento ao crime ambiental. O combate à mineração ilegal continuará sendo prioridade estratégica, com investigação financeira obrigatória em todas as ações de desarticulação de organizações criminosas.\n\nContinuaremos expandindo e aprimorando o Programa Celular Seguro, que já conta com mais de 4 milhões de usuários cadastrados. Com a criação da Base Nacional de Celulares com Restrição, o programa passou a oferecer ao cidadão possibilidade de verificar, antes da compra, se o aparelho possui restrição. Vamos continuar intensificando o enfrentamento às redes de receptação, reduzindo também fraudes bancárias, golpes financeiros e outros crimes associados."
         }
       ]
     },
@@ -120,69 +129,73 @@
       "covered": true,
       "statements": [
         {
-          "text": "O novo governo do Brasil vai dobrar os investimentos federais em segurança pública ao longo do mandato.",
+          "text": "O candidato propõe declarar guerra ao crime organizado, incluindo PCC, CV e milícias, classificando-as como organizações narcoterroristas e combatendo-as com força, inteligência e integração.",
           "citations": [
             {
-              "chunk_id": "a70aaf176a4a8b12",
-              "literal_excerpt": "O novo governo do Brasil vai dobrar os investimentos federais em segurança pública ao longo do mandato."
+              "chunk_id": "118a3bf4e4bf207e_39",
+              "literal_excerpt": "PCC, CV, milícias e todas as outras facções serão declaradas como organizações narcoterroristas."
             }
           ]
         },
         {
-          "text": "Vamos declarar guerra ao crime organizado. PCC, CV, milícias e todas as outras facções serão declaradas como organizações narcoterroristas.",
+          "text": "O candidato pretende dobrar os investimentos federais em segurança pública ao longo do mandato, argumentando que a falta de investimento é um problema.",
           "citations": [
             {
-              "chunk_id": "118a3bf4e4bf207e",
-              "literal_excerpt": "Vamos declarar guerra ao crime organizado. PCC, CV, milícias e todas as outras facções serão declaradas como organizações narcoterroristas."
+              "chunk_id": "a70aaf176a4a8b12_46",
+              "literal_excerpt": "O Governo Federal destina somente 0,4% dos seus gastos à segurança pública. Assim, fica difícil combater o crime."
             }
           ]
         },
         {
-          "text": "Vamos criar o Sistema Nacional de Fronteira, uma tropa de elite do Exército, da Marinha e da Força Aérea Brasileira, equipada com armas de guerra, inteligência e tecnologia, responsável por criar um paredão na fronteira.",
+          "text": "O candidato planeja criar o Sistema Nacional de Fronteira, uma tropa de elite composta por Exército, Marinha e Força Aérea Brasileira, equipada com armas de guerra, inteligência e tecnologia, para interceptar fuzis e drogas que abastecem as facções criminosas.",
           "citations": [
+            {
+              "chunk_id": "25391393497b721a_41",
+              "literal_excerpt": "Vamos criar o Sistema Nacional de Fronteira, uma tropa de elite do Exército, da Marinha e da Força Aérea Brasileira, equipada com armas de guerra, inteligência e tecnologia, responsável por criar um paredão na fronteira."
+            },
             {
               "chunk_id": "25391393497b721a",
-              "literal_excerpt": "Vamos criar o Sistema Nacional de Fronteira, uma tropa de elite do Exército, da Marinha e da Força Aérea Brasileira, equipada com armas de guerra, inteligência e tecnologia, responsável por criar um paredão na fronteira."
+              "literal_excerpt": "Vamos desorganizar o crime organizado e asfixiar o crime física e financeiramente."
             }
           ]
         },
         {
-          "text": "O Brasil terá 5 novos presídios de segurança máxima no modelo adotado por El Salvador. Junto com os atuais 5 presídios federais, eles formarão o Complexo Federal de Segurança Máxima. Para tirar o medo do cidadão e botar medo no bandido, ele vai se chamar TREVA.",
+          "text": "O candidato propõe criar 5 novos presídios de segurança máxima no modelo adotado por El Salvador, formando o Complexo Federal de Segurança Máxima, e nomear o complexo como TREVA.",
           "citations": [
             {
-              "chunk_id": "738388a09d27a7c7",
+              "chunk_id": "738388a09d27a7c7_42",
               "literal_excerpt": "O Brasil terá 5 novos presídios de segurança máxima no modelo adotado por El Salvador. Junto com os atuais 5 presídios federais, eles formarão o Complexo Federal de Segurança Máxima. Para tirar o medo do cidadão e botar medo no bandido, ele vai se chamar TREVA."
             }
           ]
         },
         {
-          "text": "Com isso, os bandidos vão viver sem celular, sem visita íntima e com visitas monitoradas. Em parceria com os governos estaduais, vamos criar meio milhão de novas vagas no sistema prisional em 4 anos e zerar o déficit carcerário.",
+          "text": "O candidato planeja criar meio milhão de novas vagas no sistema prisional em 4 anos e zerar o déficit carcerário.",
           "citations": [
             {
-              "chunk_id": "738388a09d27a7c7",
-              "literal_excerpt": "Em parceria com os governos estaduais, vamos criar meio milhão de novas vagas no sistema prisional em 4 anos e zerar o déficit carcerário."
+              "chunk_id": "738388a09d27a7c7_42",
+              "literal_excerpt": "Com isso, os bandidos vão viver sem celular, sem visita íntima e com visitas monitoradas. Em parceria com os governos estaduais, vamos criar meio milhão de novas vagas no sistema prisional em 4 anos e zerar o déficit carcerário."
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "118a3bf4e4bf207e",
+          "chunk_id": "118a3bf4e4bf207e_39",
           "page": 13,
           "section": "**BRASIL SEM MEDO** > **Terrorista vai ser tratado como terrorista**",
           "text": "Vamos declarar guerra ao crime organizado. PCC, CV, milícias e todas as outras **facções serão declaradas como organizações narcoterroristas** . Elas serão combatidas com força, inteligência e integração para que seus líderes sejam presos e seus negócios ilícitos, asfixiados. Vamos seguir o dinheiro do crime: bloquearemos ativos e desarticularemos a lavagem de dinheiro que sustenta as facções. Bandido armado com fuzil na mão vai ser abatido pelas forças de segurança. Vamos fazer consórcios e convênios com estados e municípios para investir em inteligência, retomada de territórios alinhada a políticas públicas estruturantes, tecnologia, armamentos de última geração e valorização do policial. Quem vai voltar a mandar no Brasil será a lei."
         },
         {
-          "chunk_id": "a70aaf176a4a8b12",
+          "chunk_id": "a70aaf176a4a8b12_46",
           "page": 15,
           "section": "**BRASIL SEM MEDO** > **Menos verbo mais verba**",
           "text": "O novo governo do Brasil vai **dobrar os investimentos federais em segurança pública** ao longo do mandato. O blá-blá-blá ideológico da esquerda não traz resultados práticos. Dados do Ministério da Fazenda apontam que o Governo Federal destina somente 0,4% dos seus gastos à segurança pública. Assim, fica difícil combater o crime. Quem tem que viver em paz é o cidadão de bem, não as facções do mal. Não se combate o crime a quatro meses de uma eleição com discurso e PowerPoint, como faz Lula e o PT, depois de 18 anos no poder passando pano para bandido."
         },
         {
-          "chunk_id": "10869e7fa40a2d48",
-          "page": 63,
-          "section": "**BRASIL QUE CRESCE** > **Brasil no mundo**",
-          "text": "Vamos executar um **plano nacional de integração às cadeias globais de valor** , com apoio real para o setor produtivo ganhar produtividade, tendo como prioridade a **agroindústria avançada, os minerais críticos, a saúde e a economia digital** , e apoiar a **internacionalização das pequenas e médias empresas via BNDES e Apex-Brasil** , para que o produto brasileiro chegue mais longe. Nossa **energia limpa e a sustentabilidade** são vantagens competitivas que sustentam essa projeção: nossa meta para 2030 é posicionar\n\no **Brasil entre os principais destinos mundiais de investimento em transição energética** , tendo os biocombustíveis, a energia solar, a eólica e o hidrogênio verde como alavancas e a diplomacia como instrumento permanente. E vamos **fortalecer as multinacionais brasileiras** , ampliando sua presença internacional pela abertura econômica, pela adesão às regras da OCDE e por acordos comerciais de ganho mútuo. País integrado ao mundo é país que atrai investimento, e investimento é emprego que chega à ponta.\n\nNossas ações concentrarão esforços no combate ao crime organizado e outras ameaças à **segurança e defesa nacional** . Incentivaremos amplo espectro de tecnologias disponíveis, com foco em inovação como drones e inteligência artificial. Os investimentos nas Forças Armadas devem ser condizentes com a inserção de um país que é membro de diferentes blocos e grupos de nações, voltados ao enfrentamento de desafios políticos e econômicos globais."
+          "chunk_id": "25391393497b721a_41",
+          "page": 13,
+          "section": "**BRASIL SEM MEDO** > **Tropa de elite nas fronteiras**",
+          "text": "Hoje, temos 16 mil quilômetros de fronteiras abertas e um efetivo de 1 policial para cada 100 quilômetros. Esse “liberou geral” vai acabar. Vamos criar o **Sistema Nacional de Fronteira** , uma tropa de elite do Exército, da Marinha e\n\nda Força Aérea Brasileira, equipada com armas de guerra, inteligência e tecnologia, responsável por criar um paredão na fronteira. Fuzis e drogas que abastecem 100% das facções serão interceptados por terra, pelos portos e pelo espaço aéreo. Vamos **desorganizar o crime organizado e asfixiar o crime física e financeiramente** ."
         },
         {
           "chunk_id": "25391393497b721a",
@@ -191,16 +204,16 @@
           "text": "Hoje, temos 16 mil quilômetros de fronteiras abertas e um efetivo de 1 policial para cada 100 quilômetros. Esse “liberou geral” vai acabar. Vamos criar o **Sistema Nacional de Fronteira** , uma tropa de elite do Exército, da Marinha e\n\nda Força Aérea Brasileira, equipada com armas de guerra, inteligência e tecnologia, responsável por criar um paredão na fronteira. Fuzis e drogas que abastecem 100% das facções serão interceptados por terra, pelos portos e pelo espaço aéreo. Vamos **desorganizar o crime organizado e asfixiar o crime física e financeiramente** ."
         },
         {
-          "chunk_id": "738388a09d27a7c7",
+          "chunk_id": "55a810d521d008fc_125",
+          "page": 63,
+          "section": "**BRASIL QUE CRESCE** > **Brasil no mundo**",
+          "text": "o **Brasil entre os principais destinos mundiais de investimento em transição energética** , tendo os biocombustíveis, a energia solar, a eólica e o hidrogênio verde como alavancas e a diplomacia como instrumento permanente. E vamos **fortalecer as multinacionais brasileiras** , ampliando sua presença internacional pela abertura econômica, pela adesão às regras da OCDE e por acordos comerciais de ganho mútuo. País integrado ao mundo é país que atrai investimento, e investimento é emprego que chega à ponta.\n\nNossas ações concentrarão esforços no combate ao crime organizado e outras ameaças à **segurança e defesa nacional** . Incentivaremos amplo espectro de tecnologias disponíveis, com foco em inovação como drones e inteligência artificial. Os investimentos nas Forças Armadas devem ser condizentes com a inserção de um país que é membro de diferentes blocos e grupos de nações, voltados ao enfrentamento de desafios políticos e econômicos globais."
+        },
+        {
+          "chunk_id": "738388a09d27a7c7_42",
           "page": 14,
           "section": "**BRASIL SEM MEDO** > **Mais presídios, menos bandidos soltos**",
           "text": "O Brasil terá **5 novos presídios de segurança máxima** no modelo adotado por El Salvador. Junto com os atuais 5 presídios federais, eles formarão o Complexo Federal de Segurança Máxima. Para tirar o medo do cidadão e botar medo no bandido, ele vai se chamar **TREVA** . Chefes de quadrilha e marginais de alta periculosidade serão tirados de circulação e isolados. Com isso, os bandidos vão deixar de controlar as facções criminosas de dentro dos presídios, como ocorre hoje. Eles vão viver sem celular, sem visita íntima e com visitas monitoradas. Em parceria com os governos estaduais, vamos criar **meio milhão de novas vagas no sistema prisional em 4 anos** e **zerar o déficit carcerário** . Quem comete crimes graves vai entender que prisão é punição."
-        },
-        {
-          "chunk_id": "a37e435be4a5967d",
-          "page": 13,
-          "section": "**BRASIL SEM MEDO**",
-          "text": "_A soberania começa na porta da sua casa_\n\nNenhuma família vive, trabalha ou prospera sob o domínio do medo. Antes de qualquer outra coisa, o brasileiro precisa poder deixar o filho ir à escola, abrir a porta do comércio de manhã e voltar para casa à noite sem rezar para chegar inteiro. Segurança não é um tema entre outros: é a condição para todos os demais. Sem ela, não há emprego que vingue, negócio que abra, criança brincando na rua nem futuro que se construa.\n\nPor isso a jornada deste Plano começa aqui, devolvendo o Brasil às mãos de quem trabalha e tirando-o do controle do crime. O que se segue não é discurso: é um conjunto de medidas duras, concretas e aplicáveis desde o primeiro dia, para que quem volte a mandar no Brasil seja a lei."
         }
       ]
     },
@@ -210,46 +223,42 @@
       "covered": true,
       "statements": [
         {
-          "text": "O candidato propõe combater o crime organizado e as facções criminosas por meio de uma abordagem multifacetada, incluindo aprofundar a presença do Estado nas fronteiras e na Amazônia, além de fortalecer a atuação policial com proteção legal e equipamentos tecnológicos.",
+          "text": "O candidato propõe combater o crime organizado e a criminalidade através de cinco eixos centrais, incluindo aprimorar a eficácia do sistema judiciário e aprimorar a segurança nas áreas turísticas.",
           "citations": [
             {
-              "chunk_id": "1a0ff5a1fbf6031d",
-              "literal_excerpt": "Ampliar a presença do Estado brasileiro nos postos de fronteira e na Amazônia, integrando inteligência, vigilância e forças de segurança para sufocar a entrada de drogas e armas que abastecem o crime organizado."
-            },
-            {
-              "chunk_id": "c9f0c861492dae74",
-              "literal_excerpt": "Fortalecer a atuação policial, garantindo proteção legal na legítima defesa contra criminosos armados, especialmente com fuzis, e fornecer estrutura para o trabalho policial, integrando em tempo real as informações entre as polícias federal e estaduais e ampliando o acesso a equipamentos e tecnologias."
+              "chunk_id": "ed5c1dd68f2cb60f_5",
+              "literal_excerpt": "Para virar esse jogo, fazer o crime voltar a temer a lei e devolver ao brasileiro o direito de viver sem medo, apresentamos soluções em cinco eixos centrais:"
             }
           ]
         },
         {
-          "text": "Para garantir a segurança nos destinos turísticos, o candidato planeja implementar um programa com metas verificáveis de redução da criminalidade, policiamento ostensivo integrado e monitoramento tecnológico, visando criar ambientes seguros para moradores e visitantes.",
+          "text": "O candidato destaca a necessidade de garantir a segurança nos destinos turísticos, através de metas verificáveis de redução da criminalidade, policiamento ostensivo e monitoramento tecnológico.",
           "citations": [
             {
-              "chunk_id": "2913bb94d2e6f5c6",
+              "chunk_id": "2913bb94d2e6f5c6_263",
               "literal_excerpt": "Enfrentar o maior obstáculo à vinda de turistas ao Brasil, que é a segurança pública, por meio de um programa com metas verificáveis de redução da criminalidade, policiamento ostensivo integrado e monitoramento tecnológico nos destinos mais visitados do país, garantindo ambientes seguros para os moradores e visitantes."
             }
           ]
         },
         {
-          "text": "O candidato também destaca a importância de uma política de defesa e segurança nacional com visão de longo prazo, que priorize ações nas frentes em que existam as maiores vulnerabilidades do país, incluindo a segurança cibernética e a proteção das fronteiras.",
+          "text": "O candidato enfatiza a importância de garantir a segurança nas fronteiras e na Amazônia, integrando inteligência, vigilância e forças de segurança para combater o crime organizado.",
           "citations": [
             {
-              "chunk_id": "f5a02cf90efc658a",
-              "literal_excerpt": "Garantir a paz, o desenvolvimento e a soberania do Brasil requer uma política de defesa e segurança nacional com visão de longo prazo, capaz de articular suas diferentes dimensões de forma coerente e de priorizar ações nas frentes em que existirem as maiores vulnerabilidades do país, garantindo a dissuasão de riscos."
+              "chunk_id": "1a0ff5a1fbf6031d_131",
+              "literal_excerpt": "Ampliar a presença do Estado brasileiro nos postos de fronteira e na Amazônia, integrando inteligência, vigilância e forças de segurança para sufocar a entrada de drogas e armas que abastecem o crime organizado."
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "ed5c1dd68f2cb60f",
+          "chunk_id": "ed5c1dd68f2cb60f_5",
           "page": 5,
           "section": "**_ROMEU ZEMA_** > SEGURANÇA PÚBLICA",
           "text": "A segurança pública segue sendo a principal preocupação dos brasileiros, e os dados comprovam que isso tem motivo. Viramos o país do “prende e solta”, onde 4 em cada 10 criminosos capturados são liberados em menos de 24 horas, após a audiência de custódia.\n\nAlém disso, em um período de 20 anos, o Brasil ultrapassou a marca de um milhão de homicídios, com perdas de vidas que superam as registradas em conflitos como a Guerra Civil da Síria e a guerra entre Rússia e Ucrânia. Desde 1997, são registrados mais de 40 mil homicídios por ano. Considerando que o país tem, em média, 38 mil habitantes por município, na prática, nós testemunhamos o assassinato de uma cidade brasileira todos os anos, há três décadas.\n\nAo mesmo tempo, nestes últimos anos, as cerca de 90 facções que atuam no Brasil expandem seu controle sobre o território nacional. Estudos recentes apontam que entre 28 e 60 milhões de pessoas vivem sob o domínio do crime organizado. No entanto, as políticas de segurança pública e o sistema judiciário brasileiros se mostram pouco eficazes no combate ao crime, contribuindo para o aumento da sensação de insegurança nas ruas. O resultado é um país em que o bandido perdeu o medo e o cidadão de bem perdeu a paz.\n\nPara virar esse jogo, fazer o crime voltar a temer a lei e devolver ao brasileiro o direito de viver sem medo, apresentamos soluções em cinco eixos centrais:"
         },
         {
-          "chunk_id": "2913bb94d2e6f5c6",
+          "chunk_id": "2913bb94d2e6f5c6_263",
           "page": 71,
           "section": "**_ROMEU ZEMA_** > QUALIFICAR OS DESTINOS TURÍSTICOS E ATRAIR VISITANTES > **Garantir a segurança nos destinos turísticos:**",
           "text": "Enfrentar o maior obstáculo à vinda de turistas ao Brasil, que é a segurança pública, por meio de um programa com metas verificáveis de redução da criminalidade, policiamento ostensivo integrado e monitoramento tecnológico nos destinos mais visitados do país, garantindo ambientes seguros para os moradores e visitantes."
@@ -261,22 +270,855 @@
           "text": "Garantir a paz, o desenvolvimento e a soberania do Brasil requer uma política de defesa e segurança nacional com visão de longo prazo, capaz de articular suas diferentes dimensões de forma coerente e de priorizar ações nas frentes em que existirem as maiores vulnerabilidades do país, garantindo a dissuasão de riscos.\n\nEsse desafio é especialmente relevante em um mundo marcado por uma rápida reconfiguração geopolítica e conflitos potencializados pelo avanço tecnológico, que multiplicam e sofisticam as ameaças. Pela sua posição geográfica, com fronteiras que tocam quase todos os países da América do Sul e exposição direta às crises regionais, o Brasil tem preocupações relevantes no campo da Defesa.\n\nPara concretizar seus objetivos estratégicos, o Brasil depende de capacidades e competências de defesa e inteligência que permitam ao país antecipar cenários, tomar decisões e dispor de suprimentos essenciais para proteger o país de ameaças e crises. A segurança das fronteiras torna-se ainda mais urgente diante do avanço do crime organizado transnacional e da instabilidade no entorno regional. A segurança cibernética é um desafio importante da modernidade, pois a vulnerabilidade nessa área amplia os riscos de interferência externa e de perda de controle sobre infraestrutura crítica."
         },
         {
-          "chunk_id": "1a0ff5a1fbf6031d",
+          "chunk_id": "b4e3b521e0c06967_281",
+          "page": 77,
+          "section": "**_ROMEU ZEMA_** > PROFISSIONALIZAR A GESTÃO E A GOVERNANÇA DO TURISMO > DEFESA E SEGURANÇA NACIONAL",
+          "text": "Garantir a paz, o desenvolvimento e a soberania do Brasil requer uma política de defesa e segurança nacional com visão de longo prazo, capaz de articular suas diferentes dimensões de forma coerente e de priorizar ações nas frentes em que existirem as maiores vulnerabilidades do país, garantindo a dissuasão de riscos.\n\nEsse desafio é especialmente relevante em um mundo marcado por uma rápida reconfiguração geopolítica e conflitos potencializados pelo avanço tecnológico, que multiplicam e sofisticam as ameaças. Pela sua posição geográfica, com fronteiras que tocam quase todos os países da América do Sul e exposição direta às crises regionais, o Brasil tem preocupações relevantes no campo da Defesa.\n\nPara concretizar seus objetivos estratégicos, o Brasil depende de capacidades e competências de defesa e inteligência que permitam ao país antecipar cenários, tomar decisões e dispor de suprimentos essenciais para proteger o país de ameaças e crises. A segurança das fronteiras torna-se ainda mais urgente diante do avanço do crime organizado transnacional e da instabilidade no entorno regional. A segurança cibernética é um desafio importante da modernidade, pois a vulnerabilidade nessa área amplia os riscos de interferência externa e de perda de controle sobre infraestrutura crítica.\n\nSem modernizar seus sistemas de defesa e inteligência, o país reduz sua margem de decisão e se torna mais suscetível à influência de potências estrangeiras sobre suas instituições e seus recursos. Desenvolver capacidades humanas, técnicas e operacionais sólidas e alinhadas às prioridades nacionais é essencial para preservar a autonomia, proteger a população e garantir que o país possa decidir livremente os rumos de seu próprio desenvolvimento. Para avançar essa agenda, apresentamos soluções em dois eixos:"
+        },
+        {
+          "chunk_id": "1a0ff5a1fbf6031d_131",
           "page": 38,
           "section": "**_ROMEU ZEMA_** > COMBATER AS AMEAÇAS QUE CRUZAM FRONTEIRAS > **Assumir protagonismo regional no combate ao crime que extrapola nossas fronteiras:**",
           "text": "Ampliar a presença do Estado brasileiro nos postos de fronteira e na Amazônia, integrando inteligência, vigilância e forças de segurança para sufocar a entrada de drogas e armas que abastecem o crime organizado."
         },
         {
-          "chunk_id": "c9f0c861492dae74",
-          "page": 7,
-          "section": "**_ROMEU ZEMA_** > FORTALECER A ATUAÇÃO DOS ESTADOS NA SEGURANÇA > **Dar respaldo legal e condições materiais e tecnológicas para as polícias poderem agir com firmeza e segurança:**",
-          "text": "Fortalecer a atuação policial, garantindo proteção legal na legítima defesa contra criminosos armados, especialmente com fuzis, e fornecer estrutura para o trabalho policial, integrando em tempo real as informações entre as polícias federal e estaduais e ampliando o acesso a equipamentos e tecnologias."
+          "chunk_id": "1a0ff5a1fbf6031d",
+          "page": 38,
+          "section": "**_ROMEU ZEMA_** > COMBATER AS AMEAÇAS QUE CRUZAM FRONTEIRAS > **Assumir protagonismo regional no combate ao crime que extrapola nossas fronteiras:**",
+          "text": "Ampliar a presença do Estado brasileiro nos postos de fronteira e na Amazônia, integrando inteligência, vigilância e forças de segurança para sufocar a entrada de drogas e armas que abastecem o crime organizado."
+        }
+      ]
+    },
+    "ronaldo-caiado": {
+      "candidate_name": "Ronaldo Caiado",
+      "party": "PSD",
+      "covered": true,
+      "statements": [
+        {
+          "text": "Integrar inteligência federal e estadual contra facções, lavagem de dinheiro, tráfico e controle territorial; reforçar portos, litoral e corredores logísticos; recuperar o comando dos presídios; e pactuar metas de elucidação de homicídios e feminicídios.",
+          "citations": [
+            {
+              "chunk_id": "1fcb7a6b1a935111_575",
+              "literal_excerpt": "Integrar inteligência federal e estadual contra facções, lavagem de dinheiro, tráfico e controle territorial; reforçar portos, litoral e corredores logísticos; recuperar o comando dos presídios; e pactuar metas de elucidação de homicídios e feminicídios."
+            }
+          ]
         },
         {
-          "chunk_id": "66b60fda720c730c",
-          "page": 7,
-          "section": "**_ROMEU ZEMA_** > REDUZIR A SUBNOTIFICAÇÃO E REINCIDÊNCIA DE CASOS DE VIOLÊNCIA CONTRA A MULHER > **Proteger a mulher e monitorar o agressor após a denúncia:**",
-          "text": "Expandir nas redes de segurança pública e saúde de estados e municípios as Patrulhas Maria da Penha, que monitoram o cumprimento de medidas protetivas para reduzir a reincidência, e as Salas Lilás, com espaços de acolhimento às vítimas em unidades policiais."
+          "text": "Concentrar prevenção e investigação em territórios com alta mortalidade, combinando policiamento orientado por inteligência, elucidação de homicídios, escola integral, esporte, cultura, aprendizagem e apoio familiar. A meta será salvar vidas e impedir recrutamento por facções.",
+          "citations": [
+            {
+              "chunk_id": "c564ab2d7183418f_590",
+              "literal_excerpt": "Concentrar prevenção e investigação em territórios com alta mortalidade, combinando policiamento orientado por inteligência, elucidação de homicídios, escola integral, esporte, cultura, aprendizagem e apoio familiar. A meta será salvar vidas e impedir recrutamento por facções."
+            }
+          ]
+        },
+        {
+          "text": "Aperfeiçoar formação, protocolos de abordagem, videomonitoramento com Inteligência Artificial (estratégias de reconhecimento facial e uso de câmeras deverão considerar toda a diversidade brasileira, com auditoria permanente e medidas para treinar, identificar e reduzir vieses raciais e enfrentar o racismo algorítmico), supervisão e responsabilização, protegendo simultaneamente cidadãos e policiais. Dados sobre uso da força serão auditados, e boas práticas de redução de letalidade e vitimização policial serão disseminadas.",
+          "citations": [
+            {
+              "chunk_id": "3b8b3a0592a94f79_591",
+              "literal_excerpt": "Aperfeiçoar formação, protocolos de abordagem, videomonitoramento com Inteligência Artificial (estratégias de reconhecimento facial e uso de câmeras deverão considerar toda a diversidade brasileira, com auditoria permanente e medidas para treinar, identificar e reduzir vieses raciais e enfrentar o racismo algorítmico), supervisão e responsabilização, protegendo simultaneamente cidadãos e policiais. Dados sobre uso da força serão auditados, e boas práticas de redução de letalidade e vitimização policial serão disseminadas."
+            }
+          ]
+        },
+        {
+          "text": "Ampliar a cooperação internacional no combate ao crime organizado transnacional, ao narcotráfico, ao tráfico de armas, aos crimes ambientais, à lavagem de dinheiro e às ameaças cibernéticas, com mecanismos permanentes de inteligência, investigações conjuntas e controle de fronteiras.",
+          "citations": [
+            {
+              "chunk_id": "85bc5a904db2262e_644",
+              "literal_excerpt": "Ampliar a cooperação internacional no combate ao crime organizado transnacional, ao narcotráfico, ao tráfico de armas, aos crimes ambientais, à lavagem de dinheiro e às ameaças cibernéticas, com mecanismos permanentes de inteligência, investigações conjuntas e controle de fronteiras."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "1fcb7a6b1a935111_575",
+          "page": 66,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Propostas para 2027–2030** > **13. Segurança, soberania e proteção da juventude**",
+          "text": "Integrar inteligência federal e estadual contra facções, lavagem de dinheiro, tráfico e controle territorial; reforçar portos, litoral e corredores logísticos; recuperar o comando dos presídios; e pactuar metas de elucidação de homicídios e feminicídios. A prevenção concentrará escola integral, esporte, cultura, qualificação e primeiro emprego nos territórios de maior risco."
+        },
+        {
+          "chunk_id": "c564ab2d7183418f_590",
+          "page": 67,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Propostas para 2027–2030** > **2. Proteção da juventude negra contra a violência**",
+          "text": "Concentrar prevenção e investigação em territórios com alta mortalidade, combinando policiamento orientado por inteligência, elucidação de homicídios, escola integral, esporte, cultura, aprendizagem e apoio familiar. A meta será salvar vidas e impedir recrutamento por facções."
+        },
+        {
+          "chunk_id": "3b8b3a0592a94f79_591",
+          "page": 67,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Propostas para 2027–2030** > **3. Segurança pública sem discriminação**",
+          "text": "Aperfeiçoar formação, protocolos de abordagem, videomonitoramento com Inteligência Artificial (estratégias de reconhecimento facial e uso de câmeras deverão considerar toda a diversidade brasileira, com auditoria permanente e medidas para treinar, identificar e reduzir vieses raciais e enfrentar o racismo algorítmico), supervisão e responsabilização, protegendo simultaneamente cidadãos e policiais. Dados sobre uso da força serão auditados, e boas práticas de redução de letalidade e vitimização policial serão disseminadas."
+        },
+        {
+          "chunk_id": "85bc5a904db2262e_644",
+          "page": 74,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Propostas para 2027–2030** > **13. Cooperação internacional contra o crime organizado transnacional**",
+          "text": "Ampliar a cooperação internacional no combate ao crime organizado transnacional, ao narcotráfico, ao tráfico de armas, aos crimes ambientais, à lavagem de dinheiro e às ameaças cibernéticas, com mecanismos permanentes de inteligência, investigações conjuntas e controle de fronteiras."
+        },
+        {
+          "chunk_id": "3ff7e88ee36b2a97_384",
+          "page": 44,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Propostas para 2027–2030** > **8. Modernizar os instrumentos de defesa comercial**",
+          "text": "- Promover maior cooperação técnica e capacidade de investimento entre Receita Federal do Brasil, ABNT, INMETRO, instituições de representatividade setorial e agências e órgãos governamentais de controle e fiscalização."
+        }
+      ]
+    },
+    "renan-santos": {
+      "candidate_name": "Renan Santos",
+      "party": "MISSÃO",
+      "covered": true,
+      "statements": [
+        {
+          "text": "A proposta inclui a implementação de sistemas de monitoramento aéreo, espacial e amazônico, além do uso de scanners tridimensionais em portos, aeroportos e fronteiras secas para combater o tráfico e o crime de rua.",
+          "citations": [
+            {
+              "chunk_id": "d3b42a3c24104275_42",
+              "literal_excerpt": "implementar sistemas de monitoramento aéreo, espacial e amazônico; e apertar os mecanismos de asfixia financeira"
+            }
+          ]
+        },
+        {
+          "text": "O candidato defende a deslocamento de lideranças condenadas para superpresídios de segurança máxima em regiões remotas, equipados com tecnologias avançadas para neutralizar o comando das facções a partir do cárcere.",
+          "citations": [
+            {
+              "chunk_id": "d3b42a3c24104275_42",
+              "literal_excerpt": "e apertar os mecanismos de asfixia financeira que cortam o oxigênio econômico das facções. As lideranças condenadas serão deslocadas a superpresídios de segurança máxima em regiões remotas, no modelo do CECOT salvadorenho, equipados com blindagem eletromagnética e biometria contínua, neutralizando o comando das facções a partir do cárcere."
+            }
+          ]
+        },
+        {
+          "text": "A estratégia proposta redefiniria o combate ao tráfico como questão de segurança nacional de nível militar, exigindo um Pacto Interamericano contra o crime organizado, liderado pelo Brasil e ancorado na Convenção de Palermo e na OEA.",
+          "citations": [
+            {
+              "chunk_id": "15c7e3de41791190_255",
+              "literal_excerpt": "Pacto Interamericano contra o crime organizado, liderado pelo Brasil e ancorado na Convenção de Palermo e na OEA"
+            }
+          ]
+        },
+        {
+          "text": "O candidato também propõe a proteção das fronteiras através de uma estratégia integrada que combina a expansão da tecnologia SISFRON para vigilância, presença estatal permanente nas regiões fronteiriças, cooperação internacional com países vizinhos, desenvolvimento sustentável e adaptação a riscos ambientais emergentes.",
+          "citations": [
+            {
+              "chunk_id": "32560dd35ed05f26_263",
+              "literal_excerpt": "Proteção das fronteiras propõe uma estratégia integrada combinando a expansão da tecnologia SISFRON para vigilância, presença estatal permanente nas regiões fronteiriças, cooperação internacional com países vizinhos, desenvolvimento sustentável que reduza vulnerabilidades, e adaptação a riscos ambientais emergentes."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "4d56a6bad8fe3dcf_259",
+          "page": 46,
+          "section": "**REFORMAS DE BASE** > A recuperação da soberania brasileira passa por alguns pilares. São eles",
+          "text": "- **6** Proposta de retomada territorial, literalmente **“** Tomemos as Cidades **”** , por meio de institucionalização da segurança pública, modernização institucional e uma estratégia de presença estatal em regiões onde o crime organizado domina, reduzindo gradualmente os espaços controlados por narcotraficantes."
+        },
+        {
+          "chunk_id": "15c7e3de41791190_255",
+          "page": 45,
+          "section": "**REFORMAS DE BASE** > A estratégia proposta começa com",
+          "text": "- **2** Proposta sobre a Guerra contra o Tráfico redefine esse combate como questão de segurança nacional de nível militar, não simplesmente policial, exigindo um Pacto Interamericano contra o crime organizado, liderado pelo Brasil e ancorado na Convenção de Palermo e na OEA, com um Centro de Operações Central na América Latina e um tribunal internacional especializado em criminalidade transnacional. Essas duas propostas, que visam a projeção externa e recuperação interna, são complementares. Como deveria ser claro, o Brasil não pode liderar o Sul Global enquanto narcotraficantes controlam cidades e fronteiras."
+        },
+        {
+          "chunk_id": "390148ea70ed16f6_181",
+          "page": 36,
+          "section": "**REFORMAS DE BASE** > De acordo com nosso corpo de especialistas, a nação experimenta > **PROPOSTAS E SOLUÇÕES DA MISSÃO**",
+          "text": "- governança articulada com segurança integrada;"
+        },
+        {
+          "chunk_id": "d3b42a3c24104275_42",
+          "page": 13,
+          "section": "**ESTADO NOVO** > **CAPÍTULO I AJUSTE FISCAL CAPÍTULO I AJUSTE FISCAL** > **PROPOSTAS E SOLUÇÕES DA MISSÃO**",
+          "text": "Para que esse arcabouço jurídico encontre tradução operacional, propomos um conjunto integrado de medidas de combate ao tráfico e ao crime de rua. No primeiro _front_ , vamos reconquistar o controle estatal sobre portos, aeroportos e fronteiras secas com scanners tridimensionais e inteligência integrada; implementar sistemas de monitoramento aéreo, espacial e amazônico; e apertar os mecanismos de asfixia financeira que cortam o oxigênio econômico das facções. As lideranças condenadas serão deslocadas a superpresídios de segurança máxima em regiões remotas, no modelo do CECOT salvadorenho, equipados com blindagem eletromagnética e biometria contínua, neutralizando o comando das facções a partir do cárcere."
+        },
+        {
+          "chunk_id": "1e96f85584e10860_44",
+          "page": 13,
+          "section": "**ESTADO NOVO** > **CAPÍTULO I AJUSTE FISCAL CAPÍTULO I AJUSTE FISCAL** > **PROPOSTAS E SOLUÇÕES DA MISSÃO**",
+          "text": "Sobretudo, desde o primeiro dia do governo, estaremos em campanha contra o crime organizado, utilizando os mecanismos da GLO e do Estado de Defesa para romper o controle territorial das facções. Os resultados serão massivamente divulgados e farão parte de uma campanha nacional de mobilização popular contra as facções: um grande evento de refundação nacional que dê a todo brasileiro um propósito profundo: expulsar essa escória do seu país e retomar a soberania sobre a integridade do nosso território. Vencer a guerra contra o crime será nossa maior missão."
+        },
+        {
+          "chunk_id": "32560dd35ed05f26_263",
+          "page": 46,
+          "section": "**REFORMAS DE BASE** > A recuperação da soberania brasileira passa por alguns pilares. São eles",
+          "text": "- **10** Proteção das fronteiras propõe uma estratégia integrada combinando a expansão da tecnologia SISFRON para vigilância, presença estatal permanente nas regiões fronteiriças, cooperação internacional com países vizinhos, desenvolvimento sustentável que reduza vulnerabilidades, e adaptação a riscos ambientais emergentes."
+        }
+      ]
+    },
+    "pablo-marcal": {
+      "candidate_name": "Pablo Marçal",
+      "party": "PRTB",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe a modernização das leis penais e a integração de inteligência financeira para combater as facções e organizações criminosas.",
+          "citations": [
+            {
+              "chunk_id": "03e1892d1ab5874f_77",
+              "literal_excerpt": "Plano Nacional de Combate às Modernização das leis penais Facções contra organizações criminosas Integração de inteligência financeira"
+            }
+          ]
+        },
+        {
+          "text": "A proposta inclui o confisco ampliado de patrimônio criminoso e a proteção da propriedade produtiva.",
+          "citations": [
+            {
+              "chunk_id": "03e1892d1ab5874f_77",
+              "literal_excerpt": "Confisco ampliado de patrimônio criminoso Proteção da propriedade produtiva"
+            }
+          ]
+        },
+        {
+          "text": "O candidato também planeja transformar presídios em centros de ressocialização, com a oferta de capacitação profissional, trabalho remunerado e ensino técnico obrigatório.",
+          "citations": [
+            {
+              "chunk_id": "b51c04cffbafdc99_79",
+              "literal_excerpt": "Transformar presídios em centros de ressocialização Fortalecer capacitação profissional obrigatória para ressocialização Trabalho remunerado Ensino técnico obrigatório"
+            }
+          ]
+        },
+        {
+          "text": "A proposta envolve a criação de parcerias público-privadas (PPPs) para a gestão prisional.",
+          "citations": [
+            {
+              "chunk_id": "b51c04cffbafdc99_79",
+              "literal_excerpt": "PPPs para gestão prisional"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "52619c9b86388bdf_76",
+          "page": 25,
+          "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES** > **MISSÃO 6:** Garantir paz, harmonia e convívio social",
+          "text": "**Objetivo:** Assegurar serviço de segurança pública eficiente para todos os brasileiros **Estratégia:** Garantir liberdade, propriedade e paz social"
+        },
+        {
+          "chunk_id": "03e1892d1ab5874f_77",
+          "page": 25,
+          "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES** > **MISSÃO 6:** Garantir paz, harmonia e convívio social > **Segurança Pública Digital**",
+          "text": "Plano Nacional de Combate às Modernização das leis penais Facções contra organizações criminosas Integração de inteligência financeira **Segurança Rural** Confisco ampliado de patrimônio criminoso Proteção da propriedade produtiva"
+        },
+        {
+          "chunk_id": "b51c04cffbafdc99_79",
+          "page": 25,
+          "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES** > **MISSÃO 6:** Garantir paz, harmonia e convívio social > **Fronteiras**",
+          "text": "Transformar presídios em centros de ressocialização Fortalecer capacitação profissional obrigatória para ressocialização Trabalho remunerado Ensino técnico obrigatório PPPs para gestão prisional"
+        },
+        {
+          "chunk_id": "17cbe82a2ec1b417_43",
+          "page": 17,
+          "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES** > **MISSÃO 1:** Libertar o potencial do povo brasileiro",
+          "text": "|**Família**|**Saúde**|**Educação**|**Educação**|\n|---|---|---|---|\n|Universalização de creches para<br>famílias vulneráveis<br>Monitoramento nacional do<br>desenvolvimento infantil|<br>Polos Tecnológicos de Saúde - PTS:<br>Promoveremos a criação de polos<br>tecnológicos de saúde com|salario, segurança e capacitação<br>Alfabetização Precoce: Programa<br>que visa estimular o<br>|Virtualização da interface<br>cidadão-Estado<br>Empresarização da periferia|\n|<br>Expandir visitação domiciliar na<br>primeira infância|infraestrutura para o atendimento<br>aos usuários|desenvolvimento cognitivo da<br>criança|Lançar programas comunitários<br>de mudança de mentalidade|"
+        },
+        {
+          "chunk_id": "7341039f6b5b5462_10",
+          "page": 3,
+          "section": "**MARÇAL PRESIDENTE** > PLANO DE GOVERNO > **ROTEIRO** > **PLANO DE GOVERNO. 7 MISSÕES**",
+          "text": "6. Garantir paz, harmonia e convívio social"
+        },
+        {
+          "chunk_id": "e4312facf9ddf8c0_35",
+          "page": 14,
+          "section": "**MARÇAL PRESIDENTE** > O nosso compromisso é garantir",
+          "text": "- Priorização dos investimentos públicos em infraestrutura, educação, segurança e tecnologia;"
+        }
+      ]
+    },
+    "leonardo-avalanche": {
+      "candidate_name": "Leonardo Avalanche",
+      "party": "PRTB",
+      "covered": true,
+      "statements": [
+        {
+          "text": "Mais policial nas ruas, punição de verdade pra quem rouba do trabalhador brasileiro honesto, um sistema unificado de informações criminais e salário digno pro policial.",
+          "citations": [
+            {
+              "chunk_id": "90438543786ed931_25",
+              "literal_excerpt": "Mais policial nas ruas, punição de verdade pra quem rouba do trabalhador brasileiro honesto, um sistema unificado de informações criminais e salário digno pro policial."
+            }
+          ]
+        },
+        {
+          "text": "Investimento pesado em tecnologia de ponta, como câmeras de monitoramento e reconhecimento facial, para identificar criminosos e alertar a polícia em tempo real.",
+          "citations": [
+            {
+              "chunk_id": "90438543786ed931_25",
+              "literal_excerpt": "é essa tecnologia que permite ver o roubo acontecendo, identificar o rosto de quem cometeu o crime, e, quando esse mesmo suspeito passar de novo por outra câmera na cidade, alertar na hora o policial mais próximo pra fazer a prisão."
+            }
+          ]
+        },
+        {
+          "text": "Tolerância zero com violência doméstica e feminicídio, com fiscalização real de medida protetiva, resposta rápida da polícia em caso de descumprimento, e presença da rede de proteção à mulher no interior do país.",
+          "citations": [
+            {
+              "chunk_id": "c3eb88583be85962_72",
+              "literal_excerpt": "A Lei Maria da Penha, que completa 20 anos em 2026, foi um marco importante, mas os números mostram que a aplicação da lei ainda falha, principalmente no cumprimento efetivo de medida protetiva e na cobertura fora das grandes cidades. Nosso governo terá tolerância zero com violência doméstica e feminicídio: fiscalização real de medida protetiva, resposta rápida da polícia em caso de descumprimento, e presença da rede de proteção à mulher também no interior do país, não só nas capitais."
+            }
+          ]
+        },
+        {
+          "text": "Endurecimento das penas para crimes violentos e organizados, fechamento de brechas jurídicas que soltam criminosos perigosos, e garantia de que quem faz mal ao cidadão de bem pague de verdade.",
+          "citations": [
+            {
+              "chunk_id": "5cd63e6c9e1f1f4c_27",
+              "literal_excerpt": "Vamos endurecer as penas para crimes violentos e organizados, fechar as brechas jurídicas que soltam criminoso perigoso de volta pra rua, e garantir que quem faz mal ao cidadão de bem pague de verdade por isso."
+            }
+          ]
+        },
+        {
+          "text": "Isolamento total de presos de alta periculosidade, fechando qualquer canal que sirva pra passar ordem de dentro pra fora da cadeia.",
+          "citations": [
+            {
+              "chunk_id": "5cd63e6c9e1f1f4c_27",
+              "literal_excerpt": "Isolamento total de quem comanda o crime organizado: hoje, líder de facção continua comandando tráfico e ordenando crime mesmo preso, usando qualquer brecha de contato com o mundo externo pra manter o comando de dentro do presídio. Nosso plano de governo tem como base isolar de verdade o preso de alta periculosidade do mundo lá fora, fechando qualquer canal que sirva pra passar ordem de dentro pra fora da cadeia."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "25d60f24f13d5be4_28",
+          "page": 14,
+          "section": "**Tolerância Zero Contra o Crime**",
+          "text": "**Quem está à frente desse plano:** a coordenação do nosso plano de governo para a segurança pública nacional é do **Dr. Rodney Miranda** , delegado aposentado da Polícia Federal. Foi ele quem **escreveu e executou o plano de segurança do primeiro governo de Ronaldo Caiado** em Goiás — um dos melhores planos de segurança já escritos no país, e que realmente funcionou na prática: foi esse plano que fez a criminalidade cair no estado, tornando Goiás um dos estados mais seguros do Brasil. É essa experiência prática — não teórica — enfrentando o crime organizado, que ele traz pro nosso plano de governo nacional.\n\n**Por que funciona:** país nenhum resolveu a violência sendo condescendente com o crime. Segurança é a base para que a economia, o turismo e a vida em comunidade funcionem — e o Brasil vai, enfim, ter um governo que escolhe o lado do cidadão de bem."
+        },
+        {
+          "chunk_id": "464edd444148d13d_2",
+          "page": 2,
+          "section": "**APRESENTAÇÃO** > **Um Compromisso com o Brasil**",
+          "text": "O Brasil atravessa um momento decisivo de sua história. País de dimensão continental, de riqueza natural extraordinária e de um povo reconhecido mundialmente pela capacidade de trabalho e superação, o Brasil segue, ainda assim, aquém do que sua grandeza permite. Falta ao país aquilo que nenhuma nação verdadeiramente desenvolvida abre mão: **planejamento sério, execução responsável e compromisso genuíno** com quem trabalha, produz e sustenta a nação todos os dias.\n\nEste Plano de Governo nasce do reconhecimento da distância entre o potencial brasileiro e a realidade vivida por milhões de famílias. Cada proposta aqui reunida faz parte de um mesmo projeto de reconstrução nacional, que trata com a mesma seriedade a segurança pública, a economia, a educação, a saúde, a proteção à mulher e à criança, a defesa nacional e o meio ambiente.\n\nAs dezenove propostas reunidas neste documento foram construídas a partir de estudo técnico, de experiência internacional já comprovada e da escuta direta das principais demandas da sociedade brasileira. Cada uma delas representa um compromisso concreto: **transformar diagnóstico em ação, e ação em resultado mensurável** para o povo brasileiro.\n\nGovernar o Brasil exige mais do que boa intenção — exige método, disciplina, coragem institucional e, acima de tudo, responsabilidade com o mandato que se pretende exercer. É esse o espírito que orienta cada página deste documento, construído e assumido em conjunto com o Partido Renovador Trabalhista Brasileiro (PRTB).\n\nEsse compromisso se sustenta sobre três pilares que atravessam a história do nosso povo e continuam vivos em cada família brasileira: **Deus, pátria e família** . É a fé que sustenta o brasileiro nos momentos mais difíceis, é o amor à pátria que nos une diante das diferenças, e é a família que forma o caráter de cada geração. Nenhum projeto de governo é sério se não parte desses valores.\n\nO Brasil é diverso em região, em crença, em opinião — mas somos, antes de tudo, um só povo e uma só nação. É esse espírito de unidade, acima de qualquer divisão, que este plano de governo busca representar: um Brasil que se reconstrói junto, sem deixar ninguém pra trás."
+        },
+        {
+          "chunk_id": "90438543786ed931_25",
+          "page": 13,
+          "section": "**Tolerância Zero Contra o Crime**",
+          "text": "_Mais policial nas ruas, punição de verdade e um plano coordenado por quem entende do assunto_\n\n**Mais policial nas ruas, punição de verdade pra quem rouba do trabalhador brasileiro honesto, um sistema unificado de informações criminais e salário digno pro policial. Segurança de verdade exige tudo isso junto.**\n\nO brasileiro tem medo de sair de casa, de deixar o filho ir pra escola sozinho, de andar na rua à noite. Essa insegurança rouba a liberdade de viver normalmente, e o crime organizado cresce porque sabe que **a impunidade compensa** .\n\n**Na prática:** somos a favor de toda tecnologia disponível pra combater o crime — câmera de monitoramento, reconhecimento facial, integração de dado em tempo real. É essa tecnologia que permite ver o roubo acontecendo, identificar o rosto de quem cometeu o crime, e, quando esse mesmo suspeito passar de novo por outra câmera na cidade, alertar na hora o policial mais próximo pra fazer a prisão. Isso já existe no Brasil hoje, só que com pouca agilidade — a comunicação entre a câmera que identifica e o policial em campo ainda é lenta demais pra realmente prender o suspeito a tempo. **No nosso governo, vamos investir pesado nessa tecnologia e também em mais policial nas ruas** , porque uma coisa não substitui a outra: câmera identifica, mas precisa de policial suficiente e bem treinado pra chegar a tempo e agir. Vamos somar as duas coisas: tecnologia de ponta unida a **mais concursos públicos pra polícia, salário digno e reconhecimento de verdade** pra quem arrisca a vida todos os dias enfrentando o crime na rua."
+        },
+        {
+          "chunk_id": "c3eb88583be85962_72",
+          "page": 36,
+          "section": "**IPVA de R$ 50 por Mês** > **Segurança da Mulher**",
+          "text": "_Física, emocional e de saúde — proteção real, em todas as frentes_\n\n**A mulher brasileira sofre violência física, violência psicológica, e a violência da inércia do Estado nas pautas de segurança e de saúde. Um governo sério enfrenta tudo isso junto.**\n\nA mulher brasileira sofre violência física. Sofre violência psicológica. E sofre também a violência da inércia do Estado — na pauta de segurança pública que não protege ela no dia a dia, e na pauta de saúde que não olha pra ela com a atenção que merece. **Nosso governo entende que segurança física, emocional e de saúde caminham juntas** , e nenhuma dessas frentes pode ficar de fora de um plano de governo sério.\n\n**Violência doméstica e feminicídio: tolerância zero, sem exceção:** o Brasil bateu recorde histórico de feminicídio em 2025: **1.568 mulheres assassinadas por razão de gênero, um aumento de 4,7% em relação ao ano anterior** — em média, quase 6 mulheres mortas por dia no país, a maioria pelas mãos de parceiro ou ex-parceiro. Só em 2025, o Judiciário recebeu mais de 1 milhão de novos casos de violência doméstica. A Lei Maria da Penha, que completa 20 anos em 2026, foi um marco importante, mas os números mostram que a aplicação da lei ainda falha, principalmente no cumprimento efetivo de medida protetiva e na cobertura fora das grandes cidades. **Nosso governo terá tolerância zero com violência doméstica e feminicídio** : fiscalização real de medida protetiva, resposta rápida da polícia em caso de descumprimento, e presença da rede de proteção à mulher também no interior do país, não só nas capitais."
+        },
+        {
+          "chunk_id": "5cd63e6c9e1f1f4c_27",
+          "page": 14,
+          "section": "**Tolerância Zero Contra o Crime**",
+          "text": "operandi profissionalizado de quadrilha organizada, não ação isolada. E um dos motivos desse crime se repetir tanto é a impunidade: mesmo quando esses menores e jovens são pegos, muitas vezes não portam documento de identificação, e sem sistema de dados integrado, a polícia não consegue cruzar antecedente nem confirmar identidade a tempo — resultado, a Justiça acaba soltando por falta de informação. **Isso vai acabar no nosso governo.** Com o Sistema Único Nacional de Segurança funcionando em conjunto com tecnologia de reconhecimento facial, vai ser possível identificar a pessoa mesmo sem documento em mãos, cruzar antecedente na hora, e acabar com a brecha que hoje devolve esse jovem pra rua antes mesmo de a vítima registrar o boletim de ocorrência.\n\n**Punição que funciona:** a legislação brasileira hoje é solta demais com quem comete crime grave e reincide. Na nossa gestão, isso acaba. Vamos **endurecer as penas** para crimes violentos e organizados, **fechar as brechas jurídicas** que soltam criminoso perigoso de volta pra rua, e garantir que quem faz mal ao cidadão de bem pague de verdade por isso. **Tolerância zero não é discurso — é mudança de lei, de gestão e de postura do Estado diante do crime.**\n\n**Isolamento total de quem comanda o crime organizado:** hoje, líder de facção continua comandando tráfico e ordenando crime mesmo preso, usando qualquer brecha de contato com o mundo externo pra manter o comando de dentro do presídio. Nosso plano de governo tem como base **isolar de verdade o preso de alta periculosidade do mundo lá fora** , fechando qualquer canal que sirva pra passar ordem de dentro pra fora da cadeia. Num governo sério, **a condição de um preso perigoso não pode ser melhor que a de quem nunca cometeu crime nenhum** . Presídio de segurança máxima existe pra isolar, não pra virar sede de comando de organização criminosa."
+        },
+        {
+          "chunk_id": "a169374d61d6c615_26",
+          "page": 13,
+          "section": "**Tolerância Zero Contra o Crime**",
+          "text": "**Sistema Único Nacional de Segurança:** vivemos na era da inteligência artificial, do reconhecimento facial e do satélite — e ainda assim, o Brasil não consegue fazer uma coisa básica: cruzar a informação de um preso de um estado com a de outro em tempo real. Hoje, quando um policial aborda e prende um suspeito, a Justiça muitas vezes não tem, no momento da audiência de custódia, uma visão completa e imediata dos antecedentes daquela pessoa — porque os registros de polícia civil, polícia militar e polícia federal não estão plenamente integrados entre si e entre os estados. Sem tempo hábil pra levantar esse histórico, o juiz acaba soltando quem já tem passagem — e o ciclo de reincidência se repete. Esse tipo de falha não afeta só antecedente criminal: afeta rastreio de arma e veículo roubado que atravessa fronteira estadual, localização de pessoa desaparecida, cumprimento de medida protetiva quando o agressor muda de cidade, e identificação de padrão de atuação de organização criminosa que opera em mais de um estado. Criminoso experiente sabe dessa brecha e usa ela a favor dele, mudando de estado justamente pra sumir do radar. Esse problema já é reconhecido oficialmente: o próprio CNJ aprovou em 2025 a Resolução no 665, criando a Certidão Nacional Criminal, justamente pra começar a unificar a emissão de antecedentes criminais no país. **No nosso governo, vamos ir muito além da certidão** : vamos construir um **Sistema Único Nacional de Segurança** , integrando em tempo real todas as bases policiais do país — antecedente criminal, mandado de prisão em aberto, registro de arma, veículo e medida protetiva —, pra que a informação certa esteja disponível na hora certa, em qualquer cidade do Brasil, e nenhum criminoso perigoso escape só porque o sistema não conversa entre si.\n\n**O assalto de celular que vira rotina — e a impunidade que alimenta isso:** só em 2025, o Brasil registrou **792 mil casos de furto e roubo de celular** . Em várias capitais, já é rotina: jovem em bicicleta, muitas vezes disfarçado de entregador de aplicativo — iFood, 99, outros —, abordando pedestre e levando o celular em segundos. Estudo da FECAP, em São Paulo, já identificou isso como modus"
+        }
+      ]
+    },
+    "clariana-barao": {
+      "candidate_name": "Clariana Barão",
+      "party": "CIDADANIA",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe a implementação de um sistema prisional que inclui a inteligência penitenciária e o controle de comunicações ilícitas.",
+          "citations": [
+            {
+              "chunk_id": "7e1991e5866f147c_80",
+              "literal_excerpt": "Inteligência penitenciária e controle de comunicações ilícitas"
+            }
+          ]
+        },
+        {
+          "text": "A separação e gestão de lideranças criminosas conforme a lei também faz parte das propostas para o sistema prisional.",
+          "citations": [
+            {
+              "chunk_id": "3680eb903eb94457_78",
+              "literal_excerpt": "Separação e gestão de lideranças criminosas conforme a lei"
+            }
+          ]
+        },
+        {
+          "text": "O candidato também destaca a importância de sistemas fronteiriços inteligentes e integrados, com indicadores como cobertura monitorada, apreensões qualificadas e tempo de resposta.",
+          "citations": [
+            {
+              "chunk_id": "37f3832a25e3d81b_65",
+              "literal_excerpt": "cobertura monitorada; apreensões qualificadas; tempo de resposta; operações integradas."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "32f602c71c0e52c0_39",
+          "page": 6,
+          "section": "**PLANO DE GOVERNO** > **2. Economia - prosperidade que protege** > **2.5 Responsabilidade fiscal com foco em resultado**",
+          "text": "- Planejamento plurianual orientado a metas"
+        },
+        {
+          "chunk_id": "7e1991e5866f147c_80",
+          "page": 10,
+          "section": "**PLANO DE GOVERNO** > **4. Segurança - proteger a vida e garantir liberdade** > **4.5 Sistema prisional e redução da reincidência**",
+          "text": "- Inteligência penitenciária e controle de comunicações ilícitas"
+        },
+        {
+          "chunk_id": "3680eb903eb94457_78",
+          "page": 10,
+          "section": "**PLANO DE GOVERNO** > **4. Segurança - proteger a vida e garantir liberdade** > **4.5 Sistema prisional e redução da reincidência**",
+          "text": "- Separação e gestão de lideranças criminosas conforme a lei"
+        },
+        {
+          "chunk_id": "82571402751948b4_5",
+          "page": 3,
+          "section": "**PLANO DE GOVERNO** > **1. Mulheres e crianças em primeiro lugar** > **1.1 Rede nacional de proteção e resposta à violência**",
+          "text": "Indicadores sugeridos: tempo médio de atendimento; cobertura territorial da rede; reincidência de violência; medidas protetivas acompanhadas."
+        },
+        {
+          "chunk_id": "37f3832a25e3d81b_65",
+          "page": 9,
+          "section": "**PLANO DE GOVERNO** > **4. Segurança - proteger a vida e garantir liberdade** > **4.1 Fronteiras inteligentes e integradas**",
+          "text": "Indicadores sugeridos: cobertura monitorada; apreensões qualificadas; tempo de resposta; operações integradas."
+        },
+        {
+          "chunk_id": "d355b53b1c9fcef5_81",
+          "page": 10,
+          "section": "**PLANO DE GOVERNO** > **4. Segurança - proteger a vida e garantir liberdade** > **4.5 Sistema prisional e redução da reincidência**",
+          "text": "Indicadores sugeridos: reincidência; presos em educação/trabalho; incidentes; apreensões e comunicações ilícitas detectadas."
+        }
+      ]
+    },
+    "edmilson-costa": {
+      "candidate_name": "Edmilson Costa",
+      "party": "PCB",
+      "covered": true,
+      "statements": [
+        {
+          "text": "A segurança pública será desmilitarizada e reorganizada sob o marco civil, com controle social substituindo uma política e um ministério de segurança pública para uma política de segurança dos direitos.",
+          "citations": [
+            {
+              "chunk_id": "693f5cfbdcf32581_28",
+              "literal_excerpt": "A segurança pública será desmilitarizada e reorganizada sob o marco civil, com controle social substituindo uma política e um ministério de segurança pública para uma política de segurança dos direitos"
+            }
+          ]
+        },
+        {
+          "text": "Expropriação do sistema financeiro, pois é a “Faria Lima” quem financia o crime organizado.",
+          "citations": [
+            {
+              "chunk_id": "693f5cfbdcf32581_28",
+              "literal_excerpt": "Expropriação do sistema financeiro, pois é a “Faria Lima” quem financia o crime organizado."
+            }
+          ]
+        },
+        {
+          "text": "Adoção das 16 medidas contra o encarceramento em massa do IBCCRIM.",
+          "citations": [
+            {
+              "chunk_id": "693f5cfbdcf32581_28",
+              "literal_excerpt": "Adoção das 16 medidas contra o encarceramento em massa do IBCCRIM."
+            }
+          ]
+        },
+        {
+          "text": "Implementação da política de cotas raciais em todos os concursos públicos federais e estaduais das forças de segurança.",
+          "citations": [
+            {
+              "chunk_id": "693f5cfbdcf32581_28",
+              "literal_excerpt": "Implementação da política de cotas raciais em todos os concursos públicos federais e estaduais das forças de segurança."
+            }
+          ]
+        },
+        {
+          "text": "Descriminalização do uso de drogas, com legalização da maconha a curto prazo.",
+          "citations": [
+            {
+              "chunk_id": "693f5cfbdcf32581_28",
+              "literal_excerpt": "Descriminalização do uso de drogas, com legalização da maconha a curto prazo."
+            }
+          ]
+        },
+        {
+          "text": "Ocupação dos territórios dominados pelo crime organizado com centros culturais, escolas públicas de qualidade, unidades de saúde, faculdades públicas, saneamento básico, internet e energia, e demais serviços públicos.",
+          "citations": [
+            {
+              "chunk_id": "693f5cfbdcf32581_28",
+              "literal_excerpt": "Ocupação dos territórios dominados pelo crime organizado com centros culturais, escolas públicas de qualidade, unidades de saúde, faculdades públicas, saneamento básico, internet e energia, e demais serviços públicos."
+            }
+          ]
+        },
+        {
+          "text": "As forças armadas priorizarão o cuidado das fronteiras, em conjunto com a polícia federal e demais órgãos de inteligência.",
+          "citations": [
+            {
+              "chunk_id": "2c9d4eff77f98041_35",
+              "literal_excerpt": "As Forças Armadas têm se constituído num bastião das classes dominantes e dos interesses do imperialismo, com uma formação antipopular e antidemocrática, voltada muito mais para o combate ao chamado “inimigo interno” do que para a defesa da soberania nacional. Por isso, nosso programa propõe uma reestruturação profunda nos comandos hierárquicos das três forças e uma nova política de formação militar, com uma nova orientação para as escolas de formação de oficiais e sargentos, voltada para os interesses nacionais e populares. Estatização de toda indústria bélica brasileira, começando pela Avibrás e pela Taurus, pois trata-se de ativos estratégicos. Retomada da base de Alcântara e revogação do contrato de entrega das terras raras, com monopólio estatal das terras raras e minerais críticos. Fim de todos os acordos militares com os EUA. Fim do serviço militar obrigatório. A prioridade de atuação das forças armadas será na defesa das fronteiras no apoio aos programas de infraestrutura e indústria, utilizando a força de trabalho do ITA e instituições semelhantes. Fim dos concursos para oficiais, ingresso único na carreira militar, diminuindo as diferenças de classe. Redução da discrepância de contingente entre o exército e as duas outras forças. Fim da Justiça Militar (estará ativa somente em tempos de guerra)."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "693f5cfbdcf32581_28",
+          "page": 12,
+          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **13 – Segurança dos Direitos no lugar da velha “Segurança Pública”**",
+          "text": "A segurança pública será desmilitarizada e reorganizada sob o marco civil, com controle social substituindo uma política e um ministério de segurança pública para uma política de segurança dos direitos, com base na criminologia crítica e no acúmulo político e programático dos movimentos negros e populares. Expropriação do sistema financeiro, pois é a “Faria Lima” quem financia o crime organizado. Adoção das 16 medidas contra o encarceramento em massa do IBCCRIM. Implementação da política de cotas raciais em todos os concursos públicos federais e estaduais das forças de segurança. Descriminalização do uso de drogas, com legalização da maconha a curto prazo. Ocupação dos territórios dominados pelo crime organizado com centros culturais, escolas públicas de qualidade, unidades de saúde, faculdades públicas, saneamento\n\nbásico, internet e energia, e demais serviços públicos. As forças armadas priorizarão o cuidado das fronteiras, em conjunto com a polícia federal e demais órgãos de inteligência. Proibição das BETs com a expropriação dos seus ativos."
+        },
+        {
+          "chunk_id": "2d211800137b06e7_10",
+          "page": 6,
+          "section": "**2. NA ECONOMIA:** > **3. NA ÁREA SOCIAL E NO MUNDO DO TRABALHO:**",
+          "text": "No campo, realizaremos a reforma agrária popular, e todos os latifúndios improdutivos, áreas de trabalho escravo ou as fazendas que não cumpram sua função social serão desapropriados sem indenização. Nossa proposta de reforma agrária também será para as periferias das cidades, com transferência de títulos da terra em pequenos lotes sem direito de revenda, fomento à organização de cooperativas com apoio de políticas públicas para a produção agroecológica, armazenamento e escoamento de gêneros para alimentação; implementação de políticas públicas de compras para fornecimento às redes escolares, hospitalares, restaurantes populares e outras redes semelhantes. Nas cidades, imóveis ociosos serão reformados e destinados à moradia popular, para ocupação imediata das famílias sem teto e vivendo de aluguel, processo que se complementará com a realização de um amplo programa de habitações populares até acabar com o déficit habitacional existente no Brasil.\n\nO governo do Poder Popular agirá com rigor no combate ao genocídio da população negra, pondo fim à política de “guerra às drogas”, para o que se faz necessária a completa desmilitarização da segurança pública, com unificação das polícias e instituição do ciclo completo junto com a desvinculação das forças de segurança do exército, sob bases curriculares e formativas completamente reestruturadas numa lógica democrática. Será desenvolvida uma **política de segurança dos direitos humanos** , no lugar da segurança pública baseada na repressão à classe trabalhadora, à população pobre e aos moradores das periferias, com a criação de um ministério voltado à aplicação das medidas necessárias à garantia desses direitos e a revogação completa da lei antiterrorismo (12.850/2013). Serão adotadas políticas públicas de combate radical ao machismo, à misoginia, ao racismo, à lgbtfobia, ao capacitismo, em defesa dos direitos das mulheres, da juventude, do povo negro, dos povos originários, quilombolas e das pessoas com deficiência."
+        },
+        {
+          "chunk_id": "827b8a4afa24ef4b_32",
+          "page": 14,
+          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **<mark>17 – Direitos Sociais e Trabalhistas, Previdência e Assistência Social</mark>**",
+          "text": "<mark>Recuperação gradual do poder de compra dos salários, especialmente do salário-mínimo, visando alcançar o piso do salário-mínimo do Dieese. Garantia do direito ao trabalho para todos, com redução da jornada de trabalho para 30 horas sem redução de salário e o fim da escala 6x1. Expansão da previdência pública para a universalidade, com a garantia da cobertura de aposentadorias, pensões e benefícios para todos e todas. Ampliação dos serviços de assistência para a infância, com o fortalecimento e a expansão dos conselhos tutelares, creches e orfanatos, o incentivo à adoção e o combate à exploração do trabalho infantil. Maior atenção aos adolescentes e adultos, com o fortalecimento e a expansão dos Caps e dos abrigos para pessoas em condição de rua, para mulheres vítimas de violência, além de abrigos e de serviço de acompanhamento para idosos e idosas. Será reforçado e ampliado o seguro-desemprego e garantido o provimento de auxílios emergenciais e outras formas de cobertura para situações de vulnerabilidade.</mark>"
+        },
+        {
+          "chunk_id": "2c9d4eff77f98041_35",
+          "page": 15,
+          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **19 – Uma nova política de Defesa**",
+          "text": "As Forças Armadas têm se constituído num bastião das classes dominantes e dos interesses do imperialismo, com uma formação antipopular e antidemocrática, voltada muito mais para o combate ao chamado “inimigo interno” do que para a defesa da soberania nacional. Por isso, nosso programa propõe uma reestruturação profunda nos comandos hierárquicos das três forças e uma nova política de formação militar, com uma nova orientação para as escolas de formação de oficiais e sargentos, voltada para os interesses nacionais e populares. Estatização de toda indústria bélica brasileira, começando pela Avibrás e pela Taurus, pois trata-se de ativos estratégicos. Retomada da base de Alcântara e revogação do contrato de entrega das terras raras, com monopólio estatal das terras raras e minerais críticos. Fim de todos os acordos militares com os EUA. Fim do serviço militar obrigatório. A prioridade de atuação das forças armadas será na defesa das fronteiras no apoio aos programas de infraestrutura e indústria, utilizando a força de trabalho do ITA e instituições semelhantes. Fim dos concursos para oficiais, ingresso único na carreira militar, diminuindo as diferenças de classe. Redução da discrepância de contingente entre o exército e as duas outras forças. Fim da Justiça Militar (estará ativa somente em tempos de guerra)."
+        },
+        {
+          "chunk_id": "4c84435ef01a1590_36",
+          "page": 15,
+          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **20 - Memória, Verdade, Justiça e Reparação** .",
+          "text": "Julgamento e punição dos responsáveis pelas torturas, assassinatos e outras violências cometidas pelos aparatos de repressão e seus agentes contra o povo brasileiro, desde a ditadura empresarial militar de 1964-1985 até os dias de hoje. Combate ao legado ideológico não apenas da ditadura, mas também da escravidão, com a abertura total dos arquivos dos órgãos de repressão, preservando a documentação existente e ampliando do acesso ao conhecimento sobre os períodos da escravidão, das ditaduras e sobre o genocídio da população negra e dos povos indígenas ainda em curso. Reconhecimento do Estado aos crimes cometidos pela ditadura, com a justiça e a reparação a todos os partidos (dentre os quais o PCB), organizações políticas e sociais, lutadoras e lutadores que sofreram com a perseguição política e as violências cometidas pelos agentes da repressão."
+        },
+        {
+          "chunk_id": "97ccbc80288b06a4_25",
+          "page": 11,
+          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **10 – Combate às opressões, ao machismo e à violência contra as mulheres**",
+          "text": "O combate permanente a todas as formas de opressão (como o machismo, o racismo, a LGBTfobia) deve realizar-se não apenas em uma dimensão cultural e de valores, mas por meio da efetiva garantia dos direitos e condições dignas de vida desses grupos oprimidos. Ampliação da licença-maternidade e paternidade para um ano. Direito à estabilidade para as pessoas responsáveis legais dos recém-nascidos. Legalização do aborto, com garantia de atendimento na rede pública de saúde, bem como políticas públicas que possibilitem a emancipação da mulher dos trabalhos domésticos, zerando as filas de creches, ampliando a educação integral e efetuando a construção massiva de restaurantes e lavanderias populares. Criminalização da misoginia. Reestruturação dos currículos da educação básica para incluir o trabalho de reprodução e as tarefas domésticas, para meninos e meninas aprendam desde cedo as tarefas domésticas, reduzindo o impacto da divisão sexual do trabalho. Será uma prioridade do governo do Poder Popular acabar com baixíssima expectativa de vida da população Trans e Travesti, através de políticas de garantia de emprego, acesso a saúde pública, moradia e educação.\n\nUniversalização das cotas universitárias para a população Trans."
+        }
+      ]
+    },
+    "hertz-dias": {
+      "candidate_name": "Hertz Dias",
+      "party": "PSTU",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe a dissolução das instituições policiais atuais e a construção de um sistema de segurança pública baseado na auto-organização da população trabalhadora.",
+          "citations": [
+            {
+              "chunk_id": "6f65d1a07bb662e2_30",
+              "literal_excerpt": "O caráter militar dessas instituições – presente nas pms e cada vez mais ampliado em parte das demais polícias – é funcional a esse objetivo. No caso das PMs, isso é ainda mais grave, pois elas constituem uma extensão do Exército voltada para atuar na ordem interna. Enquanto existir esse sistema, essas instituições permanecerão cumprindo esse papel. Por isso, o objetivo estratégico da classe trabalhadora deve ser sua dissolução e a construção de um sistema de segurança pública baseado na auto-organização da população trabalhadora ou sob seu estrito controle em outra sociedade."
+            }
+          ]
+        },
+        {
+          "text": "O candidato defende a desmilitarização da Polícia Militar e a reversão da militarização das demais polícias e guardas municipais.",
+          "citations": [
+            {
+              "chunk_id": "2e3434e1a25e6fe0_31",
+              "literal_excerpt": "Desmilitarização da Polícia Militar e reversão da dinâmica de militarização das demais polícias e guardas municipais."
+            }
+          ]
+        },
+        {
+          "text": "O candidato propõe a implantação de câmeras corporais para todos os agentes de segurança pública, com gravação ininterrupta e armazenamento sob controle de órgãos civis.",
+          "citations": [
+            {
+              "chunk_id": "2e3434e1a25e6fe0_31",
+              "literal_excerpt": "Implantação de câmeras corporais para todos os agentes de segurança pública, com gravação ininterrupta e armazenamento das imagens sob controle de órgãos civis, garantindo acesso às gravações quando houver processo legal."
+            }
+          ]
+        },
+        {
+          "text": "O candidato defende a unificação das polícias em uma única instituição de caráter civil, com eleição de comandantes e delegados pela população e mandatos revogáveis.",
+          "citations": [
+            {
+              "chunk_id": "cf7752f3376e480d_32",
+              "literal_excerpt": "Unificação das polícias em uma única instituição de caráter civil, com eleição de comandantes e delegados pela população e mandatos revogáveis"
+            }
+          ]
+        },
+        {
+          "text": "O candidato propõe a criação de delegacias especializadas abertas 24 horas, casas-abrigo e rede de atendimento para mulheres vítimas de violência, com recursos garantidos pelo Estado e sob controle das trabalhadoras e da população.",
+          "citations": [
+            {
+              "chunk_id": "8c44c0fb50ffc601_38",
+              "literal_excerpt": "Proteção real para as mulheres: delegacias especializadas abertas 24 horas, casas-abrigo e rede de atendimento conforme a demanda, com recursos garantidos pelo Estado e sob controle das trabalhadoras e da população."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "6f65d1a07bb662e2_30",
+          "page": 18,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Segurança pública",
+          "text": "A população trabalhadora convive diariamente com diferentes formas de violência: desde aquelas que são fruto do desespero social até assaltos, roubos, feminicídios, violência contra as mulheres, atuação de organizações criminosas – tráfico, milícias, facções ou outras organizações –, além da violência praticada pelo próprio Estado contra as periferias, especialmente contra a juventude negra e pobre e os movimentos populares.\n\nAs instituições que, em tese, deveriam garantir a segurança da população são, dentro do sistema capitalista, organizadas para preservar a ordem social existente. À medida que a crise e a decadência do capitalismo se aprofundam, essas mesmas instituições, justamente para sustentar um sistema cada vez mais em crise, tornam-se também fonte de violência e insegurança, atingindo principalmente a população trabalhadora. Por isso, fracassa a política dos governos do sistema, que alternam entre o abandono das comunidades e a repressão indiscriminada da população pobre, sem enfrentar os grandes interesses econômicos, políticos e estatais – muitas vezes também corruptos – que sustentam a criminalidade organizada.\n\nCoerentes com esse papel, as atuais instituições policiais estão organizadas para exercer o controle social sobre a população pobre e trabalhadora, e não para garantir sua\n\n**17**\n\nsegurança. O caráter militar dessas instituições – presente nas pms e cada vez mais ampliado em parte das demais polícias – é funcional a esse objetivo. No caso das PMs, isso é ainda mais grave, pois elas constituem uma extensão do Exército voltada para atuar na ordem interna. Enquanto existir esse sistema, essas instituições permanecerão cumprindo esse papel. Por isso, o objetivo estratégico da classe trabalhadora deve ser sua dissolução e a construção de um sistema de segurança pública baseado na auto-organização da população trabalhadora ou sob seu estrito controle em outra sociedade.\n\nIsso não nos exime de lutar desde já; por um lado, em defesa de mudanças no sentido de buscar garantir os direitos democráticos da população a uma segurança efetiva. Isso inclui medidas que coíbam a violência policial contra a população e para um maior controle social sobre essas instituições."
+        },
+        {
+          "chunk_id": "5ab897e553bff799_33",
+          "page": 20,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Segurança pública > DIREITO E ESTÍMULO À ORGANIZAÇÃO DA AUTODEFESA",
+          "text": "A luta para que as instituições de segurança pública atuem para garantir a segurança da população – e não seu controle social – é parte da luta pelos direitos democráticos da população trabalhadora. Mas ela não pode parar aí.\n\nDesde já, é preciso estimular a população a se auto-organizar para garantir sua própria segurança, seja diante do crime organizado e da criminalidade em geral, seja diante da violência do Estado por suas polícias.\n\nA organização da autodefesa dos trabalhadores deve, sempre que possível, combinar-se com o chamado aos policiais e aos demais integrantes da base das instituições armadas do Estado para que se unam aos trabalhadores e defendam suas reivindicações. Afinal, os responsáveis pelas mazelas impostas à classe trabalhadora em nome do lucro dos grandes monopólios são os mesmos responsáveis pelas condições de vida dos próprios policiais e de suas famílias. Esse é o caminho que nos permitirá atingir o objetivo estratégico que buscamos."
+        },
+        {
+          "chunk_id": "2e3434e1a25e6fe0_31",
+          "page": 19,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Segurança pública",
+          "text": "Por outro lado, em defesa dos direitos democráticos dos próprios policiais frente a seus comandos, aos governos e ao sistema. Diferentemente de seus comandos, a base dessas instituições vem da classe trabalhadora, embora sejam separados dela e treinados para reprimir suas lutas. Também sofrem com baixos salários, precarização, jornadas exaustivas e diversas restrições a direitos democráticos. Assim, defendemos liberdade de organização e os direitos econômicos e democráticos da base das polícias.\n\nCombater o crime organizado, as máfias, as milícias, as facções e demais organizações criminosas por meio da investigação, inteligência e desarticulação de seus negócios, atingindo seu patrimônio, suas fontes de financiamento e suas relações com agentes públicos, políticos, empresários e, em especial, com o sistema financeiro, em vez de realizar operações militares que vitimam principalmente a população trabalhadora. O crime organizado e o narcotráfico são empresas capitalistas ilegais que mantêm relações com o sistema financeiro, setores do Estado e empresários.\n\nConfisco dos bens obtidos por atividades criminosas, punição dos agentes públicos envolvidos com organizações criminosas e dissolução dos grupos e estruturas milicianizadas existentes no aparelho de Estado.\n\nInvestigação e punição de corruptos e corruptores, com confisco dos bens obtidos por meio da corrupção.\n\nDescriminalização das drogas e revogação da Lei Antidrogas, para efetivamente combater e acabar com o narcotráfico, junto com políticas públicas de prevenção, tratamento e redução de danos.\n\nImplantação de câmeras corporais para todos os agentes de segurança pública, com gravação ininterrupta e armazenamento das imagens sob controle de órgãos civis, garantindo acesso às gravações quando houver processo legal.\n\nFim da Justiça Militar\n\nPunição exemplar para tortura, execuções, desaparecimentos forçados, chacinas e demais crimes praticados por agentes do Estado, responsabilizando também seus comandantes militares e civis.\n\nDesmilitarização da Polícia Militar e reversão da dinâmica de militarização das demais polÍcias e guardas municipais.\n\n**18**"
+        },
+        {
+          "chunk_id": "cf7752f3376e480d_32",
+          "page": 20,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Segurança pública",
+          "text": "Unificação das polícias em uma única instituição de caráter civil, com eleição de comandantes e delegados pela população e mandatos revogáveis\n\nDireito de organização e sindicalização dos policiais. Fim dos abusos e do desrespeito que caracterizam o tratamento dos policiais dentro das instituições de segurança pública, com controle popular sobre essas instituições.\n\nContra as milícias e bandos paramilitares organizados por agentes do Estado. Expulsão de todos os envolvidos das polícias, dissolução imediata dos batalhões milicianizados, punição de todos os políticos envolvidos com as milícias e proibição de que qualquer agente do Estado envolvido com essas organizações volte a exercer cargo público.\n\nResponsabilização de bancos, fintechs e plataformas digitais pela adoção de mecanismos efetivos de prevenção às fraudes. Restituição imediata de valores desviados em casos de fraude eletrônica. A digitalização dos serviços não pode transferir à população os riscos das operações financeiras."
+        },
+        {
+          "chunk_id": "8c44c0fb50ffc601_38",
+          "page": 22,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Combate às opressões: abaixo o racismo, o machismo, a lgbtfobia, a xenofobia. Defesa dos povos indígenas! > BASTA DE FEMINICÍDIO E VIOLÊNCIA CONTRA AS MULHERES!",
+          "text": "Proteção real para as mulheres: delegacias especializadas abertas 24 horas, casas-abrigo e rede de atendimento conforme a demanda, com recursos garantidos pelo Estado e sob controle das trabalhadoras e da população.\n\nPunição efetiva aos agressores, com garantia de proteção às vítimas\n\nCampanhas massivas de combate à violência nas escolas, locais de trabalho e meios de comunicação\n\nOrganização de comissões de mulheres nos locais de trabalho, estudo e moradia para prevenir e enfrentar a violência.\n\n**21**\n\nEmprego, renda e moradia como condição concreta para romper ciclos de violência.\n\nCombate às ideologias misóginas e responsabilização das plataformas que lucram com a disseminação do ódio contra as mulheres."
+        },
+        {
+          "chunk_id": "ab8da085a5c9ce80_52",
+          "page": 29,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Por um governo socialista da classe trabalhadora e dos povos originários, quilombolas, mulheres e juventude pobre e negra, sem capitalistas",
+          "text": "As tarefas colocadas por este programa não são frases para um futuro distante. São necessidades reais da classe trabalhadora e dos setores oprimidos: emprego, salário, terra, moradia, transporte, saúde, educação, aposentadoria, soberania nacional, controle das riquezas do país, enfrentamento dos monopólios, fim da violência policial e reorganização da economia em função das necessidades da maioria da população.\n\nMas essas medidas, quando tomadas a sério e levadas à luta, chocam-se diretamente com os interesses que comandam o Brasil.\n\nDefender uma Petrobras 100% estatal, sem entregar bilhões em lucros e dividendos a acionistas privados e estrangeiros, significa enfrentar bancos, Bolsa de Valores, imperialismo e grandes meios de comunicação. Estatizar a Vale sob controle dos trabalhadores significa enfrentar mineradoras, acionistas, Judiciário, Congresso e\n\n**28**\n\ngovernos que protegem os monopólios. Colocar as terras raras, a energia e os setores estratégicos sob controle nacional significa enfrentar o capital estrangeiro e a burguesia brasileira associada aos imperialismos. Defender uma educação totalmente pública, sem fundações empresariais definindo a política educacional, significa enfrentar o poder econômico dentro do próprio Estado.\n\nDa mesma forma, exigir o fim da matança e do encarceramento em massa da juventude pobre e negra, a desmilitarização da PM, a eleição de delegados pelas comunidades e o controle popular da segurança significa enfrentar o braço armado do Estado burguês nas periferias, assim como as relações entre repressão, milícias, tráfico, poder econômico e poder político.\n\nAs lutas começam muitas vezes separadas: contra o aumento de tarifas de transporte, contra a privatização de um rio, uma greve por salário, uma ocupação por moradia, uma luta contra privatizações, contra chacinas policiais, contra demissões ou pela defesa da educação pública. Mas, quando essas lutas começam a se encontrar e a se ampliar, surgem obstáculos cada vez maiores, mas também tomamos consciência da força que tem a classe trabalhadora mobilizada, unificada e organizada. Os monopólios, o imperialismo e seus aparatos entram em cena para bloquear qualquer mudança profunda."
+        }
+      ]
+    },
+    "rui-costa-pimenta": {
+      "candidate_name": "Rui Costa Pimenta",
+      "party": "PCO",
+      "covered": false,
+      "statements": [],
+      "sources": []
+    },
+    "samara-martins": {
+      "candidate_name": "Samara Martins",
+      "party": "UP",
+      "covered": true,
+      "statements": [
+        {
+          "text": "Desmilitarização das Polícias: Unificação das polícias sob uma estrutura civil, preventiva, comunitária e humanizada, treinada na defesa dos direitos humanos da população trabalhadora e periférica.",
+          "citations": [
+            {
+              "chunk_id": "2e01e2f565ee9410_118",
+              "literal_excerpt": "Desmilitarização das Polícias: Unificação das polícias sob uma estrutura civil, preventiva, comunitária e humanizada, treinada na defesa dos direitos humanos da população trabalhadora e periférica."
+            }
+          ]
+        },
+        {
+          "text": "Reorganização das carreiras policiais, superando estruturas autoritárias e garantindo direitos e formação permanente, com enfoque nos direitos humanos, não letalidade, antirracismo e feminismo. Adoção de mecanismos transparentes de promoção.",
+          "citations": [
+            {
+              "chunk_id": "2e01e2f565ee9410_118",
+              "literal_excerpt": "Reorganização das carreiras policiais, superando estruturas autoritárias e garantindo direitos e formação permanente, com enfoque nos direitos humanos, não letalidade, antirracismo e feminismo. Adoção de mecanismos transparentes de promoção."
+            }
+          ]
+        },
+        {
+          "text": "Fim da Lógica de Guerra nas Periferias: Combate ao genocídio da juventude negra e periférica. Fim das operações policiais truculentas e sem inteligência preventiva, substituindo-as por ações de inteligência, com forte fiscalização e controle das armas e munições em controle do governo.",
+          "citations": [
+            {
+              "chunk_id": "2e01e2f565ee9410_118",
+              "literal_excerpt": "Fim da Lógica de Guerra nas Periferias: Combate ao genocídio da juventude negra e periférica. Fim das operações policiais truculentas e sem inteligência preventiva, substituindo-as por ações de inteligência, com forte fiscalização e controle das armas e munições em controle do governo;"
+            }
+          ]
+        },
+        {
+          "text": "Fim da Política de “Guerra às Drogas”: Transição do paradigma penal para o paradigma de saúde pública e prevenção, atacando a lavagem de dinheiro das grandes organizações criminosas no sistema financeiro.",
+          "citations": [
+            {
+              "chunk_id": "2e01e2f565ee9410_118",
+              "literal_excerpt": "Fim da Política de “Guerra às Drogas”: Transição do paradigma penal para o paradigma de saúde pública e prevenção, atacando a lavagem de dinheiro das grandes organizações criminosas no sistema financeiro."
+            }
+          ]
+        },
+        {
+          "text": "Combate ao racismo e à seletividade penal; Enfrentamento do encarceramento em massa e do abuso da prisão provisória. Responsabilização dos agentes do Estado que cometeram violações de direitos humanos.",
+          "citations": [
+            {
+              "chunk_id": "2aeee710dc0f51a7_138",
+              "literal_excerpt": "Combate ao racismo e à seletividade penal; Enfrentamento do encarceramento em massa e do abuso da prisão provisória. Responsabilização dos agentes do Estado que cometeram violações de direitos humanos."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "2e01e2f565ee9410_118",
+          "page": 48,
+          "section": "DAS POLÍCIAS SEGURANÇA PÚBLICA E DESMILITARIZAÇÃO",
+          "text": "**Hoje, a população pobre e negra das periferias sofre simultaneamente com a violência criminal e com a violência estatal. Em muitos locais, a presença do Estado se dá apenas através do braço armado, da prisão e da repressão.**\n\n**Por isso, defendemos a desmilitarização da polícia, que deve proteger a população, respeitar direitos fundamentais e estar submetida a mecanismos efetivos de controle e responsabilização. Nossas propostas:**\n\n**• Desmilitarização das Polícias: Unificação das polícias sob uma estrutura civil, preventiva, comunitária e humanizada, treinada na defesa dos direitos humanos da população trabalhadora e periférica.**\n\n**• Reorganização das carreiras policiais, superando estruturas autoritárias e garantindo direitos e formação permanente, com enfoque nos direitos humanos, não letalidade, antirracismo e feminismo. Adoção de mecanismos transparentes de promoção.**\n\n**• Fim da Lógica de Guerra nas Periferias: Combate ao genocídio da juventude negra e periférica. Fim das operações policiais truculentas e sem inteligência preventiva, substituindoas por ações de inteligência, com forte fiscalização e controle das armas e munições em controle do governo;**\n\n**• Fim da Política de “Guerra às Drogas”: Transição do paradigma penal para o paradigma de saúde pública e prevenção, atacando a lavagem de dinheiro das grandes organizações criminosas no sistema financeiro.**"
+        },
+        {
+          "chunk_id": "786d06a97c432229_131",
+          "page": 49,
+          "section": "DAS POLÍCIAS SEGURANÇA PÚBLICA E DESMILITARIZAÇÃO",
+          "text": "**Nesse sentido, nossas propostas são:**"
+        },
+        {
+          "chunk_id": "a6104bdd7bd59816_117",
+          "page": 47,
+          "section": "DAS POLÍCIAS SEGURANÇA PÚBLICA E DESMILITARIZAÇÃO",
+          "text": "**A segurança pública é um direito fundamental do povo. Toda pessoa tem o direito de viver sem medo da violência, de criar seus filhos em**\n\n**paz, de circular com tranquilidade e de confiar que o Estado atuará para proteger sua vida e sua dignidade. No entanto, a política de segurança implementada há décadas fracassou.**\n\n**Apesar do aumento constante dos investimentos em policiamento ostensivo, armamentos e operações policiais, o crime organizado se fortaleceu, a violência continua atingindo milhares de famílias e a sensação de insegurança permanece**\n\n**presente em todas as regiões do estado.**\n\n**Esse fracasso não é resultado da falta de ação do Estado, mas da adoção de um modelo baseado quase exclusivamente na repressão. Em vez de enfrentar as causas sociais da violência e fortalecer a inteligência policial, sucessivos governos escolheram transformar a chamada “guerra ao crime” em uma guerra contra a população pobre.**\n\n**As principais vítimas dessa política são os moradores das periferias, especialmente a juventude negra, submetida diariamente à violência policial, às abordagens abusivas e às execuções cometidas por agentes do próprio Estado.**\n\n**A redemocratização não rompeu com as estruturas construídas durante a ditadura. O Brasil está entre os poucos países do mundo que mantêm uma polícia militarizada responsável pelo policiamento ostensivo da população civil.**\n\n**As polícias militares são uma herança do período colonial e foram estruturadas para defender a ordem estabelecida, e não para garantir direitos. A lógica militar permanece presente nas polícias e na própria concepção de segurança pública.**\n\n**A Comissão Nacional da Verdade recomendou a desmilitarização das polícias militares estaduais, a extinção da Justiça Militar estadual e mudanças nos mecanismos de prevenção e combate à tortura, mas o modelo de segurança pública brasileiro segue sendo aquele que promove o genocídio do povo preto e pobre nas favelas.**\n\n**Desmilitarizar não significa acabar com a polícia ou deixar a população sem segurança. Significa construir uma segurança pública orientada pela proteção da vida e pelos direitos**\n\n**humanos, e não por uma lógica de guerra contra determinados territórios e grupos sociais.**"
+        },
+        {
+          "chunk_id": "2aeee710dc0f51a7_138",
+          "page": 50,
+          "section": "DAS POLÍCIAS SEGURANÇA PÚBLICA E DESMILITARIZAÇÃO",
+          "text": "**• Combate ao racismo e à seletividade penal; Enfrentamento do encarceramento em massa e do abuso da prisão provisória. Responsabilização dos agentes do Estado que cometeram violações de direitos humanos.**\n\n<!-- Start of picture text -->\noe, Bear pee<br>TRANSPORTE PÚBLICO r , - F F ‘tw<br>E MOBILIDADE URBANA<br><!-- End of picture text -->"
+        },
+        {
+          "chunk_id": "d7cbcf4d7f535eda_60",
+          "page": 31,
+          "section": "**JUVENTUDE** > COMBATE AO RACISMO",
+          "text": "**não negra e o risco relativo de uma pessoa negra ser assassinada aumentou 15,6% entre 2013 e 2023.**\n\n**A população negra no país é de 56%. No entanto, mesmo sendo a maioria da população brasileira, está entre as principais vítimas do capitalismo: são 73% entre os desempregados, 43% da população que não tem acesso a esgotamento sanitário e constituem quase 90% dos mortos pela violência policial.**\n\n**Segundo o Atlas da Violência 2025, em 2023 uma pessoa negra tinha 2,7 vezes mais chances de ser vítima de homicídio do que uma pessoa**\n\n**No sistema prisional, não é diferente: Segundo o Anuário Brasileiro de Segurança Pública 2026, o Brasil chegou a 964.668 pessoas encarceradas em 2025, crescimento de 314,5% desde 2000. Desse enorme contingente, 69,6% dos presos são negros.**\n\n**Vale lembrar que o racismo surgiu no período da dominação europeia, com a escravização dos povos sequestrados do continente africano, e continuou com o sistema capitalista. Sua manutenção visa sustentar a escravidão assalariada, controlar e hierarquizar**\n\n**os trabalhadores para diminuir os salários e aumentar a exploração.**\n\n**A burguesia racista classifica negros e negras como inferiores e criminosos para defender o crescimento da repressão e do fascismo na sociedade. Desse modo, a questão do racismo contra a população negra permanece como um dos problemas estruturais mais importantes da sociedade brasileira.**\n\n**Não é possível superar as profundas desigualdades sociais do país sem enfrentar o racismo, a violência que atinge desproporcionalmente a população negra e as desigualdades históricas de renda, trabalho, educação e acesso aos direitos.**\n\n**A luta contra o racismo é, portanto, inseparável da luta por profundas transformações econômicas e sociais e pela construção de uma sociedade verdadeiramente igualitária.**\n\n**A UP tem propostas para enfrentar essa situação:**\n\n**• Estabelecer políticas de reparação histórica e cultural, alterando nome de ruas e monumentos que cultuam figuras de escravistas, ditadores e genocidas. No seu lugar devemos levantar nomes de heróis explorados e oprimidos.**"
+        },
+        {
+          "chunk_id": "fd17fedf09fe433d_49",
+          "page": 27,
+          "section": "JULGAMENTO, PRISÃO E CONFISCO DOS BENS DE TODOS OS CORRUPTOS > **EMANCIPAÇÃO DAS MULHERES TRABALHADORAS**",
+          "text": "**Defendemos que o cuidado deve ser tratado como uma responsabilidade coletiva da sociedade e assumido pelo poder público por meio de políticas universais, como oferta de creches públicas, lavanderias coletivas, restaurantes populares, casas de convivência para idosos, escolas em tempo integral.**\n\n**As mulheres sempre estiveram à frente das grandes lutas populares de nosso país. Foram protagonistas na resistência à ditadura, na construção do SUS, na conquista de direitos trabalhistas, na luta por moradia, educação e democracia.**\n\n**Sustentam grande parte das organizações comunitárias, dos movimentos populares e das iniciativas de solidariedade nas periferias e, por isso, fortaleceremos a participação das mulheres na formulação das políticas públicas.**\n\n**Construir uma sociedade justa exige enfrentar todas as formas de exploração e opressão que atingem as mulheres trabalhadoras. Não basta combater os efeitos da violência. É preciso transformar as condições que a produzem e reproduzem diariamente.**\n\n**A emancipação das mulheres deve ser uma prioridade permanente, articulando políticas de segurança, saúde, assistência social, educação, trabalho e habitação para garantir que nenhuma mulher tenha sua liberdade limitada pela violência, pela pobreza ou pela discriminação. Emancipar as mulheres é parte inseparável da emancipação da classe trabalhadora.**\n\n**Não haverá um Brasil verdadeiramente democrático enquanto metade do povo continuar submetida à violência, à desigualdade e à discriminação. Por isso, a luta pela igualdade**\n\n**das mulheres também é parte fundamental da construção de uma sociedade socialista.**\n\n**mulheres, tratando a saúde da mulher como questão de saúde pública.**\n\n**• Enfrentamento sem trégua à violência machista: Fortalecer políticas de prevenção, combate e enfrentamento à violência contra a mulher. Criminalização da misoginia. Expansão das Delegacias da Mulher com funcionamento 24 horas, fortalecimento de casas-abrigo e casas de referência, suporte jurídico e psicológico e autonomia econômica para mulheres em situação de violência doméstica e familiar. Fortalecimento de iniciativas populares já existentes. Integrar União, estados e municípios em protocolos nacionais de enfrentamento à violência;**\n\n**• Igualdade salarial rígida: Aplicação severa de punição às empresas que pagarem salários inferiores às mulheres no desempenho das mesmas funções exercidas por homens.**"
+        }
+      ]
+    },
+    "wilson-grassi": {
+      "candidate_name": "Veterinário Wilson Grassi",
+      "party": "DEMOCRATA",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe a utilização de tropas das Forças Armadas para combate ao crime organizado, mas com regras claras e salvaguardas. Deve ser publicado e treinado um conjunto de regras de engajamento, preservando a responsabilidade penal e disciplinar integralmente. A utilização de tropas deve ser por prazo determinado e com base legal expressa, não podendo ser substituto permanente da polícia.",
+          "citations": [
+            {
+              "chunk_id": "de257b51f145fd78_370",
+              "literal_excerpt": "Regras de engajamento publicadas e treinadas. Responsabilidade penal e disciplinar preservada integralmente. Nenhum emprego por prazo indeterminado. Nenhuma missão de segurança pública sem base legal expressa."
+            }
+          ]
+        },
+        {
+          "text": "O candidato defende a conclusão e ampliação do sistema integrado de monitoramento de fronteiras, incluindo o uso de tecnologias como radar, sensoriamento remoto, aeronaves não tripuladas e centros de comando integrados com as polícias.",
+          "citations": [
+            {
+              "chunk_id": "2e063ed6ed2ee41f_360",
+              "literal_excerpt": "Conclusão e ampliação do sistema integrado de monitoramento de fronteiras, com radar, sensoriamento remoto, aeronave não tripulada e centro de comando integrado com as polícias."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "de257b51f145fd78_370",
+          "page": 51,
+          "section": "WILSON GRASSI > **PRAZO** > **Eixo 13 — Defesa nacional e guerra ao crime organizado** > **13.4 Guerra ao tráfico: o que isso significa juridicamente**",
+          "text": "E as salvaguardas, porque quem propõe uso da tropa tem obrigação de dizer onde ela para. Regras de engajamento publicadas e treinadas. Responsabilidade penal e disciplinar preservada integralmente. Nenhum emprego por prazo indeterminado. Nenhuma missão de segurança pública sem base legal expressa. Forças Armadas empregadas contra o crime organizado são instrumento de exceção controlada, não substituto permanente da polícia — e é justamente essa contenção que garante que a medida funcione sem desgastar a instituição."
+        },
+        {
+          "chunk_id": "66121af1cda5832f_181",
+          "page": 28,
+          "section": "WILSON GRASSI > **PRAZO** > **Eixo 4 — Saúde Única** > **4.4 Preparo para emergência sanitária**",
+          "text": "> **PRAZO** Programas estruturados no primeiro ano; metas de cobertura ao longo do mandato."
+        },
+        {
+          "chunk_id": "2e063ed6ed2ee41f_360",
+          "page": 50,
+          "section": "WILSON GRASSI > **PRAZO** > **Eixo 13 — Defesa nacional e guerra ao crime organizado** > **13.3 Fronteira com presença permanente**",
+          "text": "- Conclusão e ampliação do sistema integrado de monitoramento de fronteiras, com radar, sensoriamento remoto, aeronave não tripulada e centro de comando integrado com as polícias."
+        },
+        {
+          "chunk_id": "c0f2a1b04a8ea8a5_128",
+          "page": 22,
+          "section": "WILSON GRASSI > Na prática, é isto > **Eixo 3 — Segurança pública** > **Pilar 4 — Fazer funcionar o que já foi criado**",
+          "text": "O Sinesp foi instituído pela Lei no 12.681/2012. A Lei no 13.675/2018 criou o Sistema Único de Segurança Pública e transformou o Sinesp em instrumento da política nacional. A condicionalidade de repasse federal para quem não alimenta as bases também já está prevista nessa arquitetura. E a PEC no 18/2025, aprovada pela Câmara em março de 2026 e hoje em tramitação no Senado, constitucionaliza o Susp, amplia a competência da União sobre o sistema penitenciário e cria fontes vinculadas para o Fundo Nacional de Segurança Pública e para o Funpen."
+        },
+        {
+          "chunk_id": "b55d351fec8de7bf_144",
+          "page": 23,
+          "section": "WILSON GRASSI > Na prática, é isto > **Eixo 3 — Segurança pública** > **Consulta popular sobre o modelo penitenciário de segurança máxima**",
+          "text": "— **23** —"
+        },
+        {
+          "chunk_id": "b64faf99522afb53_3",
+          "page": 2,
+          "section": "WILSON GRASSI > SUED HAIDAR",
+          "text": "|**Sumário**|\n|---|\n|Carta ao eleitor........................................................................................................................**3**|\n|1. Como este plano está organizado.......................................................................................**4**|\n|2. Diagnóstico: as cinco travas................................................................................................**5**|\n|3. Método D35.........................................................................................................................**7**|\n|Eixo 1 — Reforma tributária: o Imposto Único Federal...........................................................**8**|\n|Eixo 2 — Trabalho, emprego e renda....................................................................................**19**|\n|Eixo 3 — Segurança pública..................................................................................................**21**|\n|Eixo 4 — Saúde Única...........................................................................................................**26**|\n|Eixo 5 — Proteção e direitos animais....................................................................................**29**|\n|Eixo 6 — Agropecuária, sanidade e comércio exterior..........................................................**31**|\n|Eixo 7 — Saúde: atenção primária e o fim da fila..................................................................**33**|\n|Eixo 8 — Educação e formação............................................................................................**35**|\n|Eixo 9 — Esporte: formar atleta, não só premiar medalha....................................................**37**|\n|Eixo 10 — Habitação: casa própria onde a pessoa escolhe morar.......................................**40**|\n|Eixo 11 — Estado digital, desburocratização e transparência...............................................**42**|\n|Eixo 12 — Infraestrutura, energia e meio ambiente..............................................................**44**|\n|Eixo 13 — Defesa nacional e guerra ao crime organizado....................................................**47**|\n|Eixo 14 — Pacto institucional e superação da polarização...................................................**51**|\n|15. Os primeiros cem dias.....................................................................................................**52**|\n|16. Painel de indicadores.......................................................................................................**54**|\n|17. Compromissos de transparência.....................................................................................**56**|"
+        }
+      ]
+    },
+    "augusto-cury": {
+      "candidate_name": "Escritor Augusto Cury",
+      "party": "SOLIDARIEDADE",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe a criação da FOCO (Força de Combate Preventivo) para prevenção da violência, com 5% dos colaboradores dos municípios convertidos nessa nova força sem aumento do efetivo municipal.",
+          "citations": [
+            {
+              "chunk_id": "95e3c53a57de4e5c_1258",
+              "literal_excerpt": "Prevenção da violência;"
+            }
+          ]
+        },
+        {
+          "text": "A proposta inclui a recriação do Ministério da Segurança Pública e a integração das forças de segurança, com a Polícia Federal, Polícias Civis, Polícias Militares, Guardas Municipais (polícia FOCO) e outros órgãos de inteligência compartilhando informações em tempo real e fortalecendo operações conjuntas.",
+          "citations": [
+            {
+              "chunk_id": "d3c6343d7b9f13c7_92",
+              "literal_excerpt": "Recriação do Ministério da segurança pública."
+            },
+            {
+              "chunk_id": "d3c6343d7b9f13c7_92",
+              "literal_excerpt": "Promoveremos integração plena entre Polícia Federal, Polícias Civis, Polícias Militares, Guardas Municipais (polícia FOCO - Força de Combate Preventivo), onde 5% dos colaboradores dos municípios devem ser convertidos na polícia FOCO, sem aumento, portanto, do efetivo municipal), Ministério Público, Poder Judiciário e órgãos de inteligência, compartilhando informações em tempo real e fortalecendo operações conjuntas."
+            }
+          ]
+        },
+        {
+          "text": "O candidato defende a cooperação internacional para combater o crime organizado, incluindo ações conjuntas com organismos internacionais e países vizinhos, especialmente para o combate ao tráfico internacional, crimes financeiros, terrorismo, lavagem de dinheiro e organizações criminosas transnacionais.",
+          "citations": [
+            {
+              "chunk_id": "14e11594dba1ab09_95",
+              "literal_excerpt": "Fortaleceremos a cooperação com organismos internacionais e países vizinhos para combater o tráfico internacional, crimes financeiros, terrorismo, lavagem de dinheiro e organizações criminosas transnacionais."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "0068d19a14ac5498_1313",
+          "page": 189,
+          "section": "A atuação preventiva ocorrerá através de",
+          "text": "- Prevenção ao crime organizado;"
+        },
+        {
+          "chunk_id": "fefd314cbbacfa11_1290",
+          "page": 188,
+          "section": "Todos os integrantes receberão treinamento contínuo em",
+          "text": "- Combate ao crime organizado;"
+        },
+        {
+          "chunk_id": "95e3c53a57de4e5c_1258",
+          "page": 187,
+          "section": "O FATO integrará permanentemente > **2. CRIAÇÃO DA FOCO**",
+          "text": "- Prevenção da violência;"
+        },
+        {
+          "chunk_id": "d3c6343d7b9f13c7_92",
+          "page": 45,
+          "section": "E > **PRINCIPAIS TESES PARA CONSTRUIR O BRASIL DOS NOSSOS SONHOS** > **a) Integração das forças de segurança**",
+          "text": "Recriação do Ministério da segurança pública.\n\nO combate ao crime organizado exige atuação coordenada entre União, Estados e Municípios. Promoveremos integração plena entre Polícia Federal, Polícias Civis, Polícias Militares, Guardas Municipais (polícia FOCO - Força de Combate Preventivo), onde 5% dos colaboradores dos municípios devem ser convertidos na polícia FOCO, sem aumento, portanto, do efetivo municipal), Ministério Público, Poder Judiciário e órgãos de inteligência, compartilhando informações em tempo real e fortalecendo operações conjuntas.\n\nDiretor-Geral da Polícia Federal escolhido entre delegados de classe especial, em lista tríplice, será escolhido pelo presidente, mandato de dois anos com possibilidade de recondução por mais dois anos."
+        },
+        {
+          "chunk_id": "14e11594dba1ab09_95",
+          "page": 46,
+          "section": "E > **PRINCIPAIS TESES PARA CONSTRUIR O BRASIL DOS NOSSOS SONHOS** > **d) Cooperação internacional**",
+          "text": "O crime organizado atua além das fronteiras nacionais. Fortaleceremos a cooperação com organismos internacionais e países vizinhos para combater o tráfico internacional, crimes financeiros, terrorismo, lavagem de dinheiro e organizações criminosas transnacionais.\n\nDe forma integrada e respeitando as competências constitucionais de cada instituição, fortaleceremos a atuação das Forças Armadas no controle estratégico das fronteiras nacionais, intensificando a presença do Exército nas fronteiras terrestres, da Marinha nos portos e vias navegáveis estratégicas e da Força Aérea Brasileira no monitoramento e repressão ao uso de pistas clandestinas e rotas aéreas ilícitas, especialmente para combater o tráfico internacional de drogas, armas e o contrabando."
+        },
+        {
+          "chunk_id": "2ced8c7ea008649d_96",
+          "page": 46,
+          "section": "E > **PRINCIPAIS TESES PARA CONSTRUIR O BRASIL DOS NOSSOS SONHOS** > **e) Combate estruturado ao crime organizado**",
+          "text": "O enfrentamento ao crime organizado será prioridade de Estado, com integração total entre forças policiais, inteligência financeira e cooperação internacional. O\n\nobjetivo é desarticular redes criminosas, reduzir sua capacidade econômica e proteger a sociedade."
         }
       ]
     }

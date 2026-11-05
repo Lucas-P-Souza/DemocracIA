@@ -2,7 +2,7 @@
   "theme": "taxes_fiscal",
   "theme_name": "Tributos e Política Fiscal",
   "description": "Reforma tributária, equilíbrio das contas públicas, dívida pública, responsabilidade fiscal, impostos e privatizações.",
-  "generated_at": "2026-11-04T23:43:34.649869",
+  "generated_at": "2026-11-05T02:10:36.020670",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "1.0.0",
   "candidates": {
@@ -12,39 +12,39 @@
       "covered": true,
       "statements": [
         {
-          "text": "A proposta do candidato Lula inclui a tributação de renda dos super ricos e a redução do peso dos impostos sobre os mais pobres, com medidas de isenção total ou parcial do Imposto de Renda.",
+          "text": "Aprovamos a histórica reforma tributária do consumo. O número de impostos cairá de cinco (PIS, Cofins, IPI, ICMS e ISS) para dois (CBS federal e IBS subnacional).",
           "citations": [
             {
               "chunk_id": "3e1ae1621ecbef46_18",
-              "literal_excerpt": "Tributamos a renda dos super ricos e fechamos diversas brechas que só geravam distorções na economia, como a tributação de offshores e fundos exclusivos. Ao mesmo tempo, reduzimos o peso dos impostos sobre os mais pobres, com medidas de isenção total ou parcial do Imposto de Renda."
+              "literal_excerpt": "Aprovamos a histórica reforma tributária do consumo. O número de impostos cairá de cinco (PIS, Cofins, IPI, ICMS e ISS) para dois (CBS federal e IBS subnacional)."
             }
           ]
         },
         {
-          "text": "O candidato propõe a aprovação da reforma tributária do consumo, que reduzirá o número de impostos de cinco para dois, aumentando a transparência e eliminando a cumulatividade.",
+          "text": "A reforma amplia a transparência, acaba com a cumulatividade e elimina a guerra fiscal entre os entes subnacionais.",
           "citations": [
             {
               "chunk_id": "3e1ae1621ecbef46_18",
-              "literal_excerpt": "Aprovamos a histórica reforma tributária do consumo. O número de impostos cairá de cinco (PIS, Cofins, IPI, ICMS e ISS) para dois (CBS federal e IBS subnacional). A reforma amplia a transparência, acaba com a cumulatividade e elimina a guerra fiscal entre os entes subnacionais."
+              "literal_excerpt": "A reforma amplia a transparência, acaba com a cumulatividade e elimina a guerra fiscal entre os entes subnacionais."
             }
           ]
         },
         {
-          "text": "A proposta inclui a isenção de imposto de renda para todos os que ganham até R$ 5.000, um compromisso assumido na campanha de 2022.",
+          "text": "A cesta básica ficará isenta desses impostos e os mais pobres terão direito a um mecanismo de cashback, o que favorece a progressividade tributária.",
           "citations": [
             {
-              "chunk_id": "f0eb4ef388cfa26d_30",
-              "literal_excerpt": "Aprovamos a reforma tributária do consumo e isentamos de imposto de renda todos os que ganham até R$ 5.000, compromisso assumido na campanha de 2022, marcos do início do processo de redução da regressividade do sistema tributário brasileiro."
+              "chunk_id": "3e1ae1621ecbef46_18",
+              "literal_excerpt": "A cesta básica ficará isenta desses impostos e os mais pobres terão direito a um mecanismo de cashback, o que favorece a progressividade tributária."
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "ba90d1ef29cb9136_17",
+          "chunk_id": "8b9d442ff23b3e79_14",
           "page": 10,
           "section": "Índice > **COMPROMISSO COM O PROJETO DE NAÇÃO**",
-          "text": "A economia brasileira passou a crescer em torno de 3% ao ano, retomando seu posto entre as 10 maiores economias do mundo. De acordo com o FMI, o Brasil terá crescimento no período 2023-2026 acima da média da América Latina. A inflação registrou o menor índice acumulado de um mandato presidencial na história do país, alcançando uma média anual de 4,6%. Retomamos o crescimento da nossa indústria, entre 2023 e 2025, foi a 6a que mais cresceu no mundo entre as economias do G20, com 3,2% acumulados.\n\nSob a diretriz de “colocar o pobre no orçamento e o rico no Imposto de Renda”, a gestão realizou uma profunda reorganização fiscal que elevou a proteção social sem renunciar ao reequilíbrio das contas públicas. Fizemos a gestão fiscal mais republicana da história do Brasil. Trabalhamos em conjunto com o Congresso Nacional para a aprovação do arcabouço fiscal, das medidas de recomposição e justiça tributária e da redução dos benefícios fiscais. Foi assim que cortamos isenções tributárias e colocamos fim a benefícios ineficientes.\n\nAdotamos uma estratégia fiscal inovadora com o novo arcabouço fiscal, que controlou o crescimento das despesas sem prejudicar a recomposição de gastos sociais. Restabelecemos os pisos constitucionais da saúde e da educação, reorganizamos as contas públicas. Entre 2023 e 2026, fizemos um enorme esforço\n\n**10**\n\nfiscal, de aproximadamente 2% do PIB, R$ 240 bilhões. As projeções indicam que o déficit primário encerrará 2026 próximo de 0,4% do PIB, bastante próximo do equilíbrio fiscal."
+          "text": "A economia brasileira passou a crescer em torno de 3% ao ano, retomando seu posto entre as 10 maiores economias do mundo. De acordo com o FMI, o Brasil terá crescimento no período 2023-2026 acima da média da América Latina. A inflação registrou o menor índice acumulado de um mandato presidencial na história do país, alcançando uma média anual de 4,6%. Retomamos o crescimento da nossa indústria, entre 2023 e 2025, foi a 6a que mais cresceu no mundo entre as economias do G20, com 3,2% acumulados.\n\nSob a diretriz de “colocar o pobre no orçamento e o rico no Imposto de Renda”, a gestão realizou uma profunda reorganização fiscal que elevou a proteção social sem renunciar ao reequilíbrio das contas públicas. Fizemos a gestão fiscal mais republicana da história do Brasil. Trabalhamos em conjunto com o Congresso Nacional para a aprovação do arcabouço fiscal, das medidas de recomposição e justiça tributária e da redução dos benefícios fiscais. Foi assim que cortamos isenções tributárias e colocamos fim a benefícios ineficientes.\n\nAdotamos uma estratégia fiscal inovadora com o novo arcabouço fiscal, que controlou o crescimento das despesas sem prejudicar a recomposição de gastos sociais. Restabelecemos os pisos constitucionais da saúde e da educação, reorganizamos as contas públicas. Entre 2023 e 2026, fizemos um enorme esforço\n\n**10**\n\nfiscal, de aproximadamente 2% do PIB, R$ 240 bilhões. As projeções indicam que o déficit primário encerrará 2026 próximo de 0,4% do PIB, bastante próximo do equilíbrio fiscal.\n\nNossa estrutura tributária mudou para melhor. Tributamos a renda dos super ricos e fechamos diversas brechas que só geravam distorções na economia, como a tributação de offshores e fundos exclusivos. Ao mesmo tempo, reduzimos o peso dos impostos sobre os mais pobres, com medidas de isenção total ou parcial do Imposto de Renda. Na prática, cerca de 140 mil contribuintes do topo da pirâmide social passaram a contribuir mais, viabilizando alívio tributário para mais de 15 milhões de brasileiros e brasileiras."
         },
         {
           "chunk_id": "1845369883bbace4_79",
@@ -53,28 +53,28 @@
           "text": "Para dar um salto em nosso processo de desenvolvimento, precisamos seguir transformando nossa economia. O governo Lula III consolidou um legado de combate estruturante às desigualdades, aliando responsabilidade social, fiscal e ambiental. Fizemos uma política econômica assentada em cinco pilares: (i) a retomada do crescimento econômico e do emprego; (ii) o combate às desigualdades e a promoção da justiça social; (iii) inflação controlada e responsabilidade fiscal; (iv) a modernização produtiva, com a neoindustrialização e a transformação ecológica como eixos estruturantes; e (v) a reabertura do Brasil ao mundo, assegurando a soberania nacional.\n\nA economia brasileira voltou a crescer com inclusão e estabilidade, promovendo também mudanças estruturais para um futuro mais próspero. Para consolidar\n\n**47**\n\nesse ciclo e dar um salto de desenvolvimento, é necessário continuar implementando uma política macroeconômica comprometida com o crescimento, a redução das desigualdades, a valorização do trabalho, a responsabilidade ambiental, a responsabilidade fiscal, a queda dos juros e a inflação controlada. Nosso desafio é sustentar taxas robustas de crescimento, ampliar os investimentos, elevar a produtividade e consolidar os avanços promovidos pela reforma tributária e pelas políticas de desenvolvimento produtivo."
         },
         {
+          "chunk_id": "8da0b21ec9fded76_57",
+          "page": 47,
+          "section": "Índice > **Esporte** > **8. Promover uma Economia Mais Sustentável, Produtiva e Digital, Para Todas e Todos**",
+          "text": "Para dar um salto em nosso processo de desenvolvimento, precisamos seguir transformando nossa economia. O governo Lula III consolidou um legado de combate estruturante às desigualdades, aliando responsabilidade social, fiscal e ambiental. Fizemos uma política econômica assentada em cinco pilares: (i) a retomada do crescimento econômico e do emprego; (ii) o combate às desigualdades e a promoção da justiça social; (iii) inflação controlada e responsabilidade fiscal; (iv) a modernização produtiva, com a neoindustrialização e a transformação ecológica como eixos estruturantes; e (v) a reabertura do Brasil ao mundo, assegurando a soberania nacional.\n\nA economia brasileira voltou a crescer com inclusão e estabilidade, promovendo também mudanças estruturais para um futuro mais próspero. Para consolidar\n\n**47**\n\nesse ciclo e dar um salto de desenvolvimento, é necessário continuar implementando uma política macroeconômica comprometida com o crescimento, a redução das desigualdades, a valorização do trabalho, a responsabilidade ambiental, a responsabilidade fiscal, a queda dos juros e a inflação controlada. Nosso desafio é sustentar taxas robustas de crescimento, ampliar os investimentos, elevar a produtividade e consolidar os avanços promovidos pela reforma tributária e pelas políticas de desenvolvimento produtivo.\n\nO crescimento sustentado depende da nossa capacidade de continuar mobilizando as potencialidades da economia brasileira e suas principais frentes de expansão: os investimentos produtivos públicos e privados, puxados pela ampliação e qualificação das infraestruturas logísticas, urbanas e sociais; a transformação ecológica, utilizando de forma ambientalmente sustentável os recursos naturais estratégicos com inovações e adensamento das cadeias industriais e proteção dos bens de uso comum; a mobilização da capacidade produtiva para atender as prioridades sociais e a força do nosso mercado interno com potencial de produção e consumo em massa."
+        },
+        {
           "chunk_id": "3e1ae1621ecbef46_18",
           "page": 11,
           "section": "Índice > **COMPROMISSO COM O PROJETO DE NAÇÃO**",
           "text": "Nossa estrutura tributária mudou para melhor. Tributamos a renda dos super ricos e fechamos diversas brechas que só geravam distorções na economia, como a tributação de offshores e fundos exclusivos. Ao mesmo tempo, reduzimos o peso dos impostos sobre os mais pobres, com medidas de isenção total ou parcial do Imposto de Renda. Na prática, cerca de 140 mil contribuintes do topo da pirâmide social passaram a contribuir mais, viabilizando alívio tributário para mais de 15 milhões de brasileiros e brasileiras.\n\nAprovamos a histórica reforma tributária do consumo. O número de impostos cairá de cinco (PIS, Cofins, IPI, ICMS e ISS) para dois (CBS federal e IBS subnacional). A reforma amplia a transparência, acaba com a cumulatividade e elimina a guerra fiscal entre os entes subnacionais. A cesta básica ficará isenta desses impostos e os mais pobres terão direito a um mecanismo de cashback, o que favorece a progressividade tributária.\n\nCom a Nova Indústria Brasil - NIB, investimos massivamente em áreas estratégicas e na estrutura produtiva brasileira. Com fortalecimento institucional, diálogo com diferentes atores da sociedade e responsabilidade pública, alcançamos a retomada da produção industrial, recordes de safra, o crescimento das exportações e a retomada dos investimentos públicos e privados.\n\nCom o Plano de Transformação Ecológica (PTE) criamos os instrumentos econômicos para implementação dos compromissos climáticos do Brasil, colocando a sustentabilidade no centro das políticas industriais, energéticas e de infraestrutura."
         },
         {
+          "chunk_id": "de215dc64dced2f4_58",
+          "page": 48,
+          "section": "Índice > **Crescimento com Inclusão e Estabilidade**",
+          "text": "Vamos assegurar que a política econômica siga promovendo o crescimento e que ele continue se traduzindo em melhoria real das condições de vida da população. É preciso sustentar esse crescimento, ano após ano, década após década.\n\nPara isso, vamos elevar a taxa de investimento da economia. Ampliar os investimentos em infraestrutura logística, para dar mais competitividade à produção nacional, e em infraestrutura social, para aprimorar os serviços e os cuidados básicos prestados à população. Também continuaremos a incentivar os investimentos privados na indústria, com foco em inovação e em setores portadores de futuro, para que o Brasil avance posições na corrida tecnológica global.\n\nAo investir em infraestrutura, indústria e crédito produtivo, o Estado induz o aumento da produtividade e o adensamento produtivo, contribuindo para o crescimento sustentável da economia, com postos de trabalho de qualidade.\n\n**48**\n\nA taxa de juros é hoje o que a inflação foi no passado no Brasil: promove concentração de renda e desorganiza a nossa economia. Para impulsionar ainda mais os investimentos produtivos e o crescimento econômico de longo prazo, vamos criar as condições para uma redução sustentada das taxas de juros, com inflação controlada e assegurando uma política fiscal responsável. Para isso, manteremos o novo arcabouço fiscal, que controlou o crescimento das despesas sem prejudicar as políticas sociais e permitiu uma redução significativa do déficit primário.\n\nO resultado fiscal virá, como fizemos até aqui, da retomada do crescimento econômico, do controle do aumento do gasto primário, investindo na melhoria da eficiência e da qualidade do gasto público, da promoção de justiça tributária e do combate aos privilégios e às distorções.\n\nA inflação baixa e a estabilidade de preços são pressupostos fundamentais do nosso governo. Manteremos a inflação sob controle de forma duradoura e sustentável, garantindo que a renda real da população cresça acima do custo de vida.\n\nVamos também garantir a estabilidade e a saúde do sistema financeiro nacional por meio do fortalecimento dos órgãos de regulação, fiscalização e controle. E vamos aprofundar o mercado de capitais doméstico – aprimorando o uso das debêntures de infraestrutura, dos fundos de investimento em participações e do mercado secundário de recebíveis – e ampliar a atuação de investidores institucionais como financiadores de longo prazo."
+        },
+        {
           "chunk_id": "f0eb4ef388cfa26d_30",
           "page": 18,
           "section": "Índice > **Gestão e Modernização do Estado** > **2. Combater as desigualdades**",
           "text": "O combate às desigualdades requer justiça tributária, fortalecimento do Estado de bem-estar social, valorização do salário-mínimo, inclusão produtiva, educação, saúde, programas eficientes de transferência de renda. Por isso, devemos manter, aperfeiçoar e ampliar as políticas de proteção social para quem mais necessita.\n\n**18**\n\nEsse processo exige políticas públicas transversais e intersetoriais que enfrentem suas causas estruturais. Desde 2023, avançamos muito na reconstrução e criação de políticas para combater as desigualdades. Recriamos e expandimos o Bolsa Família. Reinstituímos a política de valorização do salário-mínimo, que assegurou ganhos reais para trabalhadores, aposentados e beneficiários do BPC. Reorganizamos o Estado para que segmentos historicamente excluídos voltassem a ter canais de interlocução. Voltamos a assegurar aos povos e comunidades tradicionais – indígenas, quilombolas e ribeirinhos – seus direitos, inclusive em relação a seus territórios. Reorganizamos as redes de proteção para enfrentar a violência contra as mulheres e de fomento à autonomia das mulheres. Aprovamos a reforma tributária do consumo e isentamos de imposto de renda todos os que ganham até R$ 5.000, compromisso assumido na campanha de 2022, marcos do início do processo de redução da regressividade do sistema tributário brasileiro."
-        },
-        {
-          "chunk_id": "4cb0f3ef14e7cb19_82",
-          "page": 49,
-          "section": "Índice > **Crescimento com Inclusão e Estabilidade**",
-          "text": "O resultado fiscal virá, como fizemos até aqui, da retomada do crescimento econômico, do controle do aumento do gasto primário, investindo na melhoria da eficiência e da qualidade do gasto público, da promoção de justiça tributária e do combate aos privilégios e às distorções.\n\nA inflação baixa e a estabilidade de preços são pressupostos fundamentais do nosso governo. Manteremos a inflação sob controle de forma duradoura e sustentável, garantindo que a renda real da população cresça acima do custo de vida.\n\nVamos também garantir a estabilidade e a saúde do sistema financeiro nacional por meio do fortalecimento dos órgãos de regulação, fiscalização e controle. E vamos aprofundar o mercado de capitais doméstico – aprimorando o uso das debêntures de infraestrutura, dos fundos de investimento em participações e do mercado secundário de recebíveis – e ampliar a atuação de investidores institucionais como financiadores de longo prazo.\n\nAlém disso, seguiremos monitorando a evolução do endividamento das famílias e das empresas, assegurando a continuidade dos fundos garantidores, mantendo os mecanismos de controle de gastos excessivos em apostas on-line e aprimorando as regras de oferta e responsabilidade na concessão de crédito, conferindo maior proteção aos consumidores.\n\n**49**"
-        },
-        {
-          "chunk_id": "244030f4f54be976_14",
-          "page": 8,
-          "section": "Índice > **COMPROMISSO COM O PROJETO DE NAÇÃO**",
-          "text": "Entre 2017 e 2022, a economia brasileira enfrentou baixo crescimento, com uma taxa média de 1,5% ao ano. Nesse período, a indústria de transformação, setor essencial para a agregação de valor e geração de empregos de qualidade, teve desempenho ainda pior, crescendo em média apenas 0,47% ao ano.\n\nO governo Bolsonaro deixou, ainda, um legado de passivos expressivos, muito longe de uma herança de responsabilidade fiscal. Recebemos um orçamento fictício, deixando de fora políticas essenciais. Na tentativa de se reeleger, Bolsonaro dilapidou os cofres públicos, deu calote em precatórios e armou uma bomba fiscal para estados e municípios com a desoneração artificial de combustíveis. Além disso, delegou parte expressiva do orçamento discricionário da União ao chamado orçamento secreto.\n\nDe forma ainda mais irresponsável, a gestão anterior promoveu uma flexibilização eleitoreira das políticas sociais, com prejuízos ao desenho e à efetividade dos programas. O retrocesso mais visível expressou-se na volta do Brasil ao Mapa da Fome da ONU e na fila do osso.\n\n**8**"
         }
       ]
     },
@@ -84,37 +84,26 @@
       "covered": true,
       "statements": [
         {
-          "text": "O candidato propõe reformular as regras fiscais com foco na estabilização e redução da dívida pública.",
+          "text": "O candidato propõe a reformulação das regras fiscais com foco na estabilização e redução da dívida pública, conforme determina a Constituição.",
           "citations": [
             {
               "chunk_id": "2b64aec4d308cae2",
               "literal_excerpt": "Apresentaremos uma reformulação nas atuais regras fiscais, com regras claras focadas na estabilização e na redução da dívida pública conforme determina a Constituição."
-            }
-          ]
-        },
-        {
-          "text": "A proposta inclui a redução do Imposto sobre Valor Agregado (IVA) e a garantia de não cumulatividade para evitar cobrança de imposto sobre imposto.",
-          "citations": [
+            },
+            {
+              "chunk_id": "b48cf7852b1ec0b5_145",
+              "literal_excerpt": "Apresentaremos uma reformulação nas atuais regras fiscais, com regras claras focadas na estabilização e na redução da dívida pública conforme determina a Constituição."
+            },
             {
               "chunk_id": "378e3129c2e2d228",
-              "literal_excerpt": "Vamos corrigir suas distorções, reduzir o IVA, hoje projetado num dos patamares mais altos do mundo, e assegurar a não cumulatividade, para que não se cobre imposto sobre imposto."
-            }
-          ]
-        },
-        {
-          "text": "O candidato defende a simplificação do sistema tributário, com menos impostos, legislação unificada e desoneração de exportações e investimentos.",
-          "citations": [
+              "literal_excerpt": "Vamos promover a revisão e o redimensionamento da reforma tributária em curso e da majoração de impostos efetuada pelo atual governo, com o objetivo de reduzir efetivamente a carga sobre a produção e o consumo."
+            },
             {
-              "chunk_id": "47e655802d5f8621",
-              "literal_excerpt": "O esforço de simplificação continuará: menos impostos, legislação unificada, desoneração das exportações e dos investimentos e redução das exceções, para que grupos parecidos paguem impostos parecidos."
-            }
-          ]
-        },
-        {
-          "text": "A proposta visa reduzir a carga tributária sobre a produção e o consumo, com a revisão e redimensionamento da reforma tributária.",
-          "citations": [
+              "chunk_id": "b19793dc9fe19730_75",
+              "literal_excerpt": "Vamos promover a revisão e o redimensionamento da reforma tributária em curso e da majoração de impostos efetuada pelo atual governo, com o objetivo de reduzir efetivamente a carga sobre a produção e o consumo."
+            },
             {
-              "chunk_id": "378e3129c2e2d228",
+              "chunk_id": "47e655802d5f8621_146",
               "literal_excerpt": "Vamos promover a revisão e o redimensionamento da reforma tributária em curso e da majoração de impostos efetuada pelo atual governo, com o objetivo de reduzir efetivamente a carga sobre a produção e o consumo."
             },
             {
@@ -124,11 +113,41 @@
           ]
         },
         {
-          "text": "O candidato promete reduzir a dívida pública e os juros, alinhando a relação dívida/PIB à média internacional.",
+          "text": "O candidato defende a redução do IVA, que está projetado num dos patamares mais altos do mundo, e a assegura a não cumulatividade para evitar cobrança de imposto sobre imposto.",
           "citations": [
             {
-              "chunk_id": "2b64aec4d308cae2",
-              "literal_excerpt": "E haverá uma regra clara de controle de gastos discricionários dos três Poderes da União. Regras claras trazem previsibilidade e credibilidade, tornando o país mais atrativo e competitivo. A meta é alcançar, no menor prazo possível, a estabilidade e depois a queda da relação Dívida/PIB, o que puxa os juros para a média internacional e leva a inflação ao centro da meta."
+              "chunk_id": "378e3129c2e2d228",
+              "literal_excerpt": "Vamos corrigir suas distorções, reduzir o IVA, hoje projetado num dos patamares mais altos do mundo, e assegurar a não cumulatividade, para que não se cobre imposto sobre imposto."
+            },
+            {
+              "chunk_id": "b19793dc9fe19730_75",
+              "literal_excerpt": "Vamos corrigir suas distorções, reduzir o IVA, hoje projetado num dos patamares mais altos do mundo, e assegurar a não cumulatividade, para que não se cobre imposto sobre imposto."
+            }
+          ]
+        },
+        {
+          "text": "O candidato visa a simplificação da legislação tributária, com a desoneração das exportações e dos investimentos e a redução das exceções para que grupos parecidos paguem impostos similares.",
+          "citations": [
+            {
+              "chunk_id": "378e3129c2e2d228",
+              "literal_excerpt": "O esforço de simplificação continuará: menos impostos, legislação unificada, desoneração das exportações e dos investimentos e redução das exceções, para que grupos parecidos paguem impostos parecidos."
+            },
+            {
+              "chunk_id": "b19793dc9fe19730_75",
+              "literal_excerpt": "O esforço de simplificação continuará: menos impostos, legislação unificada, desoneração das exportações e dos investimentos e redução das exceções, para que grupos parecidos paguem impostos parecidos."
+            }
+          ]
+        },
+        {
+          "text": "O candidato critica a reforma tributária aprovada pela atual gestão, que foi entregue ao sabor dos lobbies, resultando em um custo significativo para a população.",
+          "citations": [
+            {
+              "chunk_id": "47e655802d5f8621_146",
+              "literal_excerpt": "A reforma tributária aprovada pela atual gestão foi entregue ao sabor dos lobbies. Como toda a transição ficou para os mandatos seguintes, quem aprovou não se desgastou, e a população ficou com a conta: cerca de R$ 1 trilhão sem fonte orçamentária definida nos dois fundos criados pela reforma, além de mais de R$ 500 bilhões em exceções decorrentes dos lobbies, que passaram a ser permanentes."
+            },
+            {
+              "chunk_id": "47e655802d5f8621",
+              "literal_excerpt": "A reforma tributária aprovada pela atual gestão foi entregue ao sabor dos lobbies. Como toda a transição ficou para os mandatos seguintes, quem aprovou não se desgastou, e a população ficou com a conta: cerca de R$ 1 trilhão sem fonte orçamentária definida nos dois fundos criados pela reforma, além de mais de R$ 500 bilhões em exceções decorrentes dos lobbies, que passaram a ser permanentes."
             }
           ]
         }
@@ -141,34 +160,34 @@
           "text": "Vamos fazer o oposto: faremos nossos gastos caberem no orçamento, o que permitirá cobrar menos impostos e não empurrará dívida para as próximas gerações. Apresentaremos uma **reformulação nas atuais regras fiscais** , com regras claras focadas na **estabilização e na redução da dívida pública** conforme determina a Constituição. Vamos construir o equilíbrio fiscal duradouro, entregando superávits primários e limitando o crédito subsidiado com recursos do Tesouro, mitigando pressões inflacionárias. E haverá uma regra clara de controle de gastos discricionários dos três Poderes da União. Regras claras trazem previsibilidade e credibilidade, tornando o país mais atrativo e competitivo. A meta é alcançar, no menor prazo possível, a estabilidade e depois a queda da relação Dívida/PIB, o que puxa os juros para a média internacional e leva a inflação ao centro da meta. Não é abstração de economista: é o que faz o crediário caber no bolso, o financiamento da casa ser possível e o salário parar de derreter no fim do mês.\n\nJunto disso, um **choque de gestão** vai colocar o patrimônio público a serviço da sociedade, com reforma do processo orçamentário e uma **agenda permanente de transparência e avaliação de políticas públicas** , identificando quem são os beneficiários de cada programa e medindo o impacto real de cada gasto. Dinheiro público é dinheiro do cidadão, e cada real precisa mostrar o que entregou."
         },
         {
+          "chunk_id": "b48cf7852b1ec0b5_145",
+          "page": 70,
+          "section": "**BRASIL QUE NÃO VOLTA ATRÁS** > **Contas em ordem para juros e inflação menores**",
+          "text": "O PT destruiu o teto de gastos tendo em mente, antes de tudo, um projeto de poder: retirou as sanções e as travas e projetou regras frágeis, que pudessem ser mudadas conforme a conveniência, sempre com foco na reeleição. Para implodir o teto, aprovou uma PEC da transição que tirou da Constituição as regras de controle da despesa e as jogou para lei complementar. Fingindo responsabilidade, criou na prática um gasto discricionário sempre crescente:\n\numa legislação que já nasceu cheia de exceções e teve as próprias regras furadas mais de uma dezena de vezes, abrindo novos gastos fora do limite e levando a dívida ao assombroso patamar atual.\n\nVamos fazer o oposto: faremos nossos gastos caberem no orçamento, o que permitirá cobrar menos impostos e não empurrará dívida para as próximas gerações. Apresentaremos uma **reformulação nas atuais regras fiscais** , com regras claras focadas na **estabilização e na redução da dívida pública** conforme determina a Constituição. Vamos construir o equilíbrio fiscal duradouro, entregando superávits primários e limitando o crédito subsidiado com recursos do Tesouro, mitigando pressões inflacionárias. E haverá uma regra clara de controle de gastos discricionários dos três Poderes da União. Regras claras trazem previsibilidade e credibilidade, tornando o país mais atrativo e competitivo. A meta é alcançar, no menor prazo possível, a estabilidade e depois a queda da relação Dívida/PIB, o que puxa os juros para a média internacional e leva a inflação ao centro da meta. Não é abstração de economista: é o que faz o crediário caber no bolso, o financiamento da casa ser possível e o salário parar de derreter no fim do mês.\n\nJunto disso, um **choque de gestão** vai colocar o patrimônio público a serviço da sociedade, com reforma do processo orçamentário e uma **agenda permanente de transparência e avaliação de políticas públicas** , identificando quem são os beneficiários de cada programa e medindo o impacto real de cada gasto. Dinheiro público é dinheiro do cidadão, e cada real precisa mostrar o que entregou."
+        },
+        {
           "chunk_id": "378e3129c2e2d228",
           "page": 30,
           "section": "**BRASIL MAIS BARATO** > **Menos imposto no que você consome**",
           "text": "Vamos promover a revisão e o redimensionamento da reforma tributária em curso e da majoração de impostos efetuada pelo atual governo, com o objetivo de reduzir efetivamente a carga sobre a produção e o consumo. Vamos corrigir suas distorções, reduzir o IVA, hoje projetado num dos patamares mais altos do mundo, e assegurar a não cumulatividade, para que não se cobre imposto sobre imposto. Assim a reforma fica mais equilibrada, preservando a simplificação e a aderência às melhores práticas internacionais. O esforço de simplificação continuará: menos impostos, legislação unificada, desoneração das exportações e dos investimentos e redução das exceções, para que grupos parecidos paguem impostos parecidos. O círculo virtuoso é claro: menos impostos, mais formalidade, mais crescimento.\n\nO resultado que o brasileiro precisa ver não é uma alíquota no papel: é o preço menor na prateleira, na bomba de combustível e na conta que chega todo mês."
         },
         {
-          "chunk_id": "5897165709d72dc8",
-          "page": 12,
-          "section": "**APRESENTAÇÃO** > **Brasil sem Fila** , seu tempo é seu",
-          "text": "Instituições fortes, cada Poder dentro de seus limites e um Tesouraço na Censura para garantir a liberdade de criticar sem medo. Regras iguais para todos: ninguém está acima da Constituição.\n\n**Brasil que Não Volta Atrás** , para que isso seja permanente\n\nTesouraço nos gastos públicas: equilíbrio fiscal, reforma do Estado, combate à corrupção e menos impostos. A garantia que tudo o que foi prometido tem lastro."
+          "chunk_id": "b19793dc9fe19730_75",
+          "page": 30,
+          "section": "**BRASIL MAIS BARATO** > **Menos imposto no que você consome**",
+          "text": "_o preço na prateleira também é feito de tributo_\n\nBoa parte do que o brasileiro paga no supermercado não é comida: é imposto. E quem sente primeiro é quem tem menos, porque gasta quase tudo o que ganha justamente naquilo que é mais tributado. A comparação com outros países é dramática: com a atual reforma tributária, **o Brasil caminha para ter um dos maiores impostos sobre valor agregado (IVA) do mundo** , projetado em torno de 30%, contra uma média de 19% nos países da OCDE, e menos ainda em vários vizinhos.\n\nIsso porque a reforma tributária aprovada pela atual gestão foi entregue ao sabor dos lobbies. Toda a transição ficou para os mandatos seguintes, o que evitou desgaste político para quem a aprovou, permitiu que os mais fortes vencessem e deixou para a população um custo que se aproxima de R$ 1 trilhão, sem fonte orçamentária definida nos dois fundos criados pela reforma, além de mais de R$ 500 bilhões em exceções decorrentes dos lobbies, que passaram a ser permanentes.\n\nVamos promover a revisão e o redimensionamento da reforma tributária em curso e da majoração de impostos efetuada pelo atual governo, com o objetivo de reduzir efetivamente a carga sobre a produção e o consumo. Vamos corrigir suas distorções, reduzir o IVA, hoje projetado num dos patamares mais altos do mundo, e assegurar a não cumulatividade, para que não se cobre imposto sobre imposto. Assim a reforma fica mais equilibrada, preservando a simplificação e a aderência às melhores práticas internacionais. O esforço de simplificação continuará: menos impostos, legislação unificada, desoneração das exportações e dos investimentos e redução das exceções, para que grupos parecidos paguem impostos parecidos. O círculo virtuoso é claro: menos impostos, mais formalidade, mais crescimento.\n\nO resultado que o brasileiro precisa ver não é uma alíquota no papel: é o preço menor na prateleira, na bomba de combustível e na conta que chega todo mês."
+        },
+        {
+          "chunk_id": "47e655802d5f8621_146",
+          "page": 71,
+          "section": "**BRASIL QUE NÃO VOLTA ATRÁS** > **Menos impostos: a reforma tributária corrigida**",
+          "text": "A reforma tributária aprovada pela atual gestão foi entregue ao sabor dos lobbies. Como toda a transição ficou para os mandatos seguintes, quem aprovou não se desgastou, e a população ficou com a conta: cerca de R$ 1 trilhão sem fonte orçamentária definida nos dois fundos criados pela reforma, além de mais de R$ 500 bilhões em exceções decorrentes dos lobbies, que passaram a ser permanentes.\n\nVamos promover a revisão e o redimensionamento da reforma tributária em curso e da majoração de impostos efetuada pelo atual governo, com o objetivo de reduzir efetivamente a carga sobre a produção e o consumo. Vamos corrigir\n\nsuas distorções, reduzir o IVA, hoje projetado num dos patamares mais altos do mundo, e assegurar a não cumulatividade, para que não se cobre imposto sobre imposto. Assim a reforma fica mais equilibrada, preservando a simplificação e a aderência às melhores práticas internacionais. O esforço de simplificação continuará: menos impostos, legislação unificada, desoneração das exportações e dos investimentos e redução das exceções, para que grupos parecidos paguem impostos parecidos. O círculo virtuoso é claro: menos impostos, mais formalidade, mais crescimento."
         },
         {
           "chunk_id": "47e655802d5f8621",
           "page": 71,
           "section": "**BRASIL QUE NÃO VOLTA ATRÁS** > **Menos impostos: a reforma tributária corrigida**",
           "text": "A reforma tributária aprovada pela atual gestão foi entregue ao sabor dos lobbies. Como toda a transição ficou para os mandatos seguintes, quem aprovou não se desgastou, e a população ficou com a conta: cerca de R$ 1 trilhão sem fonte orçamentária definida nos dois fundos criados pela reforma, além de mais de R$ 500 bilhões em exceções decorrentes dos lobbies, que passaram a ser permanentes.\n\nVamos promover a revisão e o redimensionamento da reforma tributária em curso e da majoração de impostos efetuada pelo atual governo, com o objetivo de reduzir efetivamente a carga sobre a produção e o consumo. Vamos corrigir\n\nsuas distorções, reduzir o IVA, hoje projetado num dos patamares mais altos do mundo, e assegurar a não cumulatividade, para que não se cobre imposto sobre imposto. Assim a reforma fica mais equilibrada, preservando a simplificação e a aderência às melhores práticas internacionais. O esforço de simplificação continuará: menos impostos, legislação unificada, desoneração das exportações e dos investimentos e redução das exceções, para que grupos parecidos paguem impostos parecidos. O círculo virtuoso é claro: menos impostos, mais formalidade, mais crescimento."
-        },
-        {
-          "chunk_id": "e9fe3f11c10bbcb2",
-          "page": 29,
-          "section": "**BRASIL MAIS BARATO**",
-          "text": "Em quatro anos, a dívida pública cresceu 13 pontos percentuais em relação ao PIB. Quando o governo gasta mais do que arrecada, a conta não desaparece: ela volta para a família em forma de imposto no preço, de juro no cartão e de dinheiro que compra menos. Os dados de 2026 confirmam o que a família sente: o endividamento das famílias mais pobres bateu recorde, 85% das que ganham até três salários mínimos estão endividadas, e, de cada R$ 100 que entram no orçamento, sobram pouco mais de R$ 20 depois das contas e das dívidas.\n\nNós já mostramos que o caminho é outro. Mesmo enfrentando a maior pandemia em cem anos, **reduzimos em 4 pontos percentuais a relação entre a dívida e o PIB** . No governo Bolsonaro, a redução de tributos chegou ao dia a dia das famílias: **caiu a conta de energia elétrica, caiu a conta de telefone, caiu o preço da gasolina** e ficou mais barato comprar bens de consumo, de um fogão a uma geladeira. Também foi ali que nasceu o PIX, que tirou do brasileiro mais pobre o peso das tarifas bancárias.\n\nVamos fazer de novo, e vamos fazer mais. Este capítulo reúne o que o nosso governo fará para que sobre dinheiro no fim do mês."
-        },
-        {
-          "chunk_id": "c808a80cb6ab37fc",
-          "page": 68,
-          "section": "**BRASIL QUE NÃO VOLTA ATRÁS**",
-          "text": "_para que tudo isso seja permanente, e não uma bolha que estoura_\n\nUm plano de governo não vale pelo que promete, mas pelo que consegue sustentar. De nada adianta baixar imposto hoje se a conta volta amanhã, nem prometer serviço melhor se o Estado gasta mais do que arrecada e joga a fatura para os filhos e netos de quem trabalha. Este capítulo é a garantia de que tudo o que foi prometido nos anteriores tem lastro, e não vai virar uma bolha que estoura depois da eleição. É o compromisso com quem paga a conta: o cidadão.\n\nO contraste é claro. A gestão atual elevou a relação entre a dívida bruta e o PIB em **13 pontos percentuais em quatro anos** , sem enfrentar nenhuma pandemia, e o resultado veio na forma de inflação fora da meta, a **maior taxa de juros em 19 anos** e **30 novos impostos ou aumentos de alíquota** . Nós fizemos o oposto: mesmo diante da maior pandemia em cem anos, **reduzimos em 4 pontos percentuais** esse mesmo indicador. Já demos o exemplo, e vamos dar de novo.\n\nNossa bandeira é um **grande TESOURAÇO** : um corte profundo e por todos os lados, que enxuga a máquina, coloca as contas em ordem e reduz os impostos que pesam sobre quem produz. E é também um Estado organizado para prevenir a corrupção: com transparência, mérito e regras claras, fecha-se o espaço para o desvio. É o que detalham as próximas páginas."
         }
       ]
     },
@@ -178,10 +197,10 @@
       "covered": true,
       "statements": [
         {
-          "text": "O candidato propõe a redução da carga tributária progressivamente, com metas que imponham cortes de gastos necessários para atingi-las.",
+          "text": "O candidato propõe a redução da carga tributária progressiva, com metas que imponham cortes de gastos necessários para atingi-las, invertendo a lógica atual em que o gasto define o imposto.",
           "citations": [
             {
-              "chunk_id": "2b8b847e006417f8",
+              "chunk_id": "2b8b847e006417f8_47",
               "literal_excerpt": "Definir metas de redução de impostos que forcem o corte efetivo de gastos:"
             }
           ]
@@ -189,10 +208,16 @@
       ],
       "sources": [
         {
-          "chunk_id": "66f226fe2db65728",
+          "chunk_id": "66f226fe2db65728_39",
           "page": 14,
           "section": "**_ROMEU ZEMA_** > DAR AO SENADO CONDIÇÕES REAIS DE FISCALIZAR O SUPREMO > FINANÇAS PÚBLICAS",
           "text": "O Brasil entrou em 2026 com a maior carga tributária da sua história, em torno de 32,4% do PIB, déficit nas contas públicas e uma dívida que já ultrapassa os R$10 trilhões, próximo de 80% do PIB. O problema não é só o tamanho do rombo, mas a trajetória da dívida, que era de 71% do PIB em 2023 e segue crescendo sem controle.\n\nEm virtude desse cenário, a SELIC está próxima a 15% e, com isso, o pagamento de juros consome cerca de R$1 trilhão por ano, drenando recursos que deveriam estar financiando investimentos, infraestrutura e serviços essenciais.\n\nAlém disso, convivemos com um orçamento capturado por despesas obrigatórias, o que deixa cada vez menos espaço para decidir prioridades, investir e corrigir rumos.\n\nO resultado é um país sufocado por impostos, travado por juros altos e empurrado para mais endividamento. Fazer o ajuste fiscal de verdade exige atacar a raiz do problema: cortar gastos, reduzir o peso do Estado onde ele não é essencial e devolver ao orçamento a capacidade de investir, crescer e aliviar a pressão sobre famílias e empresas. Por isso, defendemos um plano de ação dividido em três eixos principais:"
+        },
+        {
+          "chunk_id": "2b8b847e006417f8_47",
+          "page": 16,
+          "section": "**_ROMEU ZEMA_** > RETIRAR O GOVERNO DE ONDE ELE NÃO É ESSENCIAL > CORTAR OS IMPOSTOS QUE SUFOCAM O BRASILEIRO",
+          "text": "**Definir metas de redução de impostos que forcem o corte efetivo de gastos:**\n\nFixar metas progressivas de redução da carga tributária que imponham os cortes de gastos necessários para atingi-las, invertendo a lógica atual em que o gasto define o imposto."
         },
         {
           "chunk_id": "2b8b847e006417f8",
@@ -201,28 +226,789 @@
           "text": "**Definir metas de redução de impostos que forcem o corte efetivo de gastos:**\n\nFixar metas progressivas de redução da carga tributária que imponham os cortes de gastos necessários para atingi-las, invertendo a lógica atual em que o gasto define o imposto."
         },
         {
+          "chunk_id": "e463a769c2f9cf14_58",
+          "page": 19,
+          "section": "**_ROMEU ZEMA_** > AJUDAR AS FAMÍLIAS ENDIVIDADAS A SAIR DO ENDIVIDAMENTO > SIMPLIFICAR O EMPREENDEDORISMO E REDUZIR OS IMPOSTOS > **Reformar o IRPJ e simplificar de vez o pagamento de impostos das empresas:**",
+          "text": "Reformar a tributação das empresas, em especial os impostos diretos como o IRPJ, partindo do princípio de que é o Estado, e não o contribuinte, que deve calcular o imposto, com a Receita apurando o valor automaticamente a partir da nota fiscal eletrônica e eliminando anexos, faixas e obrigações acessórias, para que o empreendedor troque tempo e dinheiro gastos com burocracia por investimento, crescimento e geração de empregos."
+        },
+        {
           "chunk_id": "e463a769c2f9cf14",
           "page": 19,
           "section": "**_ROMEU ZEMA_** > AJUDAR AS FAMÍLIAS ENDIVIDADAS A SAIR DO ENDIVIDAMENTO > SIMPLIFICAR O EMPREENDEDORISMO E REDUZIR OS IMPOSTOS > **Reformar o IRPJ e simplificar de vez o pagamento de impostos das empresas:**",
           "text": "Reformar a tributação das empresas, em especial os impostos diretos como o IRPJ, partindo do princípio de que é o Estado, e não o contribuinte, que deve calcular o imposto, com a Receita apurando o valor automaticamente a partir da nota fiscal eletrônica e eliminando anexos, faixas e obrigações acessórias, para que o empreendedor troque tempo e dinheiro gastos com burocracia por investimento, crescimento e geração de empregos."
         },
         {
-          "chunk_id": "cf17fa9b50dc5daa",
+          "chunk_id": "cf17fa9b50dc5daa_273",
           "page": 75,
           "section": "**_ROMEU ZEMA_** > PROFISSIONALIZAR A GESTÃO E A GOVERNANÇA DO TURISMO > REFORMA INSTITUCIONAL > APROXIMAR O PODER E O DINHEIRO DO CIDADÃO E REVER O PACTO FEDERATIVO > **Fortalecer a autonomia dos estados:**",
           "text": "Reequilibrar a federação brasileira, ampliando a autonomia dos estados sobre receitas, competências administrativas e capacidade legislativa, de modo que as decisões públicas sejam tomadas mais perto do cidadão, com maior responsabilidade sobre resultados, menor dependência de repasses federais e incentivo real ao desenvolvimento de todas as regiões do país."
+        }
+      ]
+    },
+    "ronaldo-caiado": {
+      "candidate_name": "Ronaldo Caiado",
+      "party": "PSD",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe a reorganização da máquina pública e a avaliação das políticas para garantir o equilíbrio fiscal sem prejudicar os mais pobres.",
+          "citations": [
+            {
+              "chunk_id": "c9f0c6dcdbc7b83b_2",
+              "literal_excerpt": "Responsabilidade fiscal será princípio moral e condição de crescimento. Não existe política social duradoura em um Estado desorganizado, nem investimento produtivo onde faltam previsibilidade e confiança."
+            }
+          ]
         },
         {
-          "chunk_id": "ef85023ed9e9a422",
+          "text": "A proposta inclui a apresentação de uma verdade sobre as contas públicas, a redução de desperdícios, a revisão de privilégios e subsídios sem resultado, a qualificação do gasto e a recuperação da capacidade de investir.",
+          "citations": [
+            {
+              "chunk_id": "c9f0c6dcdbc7b83b_2",
+              "literal_excerpt": "Vamos apresentar a verdade sobre as contas públicas, reduzir desperdícios, rever privilégios e subsídios sem resultado, qualificar o gasto e recuperar a capacidade de investir."
+            }
+          ]
+        },
+        {
+          "text": "O candidato defende a criação de um Estado profissional, digital e orientado por resultados, com a seleção de dirigentes por competência e integridade, e a estabelecimento de metas públicas.",
+          "citations": [
+            {
+              "chunk_id": "c9f0c6dcdbc7b83b_2",
+              "literal_excerpt": "O Estado brasileiro será profissional, digital e orientado por resultados. Escolheremos dirigentes por competência e integridade, estabeleceremos metas públicas, acompanharemos indicadores e cobraremos entrega."
+            }
+          ]
+        },
+        {
+          "text": "A política fiscal será implementada com transparência, responsabilidade e integridade, garantindo que todas as propostas com impacto fiscal tenham estimativa, fonte e compatibilidade com a trajetória de dívida.",
+          "citations": [
+            {
+              "chunk_id": "6ac50b0150e3f047_889",
+              "literal_excerpt": "Toda proposta com impacto fiscal terá estimativa, fonte e compatibilidade com a trajetória de dívida. Contratações, benefícios e parcerias terão transparência de beneficiário final e conflito de interesse."
+            }
+          ]
+        },
+        {
+          "text": "O candidato propõe a reorganização de receitas existentes, como recursos climáticos, contrapartidas de beneficiários indiretos, receitas de estacionamento e outorgas, recuperação de mais-valias urbanas e instrumentos de crédito, para financiamento plurianual sem aumento da carga tributária.",
+          "citations": [
+            {
+              "chunk_id": "ff9f30939de17745_488",
+              "literal_excerpt": "Enviar ao Congresso proposta de financiamento plurianual, sem novo imposto geral e sem aumento da carga tributária. Reorganizar receitas existentes, recursos climáticos, contrapartidas de beneficiários indiretos, receitas de estacionamento e outorgas, recuperação de mais-valias urbanas e instrumentos de crédito."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "c9f0c6dcdbc7b83b_2",
+          "page": 2,
+          "section": "**CARTA DE COMPROMISSO**",
+          "text": "Responsabilidade fiscal será princípio moral e condição de crescimento. Não existe política social duradoura em um Estado desorganizado, nem investimento produtivo onde faltam previsibilidade e confiança. Vamos apresentar a verdade sobre as contas públicas, reduzir desperdícios, rever privilégios e subsídios sem resultado, qualificar o gasto e recuperar a capacidade de investir. O equilíbrio não será buscado à custa dos mais pobres, mas pela reorganização da máquina, pela avaliação das políticas e pela retomada do crescimento baseado em produtividade, investimento e emprego.\n\nO Estado brasileiro será profissional, digital e orientado por resultados. Escolheremos dirigentes por competência e integridade, estabeleceremos metas públicas, acompanharemos indicadores e cobraremos entrega. O cidadão não pode continuar obrigado a peregrinar entre repartições, repetir informações que o governo já possui ou aceitar filas sem prazo e obras sem conclusão. Cada programa relevante terá responsável, cronograma, orçamento, indicador e prestação de contas.\n\nA educação será tratada como a política mais poderosa de liberdade e mobilidade social. Toda criança deverá ser alfabetizada na idade certa; toda escola deverá acompanhar o que cada estudante aprendeu; todo jovem deverá encontrar uma ponte real entre ensino, formação técnica, universidade e trabalho. A saúde preservará os princípios do SUS, mas mudará sua capacidade de entrega: cuidado preventivo, atendimento perto de casa, prontuário interoperável, fila transparente, especialista no tempo certo e hospitais remunerados por qualidade e resultado.\n\nA proteção social combinará acolhimento e emancipação. Manteremos a rede de transferência de renda para quem precisa, mas conectaremos benefícios a qualificação, cuidado infantil, inclusão produtiva, habitação, saúde e educação. A prioridade absoluta de crianças e adolescentes deixará de ser apenas uma declaração constitucional para se tornar critério de orçamento, gestão e avaliação. Mulheres, pessoas negras, idosos, pessoas com deficiência, povos indígenas, comunidades quilombolas e famílias em territórios vulneráveis terão políticas que reconheçam barreiras concretas e produzam autonomia, segurança e igualdade de oportunidades."
+        },
+        {
+          "chunk_id": "ff9f30939de17745_488",
+          "page": 56,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Propostas para 2027–2030** > **2. Política Nacional de Financiamento no primeiro ano**",
+          "text": "Enviar ao Congresso proposta de financiamento plurianual, sem novo imposto geral e sem aumento da carga tributária. Reorganizar receitas existentes, recursos climáticos, contrapartidas de beneficiários indiretos, receitas de estacionamento e outorgas, recuperação de mais-valias urbanas e instrumentos de crédito. O acesso federal será condicionado a metas públicas de qualidade, eficiência e transparência."
+        },
+        {
+          "chunk_id": "6ac50b0150e3f047_889",
+          "page": 100,
+          "section": "**IMPLEMENTAÇÃO, MONITORAMENTO E PRESTAÇÃO DE CONTAS** > **Integridade e responsabilidade fiscal**",
+          "text": "Toda proposta com impacto fiscal terá estimativa, fonte e compatibilidade com a trajetória de dívida. Contratações, benefícios e parcerias terão transparência de beneficiário final e conflito de interesse. O governo protegerá denunciantes, fortalecerá auditoria e publicará agendas de autoridades.\n\n**COMPROMISSO:** este Plano será um contrato público de resultados. O governo será avaliado não pelo número de anúncios, mas pela segurança nas ruas, aprendizagem nas escolas, tempo de atendimento, emprego, renda, infraestrutura entregue, contas organizadas e confiança recuperada."
+        },
+        {
+          "chunk_id": "cf341dbbefd9117c_665",
+          "page": 76,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > |**MODELO A SUPERAR**|**DIREÇÃO 2027–2030**| > **Princípios de execução**",
+          "text": "- Responsabilidade fiscal e valor em saúde: incorporar tecnologias com evidência, negociar preços, estimular contratos baseados em desempenho, medir desfechos, reduzir desperdícios e direcionar recursos para intervenções de maior impacto sanitário."
+        },
+        {
+          "chunk_id": "81a85e867fc44333_845",
+          "page": 94,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Governança e implementação**",
+          "text": "Toda política deverá incorporar avaliação de impacto, transparência de dados, participação social, auditoria e mecanismos de correção. Metas deverão ser ajustadas quando a linha de base oficial revelar inviabilidade técnica ou, ao contrário, oportunidade de ambição maior."
+        },
+        {
+          "chunk_id": "5ee8cebc80140f2d_756",
+          "page": 84,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > Na saúde, a prioridade será",
+          "text": "- **Integração com outras políticas públicas:** articular saúde, assistência social, educação, justiça e segurança pública."
+        }
+      ]
+    },
+    "renan-santos": {
+      "candidate_name": "Renan Santos",
+      "party": "MISSÃO",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe a desindexação de benefícios previdenciários e assistenciais do salário mínimo, corrigindo-os apenas pela inflação.",
+          "citations": [
+            {
+              "chunk_id": "3d11662ec697033a_22",
+              "literal_excerpt": "Desindexacao previdenciaria e BPC I= ass bi R$91 bi"
+            }
+          ]
+        },
+        {
+          "text": "A desvinculação dos pisos de saúde e educação da receita também é uma proposta.",
+          "citations": [
+            {
+              "chunk_id": "3d11662ec697033a_22",
+              "literal_excerpt": "Desvinculagdo satide / educa¢io/Fundeb _=CsirS 30601 RS 61 bi"
+            }
+          ]
+        },
+        {
+          "text": "A revisão do abono salarial é outra medida proposta.",
+          "citations": [
+            {
+              "chunk_id": "3d11662ec697033a_22",
+              "literal_excerpt": "Revisdo do abono salarial oars 108 bi RS 22 bi"
+            }
+          ]
+        },
+        {
+          "text": "A redução de renúncias fiscais (gastos tributários) é uma proposta para economizar R$ 1,1 trilhão até 2031.",
+          "citations": [
+            {
+              "chunk_id": "3d11662ec697033a_22",
+              "literal_excerpt": "Reducao de isencées fiscais (gastos tributérios) Tors 104i RS 38 bi"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "1799791ee5047eb0_23",
+          "page": 10,
+          "section": "**ESTADO NOVO** > **CAPÍTULO I AJUSTE FISCAL CAPÍTULO I AJUSTE FISCAL** > **PROPOSTAS E SOLUÇÕES DA MISSÃO**",
+          "text": "A essa PEC, pretendemos também adicionar uma série de medidas propostas pelo caderno _Caminhos do Desenvolvimento: Estabilizar, Crescer, Incluir_ , publicado pelo CDPP (Centro de Debates de Políticas Públicas). O documento que contou com a contribuição de mais de 50 pesquisadores e economistas sistematizou de forma coerente uma política econômica baseada em evidências, com disciplina fiscal e racionalidade institucional. Reconhecendo o valor do trabalho técnico e intelectual do CDPP, selecionamos as propostas mais interessantes e as traduzimos à realidade política de hoje e ao nosso entendimento do Brasil: a racionalização do superávit financeiro, a reforma do funcionalismo público com fim dos supersalários, mudanças nas emendas parlamentares, redução das isenções fiscais e uma nova lei complementar das finanças públicas. Essas propostas já deverão estar presentes no nosso projeto de PEC de Transição, que terá por objetivo substituir o arcabouço fiscal por um novo modelo mais inteligente.\n\nÉ fato que essa PEC será um **remédio amargo** , daí o título deste capítulo. Nossos vizinhos da Argentina, quando elegeram Javier Milei, também tiveram que optar por um remédio amargo para a crise que há décadas assolava o país. No nosso caso, também será preciso um remédio amargo para resolver a “década perdida” que começou em 2014, resultado da inconsequente política fiscal do governo Dilma. É apenas com equilíbrio fiscal que será possível realizar as demais bandeiras da nossa plataforma para o país: a destruição do crime organizado, o investimento massivo em infraestrutura e tecnologia, a desfavelização do território e da cultura, e a elevação do Brasil para a posição de uma das cinco nações mais importantes do mundo ao longo das próximas décadas.\n\nEsse primeiro capítulo detalha o remédio amargo, item por item, explicando o que pretendemos fazer para salvar a débil situação fiscal do país."
+        },
+        {
+          "chunk_id": "fdf44466f0f7fae4_20",
+          "page": 9,
+          "section": "**ESTADO NOVO** > **CAPÍTULO I AJUSTE FISCAL CAPÍTULO I AJUSTE FISCAL** > **O PROBLEMA**",
+          "text": "governo brasileiro hoje não tem dinheiro para gastar. Nosso projeto é transformar o Brasil, em 30 anos, em uma das cinco maiores potências globais. Para tal, será preciso liberar grande capacidade O de investimento que custeie projetos de infraestrutura, tecnologia de ponta, desfavelização e projeção internacional. Na prática, o risco mais imediato é o desequilíbrio das contas públicas, uma questão crônica do país que perdura desde antes do Plano Real. Após a implementação do plano, o principal instrumento de ajuste fiscal foi a elevação da carga tributária; um modelo que secou as fontes de investimento e em última instância mostrou-se incapaz de sustentar um crescimento médio anual de 6% nos gastos públicos. O resultado foi a crise do segundo governo Dilma.\n\nA solução radical para o problema foi o “Teto de Gastos” do governo Temer, que almejava limitar o crescimento dos gastos públicos e, para isso, congelou a despesa em termos reais, corrigindo só pelo IPCA, um objetivo louvável, mas repetidamente violado durante o governo Bolsonaro, até ser rompido de vez com a PEC da Transição em 2022. O “Novo Arcabouço Fiscal”, instituído desde então, voltou ao velho modelo petista de aumento da arrecadação para compensar o crescimento desenfreado das despesas.\n\n_Mas o diagnóstico dos economistas sérios é unânime: antes disso, o Brasil vai quebrar._\n\nO modelo atual favorece um ambiente de política fiscal expansionista, que aumenta a expectativa de crescimento da dívida e, portanto, dos juros, dificultando a estabilização das contas públicas. O melhor exemplo é que, enquanto o Novo Arcabouço Fiscal limita o crescimento total das despesas a 2,5% ao ano (acima da inflação), os gastos com a Previdência e Assistência Social crescem perto de 6% ao ano. No panorama atual, o déficit primário pode atingir cerca de 3% do PIB até 2036."
+        },
+        {
+          "chunk_id": "64b9c0cb054add38_84",
+          "page": 21,
+          "section": "**REFORMAS DE BASE** > Assim, o capítulo é dividido em três partes",
+          "text": "- Caminhos para o crescimento: uma série de propostas tangíveis com as quais buscamos superar esses gargalos, combinando _a expertise dos fascículos de pesquisa do Livro Amarelo e do caderno do CDPP_ . As reformas tangenciam quase todos os eixos estruturais da economia brasileira, passando por justiça tributária, legislação trabalhista, regulação financeira e governança pública;"
+        },
+        {
+          "chunk_id": "3d11662ec697033a_22",
+          "page": 10,
+          "section": "**ESTADO NOVO** > **CAPÍTULO I AJUSTE FISCAL CAPÍTULO I AJUSTE FISCAL** > **PROPOSTAS E SOLUÇÕES DA MISSÃO**",
+          "text": "O primeiro ato de um governo da Missão, na verdade a ser endereçado mesmo antes da posse, será a aprovação de uma **PEC de Transição** , como a promovida por Lula em 2022. No nosso caso, a PEC de Transição deverá utilizar como base um projeto já protocolado por nosso deputado Kim Kataguiri em 2024, a chamada “PEC do Equilíbrio Fiscal”, que promove a desindexação de benefícios previdenciários e assistenciais do salário mínimo (corrigindo-os apenas pela inflação), a desvinculação dos pisos de saúde e educação da receita, a revisão do abono salarial e a redução de renúncias fiscais (gastos tributários), com economia projetada de R$ 1,1 trilhão até 2031.\n\n<!-- Start of picture text -->\nAPEC do Equilibrio Fiscal — economia projetada por medida<br>Valores acumulados 2027-2031 e média anual, em R$ bilhdes<br>MEDIDA ECONOMIA 2027-2031 MEDIA ANUAL<br>Desindexacao previdenciaria e BPC I= ass bi R$91 bi<br>Desvinculagdo satide / educa¢io/Fundeb _=CsirS 30601 RS 61 bi<br>Revisdo do abono salarial oars 108 bi RS 22 bi<br>Reducao de isencées fiscais (gastos tributérios) Tors 104i RS 38 bi<br>Totalda PEC R$ 973 bi R$ 212 bi<br>Fonte: PEC do Equilibrio Fiscal (Dep. Kim Kataguiri, 2024).<br><!-- End of picture text -->"
+        },
+        {
+          "chunk_id": "88981f7acb7fcdc6_62",
           "page": 18,
-          "section": "**_ROMEU ZEMA_** > RETIRAR O GOVERNO DE ONDE ELE NÃO É ESSENCIAL > DESENVOLVIMENTO ECONÔMICO > DERRUBAR UM DOS JUROS MAIS ALTOS DO MUNDO > **Criar condições para a queda da taxa de juros:**",
-          "text": "Garantir a queda da curva de juros por meio de um choque fiscal para estabilizar a relação dívida/PIB, promovendo reformas e mantendo superávits primários que permitam o pagamento da dívida."
+          "section": "**ESTADO NOVO** > D > **PROPOSTAS E SOLUÇÕES DA MISSÃO**",
+          "text": "- Marco Gerencial Nacional: Instituição de um sistema de metas baseado em três famílias de indicadores: resultados setoriais (IDEB, cobertura vacinal, saneamento, crescimento econômico), integridade de gestão e eficiência fiscal. O sistema permitirá intervenções graduais do poder federal nos municípios que não cumprirem essas metas, evitando o colapso administrativo."
         },
         {
-          "chunk_id": "47c99c5cf07515e0",
-          "page": 19,
-          "section": "**_ROMEU ZEMA_** > AJUDAR AS FAMÍLIAS ENDIVIDADAS A SAIR DO ENDIVIDAMENTO > SIMPLIFICAR O EMPREENDEDORISMO E REDUZIR OS IMPOSTOS > **Assegurar uma implementação eficaz da Reforma Tributária:**",
-          "text": "Evitar que a regulamentação da Reforma Tributária replique a complexidade do sistema atual por meio de burocracias desnecessárias, regimes especiais, exceções e tratamentos favorecidos, garantindo monitoramento técnico, transparência sobre impactos setoriais e compromisso verificável de neutralidade da carga tributária."
+          "chunk_id": "1c54183cd1410727_21",
+          "page": 9,
+          "section": "**ESTADO NOVO** > **CAPÍTULO I AJUSTE FISCAL CAPÍTULO I AJUSTE FISCAL** > **O PROBLEMA**",
+          "text": "O déficit nominal do setor público consolidado atingiu R$ 1,062 trilhão, segundo informações do Banco Central. A dívida pública federal encerrou 2025 em R$ 8,635 trilhões, um crescimento de 18% em relação a 2024. A dívida bruta do governo geral atingiu 80,4% do PIB (R$ 10,44 trilhões); a IFI do Senado, em cenário sem reformas, projeta que pode atingir 100% do PIB em 2030. Apesar disso, o gasto público federal (sem juros) cresceu 16% a 17% em termos reais no quadriênio 2023–2026, uma despesa da qual apenas cerca de 10% corresponde a gastos discricionários e não indexados ao salário mínimo. As despesas obrigatórias crescem sistematicamente acima do limite de 2,5% real do arcabouço, o que significa que, sem mudanças estruturais, o Estado se torna cada vez mais incapaz de investir e o arcabouço se torna insustentável.\n\nO ajuste fiscal necessário é da ordem de **R$ 250 bilhões anuais** , segundo Mansueto de Almeida. Para realizar esse tipo de mudança, qualquer governo a partir de 2027 precisará desindexar e desvincular despesas e reformar a previdência."
+        }
+      ]
+    },
+    "pablo-marcal": {
+      "candidate_name": "Pablo Marçal",
+      "party": "PRTB",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe a redução progressiva da carga tributária sobre a produção, o investimento e a geração de empregos.",
+          "citations": [
+            {
+              "chunk_id": "38c2fb835634996a_33",
+              "literal_excerpt": "- Redução progressiva da carga tributária sobre a produção, o investimento e a geração de empregos;"
+            }
+          ]
+        },
+        {
+          "text": "O candidato defende o fortalecimento de uma âncora fiscal baseada na redução gradual da relação dívida/PIB.",
+          "citations": [
+            {
+              "chunk_id": "cca3096adb18fc01_31",
+              "literal_excerpt": "- Fortalecimento de uma âncora fiscal baseada na redução gradual da relação dívida/PIB;"
+            }
+          ]
+        },
+        {
+          "text": "O candidato visa garantir a verdadeira justiça fiscal, que consiste em administrar com responsabilidade os recursos da sociedade, permitindo que famílias e empresas prosperem, invistam e construam um futuro melhor para as próximas gerações.",
+          "citations": [
+            {
+              "chunk_id": "a223597ba11860f8_37",
+              "literal_excerpt": "A verdadeira justiça fiscal consiste em administrar com responsabilidade os recursos da sociedade, permitindo que famílias e empresas prosperem, invistam e construam um futuro melhor para as próximas gerações."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "97ffc47214d672fd_64",
+          "page": 20,
+          "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES** > **MISSÃO 3:** Reconstruir o governo brasileiro > **Compras Públicas**",
+          "text": "Digitalizar 100% dos serviços Lançar o Programa de Marketplace nacional de compras federais Desestatização Prioritária governamentais Imposto de Renda eletrônico Profissionalizar gestão das estatais IA para combate a fraudes em automático para gerar valor ao ativo e lançar licitações abertura de capital Sistema Único de Informação Contração de executivos do **Governo Itinerante** mercado com comprovada **Desburocratização** experiência corporativa – fim do Levar a administração federal para compadrio nas indicações todas regiões do país Mutirão anual de revogação de Conselhos com maioria Presidente e ministros em normas obsoletas independente movimento em cada região do país Normas somente serão editadas **Reforma Tributária** por quadrimestre se outra for revogada – One in, one out **Tripé Econômico** Garantir simplificação do modelo Portal Único de Licenças Redução da carga tributária Câmbio flutuante **Licenciamento** Responsabilidade fiscal Aprovação tácita para processos Metas para conter a inflação sem manifestação do Estado"
+        },
+        {
+          "chunk_id": "3a7d14270c98beca_30",
+          "page": 14,
+          "section": "**MARÇAL PRESIDENTE** > **RESPONSABILIDADE FISCAL** > **RESPONSABILIDADE FISCAL. COMPROMISSO COM AS FUTURAS GERAÇÕES**",
+          "text": "Não existe prosperidade duradoura sem responsabilidade fiscal.\n\nO Governo terá como princípio o respeito ao dinheiro do contribuinte, a sustentabilidade das contas públicas e a construção de um ambiente econômico estável capaz de gerar crescimento, empregos, investimentos e aumento do poder de compra das famílias brasileiras.\n\nValorizamos o trabalhador brasileiro que se empenha em trazer o sustento para sua família através do seu suor, de modo que definiremos e manteremos o valor do salário mínimo como o melhor da América do Sul."
+        },
+        {
+          "chunk_id": "fdf11f8c92769b8d_21",
+          "page": 10,
+          "section": "**MARÇAL PRESIDENTE** > **POTÊNCIA PARA LIDERAR. CAPACIDADE PARA PROSPERAR** > © MUNDO ESTA MUDANDO",
+          "text": "O CAMINHO Y= Responsabilidade FP} Liberdade - Ambiente de negécios - E CLARO **a** toll fiscal i,7 econdmica SS’ simples e previsivel\n\n(2, Investimento em pessoas, _J}_A}__Infraestrutura moderna Q Empresatiagao e cultura Slee{GIP tecnologia e inovacao AMIN= eintegrada Uacam) de produtividade"
+        },
+        {
+          "chunk_id": "38c2fb835634996a_33",
+          "page": 14,
+          "section": "**MARÇAL PRESIDENTE** > O nosso compromisso é garantir",
+          "text": "- Redução progressiva da carga tributária sobre a produção, o investimento e a geração de empregos;"
+        },
+        {
+          "chunk_id": "cca3096adb18fc01_31",
+          "page": 14,
+          "section": "**MARÇAL PRESIDENTE** > O nosso compromisso é garantir",
+          "text": "- Fortalecimento de uma âncora fiscal baseada na redução gradual da relação dívida/PIB;"
+        },
+        {
+          "chunk_id": "a223597ba11860f8_37",
+          "page": 14,
+          "section": "**MARÇAL PRESIDENTE** > O nosso compromisso é garantir",
+          "text": "A verdadeira justiça fiscal consiste em administrar com responsabilidade os recursos da sociedade, permitindo que famílias e empresas prosperem, invistam e construam um futuro melhor para as próximas gerações."
+        }
+      ]
+    },
+    "leonardo-avalanche": {
+      "candidate_name": "Leonardo Avalanche",
+      "party": "PRTB",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe a implementação de um imposto único de 3,5% para substituir a complexa estrutura tributária atual, que inclui diversos impostos como ICMS, ISS, IPI, PIS, Cofins, entre outros.",
+          "citations": [
+            {
+              "chunk_id": "34c048981ce49491_5",
+              "literal_excerpt": "um imposto único de 3,5% pra tudo — simples, transparente, sem letra miúda."
+            }
+          ]
+        },
+        {
+          "text": "A proposta visa reduzir a carga tributária para o consumidor, com a estimativa de que um carro popular que custa R$ 100 mil hoje passaria a custar cerca de R$ 51.750 com o imposto único de 3,5%.",
+          "citations": [
+            {
+              "chunk_id": "34c048981ce49491_5",
+              "literal_excerpt": "Com o imposto único de 3,5%, esse mesmo carro passaria a custar cerca de R$ 51.750 — uma economia de mais de R$ 48 mil, quase metade do preço de hoje."
+            }
+          ]
+        },
+        {
+          "text": "A proposta também visa beneficiar o pequeno empresário, que enfrenta a mesma avalanche tributária do grande, mas sem a estrutura necessária para lidar com ela, reduzindo a alíquota de imposto para 3,5% para todos os empresários, independentemente do porte.",
+          "citations": [
+            {
+              "chunk_id": "51c6d567fa1e9c08_9",
+              "literal_excerpt": "A reforma tributária do governo atual promete simplificar, mas ainda assim vai cobrar do empresário uma alíquota que pode chegar a quase 27% a partir de 2027 — continuando a exigir profissional especializado só pra entender quanto se paga. No nosso governo, isso acaba: vira 3,5% pra todo empresário, do pequeno ao grande, sem exceção, sem departamento fiscal, sem letra miúda."
+            }
+          ]
+        },
+        {
+          "text": "A proposta visa aumentar a arrecadação fiscal, estimulando a formalização de negócios e a redução da sonegação, com a previsão de que a arrecadação nacional triplicará.",
+          "citations": [
+            {
+              "chunk_id": "795b99c78c0c266a_6",
+              "literal_excerpt": "É isso que muda com o imposto único: o trabalhador e o pequeno empresário, que hoje pagam o equivalente a quase 50% embutido em tudo que compram, passam a pagar só 3,5% — uma redução drástica, sentida positivamente no bolso todos os dias. E as grandes empresas passam a ter, pela primeira vez, um imposto simples e justo pra pagar — cobrado direto na fonte, sem burocracia, sem necessidade de estrutura complexa pra lidar com ele. Cobrado assim, direto na fonte, ninguém mais vai conseguir sonegar: nem grande empresa, nem ninguém. Todos passam a pagar o mesmo imposto justo. É esse fim da sonegação que faz a arrecadação nacional triplicar — permitindo mais investimento em saúde, segurança e infraestrutura pra todo brasileiro, sem tirar nada a mais de quem já pagava em dia."
+            }
+          ]
+        },
+        {
+          "text": "A proposta visa atrair investimentos estrangeiros, reverter o fluxo de brasileiros que fogem da carga tributária, e reforçar a competitividade do Brasil no cenário internacional.",
+          "citations": [
+            {
+              "chunk_id": "9c9c4e70c3b002ae_12",
+              "literal_excerpt": "Com um imposto único de 3,5%, essa lógica se inverte por completo. O empresário brasileiro que hoje monta fábrica em Ciudad del Este ou abre escritório no Paraguai deixa de ter motivo pra sair — porque o Brasil passa a oferecer, dentro de casa, uma carga tributária ainda mais competitiva do que a que ele foi buscar fora. E não param aí os efeitos: multinacionais americanas, europeias e asiáticas que hoje avaliam o Brasil como um mercado atrativo, mas tributariamente hostil, passam a ter um motivo concreto pra instalar fábrica, centro de distribuição ou sede regional aqui — trazendo capital estrangeiro, tecnologia e emprego direto pro país."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "34c048981ce49491_5",
+          "page": 4,
+          "section": "**Imposto Único de 3,5%**",
+          "text": "_Simplicidade tributária e mais poder de compra pra todo brasileiro_\n\n**Chega dessa avalanche de impostos escondidos. Um imposto único de 3,5% pra tudo — simples, transparente, sem letra miúda.**\n\nNossa proposta é reduzir toda essa avalanche de impostos que pesa sobre o brasileiro pra uma alíquota única de **3,5%** . Nada de ICMS, ISS, PIS, Cofins, IPI, INSS, Imposto de Renda separados — um imposto só, pra tudo.\n\n**Na prática:** hoje, em boa parte do que você compra, quase metade do preço já é imposto. Um carro popular que custa **R$ 100 mil** tem cerca de **50% só de imposto embutido** (IPI, ICMS, PIS, Cofins etc) — segundo consultoria especializada no setor automotivo, de cada R$ 100 mil pagos por um carro, metade vai direto pro governo. Com o imposto único de 3,5%, esse mesmo carro passaria a custar cerca de **R$ 51.750** — uma economia de mais de R$ 48 mil, quase metade do preço de hoje.\n\n**Os tributos que hoje compõem essa avalanche:** ICMS, ISS, IPI, PIS, Cofins, IOF, IRPJ, CSLL, IRPF, INSS (patronal e do trabalhador), IPVA, ITBI, ITCMD e Imposto de Importação, entre outras taxas setoriais. Nenhum outro sistema tributário do mundo desenvolvido concentra tantos tributos simultâneos sobre a mesma cadeia produtiva."
+        },
+        {
+          "chunk_id": "1622c628dc6cc616_10",
+          "page": 5,
+          "section": "**Imposto Único de 3,5%** > **Comparação internacional — carga tributária**",
+          "text": "|**País**<br>Brasil (atual)|**Carga tributária**<br>33% a 34% do PIB|**Estrutura**<br>Múltiplos tributos federais, estaduais<br>e municipais|\n|---|---|---|\n|Estados Unidos|Federal empresas: 21% · Estadual:<br>0-12% · Vendas: 7-8% (média)|Sistema federal segmentado por<br>estado|\n|Paraguai|Modelo \"10-10-10\": 10% IRE, 10% IVA,<br>10% IRPF|Sistema simplificado, alíquota única<br>por categoria|\n|**Brasil**<br>**(proposta**<br>**Avalanche)**|**3,5% único**|**Um**<br>**único**<br>**tributo,**<br>**sem**<br>**sobreposição**|"
+        },
+        {
+          "chunk_id": "51c6d567fa1e9c08_9",
+          "page": 5,
+          "section": "**Imposto Único de 3,5%** > compra o dobro. **Viver no Brasil, com o mesmo dinheiro no bolso, dobra o poder de compra de quem mora aqui.**",
+          "text": "**Pra quem empreende — a mudança que reabre o Brasil pra quem quer trabalhar:** hoje, o pequeno empresário enfrenta a mesma avalanche tributária do grande, só que sem a mesma estrutura pra lidar com ela — sem departamento jurídico, sem contador especializado, sem planejamento fiscal sofisticado. É o pequeno negócio, o microempreendedor, o prestador de serviço autônomo, quem mais sente o peso de um sistema desenhado pra quem tem estrutura pra navegar nele. A reforma tributária do governo atual promete simplificar, mas ainda assim vai cobrar do empresário uma alíquota que pode chegar a quase 27% a partir de 2027 — continuando a exigir profissional especializado só pra entender quanto se paga. No nosso governo, isso acaba: vira **3,5% pra todo empresário** , do pequeno ao grande, sem exceção, sem departamento fiscal, sem letra miúda. Além disso, contratar um funcionário custa hoje muito mais do que o salário que ele recebe — o INSS patronal, sozinho, representa 20% adicionais sobre a folha de pagamento. Com a substituição desse encargo pelo imposto único, o custo total de contratação cai de forma expressiva, permitindo tanto abrir mais vagas formais quanto pagar salários mais competitivos pra quem já trabalha na empresa. Empreender no Brasil deixa de ser um exercício de sobrevivência tributária e passa a ser, de novo, sobre construir um negócio."
+        },
+        {
+          "chunk_id": "464edd444148d13d_2",
+          "page": 2,
+          "section": "**APRESENTAÇÃO** > **Um Compromisso com o Brasil**",
+          "text": "O Brasil atravessa um momento decisivo de sua história. País de dimensão continental, de riqueza natural extraordinária e de um povo reconhecido mundialmente pela capacidade de trabalho e superação, o Brasil segue, ainda assim, aquém do que sua grandeza permite. Falta ao país aquilo que nenhuma nação verdadeiramente desenvolvida abre mão: **planejamento sério, execução responsável e compromisso genuíno** com quem trabalha, produz e sustenta a nação todos os dias.\n\nEste Plano de Governo nasce do reconhecimento da distância entre o potencial brasileiro e a realidade vivida por milhões de famílias. Cada proposta aqui reunida faz parte de um mesmo projeto de reconstrução nacional, que trata com a mesma seriedade a segurança pública, a economia, a educação, a saúde, a proteção à mulher e à criança, a defesa nacional e o meio ambiente.\n\nAs dezenove propostas reunidas neste documento foram construídas a partir de estudo técnico, de experiência internacional já comprovada e da escuta direta das principais demandas da sociedade brasileira. Cada uma delas representa um compromisso concreto: **transformar diagnóstico em ação, e ação em resultado mensurável** para o povo brasileiro.\n\nGovernar o Brasil exige mais do que boa intenção — exige método, disciplina, coragem institucional e, acima de tudo, responsabilidade com o mandato que se pretende exercer. É esse o espírito que orienta cada página deste documento, construído e assumido em conjunto com o Partido Renovador Trabalhista Brasileiro (PRTB).\n\nEsse compromisso se sustenta sobre três pilares que atravessam a história do nosso povo e continuam vivos em cada família brasileira: **Deus, pátria e família** . É a fé que sustenta o brasileiro nos momentos mais difíceis, é o amor à pátria que nos une diante das diferenças, e é a família que forma o caráter de cada geração. Nenhum projeto de governo é sério se não parte desses valores.\n\nO Brasil é diverso em região, em crença, em opinião — mas somos, antes de tudo, um só povo e uma só nação. É esse espírito de unidade, acima de qualquer divisão, que este plano de governo busca representar: um Brasil que se reconstrói junto, sem deixar ninguém pra trás."
+        },
+        {
+          "chunk_id": "795b99c78c0c266a_6",
+          "page": 4,
+          "section": "**Imposto Único de 3,5%**",
+          "text": "**Quem sustenta essa arrecadação hoje:** a arrecadação federal de aproximadamente R$ 2,9 trilhões em 2025 vem, em sua maior parte, do bolso de quem não tem como escapar do imposto — o trabalhador comum e o pequeno empresário, que pagam na hora, sem brecha, todo santo dia. As grandes empresas, por outro lado, operam dentro de um dos sistemas tributários mais pesados do mundo, e por isso recorrem a planejamento tributário, estruturas jurídicas complexas e mecanismos legais de postergação pra reduzir sua carga efetiva — um comportamento racional diante de um sistema que cobra demais e complica de propósito. Isso significa que os R$ 2,9 trilhões arrecadados em 2025 foram sustentados, na maior parte, por quem menos tem estrutura pra driblar o imposto. É isso que muda com o imposto único: o trabalhador e o pequeno empresário, que hoje pagam o equivalente a quase 50% embutido em tudo que compram, passam a pagar só 3,5% — uma redução drástica, sentida positivamente no bolso todos os dias. E as grandes empresas passam a ter, pela primeira vez, um imposto simples e justo pra pagar — cobrado direto na fonte, sem burocracia, sem necessidade de estrutura complexa pra lidar com ele. Cobrado assim, direto na fonte, **ninguém mais vai conseguir sonegar: nem grande empresa, nem ninguém. Todos passam a pagar o mesmo imposto justo.** É esse fim da sonegação que faz a arrecadação nacional **triplicar** — permitindo mais investimento em saúde, segurança e infraestrutura pra todo brasileiro, sem tirar nada a mais de quem já pagava em dia."
+        },
+        {
+          "chunk_id": "9c9c4e70c3b002ae_12",
+          "page": 6,
+          "section": "**Imposto Único de 3,5%** > **Comparação internacional — carga tributária**",
+          "text": "**pedidos de residência** de brasileiros fugindo da carga tributária do próprio país. Esse movimento não é hipotético: é um fenômeno real, documentado e crescente, que hoje tira do Brasil empregos, arrecadação futura e capacidade produtiva — tudo isso rumo à fronteira. Com um imposto único de 3,5%, essa lógica se inverte por completo. O empresário brasileiro que hoje monta fábrica em Ciudad del Este ou abre escritório no Paraguai deixa de ter motivo pra sair — porque o Brasil passa a oferecer, dentro de casa, uma carga tributária ainda mais competitiva do que a que ele foi buscar fora. E não param aí os efeitos: multinacionais americanas, europeias e asiáticas que hoje avaliam o Brasil como um mercado atrativo, mas tributariamente hostil, passam a ter um motivo concreto pra instalar fábrica, centro de distribuição ou sede regional aqui — trazendo capital estrangeiro, tecnologia e emprego direto pro país. O resultado esperado é duplo: **o dinheiro e as empresas brasileiras que fugiram voltam pra casa, e o capital internacional que nunca veio passa a ver o Brasil como porta de entrada, não como risco tributário.**\n\n**Por que funciona:** um imposto único, simples e cobrado na fonte elimina a lógica da sonegação, unifica a base tributária nacional e reposiciona o Brasil entre os países mais competitivos do mundo para se investir e empreender. Quando o imposto é simples e baixo, ninguém tem motivo pra sonegar — não sobra mais brecha estrutural pra escapar dele. A economia gira mais rápido, o consumo aumenta, mais gente formaliza negócio, e tudo isso gera mais arrecadação com menos peso sobre quem trabalha. Menos imposto embutido significa preços mais baixos, mais dinheiro circulando e menos sonegação — porque fica mais barato pagar do que fugir do fisco. **Simplicidade gera arrecadação, não o contrário.**"
+        }
+      ]
+    },
+    "clariana-barao": {
+      "candidate_name": "Clariana Barão",
+      "party": "CIDADANIA",
+      "covered": false,
+      "statements": [],
+      "sources": []
+    },
+    "edmilson-costa": {
+      "candidate_name": "Edmilson Costa",
+      "party": "PCB",
+      "covered": true,
+      "statements": [
+        {
+          "text": "Criação da Lei de Responsabilidade Social, que assegure recursos para educação, saúde, saneamento, programas sociais e investimentos públicos.",
+          "citations": [
+            {
+              "chunk_id": "412f58e968cfd938_31",
+              "literal_excerpt": "Criação da Lei de Responsabilidade Social, que assegure recursos para educação, saúde, saneamento, programas sociais e investimentos públicos."
+            }
+          ]
+        },
+        {
+          "text": "Reestruturação da dívida interna a partir da criação de uma Comissão Especial para analisar todo o processo de constituição da dívida, bem como suspensão do pagamento dos juros pelo período em estiver sendo realizada a investigação.",
+          "citations": [
+            {
+              "chunk_id": "412f58e968cfd938_31",
+              "literal_excerpt": "Reestruturação da dívida interna a partir da criação de uma Comissão Especial para analisar todo o processo de constituição da dívida, bem como suspensão do pagamento dos juros pelo período em estiver sendo realizada a investigação."
+            }
+          ]
+        },
+        {
+          "text": "Reforma tributária com redução da tributação sobre o consumo, cobrança progressiva de impostos, de acordo com o rendimento de cada contribuinte, além da criação de um imposto especial sobre lucros e dividendos, grandes fortunas, transações financeiras e heranças.",
+          "citations": [
+            {
+              "chunk_id": "412f58e968cfd938_31",
+              "literal_excerpt": "Reforma tributária : redução da tributação sobre o consumo, com cobrança progressiva de impostos, de acordo com o rendimento de cada contribuinte, além da criação de um imposto especial sobre lucros e dividendos, grandes fortunas, transações financeiras e heranças."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "412f58e968cfd938_31",
+          "page": 13,
+          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **16 – Uma política econômica anticapitalista**",
+          "text": "**Revogação de todas as contrarreformas neoliberais** , como a previdenciária e a trabalhista e do Arcabouço Fiscal, bem como da autonomia do Banco Central. Fim das terceirizações, das privatizações e de todas as flexibilizações legais e tributárias em favor dos grandes capitalistas. Revogação de todos os cortes orçamentários nos setores de interesse social. **Criação da Lei de Responsabilidade Social** , que assegure recursos para educação, saúde, saneamento, programas sociais e investimentos públicos. Revogação da Lei de Responsabilidade Fiscal. Restrição dos privilégios e vencimentos dos altos mandatários dos poderes civis e militares. Reestatização das empresas estratégicas, com a adoção de uma política de massivos investimentos públicos e ensino técnico de qualidade, visando a ampliação dos setores de tecnologia/informática e telecomunicações, com vistas à criação de empregos. Reestruturação da dívida interna a partir da criação de uma Comissão Especial para analisar todo o processo de constituição da dívida, bem como suspensão do pagamento dos juros pelo período em estiver sendo realizada a investigação. Recuperar as prerrogativas do BNDES como\n\ninstrumento financiador do governo e supridor das necessidades de liquidez da economia. **Reforma tributária** : redução da tributação sobre o consumo, com cobrança progressiva de impostos, de acordo com o rendimento de cada contribuinte, além da criação de um imposto especial sobre lucros e dividendos, grandes fortunas, transações financeiras e heranças."
+        },
+        {
+          "chunk_id": "18b10239539683e2_7",
+          "page": 4,
+          "section": "**2. NA ECONOMIA:**",
+          "text": "A segunda grande transformação a ser realizada pelo governo do Poder Popular será a nacionalização, o controle público e a estatização do sistema monetário e financeiro. Criaremos ainda o _Banco dos Trabalhadores_ , que será responsável pela gestão dos fundos previdenciários e de seguridade social dos trabalhadores e das trabalhadoras. A dívida pública será reestruturada e seu passivo será substituído por títulos de longo prazo. Também será criada uma Comissão Especial para investigar a origem da dívida e, durante o período de investigação, serão suspensos os pagamentos dos juros e amortizações da dívida.\n\nAs empresas estratégicas privatizadas serão retomadas para o patrimônio público, será investigado todo o processo de privatizações, com a punição dos responsáveis por adoção de medidas ilícitas, através da criação de uma comissão da verdade das privatizações. O governo popular retomará o controle do câmbio e do comércio exterior e realizará uma reforma tributária com impostos progressivos, com isenção do imposto de renda para quem ganha até 1 salário-mínimo do Dieese. Será desenvolvida uma nova política industrial, com estímulo à introdução dos ramos constitutivos das fronteiras tecnológicas.\n\nAgiremos para promover a revogação do Arcabouço Fiscal, da Lei de Responsabilidade Fiscal, da Lei das Estatais (13.303/2016), a retomada do Banco Central (fim da autonomia), desmontando todo fiscalismo e arcabouço jurídico e institucional neoliberal\n\nque trava os investimentos sociais. Faremos uma reestruturação tanto no Conselho Monetário Nacional quanto na diretoria do Banco Central. Ampliaremos o CNM com representações das centrais sindicais, Contraf, BNDES, Cofecon e Dieese. A diretoria do Banco Central será composta por representantes dos trabalhadores do Bacen junto com pessoas indicadas pelas centrais sindicais, pelas entidades dos bancários, Cofecon e pelo Dieese."
+        },
+        {
+          "chunk_id": "827b8a4afa24ef4b_32",
+          "page": 14,
+          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **<mark>17 – Direitos Sociais e Trabalhistas, Previdência e Assistência Social</mark>**",
+          "text": "<mark>Recuperação gradual do poder de compra dos salários, especialmente do salário-mínimo, visando alcançar o piso do salário-mínimo do Dieese. Garantia do direito ao trabalho para todos, com redução da jornada de trabalho para 30 horas sem redução de salário e o fim da escala 6x1. Expansão da previdência pública para a universalidade, com a garantia da cobertura de aposentadorias, pensões e benefícios para todos e todas. Ampliação dos serviços de assistência para a infância, com o fortalecimento e a expansão dos conselhos tutelares, creches e orfanatos, o incentivo à adoção e o combate à exploração do trabalho infantil. Maior atenção aos adolescentes e adultos, com o fortalecimento e a expansão dos Caps e dos abrigos para pessoas em condição de rua, para mulheres vítimas de violência, além de abrigos e de serviço de acompanhamento para idosos e idosas. Será reforçado e ampliado o seguro-desemprego e garantido o provimento de auxílios emergenciais e outras formas de cobertura para situações de vulnerabilidade.</mark>"
+        },
+        {
+          "chunk_id": "7639349fce5c4252_15",
+          "page": 8,
+          "section": "**2. NA ECONOMIA:** > **5. NAS RELAÇÕES INTERNACIONAIS:**",
+          "text": "A quinta das grandes transformações do governo do poder popular vai afirmar o internacionalismo e a autodeterminação dos povos. Diante da atual agressividade do imperialismo, o governo do poder popular fortalecerá todos os processos de integração, tanto regionais quanto internacionais, reafirmará a soberania dos povos e prestará ativa solidariedade a Cuba, Palestina, Venezuela, Irã, Saara Ocidental e todos os povos em luta contra o imperialismo. O governo do poder popular atuará visando a construção de uma nova ordem internacional, baseada na cooperação, na autodeterminação dos povos, no internacionalismo proletário, na paz entre as nações, e nas relações mutuamente vantajosos entre todas os países, com a promoção de esforços no sentido da criação de espaços comuns de integração voltados a estreitar os vínculos econômicos, sociais, culturais e de comunicação entre os povos da América Latina, a partir do fortalecimento de iniciativas como a ALBA e UNASUL. O governo do poder popular atuará visando a construção de uma nova ordem internacional, baseada na cooperação, na paz entre as nações, e nas relações mutuamente vantajosos entre todas os países. Propomos a realização de parcerias comerciais estratégicas priorizando o desenvolvimento industrial e tecnológico, assim como a retenção das riquezas e lucros em nosso país."
+        },
+        {
+          "chunk_id": "2a68f512abd2b6bc_3",
+          "page": 3,
+          "section": "**Construir o Poder Popular, rumo ao Socialismo** > **Introdução**",
+          "text": "Todos os problemas que o nosso país está vivendo têm responsáveis: os milionários e poderosos nacionais e internacionais. Esses milionários e poderosos têm nome: são empresários industriais, comerciais e de serviços, os banqueiros, especuladores, os latifundiários, os grandes proprietários do agronegócio, do ensino e da saúde privada, as multinacionais, enfim, as classes dominantes que saqueiam o fundo público e aprofundam a superexploração dos trabalhadores e das trabalhadoras. Mesmo diante da crise social que o país vive, esses ricos e poderosos querem avançar ainda mais sobre os direitos da classe trabalhadora, mediante a desumana política neoliberal, o arcabouço fiscal e corte nos gastos públicos para privilegiar os grupos dominantes e isolar a esquerda da disputa política.\n\nPor isso, é hora de mudar de verdade. Esse tipo de democracia viciada, onde a maioria social é transformada em minoria parlamentar, não nos interessa, porque é a democracia dos milionários e poderosos, onde as decisões tomadas pelos governos representam um ataque aos interesses populares. O sistema partidário brasileiro não representa a imensa maioria do povo brasileiro. Trata-se de um sistema viciado, no qual as eleições são definidas pelo poder econômico, os candidatos se elegem prometendo mundos e fundos para a população e, quando chegam ao poder, governam para a burguesia, esquecem as promessas do passado, ignoram as necessidades do povo e vão se enriquecer com o dinheiro público - mantendo assim um sistema apodrecido, antipopular e antinacional.\n\nNessa perspectiva, a candidatura do PCB propõe um novo caminho para o Brasil, colocando um conjunto de questões para debate na sociedade. Nosso objetivo é romper com a velha ordem oligárquica, excludente e subordinada ao capital internacional que marca a sociedade brasileira, inaugurando um novo tempo político, econômico e social, fundado na soberania popular e na autodeterminação nacional. Essa revolução política, econômica e social se materializa em **cinco grandes transformações estruturais** , capazes de mudar concretamente a vida do povo brasileiro."
+        },
+        {
+          "chunk_id": "7478f763640091e8_2",
+          "page": 2,
+          "section": "**Construir o Poder Popular, rumo ao Socialismo** > **Introdução**",
+          "text": "B) Nosso programa busca atingir objetivos políticos, econômicos e sociais. Dentre eles, desenvolvemos a luta permanente contra o imperialismo e a solidariedade militante a Cuba, à Palestina, ao povo do Irã, da Venezuela e todos os povos que enfrentam a velha ordem imperial e defendem sua soberania e autodeterminação. Defendemos o fim dos monopólios nas comunicações; a estatização das áreas estratégicas da economia e dos setores produtores de bens necessários à vida, como água, energia, saneamento etc.; a proteção ao meio ambiente; um amplo programa de moradia popular digna; o combate às opressões e a todo e qualquer tipo de discriminação e preconceito.\n\nC) Propomos reformas estruturais nas áreas sociais e do mundo do trabalho, com a implantação da jornada de 30 horas semanais sem redução salarial e o fim da escala 6x1; a revogação das contrarreformas que tanto prejuízos trazem à vida do povo trabalhador brasileiro; a reforma agrária popular; a recomposição do poder de compra de trabalhadores e trabalhadoras através do salário-mínimo necessário (de acordo com dados do Dieese); o fim do arcabouço fiscal; saúde, transporte coletivo e educação 100% públicos e de qualidade para todos e todas; adoção de uma lei de responsabilidade social para garantir recursos à implementação de políticas sociais voltadas a atender as reais necessidades da população.\n\nNo Brasil, milhões de famílias enfrentam diariamente os baixos salários, moram em habitações precárias, em favelas e cortiços, enfrentam um transporte caótico, saneamento precário, saúde degradante e serviços públicos que não chegam para todos. Enquanto isso, os banqueiros e grandes empresários continuam acumulando lucros gigantescos às custas do povo trabalhador. É por isso que o PCB apresenta uma alternativa revolucionária: **a construção do Poder Popular para transformar radicalmente o Brasil na perspectiva socialista** , visando devolver o país ao seu verdadeiro dono - **o povo trabalhador brasileiro** . Esta campanha nasce da necessidade urgente de transformar o Brasil por dentro, com coragem, com intensa participação popular, com a adoção de iniciativas que estimulem mecanismos de democracia direta nos bairros, locais de trabalho, locais de estudo e territórios."
+        }
+      ]
+    },
+    "hertz-dias": {
+      "candidate_name": "Hertz Dias",
+      "party": "PSTU",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe uma tributação fortemente progressiva sobre lucros empresariais e a ampliação da taxação sobre remessas de capital ao exterior, visando impedir a evasão de recursos produzidos no país.",
+          "citations": [
+            {
+              "chunk_id": "f1cd7c2159037098_48",
+              "literal_excerpt": "Limitação em 25% da distribuição de dividendos das grandes empresas privadas remanescentes, com reinvestimento obrigatório do excedente produtivo no território nacional."
+            },
+            {
+              "chunk_id": "b3cbafa0e6d06bd8_9",
+              "literal_excerpt": "É necessário expropriar as empresas estratégicas que acumulam bilhões ou dezenas de bilhões de reais em setores diretamente dependentes de recursos naturais como mineração, petróleo e energia."
+            }
+          ]
+        },
+        {
+          "text": "A proposta inclui a criação de fundos públicos de investimento produtivo, abastecidos pelos excedentes das empresas expropriadas, voltados à industrialização, inovação tecnológica e expansão da infraestrutura nacional.",
+          "citations": [
+            {
+              "chunk_id": "f1cd7c2159037098_48",
+              "literal_excerpt": "Criação de fundos públicos de investimento produtivo, abastecidos pelos excedentes das empresas expropriadas, e não por impostos, voltados à industrialização, inovação tecnológica e expansão da infraestrutura nacional organicamente associados a todas as universidades e institutos públicos de pesquisa e desenvolvimento."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "58b415cac4b2a0d9_6",
+          "page": 4,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Enfrentar os capitalistas e o imperialismo em defesa da soberania nacional > ENQUANTO A EXTREMA DIREITA ARTICULA ATAQUE COM TRUMP, PT NÃO É CONTRA O IMPERIALISMO",
+          "text": "A candidatura de Flávio Bolsonaro, assim como as outras alternativas de extrema direita, tem como projeto acelerar essa entrega do país. Flávio Bolsonaro, junto com sua família, articulou o tarifaço contra o Brasil em Washington, pediu ajuda a Trump nas eleições e chegou ao cúmulo de oferecer uma equipe de transição com o governo estadunidense caso vença as eleições. Ou seja, numa ação sem precedentes, ofereceu entregar formalmente a administração do Brasil a uma potência estrangeira imperialista. Ele não quer só aprofundar a dominação imperialista no Brasil, mas passar formalmente a administração do país às mãos do imperialismo.\n\nSeu programa é, desta forma, a entrega do Brasil aos EUA, sem abrir mão de um projeto autoritário que caracteriza o bolsonarismo.\n\nMas também é preciso dizer a verdade: o governo Lula não representa uma alternativa para romper com esse sistema. Apesar do discurso social, governa em aliança com grandes empresários, bancos, o grande agronegócio e centrão, mantendo a total submissão do país à rapina imperialista. Mantém o arcabouço fiscal e a agiotagem escandalosa do pagamento da dívida, preserva os lucros dos bilionários, concede subsídios às multinacionais e submete o país às exigências do imperialismo. Administra, assim, a crise do capitalismo brasileiro e a tremenda decadência do país sem enfrentar suas causas estruturais.\n\n**03**\n\nEnquanto o bolsonarismo promete entregar o Brasil aos EUA, o governo Lula negocia com Trump, como na questão das terras raras, mas mantém um leque de possibilidades para negociar nossas riquezas com outras potências, abrindo mão da soberania. Como o decadente imperialismo europeu, como vimos recentemente com o acordo Mercosul e União Europeia, em que o país acessa o mercado europeu com produtos primários, e se abre aos automóveis e demais produtos de alto valor agregado de países como Alemanha e França. Ou mesmo a China, uma potência em ascensão que avança sobre parte cada vez maior de nossa economia."
+        },
+        {
+          "chunk_id": "520125f16c06dbcf_49",
+          "page": 27,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > O financiamento do plano dos trabalhadores",
+          "text": "O financiamento dessas medidas se dá ao interromper os mecanismos pelos quais a riqueza produzida é apropriada por uma minoria.\n\nTributação fortemente progressiva sobre lucros empresariais e taxação ampliada sobre remessas de capital ao exterior, impedindo a evasão do excedente produzido pelos trabalhadores brasileiros.\n\nImposto progressivo sobre as verdadeiras grandes fortunas, o topo da pirâmide, os que possuem de R$ 1 bilhão para cima.\n\nFim dos benefícios fiscais e tributários às grandes empresas\n\nIsenção de ir até dez salários mínimos, atualizando a tabela à 1996, a partir de quando deixou de ser corrigida pela inflação, fazendo cada vez mais pobres pagarem ir. A partir daí, alíquotas progressivas.\n\nCobrança da dívida ativa das grandes empresas com a União (entre elas, Vale, JBS, Coca-Cola, Raízen, Gerdau e tantas outras), sob pena de expropriação. A soma da dívida das grandes empresas ultrapassa R$ 1 trilhão, grande parte com INSS e FGTS.\n\nProibição das Bets, expropriação de seu capital e de seus proprietários e sua reversão a um fundo público de saúde para o tratamento de ludopatia, com a\n\n**26**\n\nproibição aos bancos de realizarem transações financeiras a essas empresas.\n\nSuspensão do pagamento da dívida pública aos grandes investidores e auditoria Fim a Lei de Responsabilidade Fiscal\n\nA estatização do sistema financeiro e centralização do crédito em um banco único é essencial para planejar a economia e garantir o controle de capitais.\n\nO controle do sistema financeiro não aparece aqui como uma escolha isolada, mas como consequência necessária do enfrentamento com os mecanismos que bloqueiam o financiamento das demandas sociais."
+        },
+        {
+          "chunk_id": "1f21b1398f4eedbc_54",
+          "page": 30,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Por um governo socialista da classe trabalhadora e dos povos originários, quilombolas, mulheres e juventude pobre e negra, sem capitalistas",
+          "text": "Quando ocorre o contrário, como ocorre hoje, quando a luta passa a servir à governabilidade, à eleição de parlamentares, ao parlamento e à administração do Estado burguês, a mobilização é contida, a ação direta é desorganizada e as organizações da classe são adaptadas à ordem existente.\n\n**29**\n\nFoi esse o caminho seguido pelo PT e que está sendo seguido pelo PSOL. O PT surgiu apoiado nas grandes greves operárias e mobilizações que enfrentaram a ditadura militar e colocaram milhões de trabalhadores em cena. Mesmo sem uma estratégia revolucionária consequente, expressava, de maneira contraditória, a entrada da classe trabalhadora como sujeito político nacional. Não por acaso, nas greves do abc ecoava a palavra de ordem: “Lutar, vencer, operários no poder!”.\n\nMas, ao adotar a colaboração de classes e a administração do capitalismo brasileiro em acordo com a burguesia nacional e os imperialismos, o PT transformou-se de possível ponte para o avanço da mobilização em barreira contra esse caminho. Subordinou a ação direta à governabilidade e aos acordos parlamentares, integrou organizações dos trabalhadores ao Estado e administrou os limites impostos pelos bancos, pelo agronegócio, pelos monopólios e pelo imperialismo.\n\nJunho de 2013 mostrou esse impasse de forma explosiva. Milhões foram às ruas contra a precarização da vida, os serviços públicos degradados, os gastos bilionários com a Copa, a violência policial e a crise de representação política.\n\nUm governo apoiado na mobilização poderia ter atuado contra a ordem, a institucionalidade e o sistema, impulsionado assembleias populares, fortalecido a organização nos bairros, locais de trabalho e estudo, apoiado a entrada organizada da classe trabalhadora nas ruas, defendido transporte público de qualidade, saúde e educação “padrão Fifa”, suspendido o pagamento da dívida pública e utilizado as riquezas do país para garantir direitos sociais à população.\n\nMas isso exigiria enfrentar bancos, empreiteiras, monopólios, Congresso, Judiciário, grandes meios de comunicação e aparatos repressivos. O caminho escolhido foi outro: conter, reprimir e reconduzir a crise para os limites da institucionalidade burguesa e das eleições."
+        },
+        {
+          "chunk_id": "ab8da085a5c9ce80_52",
+          "page": 29,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Por um governo socialista da classe trabalhadora e dos povos originários, quilombolas, mulheres e juventude pobre e negra, sem capitalistas",
+          "text": "As tarefas colocadas por este programa não são frases para um futuro distante. São necessidades reais da classe trabalhadora e dos setores oprimidos: emprego, salário, terra, moradia, transporte, saúde, educação, aposentadoria, soberania nacional, controle das riquezas do país, enfrentamento dos monopólios, fim da violência policial e reorganização da economia em função das necessidades da maioria da população.\n\nMas essas medidas, quando tomadas a sério e levadas à luta, chocam-se diretamente com os interesses que comandam o Brasil.\n\nDefender uma Petrobras 100% estatal, sem entregar bilhões em lucros e dividendos a acionistas privados e estrangeiros, significa enfrentar bancos, Bolsa de Valores, imperialismo e grandes meios de comunicação. Estatizar a Vale sob controle dos trabalhadores significa enfrentar mineradoras, acionistas, Judiciário, Congresso e\n\n**28**\n\ngovernos que protegem os monopólios. Colocar as terras raras, a energia e os setores estratégicos sob controle nacional significa enfrentar o capital estrangeiro e a burguesia brasileira associada aos imperialismos. Defender uma educação totalmente pública, sem fundações empresariais definindo a política educacional, significa enfrentar o poder econômico dentro do próprio Estado.\n\nDa mesma forma, exigir o fim da matança e do encarceramento em massa da juventude pobre e negra, a desmilitarização da PM, a eleição de delegados pelas comunidades e o controle popular da segurança significa enfrentar o braço armado do Estado burguês nas periferias, assim como as relações entre repressão, milícias, tráfico, poder econômico e poder político.\n\nAs lutas começam muitas vezes separadas: contra o aumento de tarifas de transporte, contra a privatização de um rio, uma greve por salário, uma ocupação por moradia, uma luta contra privatizações, contra chacinas policiais, contra demissões ou pela defesa da educação pública. Mas, quando essas lutas começam a se encontrar e a se ampliar, surgem obstáculos cada vez maiores, mas também tomamos consciência da força que tem a classe trabalhadora mobilizada, unificada e organizada. Os monopólios, o imperialismo e seus aparatos entram em cena para bloquear qualquer mudança profunda."
+        },
+        {
+          "chunk_id": "f1cd7c2159037098_48",
+          "page": 26,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > As medidas de um plano econômico dos trabalhadores > REESTATIZAÇÃO DAS EMPRESAS ESTRATÉGICAS: PELO CONTROLE SOCIAL DOS SETORES ESTRATÉGICOS",
+          "text": "Expropriação imediata (em grande parte dos casos, reversão de privatização) das grandes empresas privadas dos setores de mineração, petróleo, energia, siderurgia, celulose e das grandes comercializadoras e centralizadoras do agronegócio, incorporando seus ativos ao patrimônio público nacional.\n\nProibição da privatização de empresas estratégicas e reversão das privatizações realizadas nos setores considerados essenciais à soberania econômica, militar e social.\n\nPetrobras 100% estatal e sob controle dos trabalhadores já!\n\nDestinação prioritária dos excedentes dessas empresas à criação e expansão de setores de alta complexidade tecnológica, especialmente nos ramos de refino e de separação de alta pureza de terras raras e minerais críticos, máquinas e equipamentos associadas à estrutura produtiva nacional, infraestrutura digital, química fina e defesa.\n\nAs terras raras são nossas! Pela criação de uma empresa estatal de terras raras sob controle dos trabalhadores\n\n**25**\n\nLimitação em 25% da distribuição de dividendos das grandes empresas privadas remanescentes, com reinvestimento obrigatório do excedente produtivo no território nacional.\n\nExpropriação integral da produção nacional de ouro e metais preciosos estratégicos, com incorporação automática às reservas cambiais públicas com vistas à redução da dependência das reservas em dólar e títulos estrangeiros, sejam eles originários, sejam de que país for.\n\nCriação de fundos públicos de investimento produtivo, abastecidos pelos excedentes das empresas expropriadas, e não por impostos, voltados à industrialização, inovação tecnológica e expansão da infraestrutura nacional organicamente associados a todas as universidades e institutos públicos de pesquisa e desenvolvimento.\n\nBancos públicos 100% estatais e reestruturados de modo a se adequarem a uma estratégia nacional de desenvolvimento.\n\nAo passo que essas medidas entrem em pauta, elas colocam diretamente o enfrentamento com os grandes grupos econômicos, o sistema financeiro e o imperialismo, que se apoiam justamente na apropriação desses excedentes."
+        },
+        {
+          "chunk_id": "b3cbafa0e6d06bd8_9",
+          "page": 6,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Estatização das empresas estratégicas do país",
+          "text": "Para prover serviços públicos gratuitos e de qualidade, como saúde, educação, moradia, saneamento, bem como concentrar a riqueza apropriada pelos múltiplos capitais individuais e direcioná-los para investimentos produtivos, é necessário expropriar as empresas estratégicas que acumulam bilhões ou dezenas de bilhões de reais em setores diretamente dependentes de recursos naturais como mineração, petróleo e energia.\n\nSão empresas como a Petrobras e a Vale, que distribuíram respectivamente uma média de R$ 100 bilhões e R$ 30 bilhões em dividendos nos últimos quatro anos. É necessário expropriar, ainda, setores estratégicos antes estatais, como a siderurgia e o de derivados do petróleo. É necessário controlar o topo da hierarquia do agronegócio, hoje operado por empresas estrangeiras ou grandes conglomerados brasileiros, como a JBS, os quais direcionam, administram e orientam toda produção nacional ao mercado externo, seguindo seus preços e cotações.\n\nÉ necessário uma taxação fortemente progressiva sobre os lucros das empresas bilionárias nos mais diversos ramos e, em particular, o controle da conta de capitais continuamente evadidos para fora do país tanto por capitalistas nacionais quanto estrangeiros: cerca de meio trilhão de reais anuais desde 2020. Ao lado disso, é fundamental o controle do sistema financeiro e dos grandes bancos, de modo a canalizar os recursos para o que realmente importa.\n\nSem interromper essa drenagem da riqueza nacional para fora do Brasil ou para títulos da dívida pública, não há projeto nacional viável. Somente por meio de medidas que coloquem em questão a propriedade do capital e o destino dos excedentes será possível financiar um projeto nacional de desenvolvimento que assegure, de um lado, o crescimento da riqueza produzida no país e, de outro, a permanência dessa riqueza no próprio país."
+        }
+      ]
+    },
+    "rui-costa-pimenta": {
+      "candidate_name": "Rui Costa Pimenta",
+      "party": "PCO",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe o fim dos impostos sobre o consumo e os salários, limitando a cobrança apenas aos ganhos dos capitalistas e grandes fortunas.",
+          "citations": [
+            {
+              "chunk_id": "90d1a780f5e4e9f7_81",
+              "literal_excerpt": "Imposto somente sobre os ganhos dos capitalistas e grandes fortunas."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "06648a8783341096_37",
+          "page": 4,
+          "section": "**04 Cancelar as privatizações e a destruição da economia nacional** <mark>LI</mark> > **05 Fim da destruição dos serviços públicos e dos ataques ao funcionalismo**",
+          "text": "- Fim do teto de gastos e da Lei de Responsabilidade Fiscal"
+        },
+        {
+          "chunk_id": "90d1a780f5e4e9f7_81",
+          "page": 6,
+          "section": "**11 Fim da ditadura dos bancos e da expropriação do povo** <mark>LI</mark>",
+          "text": "- Fim dos impostos sobre o consumo e os salários. Imposto somente sobre os ganhos dos capitalistas e grandes fortunas."
+        },
+        {
+          "chunk_id": "872f8e824fffb511_27",
+          "page": 3,
+          "section": "**04 Cancelar as privatizações e a destruição da economia nacional** <mark>LI</mark>",
+          "text": "- Unificar os trabalhadores das estatais para barrar com greves e ocupações as privatizações dos Correios, Petrobrás, CEF etc."
+        },
+        {
+          "chunk_id": "aadbb6f3e45bcad1_21",
+          "page": 3,
+          "section": "**03 Revogar todas as \"reformas\" do golpe de 2016** <mark>LI</mark>",
+          "text": "- Cobrança das dívidas das grandes empresas com a Previdência, se necessário, com a tomada do controle dessas empresas pelo Estado"
+        },
+        {
+          "chunk_id": "1623348aaa0ce2f2_28",
+          "page": 3,
+          "section": "**04 Cancelar as privatizações e a destruição da economia nacional** <mark>LI</mark>",
+          "text": "- Cancelamento de todas as privatizações realizadas (Eletrobrás, Vale, bancos, telefonia etc.)"
+        },
+        {
+          "chunk_id": "12a23d10e3a467ba_11",
+          "page": 2,
+          "section": "**02 Reduzir a jornada e acabar com o desemprego** <mark>LI</mark>",
+          "text": "- Proibição das demissões; ocupação e controle dos trabalhadores sobre as empresas que demitam ou ameacem fechar"
+        }
+      ]
+    },
+    "samara-martins": {
+      "candidate_name": "Samara Martins",
+      "party": "UP",
+      "covered": true,
+      "statements": [
+        {
+          "text": "A candidata propõe a tributação progressiva e a eliminação de impostos sobre itens essenciais.",
+          "citations": [
+            {
+              "chunk_id": "92bf08830fb7e292_24",
+              "literal_excerpt": "Tributação Progressiva e Fim dos Impostos Abusivos sobre os Pobres: Isenção total de imposto de renda para os trabalhadores, eliminação de impostos sobre itens da cesta básica e produtos essenciais de limpeza e higiene pessoal"
+            }
+          ]
+        },
+        {
+          "text": "A candidata defende a instituição do imposto progressivo sobre grandes fortunas, lucros, dividendos e heranças.",
+          "citations": [
+            {
+              "chunk_id": "92bf08830fb7e292_24",
+              "literal_excerpt": "instituição do imposto progressivo sobre grandes fortunas, lucros, dividendos e heranças dos bilionários"
+            }
+          ]
+        },
+        {
+          "text": "A candidata sugere a suspensão imediata do pagamento de juros e amortização da dívida pública, seguida de uma auditoria cidadã.",
+          "citations": [
+            {
+              "chunk_id": "80872cc012fca454_23",
+              "literal_excerpt": "Suspensão Imediata do Pagamento e Auditoria Cidadã da Dívida Pública"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "92bf08830fb7e292_24",
+          "page": 16,
+          "section": ". ‘ . **EMPREGO, RENDA E TRABALHO** > **DÍVIDA PÚBLICA, SISTEMA FINANCEIRO E TRIBUTAÇÃO**",
+          "text": "**Os impostos indiretos são profundamente injustos porque recaem sobre toda a população, não importando se uma pessoa ganha um salário mínimo ou se recebe milhões, pois ambas pagam o mesmo valor. Ou seja, as classes ricas não pagam os impostos que deveriam pagar graças à isenção fiscal que recebem do governo e ao repasse dos impostos para os preços.**\n\n**Como está claro, os trabalhadores e os pequenos agricultores sustentam os ricos até nos impostos, uma vez que pagam até aqueles tributos que seriam de exclusiva obrigação da classe dos capitalistas.**\n\n**Não podemos admitir que continuemos vivendo num país de massacre dos trabalhadores por uma política de impostos que coloca sobre quem trabalha o peso fiscal, enquanto os milionários e bilionários sequer trabalham e ainda repassam ao povo todos os impostos, embutidos nos produtos e serviços.**\n\n**Queremos redução de impostos, tributação das fortunas e redução da jornada de trabalho. Por isso, a Reforma Tributária que a Unidade Popular defende fará: • Tributação Progressiva e Fim dos Impostos Abusivos sobre os Pobres: Isenção total de imposto de renda para os trabalhadores, eliminação de impostos sobre itens da cesta básica e produtos essenciais de limpeza e higiene pessoal,**\n\n**instituição do imposto progressivo sobre grandes fortunas, lucros, dividendos e heranças dos bilionários.**\n\n**• Rever a política do imposto sobre circulação de mercadorias - ICMS/IVA - que taxa por igual ricos e pobres, com uma redução imediata da alíquota para todos os produtos e isenção para todos os produtos de higiene pessoal, medicamentos e roupas (que não está previsto na atual Reforma Tributária).**"
+        },
+        {
+          "chunk_id": "786d06a97c432229_131",
+          "page": 49,
+          "section": "DAS POLÍCIAS SEGURANÇA PÚBLICA E DESMILITARIZAÇÃO",
+          "text": "**Nesse sentido, nossas propostas são:**"
+        },
+        {
+          "chunk_id": "80872cc012fca454_23",
+          "page": 15,
+          "section": ". ‘ . **EMPREGO, RENDA E TRABALHO** > **DÍVIDA PÚBLICA, SISTEMA FINANCEIRO E TRIBUTAÇÃO**",
+          "text": "• **Suspensão Imediata do Pagamento e Auditoria Cidadã da Dívida Pública: Interrupção da sangria dos cofres públicos para a remuneração**\n\n**de banqueiros e especuladores, canalizando centenas de bilhões para saúde, educação e habitação.**\n\nANULAÇÃO DOS IMPOSTOS EXTORSIVOS COBRADOS DO POVO; IMPOSTO SOBRE AS GRANDES FORTUNAS E PROGRESSIVO. QUEM GANHA MAIS, PAGA MAIS; POR UMA REFORMA TRIBUTÁRIA QUE SEJA A FAVOR DOS TRABALHADORES\n\n**O Estado arrecada dinheiro com os impostos que cobra. Mas quem paga esses impostos? Como a carga tributária brasileira é concentrada nos impostos indiretos, é o cidadão quem paga imposto toda vez que compra uma mercadoria.**\n\n**Segundo o Instituto Brasileiro de Planejamento e Tributação (IBPT), uma conta de energia elétrica tem em seu valor total 48,28% de impostos; uma calça jeans, 34,1%; uma camisa, 34,6%.**\n\n**A taxa sobre um quilo de arroz ou de feijão é de 17,2%; enquanto no frango é de 26,8%; nos ovos de galinha, 20,5%; no leite, 18,6%; no café, 16,2%; e na carne vermelha, 29%.**\n\n**Mesmo com a aprovação de uma “Reforma tributária” no atual Governo Federal, a previsão é que a alíquota média no Imposto sobre Valor Agregado (IVA, que substituirá o antigo ICMS) ficará em torno de 28% para os produtos que compramos no nosso dia a dia.**\n\n**Dessa forma, quando um trabalhador compra arroz, feijão ou pão, paga o mesmo imposto que um rico ao comprar o mesmo produto. Acontece que os gastos com alimentação consomem 22,61% do orçamento das famílias pobres (com renda de 1 a 1,5 salário mínimo), mas menos de 12% do orçamento das famílias ricas (FGV).**"
+        },
+        {
+          "chunk_id": "97280ece1f3264cb_22",
+          "page": 15,
+          "section": ". ‘ . **EMPREGO, RENDA E TRABALHO** > **DÍVIDA PÚBLICA, SISTEMA FINANCEIRO E TRIBUTAÇÃO**",
+          "text": "**É sob o controle dessa reduzida oligarquia financeira que se encontra grande parte da economia do país. Com essa enorme quantidade de dinheiro em suas mãos, corrompem partidos, controlam o Congresso Nacional, governadores e presidentes, nomeiam ministros e diretores do Banco Central e definem toda a política econômica do país.**\n\n**Foi para atender a esses vampiros do orçamento público que os investimentos sociais e os salários dos servidores foram congelados no Brasil, seja pelo “Teto de Gastos” ou pelo Arcabouço Fiscal.**\n\n**Como se não bastasse, todos os anos, o Governo Federal deixa de arrecadar**\n\n**mais de R$ 800 bilhões em impostos das grandes empresas por meio de isenções fiscais e enquanto 42% do Orçamento Federal está comprometido com juros e amortizações da dívida, apenas 4,2% foram destinados à saúde, 3,1% à educação, 0,04% à cultura, 0,008% à habitação e 0,004% ao saneamento ambiental.**\n\n**Os trabalhadores sentem as consequências dessa política no dia a dia, com a falta de médicos e remédios nos postos de saúde, com longas filas nos hospitais, com a dificuldade de conseguir uma vaga na creche para suas crianças, com a falta de moradia, com o esgoto correndo a céu aberto nas periferias e com um dos menores salários mínimos da América Latina.**\n\n**Diante dessa realidade insustentável e injusta, é urgente enfrentar os privilégios da burguesia e colocar os interesses dos trabalhadores e da maioria do povo no centro, começando por suspender o pagamento de juros da dívida pública e promovendo uma auditoria que ponha fim a essa farra com o dinheiro público.**\n\n**O Brasil não pode continuar pagando uma dívida que compromete seu desenvolvimento social e econômico em benefício exclusivo de ricos banqueiros e agiotas do sistema financeiro.**\n\n**Com esta medida, podemos deslocar aproximadamente R$ 2 trilhões do orçamento público, que representa um terço do PIB nacional, para medidas em benefício do povo trabalhador. Hoje o sistema da dívida cumpre o papel de desviar o orçamento público ao grande capital financeiro privado.**\n\n**São propostas da UP:**"
+        },
+        {
+          "chunk_id": "9259803aaf4170ab_45",
+          "page": 25,
+          "section": "JULGAMENTO, PRISÃO E CONFISCO DOS BENS DE TODOS OS CORRUPTOS",
+          "text": "**• Fortalecer os órgãos públicos de fiscalização e estabelecer o controle popular sobre o orçamento público.**"
+        },
+        {
+          "chunk_id": "bec84bc466f84263_21",
+          "page": 14,
+          "section": ". ‘ . **EMPREGO, RENDA E TRABALHO** > **DÍVIDA PÚBLICA, SISTEMA FINANCEIRO E TRIBUTAÇÃO**",
+          "text": "SUSPENSÃO IMEDIATA DO PAGAMENTO DE JUROS E AMORTIZAÇÃO DA DÍVIDA PÚBLICA, SEGUIDO DE PROCESSO PÚBLICO DE AUDITORIA\n\n**A dívida pública reúne todo o endividamento do Governo. Quando o dinheiro disponível não é suficiente para pagar as contas, títulos do Tesouro Nacional são emitidos para financiar despesas e investimentos.**\n\n**Porém, a maior parte desses títulos está ligada à Selic, a taxa básica de**\n\n**juros da economia, atualmente em 14% ao ano, uma das maiores do mundo. Assim, bancos e grandes capitalistas compram esses títulos públicos e são remunerados com juros altíssimos.**\n\n**Quanto mais alta for a taxa de juros, maiores serão os rendimentos desses sanguessugas das riquezas do país. De fato, segundo o próprio Banco Central, a cada 1% de aumento na Selic, o gasto com a dívida pública cresce R$ 55 bilhões.**\n\n**É por isso que a dívida pública não para de crescer. Não tem nada a ver com os aposentados ou com os salários dos servidores públicos.**\n\n**O negócio de investir dinheiro em títulos da dívida é tão lucrativo**\n\n**que especuladores nacionais e estrangeiros tomam dinheiro emprestado nos países onde as taxas de juros são baixas para comprar títulos da dívida pública brasileira.**\n\n**Mas, apesar disso, quando se trata de destinar mais verbas para moradia, saúde e educação, ou ser contra a privatização do patrimônio público, os analistas burgueses ficam escandalizados nos programas de TV com o “desperdício do dinheiro público”.**\n\n**Nenhum deles acha um escândalo que o Estado ajude com dinheiro do povo os bancos, o agronegócio ou grandes empresas privadas que estão quebradas, nem que quase metade do orçamento do governo seja sugado pelo pagamento de juros escandalosos.**\n\n**E quem são esses parasitas que ganham bilhões sem nada produzir? Dados do Banco Central revelam que os bancos e os fundos de investimentos (nacionais e estrangeiros) possuem 76,2% dos títulos da dívida interna: instituições financeiras (31,7%), fundos de previdência (22,5%) e fundos de investimento (22%).**"
+        }
+      ]
+    },
+    "wilson-grassi": {
+      "candidate_name": "Veterinário Wilson Grassi",
+      "party": "DEMOCRATA",
+      "covered": true,
+      "statements": [
+        {
+          "text": "A proposta do candidato Wilson Grassi é a implementação do Imposto Único Federal (IUF), que visa simplificar o sistema tributário brasileiro.",
+          "citations": [
+            {
+              "chunk_id": "fd7fe736b5c7e619_88",
+              "literal_excerpt": "Imposto Único Federal (IUF) garante um sistema tributário mais justo e eficiente"
+            }
+          ]
+        },
+        {
+          "text": "Os tributos federais que serão eliminados incluem a contribuição previdenciária patronal sobre a folha, a Cofins, a CSLL, o IOF, o IPI, o salário-educação, a Cide sobre combustíveis e remessas, o ITR e as contribuições ao Sistema S, totalizando aproximadamente 12% do PIB.",
+          "citations": [
+            {
+              "chunk_id": "835e353ab88fb966_24",
+              "literal_excerpt": "A contribuição previdenciária patronal sobre a folha, a Cofins, a CSLL, o IOF, o IPI, o salário-educação, a Cide sobre combustíveis e remessas, o ITR e as contribuições ao Sistema S. Somados, segundo o levantamento dos autores da proposta, esses tributos equivalem a algo em torno de 12% do produto interno bruto."
+            }
+          ]
+        },
+        {
+          "text": "A reforma tributária depende de uma emenda constitucional, o que implica em um processo longo e complexo, com três etapas previstas no plano do candidato.",
+          "citations": [
+            {
+              "chunk_id": "fd7fe736b5c7e619_88",
+              "literal_excerpt": "A transição leva anos e está descrita no Eixo 1 com as três etapas."
+            }
+          ]
+        },
+        {
+          "text": "O compromisso do candidato é apresentar um painel público com todas as metas do plano de governo nos primeiros cem dias, permitindo que o público verifique se as metas estão sendo cumpridas.",
+          "citations": [
+            {
+              "chunk_id": "fd7fe736b5c7e619_88",
+              "literal_excerpt": "O painel público com todas as metas deste plano entra no ar nos primeiros cem dias."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "fd7fe736b5c7e619_88",
+          "page": 17,
+          "section": "WILSON GRASSI > Na prática, é isto > **O que não muda de um dia para o outro**",
+          "text": "Reforma tributária depende de emenda constitucional, e emenda depende do Congresso. A transição leva anos e está descrita no Eixo 1 com as três etapas.\n\n— **17** —\n\nNada aqui acontece em janeiro. O que prometemos é o caminho, o prazo e a forma de você conferir se estamos cumprindo. O painel público com todas as metas deste plano entra no ar nos primeiros cem dias.\n\nOrigem técnica: Marcos Cintra e Luciano Bivar, “Imposto Único Federal (IUF) garante um sistema tributário mais justo e eficiente”, JOTA, 10 de março de 2021. As projeções de redução de carga por setor que circulam associadas ao IUF são estimativas dos próprios autores, e não medição independente. Apresentamos sempre com essa atribuição."
+        },
+        {
+          "chunk_id": "835e353ab88fb966_24",
+          "page": 8,
+          "section": "WILSON GRASSI > SUED HAIDAR > **Eixo 1 — Reforma tributária: o Imposto Único Federal** > **1.2 O que sai e o que fica**",
+          "text": "Saem os tributos federais que hoje se empilham sobre a atividade produtiva. A contribuição previdenciária patronal sobre a folha, a Cofins, a CSLL, o IOF, o IPI, o salário-educação, a Cide sobre combustíveis e remessas, o ITR e as contribuições ao Sistema S. Somados, segundo o levantamento dos autores da proposta, esses tributos equivalem a algo em torno de 12% do produto interno bruto."
+        },
+        {
+          "chunk_id": "576593f2e5bf3bfb_9",
+          "page": 4,
+          "section": "WILSON GRASSI > SUED HAIDAR > **1. Como este plano está organizado** > **1.2 O que ficou deliberadamente de fora**",
+          "text": "Não há valores orçamentários medida a medida.\n\nPoderíamos colocá-los. Ficariam bonitos na página e seriam falsos, porque hoje não temos acesso à execução real nem ao quadro fiscal do exercício em que assumiríamos. O compromisso que substitui isso é verificável: todo projeto enviado ao Congresso irá acompanhado de estimativa de impacto orçamentário e financeiro, na forma que a Lei de Responsabilidade Fiscal exige.\n\nTambém evitamos prometer o que a Presidência não decide sozinha. Reforma tributária passa por emenda constitucional. Segurança pública é competência dividida com os estados. Escola de ensino fundamental é dos municípios. Nos casos em que a União apenas financia, induz e coordena, os verbos usados são esses.\n\n— **4** —"
+        },
+        {
+          "chunk_id": "63885d087530c01a_252",
+          "page": 37,
+          "section": "WILSON GRASSI > **PRAZO** > **Eixo 8 — Educação e formação** > **8.3 A PEC da Pesquisa**",
+          "text": "Duas ressalvas que assumo por dever de honestidade. Criar carreira é despesa obrigatória e continuada, e depende de espaço fiscal e de estimativa de impacto na forma da Lei de Responsabilidade Fiscal. E a implantação será por etapas, começando pelas áreas de maior evasão registrada. Prometer efetivação imediata e universal de todo bolsista do país seria mentira."
+        },
+        {
+          "chunk_id": "3f446687287fa583_44",
+          "page": 11,
+          "section": "WILSON GRASSI > SUED HAIDAR > **Eixo 1 — Reforma tributária: o Imposto Único Federal** > **1.5 Os números que sustentam a proposta** > **O que se perde hoje para a sonegação**",
+          "text": "O Sonegômetro do Sindicato Nacional dos Procuradores da Fazenda Nacional fechou 2022 em R$ 626,8 bilhões de tributos sonegados. O painel da Associação Nacional dos Auditores Fiscais\n\n— **11** —\n\nprojetava aproximadamente R$ 570 bilhões para 2025, com média diária acima de R$ 1,7 bilhão. O Tribunal de Contas da União estimou em 2023 perda de até R$ 500 bilhões anuais só na União.\n\nO autor da proposta acrescenta o dado que fecha o raciocínio: sonegador, economia informal e crime organizado somam, na estimativa dele, cerca de 30% do produto interno bruto e escapam do sistema declaratório. Não escapam de um tributo cobrado no lançamento bancário, porque todos eles usam banco.\n\nFontes: Banco Central do Brasil, Estatísticas de Pagamentos de Varejo e painel do Pix; IBGE, Contas Nacionais; Receita Federal; Tesouro Nacional; Sinprofaz; ANFIP; Tribunal de Contas da União."
+        },
+        {
+          "chunk_id": "3b5679417047a054_50",
+          "page": 12,
+          "section": "WILSON GRASSI > SUED HAIDAR > **Eixo 1 — Reforma tributária: o Imposto Único Federal** > **1.6 Estudo de impacto: o que entra e o que sai** > **O resultado consolidado**",
+          "text": "— **12** —"
+        }
+      ]
+    },
+    "augusto-cury": {
+      "candidate_name": "Escritor Augusto Cury",
+      "party": "SOLIDARIEDADE",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe a simplificação do sistema tributário, visando a redução da burocracia e a unificação de procedimentos, além de favorecer a competitividade e estimular novos investimentos.",
+          "citations": [
+            {
+              "chunk_id": "46e955add95161a5_62",
+              "literal_excerpt": "Defenderemos a simplificação dos tributos, a redução da burocracia, a unificação de procedimentos e a diminuição dos custos de conformidade para empresas e cidadãos."
+            }
+          ]
+        },
+        {
+          "text": "A proposta inclui a revisão do atual formato de divisão federativo dos tributos, visando beneficiar os municípios, que são responsáveis por áreas essenciais como saúde, educação e segurança.",
+          "citations": [
+            {
+              "chunk_id": "46e955add95161a5_62",
+              "literal_excerpt": "Portanto, apresentaremos proposta de revisão do pacto federativo no aspecto tributário, o ideal seria menos União Federal e mais municípios."
+            }
+          ]
+        },
+        {
+          "text": "A meta do candidato é promover a redução gradual e sustentável da dívida pública, por meio do crescimento econômico, da responsabilidade fiscal, do equilíbrio das contas públicas e da modernização do Estado.",
+          "citations": [
+            {
+              "chunk_id": "e61ad1de349e86b0_59",
+              "literal_excerpt": "Nossa proposta é promover sua redução gradual e sustentável, por meio do crescimento econômico, da responsabilidade fiscal, do equilíbrio das contas públicas e da modernização do Estado."
+            }
+          ]
+        },
+        {
+          "text": "O candidato prioriza o equilíbrio das contas públicas durante o mandato, buscando um déficit próximo de zero sem aventuras fiscais, preservando investimentos estratégicos e fortalecendo a confiança dos brasileiros e dos investidores.",
+          "citations": [
+            {
+              "chunk_id": "7670d7c3579b50ec_57",
+              "literal_excerpt": "Nossa meta será perseguir o déficit próximo de zero, sem aventuras fiscais, preservando investimentos estratégicos e fortalecendo a confiança dos brasileiros e dos investidores nacionais e internacionais."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "e61ad1de349e86b0_59",
+          "page": 36,
+          "section": "E > **PRINCIPAIS TESES PARA CONSTRUIR O BRASIL DOS NOSSOS SONHOS** > **c) Redução gradual e sustentável da dívida pública**",
+          "text": "A elevada dívida pública compromete uma parcela significativa dos recursos do país e reduz a capacidade do Estado de investir em áreas essenciais. Nossa proposta é promover sua redução gradual e sustentável, por meio do crescimento econômico, da responsabilidade fiscal, do equilíbrio das contas públicas e da modernização do Estado. Uma trajetória consistente de redução do peso da dívida fortalece a confiança na economia, contribui para a estabilidade fiscal e amplia, ao longo do tempo, a capacidade de investimento do país em áreas estratégicas para o desenvolvimento econômico e social."
+        },
+        {
+          "chunk_id": "7670d7c3579b50ec_57",
+          "page": 36,
+          "section": "E > **PRINCIPAIS TESES PARA CONSTRUIR O BRASIL DOS NOSSOS SONHOS** > **a) Déficit público próximo de zero durante o mandato**",
+          "text": "O equilíbrio das contas públicas será uma prioridade nacional. Um país que gasta continuamente mais do que arrecada compromete o futuro de seus filhos, aumenta os juros, reduz investimentos e limita sua capacidade de crescer. Nossa meta será perseguir o déficit próximo de zero, sem aventuras fiscais, preservando investimentos estratégicos e fortalecendo a confiança dos brasileiros e dos investidores nacionais e internacionais."
+        },
+        {
+          "chunk_id": "2e55c96cfd87cf31_353",
+          "page": 98,
+          "section": "Conteúdos essenciais",
+          "text": "- Metas e execução;"
+        },
+        {
+          "chunk_id": "46e955add95161a5_62",
+          "page": 37,
+          "section": "E > **PRINCIPAIS TESES PARA CONSTRUIR O BRASIL DOS NOSSOS SONHOS** > **f) Simplificação tributária**",
+          "text": "O sistema tributário brasileiro é um dos mais complexos do mundo. Iremos avaliar os impactos da reforma tributária sobre os diferentes setores da economia, com especial atenção às micro e pequenas empresas e aos segmentos estratégicos para o desenvolvimento e a geração de empregos. Caso sejam identificadas distorções ou prejuízos relevantes, serão propostos os ajustes necessários, respeitando os princípios constitucionais e a segurança jurídica.\n\nDefenderemos a simplificação dos tributos, a redução da burocracia, a unificação de procedimentos e a diminuição dos custos de conformidade para empresas e cidadãos. Um sistema tributário mais simples, transparente e eficiente aumenta a competitividade, reduz litígios, favorece o ambiente de negócios e estimula novos investimentos.\n\nSerá revisto o atual formato de divisão federativa dos tributos que, atualmente, favorece a União e os Estados desfavorecendo os Municípios. Entendemos que a dor humana, como a saúde, a educação, a segurança, ocorre, em destaque, nos\n\nmunicípios, que carregam a responsabilidade e o custo de lidar com essas dores. Portanto, apresentaremos proposta de revisão do pacto federativo no aspecto tributário, o ideal seria menos União Federal e mais municípios."
+        },
+        {
+          "chunk_id": "f4ae0140a8dbe803_760",
+          "page": 137,
+          "section": "A ANCOOP terá como funções",
+          "text": "- integrar políticas públicas;"
+        },
+        {
+          "chunk_id": "f893a342449ab50f_63",
+          "page": 38,
+          "section": "E > **PRINCIPAIS TESES PARA CONSTRUIR O BRASIL DOS NOSSOS SONHOS** > **g) Compromisso com uma carga tributária menor ao fim da transição**",
+          "text": "A simplificação do sistema tributário já está em curso e será conduzida com responsabilidade até sua implantação plena. Nosso compromisso não será apenas administrar a transição, mas trabalhar para que ela resulte em carga menor para o cidadão e para o setor produtivo. Regimes específicos podem ser legítimos quando atendem a finalidades sociais ou econômicas relevantes, mas todos reduzem a base de incidência e influenciam a alíquota geral paga por todos. Por isso, cada tratamento diferenciado terá seu custo estimado e divulgado de forma clara, permitindo que a sociedade avalie seus benefícios e sua efetividade. Combinada ao controle rigoroso das despesas públicas e ao crescimento da economia, essa transparência permitirá que o Brasil conclua a reforma com uma alíquota-referência inferior à hoje projetada."
         }
       ]
     }
