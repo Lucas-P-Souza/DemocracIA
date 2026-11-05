@@ -371,7 +371,7 @@ function renderStatementsByCandidate(statements: any[], candidates: Candidate[])
                     <span>{stmt.text}</span>
                     {stmt.citations && stmt.citations.length > 0 && (
                       <span className="ml-1.5 text-[10px] text-emerald-600 dark:text-emerald-400 font-semibold bg-emerald-50 dark:bg-emerald-950/50 px-1.5 py-0.5 rounded border border-emerald-200 dark:border-emerald-800">
-                        {stmt.citations.map((_c: any, cIdx: number) => `[${cIdx + 1}]`).join("")}
+                        {stmt.citations.map((c: any) => `[${c.source_index || 1}]`).join("")}
                       </span>
                     )}
                   </div>

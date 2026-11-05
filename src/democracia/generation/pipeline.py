@@ -172,11 +172,19 @@ def answer(
             continue
 
         verified, discarded = verify_answer(parsed, chunks)
+        unique_verified: list[Statement] = []
+        seen_cand_texts: set[str] = set()
         for v in verified:
             if not v.candidate:
                 v.candidate = cand
-        if verified:
-            all_verified.extend(verified)
+            norm_text = _normalize_token(v.text)
+            if norm_text in seen_cand_texts:
+                continue
+            seen_cand_texts.add(norm_text)
+            unique_verified.append(v)
+
+        if unique_verified:
+            all_verified.extend(unique_verified)
             all_sources.extend(chunks)
         total_discarded += discarded
 
