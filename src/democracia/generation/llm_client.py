@@ -40,6 +40,7 @@ class OllamaClient:
         options = {
             "temperature": temperature,
             "num_ctx": settings.ollama_num_ctx,
+            "num_predict": 768,
             "seed": settings.seed,
         }
         format_param: Any = schema.model_json_schema() if schema else None

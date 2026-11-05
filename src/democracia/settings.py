@@ -15,13 +15,13 @@ class Settings(BaseSettings):
     chunk_target_tokens: int = 500
     chunk_max_tokens: int = 600
     chunk_overlap_ratio: float = 0.12
-    retrieve_k_per_candidate: int = 30
-    rerank_top_k_per_candidate: int = 8
+    retrieve_k_per_candidate: int = 15
+    rerank_top_k_per_candidate: int = 4
     rrf_k: int = 60
     gate_threshold: float = 0.002
     seed: int = 42
 
-    device_policy: Literal["sequential", "cpu_retrieval"] = "cpu_retrieval"
+    device_policy: Literal["sequential", "cpu_retrieval"] = "sequential"
     llm_provider_by_component: dict[str, str] = {}
     gemini_model: str = "gemini-1.5-flash"
     gemini_daily_budget: int = 1500
