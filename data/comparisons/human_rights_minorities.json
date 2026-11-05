@@ -2,7 +2,7 @@
   "theme": "human_rights_minorities",
   "theme_name": "Direitos Humanos e Minorias",
   "description": "Promoção da igualdade, combate ao racismo e à violência contra a mulher, direitos de povos indígenas e pessoas com deficiência.",
-  "generated_at": "2026-11-05T00:06:42.738517",
+  "generated_at": "2026-11-05T03:37:01.923112",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "1.0.0",
   "candidates": {
@@ -12,48 +12,60 @@
       "covered": true,
       "statements": [
         {
-          "text": "O candidato Lula propõe a proteção dos povos indígenas, garantindo a demarcação e desintrusão de terras, e assegurando políticas de educação indígena fundamentadas no respeito à autonomia dos povos indígenas, na interculturalidade, no multilinguismo e nas formas próprias de produção e difusão de conhecimentos. Além disso, ele planeja implantar a Universidade Indígena e manter esforços para a elevação da qualidade de vida e da preservação dos direitos dos povos indígenas, com atenção especial aos yanomamis.",
+          "text": "O candidato Lula propõe a proteção dos direitos das mulheres, combate ao machismo, sexismo e feminicídio, promoção da autonomia econômica, igualdade de oportunidades e garantia dos direitos sexuais e reprodutivos.",
           "citations": [
             {
               "chunk_id": "42443d112dd92084_33",
-              "literal_excerpt": "Persistiremos, assegurando que as políticas de educação escolar indígena estejam fundamentadas no respeito à autonomia dos povos indígenas, na interculturalidade, no multilinguismo e nas formas próprias de produção e difusão de conhecimentos. Vamos implantar plenamente a Universidade Indígena, criada em 2026."
+              "literal_excerpt": "Persistiremos, assegurando que as políticas de educação escolar indígena estejam fundamentadas no respeito à autonomia dos povos indígenas, na interculturalidade, no multilinguismo e nas formas próprias de produção e difusão de conhecimentos. Vamos implantar plenamente a Universidade Indígena, criada em 2026. Manteremos nossos esforços para a elevação da qualidade de vida e da preservação dos direitos de todos os povos, com atenção especial aos yanomamis, submetidos na gestão anterior a um verdadeiro genocídio, cuja reversão dos impactos ainda está em curso. A saúde indígena continuará merecendo atenção diferenciada, com os indígenas tendo participação efetiva em sua gestão."
             }
           ]
         },
         {
-          "text": "O candidato Lula reafirma o compromisso com a dignidade humana, democracia e inclusão, promovendo a igualdade de direitos para todas as pessoas, independentemente de origem, raça, etnia, gênero, orientação sexual, idade, crença ou condição social.",
+          "text": "O candidato Lula reafirma o compromisso com a proteção dos povos indígenas, assegurando a demarcação e desintrusão de terras, educação indígena fundamentada no respeito à autonomia dos povos indígenas, e a implantação da Universidade Indígena.",
+          "citations": [
+            {
+              "chunk_id": "42443d112dd92084_33",
+              "literal_excerpt": "Reafirmamos igualmente o compromisso com a proteção dos povos indígenas, de seus territórios, culturas e modos de vida. Persistiremos, garantindo proteção a seus territórios, com ações para demarcação e desintrusão de terras sempre que necessárias. Persistiremos, assegurando que as políticas de educação escolar indígena estejam fundamentadas no respeito à autonomia dos povos indígenas, na interculturalidade, no multilinguismo e nas formas próprias de produção e difusão de conhecimentos. Vamos implantar plenamente a Universidade Indígena, criada em 2026."
+            }
+          ]
+        },
+        {
+          "text": "O candidato Lula defende a proteção social e a universalização do acesso à educação, saúde, renda e demais direitos fundamentais, visando combater as desigualdades e assegurar a dignidade humana, democracia e inclusão.",
+          "citations": [
+            {
+              "chunk_id": "e7477cec66160cb8_31",
+              "literal_excerpt": "Queremos um país que enfrente as desigualdades por meio da justiça tributária, da valorização do trabalho, da proteção social e da universalização do acesso à educação, à saúde, à renda e aos demais direitos fundamentais. Um país em que todas as pessoas, independentemente de origem, raça, etnia, gênero, orientação sexual, idade, crença ou condição social, possam desenvolver plenamente seu potencial e viver com dignidade. Um Brasil comprometido com a dignidade humana, democrático e inclusivo, que combata todas as formas de discriminação e assegure os direitos das mulheres, da população negra, dos povos indígenas e quilombolas, da população LGBTQIAP+, das pessoas com deficiência, dos povos do campo, das águas e das florestas, com amplo respeito às liberdades e aos direitos humanos."
+            }
+          ]
+        },
+        {
+          "text": "O candidato Lula enfatiza a importância do combate ao racismo e a garantia dos direitos das pessoas LGBTQIAP+ e das pessoas com deficiência, entre outras minorias.",
           "citations": [
             {
               "chunk_id": "e7477cec66160cb8_42",
-              "literal_excerpt": "Um país em que todas as pessoas, independentemente de origem, raça, etnia, gênero, orientação sexual, idade, crença ou condição social, possam desenvolver plenamente seu potencial e viver com dignidade."
-            }
-          ]
-        },
-        {
-          "text": "Ele também destaca a importância do combate às desigualdades por meio da justiça tributária, valorização do salário-mínimo, inclusão produtiva, educação, saúde e programas de transferência de renda.",
-          "citations": [
-            {
-              "chunk_id": "f0eb4ef388cfa26d_30",
-              "literal_excerpt": "O combate às desigualdades requer justiça tributária, fortalecimento do Estado de bem-estar social, valorização do salário-mínimo, inclusão produtiva, educação, saúde, programas eficientes de transferência de renda."
-            }
-          ]
-        },
-        {
-          "text": "O candidato Lula planeja manter, aperfeiçoar e ampliar as políticas de proteção social para quem mais necessita, incluindo a reorganização das redes de proteção para enfrentar a violência contra as mulheres e o fomento à autonomia das mulheres.",
-          "citations": [
-            {
-              "chunk_id": "f0eb4ef388cfa26d_30",
-              "literal_excerpt": "Reorganizamos as redes de proteção para enfrentar a violência contra as mulheres e de fomento à autonomia das mulheres."
+              "literal_excerpt": "Um Brasil comprometido com a dignidade humana, democrático e inclusivo, que combata todas as formas de discriminação e assegure os direitos das mulheres, da população negra, dos povos indígenas e quilombolas, da população LGBTQIAP+, das pessoas com deficiência, dos povos do campo, das águas e das florestas, com amplo respeito às liberdades e aos direitos humanos."
             }
           ]
         }
       ],
       "sources": [
         {
+          "chunk_id": "a3e6b19a9025c012_23",
+          "page": 18,
+          "section": "Índice > **Gestão e Modernização do Estado** > **2. Combater as desigualdades**",
+          "text": "O combate às desigualdades requer justiça tributária, fortalecimento do Estado de bem-estar social, valorização do salário-mínimo, inclusão produtiva, educação, saúde, programas eficientes de transferência de renda. Por isso, devemos manter, aperfeiçoar e ampliar as políticas de proteção social para quem mais necessita.\n\n**18**\n\nEsse processo exige políticas públicas transversais e intersetoriais que enfrentem suas causas estruturais. Desde 2023, avançamos muito na reconstrução e criação de políticas para combater as desigualdades. Recriamos e expandimos o Bolsa Família. Reinstituímos a política de valorização do salário-mínimo, que assegurou ganhos reais para trabalhadores, aposentados e beneficiários do BPC. Reorganizamos o Estado para que segmentos historicamente excluídos voltassem a ter canais de interlocução. Voltamos a assegurar aos povos e comunidades tradicionais – indígenas, quilombolas e ribeirinhos – seus direitos, inclusive em relação a seus territórios. Reorganizamos as redes de proteção para enfrentar a violência contra as mulheres e de fomento à autonomia das mulheres. Aprovamos a reforma tributária do consumo e isentamos de imposto de renda todos os que ganham até R$ 5.000, compromisso assumido na campanha de 2022, marcos do início do processo de redução da regressividade do sistema tributário brasileiro.\n\nOs indicadores mostram que avançamos. O índice de Gini, que mede o grau de desigualdade de renda, chegou ao menor patamar histórico. O Brasil alcançou, pela primeira vez na história, o nível de muito alto desenvolvimento humano, segundo o PNUD, e saímos do Mapa da Fome, segundo a FAO. Fizemos muito, mas há muito ainda a fazer para alcançarmos um Brasil mais igualitário.\n\nManteremos o combate ao racismo no centro de nossa estratégia de desenvolvimento, pois não é possível compreender nem superar as desigualdades brasileiras sem enfrentar a questão racial como dimensão estruturante da sociedade."
+        },
+        {
           "chunk_id": "42443d112dd92084_33",
           "page": 20,
           "section": "Índice > **Gestão e Modernização do Estado** > **2. Combater as desigualdades**",
           "text": "Reafirmamos igualmente o compromisso com a proteção dos povos indígenas, de seus territórios, culturas e modos de vida. Persistiremos, garantindo proteção a seus territórios, com ações para demarcação e desintrusão de terras sempre que necessárias. Persistiremos, assegurando que as políticas de educação escolar indígena estejam fundamentadas no respeito à autonomia dos povos indígenas, na interculturalidade, no multilinguismo e nas formas próprias de produção e difusão de conhecimentos. Vamos implantar plenamente a Universidade Indígena, criada em 2026. Manteremos nossos esforços para a elevação da qualidade de vida e da preservação dos direitos de todos os povos, com atenção especial aos yanomamis, submetidos na gestão anterior a um verdadeiro genocídio, cuja\n\n**20**\n\nreversão dos impactos ainda está em curso. A saúde indígena continuará merecendo atenção diferenciada, com os indígenas tendo participação efetiva em sua gestão.\n\nEnquanto as mulheres continuarem sendo discriminadas e vítimas de violência, o Brasil não será o país que queremos. É preciso ampliar as políticas de proteção às mulheres, combater o machismo, o sexismo e o feminicídio, promover a autonomia econômica, assegurar igualdade de oportunidades e garantir os direitos sexuais e reprodutivos."
+        },
+        {
+          "chunk_id": "e7477cec66160cb8_31",
+          "page": 26,
+          "section": "Índice > **Gestão e Modernização do Estado** > **2. Combater as desigualdades**",
+          "text": "Queremos um país que enfrente as desigualdades por meio da justiça tributária, da valorização do trabalho, da proteção social e da universalização do acesso à educação, à saúde, à renda e aos demais direitos fundamentais. Um país em que todas as pessoas, independentemente de origem, raça, etnia, gênero, orientação sexual, idade, crença ou condição social, possam desenvolver plenamente seu potencial e viver com dignidade. Um Brasil comprometido com a dignidade humana, democrático e inclusivo, que combata todas as formas de discriminação e assegure os direitos das mulheres, da população negra, dos povos indígenas e quilombolas, da população LGBTQIAP+, das pessoas com deficiência, dos povos do campo, das águas e das florestas, com amplo respeito às liberdades e aos direitos humanos."
         },
         {
           "chunk_id": "e7477cec66160cb8_42",
@@ -72,18 +84,6 @@
           "page": 29,
           "section": "Índice > **Gestão e Modernização do Estado** > **3. Proteger a vida com uma segurança pública mais eficiente e integrada**",
           "text": "Reforçaremos a prevenção, a inteligência, a investigação e a repressão qualificada aos crimes financeiros e cibernéticos, assegurando a proteção dos direitos no ambiente digital. As ações priorizarão o combate à exploração sexual de crianças e adolescentes, à violência contra mulheres e pessoas LGBTQIAP+, ao racismo, às fraudes bancárias eletrônicas, aos crimes de alta tecnologia, aos crimes de ódio e aos delitos cibernéticos praticados contra o Estado brasileiro ou de caráter transnacional.\n\nFortaleceremos as políticas de prevenção à violência com foco na proteção da juventude negra e da expansão de programas de mediação comunitária e justiça restaurativa em parceria com estados e municípios. Apoiaremos e disseminaremos metodologias bem-sucedidas de prevenção da violência e promoção de direitos, inspiradas em experiências municipais e estaduais, fortalecendo a presença do Estado nos territórios mais vulneráveis.\n\n**29**\n\nConsolidaremos uma política migratória humanista e estratégica, assegurando a plena implementação da Política Nacional de Migrações, Refúgio e Apatridia (PNMRA), o acolhimento digno de migrantes e refugiados, o combate à xenofobia e a ampliação do acesso a direitos e serviços públicos."
-        },
-        {
-          "chunk_id": "c8fa8633bf3a8ad2_31",
-          "page": 19,
-          "section": "Índice > **Gestão e Modernização do Estado** > **2. Combater as desigualdades**",
-          "text": "Os indicadores mostram que avançamos. O índice de Gini, que mede o grau de desigualdade de renda, chegou ao menor patamar histórico. O Brasil alcançou, pela primeira vez na história, o nível de muito alto desenvolvimento humano, segundo o PNUD, e saímos do Mapa da Fome, segundo a FAO. Fizemos muito, mas há muito ainda a fazer para alcançarmos um Brasil mais igualitário.\n\nManteremos o combate ao racismo no centro de nossa estratégia de desenvolvimento, pois não é possível compreender nem superar as desigualdades brasileiras sem enfrentar a questão racial como dimensão estruturante da sociedade.\n\nVamos continuar engajados na implementação das deliberações da 5a Conferência Nacional de Promoção da Igualdade Racial (V CONAPIR), realizada em 2025, após um intervalo de sete anos. Avançaremos ainda mais na regulamentação do Estatuto da Igualdade Racial para a consolidação da equidade como política de Estado. As políticas de fomento à participação da população negra no funcionalismo público, especialmente nos espaços superiores da gestão governamental, terão continuidade, alinhadas à política de cotas no serviço público que aprimoramos no atual mandato.\n\nCom a política de cotas, a universidade brasileira mudou de rosto: entre os\n\n**19**\n\nestudantes de graduação que declaram cor ou raça, 45,5% identificam-se como pretos, pardos ou indígenas, e três em cada quatro ingressantes vêm da escola pública. Neste mandato, a política de cotas foi aperfeiçoada, com a inclusão de reserva para quilombolas."
-        },
-        {
-          "chunk_id": "a0ebd7dea050df0e_23",
-          "page": 14,
-          "section": "Índice > **COMPROMISSO COM O PROJETO DE NAÇÃO**",
-          "text": "Para produzir desenvolvimento, essas potencialidades precisam ser articuladas com planejamento democrático, inteligência estratégica e soberania nacional. Precisam estar integradas ao combate às discriminações, condição essencial para o desenvolvimento democrático do Brasil. Precisam caminhar junto com a reafirmação de nossa luta pela redução de todas as dimensões da desigualdade. Precisa assegurar a defesa da vida, garantindo segurança para a população brasileira.\n\nFizemos muito, e é preciso fazer ainda mais. E é por isso que queremos continuar governando o Brasil, porque a tarefa de realizar as reformas estruturais necessárias para o país atingir um novo patamar de civilidade e implementar um verdadeiro projeto nacional de desenvolvimento segue em curso.\n\n**14**"
         }
       ]
     },
@@ -100,55 +100,21 @@
       "covered": true,
       "statements": [
         {
-          "text": "O candidato propõe garantir aos indígenas o direito de trabalhar e prosperar com o seu trabalho, regulamentando atividades econômicas nas suas terras.",
+          "text": "O candidato propõe garantir aos indígenas o direito de trabalhar e prosperar com o seu trabalho, permitindo e regulamentando atividades econômicas como agricultura, pecuária, extrativismo e turismo.",
           "citations": [
             {
               "chunk_id": "9f348d034a847c5b",
               "literal_excerpt": "Garantir às comunidades indígenas o pleno direito de exploração econômica de suas terras, permitindo e regulamentando o exercício de atividades como agricultura, pecuária, extrativismo e turismo."
             }
           ]
-        },
-        {
-          "text": "O candidato defende a integração de políticas de primeira infância em diferentes setores, visando aprimorar a qualidade e o acesso à educação infantil.",
-          "citations": [
-            {
-              "chunk_id": "d0b56d5252eed026",
-              "literal_excerpt": "Coordenar uma estratégia nacional de integração da educação, saúde, assistência social e segurança pública pela primeira infância, apoiando estados e municípios com metas compartilhadas, integração de dados e acompanhamento permanente dos resultados."
-            },
-            {
-              "chunk_id": "3cdd101444d79eb4",
-              "literal_excerpt": "Aumentar o acesso à educação infantil, especialmente para famílias mais vulneráveis, por meio do fortalecimento das redes públicas e de parcerias com entidades privadas e comunitárias, com e sem fins lucrativos, priorizando a expansão com qualidade, a transparência no uso dos recursos e metas claras de atendimento, aprendizagem e desenvolvimento."
-            }
-          ]
-        },
-        {
-          "text": "O candidato aborda a proteção dos mais vulneráveis, incluindo crianças, idosos e pessoas com deficiência, visando combater a violência doméstica e o feminicídio.",
-          "citations": [
-            {
-              "chunk_id": "55d1983b8a9198c7",
-              "literal_excerpt": "A violência doméstica e o feminicídio seguem em patamares inaceitáveis."
-            }
-          ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "3d79d73d8bc3b437",
+          "chunk_id": "3d79d73d8bc3b437_0",
           "page": 1,
           "section": "",
           "text": "IMPLACAVEL Propostas concretas para os maiores problemas do país ����� ����������"
-        },
-        {
-          "chunk_id": "d0b56d5252eed026",
-          "page": 51,
-          "section": "**_ROMEU ZEMA_** > OFERECER A MELHOR PRIMEIRA INFÂNCIA A TODAS AS CRIANÇAS > **Integrar as políticas de primeira infância de diferentes setores de forma coordenada e eficiente:**",
-          "text": "Coordenar uma estratégia nacional de integração da educação, saúde, assistência social e segurança pública pela primeira infância, apoiando estados e municípios com metas compartilhadas, integração de dados e acompanhamento permanente dos resultados."
-        },
-        {
-          "chunk_id": "55d1983b8a9198c7",
-          "page": 62,
-          "section": "**_ROMEU ZEMA_** > COMBATER AS INTERFERÊNCIAS EXCESSIVAS SOBRE O SETOR DA SAÚDE > DESENVOLVIMENTO SOCIAL",
-          "text": "Por fim, o Brasil ainda falha em proteger quem está mais exposto ao risco. Crianças, idosos e pessoas com deficiência dependem de uma rede de amparo que, na prática, muitas vezes não garante segurança e dignidade. A violência doméstica e o feminicídio seguem em patamares inaceitáveis.\n\nEnfrentar esse conjunto de problemas exige uma agenda que conecte proteção social, inclusão produtiva e moradia digna, além de serviços públicos capazes de proteger os mais vulneráveis. O assistencialismo sem uma porta de saída não resolve os problemas do país. O Brasil precisa de políticas que ofereçam uma oportunidade de autonomia, geração de renda e superação da pobreza. Por isso, para acabar com a pobreza no Brasil de forma definitiva, apresentamos soluções em cinco eixos centrais:"
         },
         {
           "chunk_id": "3cdd101444d79eb4",
@@ -157,16 +123,859 @@
           "text": "Aumentar o acesso à educação infantil, especialmente para famílias mais vulneráveis, por meio do fortalecimento das redes públicas e de parcerias com entidades privadas e comunitárias, com e sem fins lucrativos, priorizando a expansão com qualidade, a transparência no uso dos recursos e metas claras de atendimento, aprendizagem e desenvolvimento."
         },
         {
+          "chunk_id": "3cdd101444d79eb4_177",
+          "page": 50,
+          "section": "**_ROMEU ZEMA_** > OFERECER A MELHOR PRIMEIRA INFÂNCIA A TODAS AS CRIANÇAS > **Ampliar a oferta de vagas em creches e pré-escolas com foco em qualidade e acesso, priorizando parcerias com o setor privado:**",
+          "text": "Aumentar o acesso à educação infantil, especialmente para famílias mais vulneráveis, por meio do fortalecimento das redes públicas e de parcerias com entidades privadas e comunitárias, com e sem fins lucrativos, priorizando a expansão com qualidade, a transparência no uso dos recursos e metas claras de atendimento, aprendizagem e desenvolvimento."
+        },
+        {
+          "chunk_id": "9f348d034a847c5b_80",
+          "page": 25,
+          "section": "**_ROMEU ZEMA_** > AMPLIAR A LIBERDADE DE TRABALHO > **Garantir aos indígenas o direito de trabalhar e prosperar com o seu trabalho:**",
+          "text": "Garantir às comunidades indígenas o pleno direito de exploração econômica de suas terras, permitindo e regulamentando o exercício de atividades como agricultura, pecuária, extrativismo e turismo."
+        },
+        {
           "chunk_id": "9f348d034a847c5b",
           "page": 25,
           "section": "**_ROMEU ZEMA_** > AMPLIAR A LIBERDADE DE TRABALHO > **Garantir aos indígenas o direito de trabalhar e prosperar com o seu trabalho:**",
           "text": "Garantir às comunidades indígenas o pleno direito de exploração econômica de suas terras, permitindo e regulamentando o exercício de atividades como agricultura, pecuária, extrativismo e turismo."
         },
         {
-          "chunk_id": "5d95e0ccbd5ea6c7",
+          "chunk_id": "5d95e0ccbd5ea6c7_137",
           "page": 40,
           "section": "**_ROMEU ZEMA_** > FORTALECER A GESTÃO POR RESULTADOS FOCADA NO CIDADÃO > **Aprimorar de forma contínua as políticas públicas:**",
           "text": "Ampliar e dar consequência às avaliações de impacto das políticas públicas e programas governamentais, aplicando avaliações ex-ante e ex-post para todas as políticas e condicionando o orçamento aos resultados, visando expandir o que funciona e reformular ou encerrar o que não entrega."
+        }
+      ]
+    },
+    "ronaldo-caiado": {
+      "candidate_name": "Ronaldo Caiado",
+      "party": "PSD",
+      "covered": true,
+      "statements": [
+        {
+          "text": "Fortalecer a participação indígena na definição, monitoramento e avaliação das políticas de saúde, respeitando a organização social, línguas, práticas culturais e direitos assegurados.",
+          "citations": [
+            {
+              "chunk_id": "2b2e1b7839cc1735_768",
+              "literal_excerpt": "Fortalecer participação indígena na definição, monitoramento e avaliação das políticas, respeitando organização social, línguas, práticas culturais e direitos assegurados."
+            }
+          ]
+        },
+        {
+          "text": "Criar protocolos para registro, investigação e atendimento de crimes raciais, ampliar a defensoria e canais digitais, qualificar a produção de prova, e realizar campanhas públicas explicando direitos e deveres, publicando dados de processamento.",
+          "citations": [
+            {
+              "chunk_id": "f89c3081562b19c4_600",
+              "literal_excerpt": "Criar protocolos para registro, investigação e atendimento de crimes raciais, ampliar defensoria e canais digitais e qualificar produção de prova. Campanhas públicas explicarão direitos e deveres, e dados de processamento serão publicados."
+            }
+          ]
+        },
+        {
+          "text": "Pactuar com estados e municípios as metas nacionais de saúde da mulher, saúde indígena, infância, vacinação, saúde mental, longevidade, urgência e paciente crítico.",
+          "citations": [
+            {
+              "chunk_id": "c921843b0f1157dc_857",
+              "literal_excerpt": "Pactuar com estados e municípios as metas nacionais de saúde da mulher, saúde indígena, infância, vacinação, saúde mental, longevidade, urgência e paciente crítico."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "23f68e74c22195d7_769",
+          "page": 86,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > Na saúde, a prioridade será > _Participação e governança_",
+          "text": "|**PROPOSTA**|Reduzir desigualdades evitáveis entre população indígena e população geral e garantir<br>continuidade do cuidado.|\n|---|---|\n|**META 2030**|Até 2030, 100% dos DSEIs com plano assistencial e logístico atualizado, conectividade mínima nos<br>pontos estratégicos e referência formal para média/alta complexidade; painel nacional de acesso,<br>vacinação, saúde materno-infantil e principais desfechos indígenas com metas territoriais anuais.|"
+        },
+        {
+          "chunk_id": "366bafe9cda0133c_588",
+          "page": 67,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Diagnóstico**",
+          "text": "Pretos e pardos constituem a maior parte da população, mas permanecem sobre-representados entre pobres, vítimas de homicídio, presos, trabalhadores informais e estudantes com menor aprendizagem. Essas diferenças não decorrem de uma única causa: combinam legado histórico, desigualdade territorial, discriminação, escola de qualidade desigual, violência, baixa acumulação patrimonial e redes de oportunidade limitadas.\n\nA juventude negra, especialmente masculina, sofre maior risco de morte violenta e recrutamento por facções. Mulheres negras enfrentam sobreposição de desigualdades de renda, cuidado, saúde materna e violência. Comunidades quilombolas e povos indígenas lidam com acesso insuficiente a serviços, regularização territorial, segurança e oportunidades econômicas compatíveis com seus modos de vida.\n\nA política pública frequentemente mede cobertura média e esconde diferenças. Quando o dado não é desagregado, um programa pode crescer sem alcançar quem mais precisa. Ao mesmo tempo, políticas de equidade perdem legitimidade quando não têm objetivo, prazo, indicador ou avaliação.\n\nO combate ao racismo também exige aplicação da lei. Crimes de discriminação, violência religiosa e ataques digitais precisam de investigação, capacitação e resposta. Instituições públicas devem ser exemplo de atendimento respeitoso e seleção baseada em mérito com igualdade de oportunidades."
+        },
+        {
+          "chunk_id": "2b2e1b7839cc1735_768",
+          "page": 86,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > Na saúde, a prioridade será > _Participação e governança_",
+          "text": "- Fortalecer participação indígena na definição, monitoramento e avaliação das políticas, respeitando organização social, línguas, práticas culturais e direitos assegurados."
+        },
+        {
+          "chunk_id": "c921843b0f1157dc_857",
+          "page": 96,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Compromisso final**",
+          "text": "- Pactuar com estados e municípios as metas nacionais de saúde da mulher, saúde indígena, infância, vacinação, saúde mental, longevidade, urgência e paciente crítico."
+        },
+        {
+          "chunk_id": "f89c3081562b19c4_600",
+          "page": 68,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Propostas para 2027–2030** > **12. Aplicação da lei e acesso à justiça**",
+          "text": "Criar protocolos para registro, investigação e atendimento de crimes raciais, ampliar defensoria e canais digitais e qualificar produção de prova. Campanhas públicas explicarão direitos e deveres, e dados de processamento serão publicados."
+        },
+        {
+          "chunk_id": "0cafd719b908b04b_315",
+          "page": 40,
+          "section": "**TEMA 13 · ESPORTE: SAÚDE, EDUCAÇÃO, INCLUSÃO E ALTO RENDIMENTO** > **Propostas para 2027–2030** > **8. Inclusão por território e diversidade**",
+          "text": "Apoiar jogos e práticas de povos indígenas, comunidades quilombolas, áreas rurais e periferias, respeitando manifestações culturais. Criar programas para idosos, pessoas com deficiência e populações com menor acesso, usando esporte como convivência e cidadania, não como substituto de políticas sociais."
+        }
+      ]
+    },
+    "renan-santos": {
+      "candidate_name": "Renan Santos",
+      "party": "MISSÃO",
+      "covered": false,
+      "statements": [],
+      "sources": []
+    },
+    "pablo-marcal": {
+      "candidate_name": "Pablo Marçal",
+      "party": "PRTB",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato Pablo Marcal propõe respeito aos direitos constitucionais dos povos indígenas, comunidades quilombolas e povos tradicionais.",
+          "citations": [
+            {
+              "chunk_id": "afc6320a1da983d1_24",
+              "literal_excerpt": "Respeito aos direitos constitucionais dos povos indígenas, comunidades quilombolas e povos tradicionais;"
+            }
+          ]
+        },
+        {
+          "text": "Ele também promove a acessibilidade e inclusão das pessoas com deficiência.",
+          "citations": [
+            {
+              "chunk_id": "b30fdb0f7ce85bdc_26",
+              "literal_excerpt": "Promoção da acessibilidade e inclusão das pessoas com deficiência;"
+            }
+          ]
+        },
+        {
+          "text": "O candidato também busca ampliar as oportunidades de educação, qualificação profissional e geração de renda para populações vulneráveis.",
+          "citations": [
+            {
+              "chunk_id": "8e157da3693c5472_25",
+              "literal_excerpt": "Ampliação das oportunidades de educação, qualificação profissional e geração de renda para populações vulneráveis;"
+            }
+          ]
+        },
+        {
+          "text": "Ele planeja lançar um programa de integração das comunidades tradicionais.",
+          "citations": [
+            {
+              "chunk_id": "9474ca895c80c054_47",
+              "literal_excerpt": "- Lançar programa de integração das comunidades tradicionais"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "afc6320a1da983d1_24",
+          "page": 12,
+          "section": "**MARÇAL PRESIDENTE** > **DIREITOS E GARANTIAS. COMPROMISSO COM A VIDA** > **COMPROMISSO COM A DIGNIDADE, A CIDADANIA E OS DIREITOS CONSTITUCIONAIS.**",
+          "text": "- Respeito aos direitos constitucionais dos povos indígenas, comunidades quilombolas e povos tradicionais;"
+        },
+        {
+          "chunk_id": "b30fdb0f7ce85bdc_26",
+          "page": 12,
+          "section": "**MARÇAL PRESIDENTE** > **DIREITOS E GARANTIAS. COMPROMISSO COM A VIDA** > **COMPROMISSO COM A DIGNIDADE, A CIDADANIA E OS DIREITOS CONSTITUCIONAIS.**",
+          "text": "- Promoção da acessibilidade e inclusão das pessoas com deficiência;"
+        },
+        {
+          "chunk_id": "7341039f6b5b5462_10",
+          "page": 3,
+          "section": "**MARÇAL PRESIDENTE** > PLANO DE GOVERNO > **ROTEIRO** > **PLANO DE GOVERNO. 7 MISSÕES**",
+          "text": "6. Garantir paz, harmonia e convívio social"
+        },
+        {
+          "chunk_id": "9474ca895c80c054_47",
+          "page": 18,
+          "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES** > **MISSÃO 1:** Libertar o potencial do povo brasileiro > **Povos Tradicionais**",
+          "text": "- Lançar programa de integração das comunidades tradicionais"
+        },
+        {
+          "chunk_id": "8e157da3693c5472_25",
+          "page": 12,
+          "section": "**MARÇAL PRESIDENTE** > **DIREITOS E GARANTIAS. COMPROMISSO COM A VIDA** > **COMPROMISSO COM A DIGNIDADE, A CIDADANIA E OS DIREITOS CONSTITUCIONAIS.**",
+          "text": "- Ampliação das oportunidades de educação, qualificação profissional e geração de renda para populações vulneráveis;"
+        },
+        {
+          "chunk_id": "17cbe82a2ec1b417_43",
+          "page": 17,
+          "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES** > **MISSÃO 1:** Libertar o potencial do povo brasileiro",
+          "text": "|**Família**|**Saúde**|**Educação**|**Educação**|\n|---|---|---|---|\n|Universalização de creches para<br>famílias vulneráveis<br>Monitoramento nacional do<br>desenvolvimento infantil|<br>Polos Tecnológicos de Saúde - PTS:<br>Promoveremos a criação de polos<br>tecnológicos de saúde com|salario, segurança e capacitação<br>Alfabetização Precoce: Programa<br>que visa estimular o<br>|Virtualização da interface<br>cidadão-Estado<br>Empresarização da periferia|\n|<br>Expandir visitação domiciliar na<br>primeira infância|infraestrutura para o atendimento<br>aos usuários|desenvolvimento cognitivo da<br>criança|Lançar programas comunitários<br>de mudança de mentalidade|"
+        }
+      ]
+    },
+    "leonardo-avalanche": {
+      "candidate_name": "Leonardo Avalanche",
+      "party": "PRTB",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O governo propõe expandir a rede de casas de acolhimento para mulheres em todo o país, com estrutura completa, incluindo orientação jurídica, suporte psicológico contínuo e recolocação real no mercado de trabalho.",
+          "citations": [
+            {
+              "chunk_id": "9f0c658fc4571d53_73",
+              "literal_excerpt": "Nosso governo vai expandir a rede de casas de acolhimento pra todo o país, com estrutura completa — não só teto temporário, mas orientação jurídica, suporte psicológico contínuo e recolocação real no mercado de trabalho —, sendo o suporte que hoje, pra maioria dessas mulheres, não existe em lugar nenhum."
+            }
+          ]
+        },
+        {
+          "text": "O governo planeja dar escala nacional a programas de tratamento e reeducação para agressores, reduzindo a reincidência de violência doméstica.",
+          "citations": [
+            {
+              "chunk_id": "9f0c658fc4571d53_73",
+              "literal_excerpt": "Nosso governo vai dar escala nacional a esse tipo de tratamento, porque reduzir reincidência do agressor também é proteger a próxima vítima."
+            }
+          ]
+        },
+        {
+          "text": "O governo propõe garantir proteção digital para jovens, além de investir em saúde mental, emprego e liberdade de escolha na educação.",
+          "citations": [
+            {
+              "chunk_id": "ce2f29680e2bb080_85",
+              "literal_excerpt": "Nosso governo vai dar ao jovem brasileiro o que os países mais desenvolvidos já dão aos deles: cuidado real com a saúde mental, oportunidade de primeiro emprego, proteção digital de verdade e liberdade de escolha na educação."
+            }
+          ]
+        },
+        {
+          "text": "O governo planeja criar o Abraço Azul, uma rede nacional de apoio para mães atípicas, oferecendo apoio jurídico, psicológico e cuidado qualificado para as crianças.",
+          "citations": [
+            {
+              "chunk_id": "02bfcc61b3d6d508_69",
+              "literal_excerpt": "Nosso governo vai criar o Abraço Azul, uma rede nacional presente nas principais cidades do país, oferecendo: apoio jurídico gratuito pra mãe que precisa garantir direito do filho; apoio psicológico gratuito pra mãe, não só pra criança; e espaço de cuidado qualificado — uma espécie de creche especializada em criança atípica — pra que a mãe consiga, finalmente, sair de casa, trabalhar ou simplesmente descansar, sabendo que o filho está em boas mãos."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "464edd444148d13d_2",
+          "page": 2,
+          "section": "**APRESENTAÇÃO** > **Um Compromisso com o Brasil**",
+          "text": "O Brasil atravessa um momento decisivo de sua história. País de dimensão continental, de riqueza natural extraordinária e de um povo reconhecido mundialmente pela capacidade de trabalho e superação, o Brasil segue, ainda assim, aquém do que sua grandeza permite. Falta ao país aquilo que nenhuma nação verdadeiramente desenvolvida abre mão: **planejamento sério, execução responsável e compromisso genuíno** com quem trabalha, produz e sustenta a nação todos os dias.\n\nEste Plano de Governo nasce do reconhecimento da distância entre o potencial brasileiro e a realidade vivida por milhões de famílias. Cada proposta aqui reunida faz parte de um mesmo projeto de reconstrução nacional, que trata com a mesma seriedade a segurança pública, a economia, a educação, a saúde, a proteção à mulher e à criança, a defesa nacional e o meio ambiente.\n\nAs dezenove propostas reunidas neste documento foram construídas a partir de estudo técnico, de experiência internacional já comprovada e da escuta direta das principais demandas da sociedade brasileira. Cada uma delas representa um compromisso concreto: **transformar diagnóstico em ação, e ação em resultado mensurável** para o povo brasileiro.\n\nGovernar o Brasil exige mais do que boa intenção — exige método, disciplina, coragem institucional e, acima de tudo, responsabilidade com o mandato que se pretende exercer. É esse o espírito que orienta cada página deste documento, construído e assumido em conjunto com o Partido Renovador Trabalhista Brasileiro (PRTB).\n\nEsse compromisso se sustenta sobre três pilares que atravessam a história do nosso povo e continuam vivos em cada família brasileira: **Deus, pátria e família** . É a fé que sustenta o brasileiro nos momentos mais difíceis, é o amor à pátria que nos une diante das diferenças, e é a família que forma o caráter de cada geração. Nenhum projeto de governo é sério se não parte desses valores.\n\nO Brasil é diverso em região, em crença, em opinião — mas somos, antes de tudo, um só povo e uma só nação. É esse espírito de unidade, acima de qualquer divisão, que este plano de governo busca representar: um Brasil que se reconstrói junto, sem deixar ninguém pra trás."
+        },
+        {
+          "chunk_id": "38d7f0a97b5eaad2_78",
+          "page": 38,
+          "section": "**IPVA de R$ 50 por Mês** > **Segurança da Mulher**",
+          "text": "**Por que funciona:** um governo que trata segurança da mulher como pauta ampla — violência doméstica, transporte, trabalho, esporte, infância e saúde emocional — entende que proteção de verdade não se resume a uma lei contra agressão física. É sobre garantir que a mulher brasileira viva o dia a dia dela com dignidade, da juventude até a idade idosa. As mulheres são mais da metade da população do nosso Brasil, e merecem um governo que trate isso com a atenção especial que essa responsabilidade exige. **Nossas mulheres são o pilar da família brasileira — quem cria, quem educa, quem forma a próxima geração do nosso país. Cuidar delas de verdade é o mínimo que o Brasil pode oferecer a quem dedica a vida a construir, com amor, o futuro do nosso país.**"
+        },
+        {
+          "chunk_id": "c3eb88583be85962_72",
+          "page": 36,
+          "section": "**IPVA de R$ 50 por Mês** > **Segurança da Mulher**",
+          "text": "_Física, emocional e de saúde — proteção real, em todas as frentes_\n\n**A mulher brasileira sofre violência física, violência psicológica, e a violência da inércia do Estado nas pautas de segurança e de saúde. Um governo sério enfrenta tudo isso junto.**\n\nA mulher brasileira sofre violência física. Sofre violência psicológica. E sofre também a violência da inércia do Estado — na pauta de segurança pública que não protege ela no dia a dia, e na pauta de saúde que não olha pra ela com a atenção que merece. **Nosso governo entende que segurança física, emocional e de saúde caminham juntas** , e nenhuma dessas frentes pode ficar de fora de um plano de governo sério.\n\n**Violência doméstica e feminicídio: tolerância zero, sem exceção:** o Brasil bateu recorde histórico de feminicídio em 2025: **1.568 mulheres assassinadas por razão de gênero, um aumento de 4,7% em relação ao ano anterior** — em média, quase 6 mulheres mortas por dia no país, a maioria pelas mãos de parceiro ou ex-parceiro. Só em 2025, o Judiciário recebeu mais de 1 milhão de novos casos de violência doméstica. A Lei Maria da Penha, que completa 20 anos em 2026, foi um marco importante, mas os números mostram que a aplicação da lei ainda falha, principalmente no cumprimento efetivo de medida protetiva e na cobertura fora das grandes cidades. **Nosso governo terá tolerância zero com violência doméstica e feminicídio** : fiscalização real de medida protetiva, resposta rápida da polícia em caso de descumprimento, e presença da rede de proteção à mulher também no interior do país, não só nas capitais."
+        },
+        {
+          "chunk_id": "9f0c658fc4571d53_73",
+          "page": 36,
+          "section": "**IPVA de R$ 50 por Mês** > **Segurança da Mulher**",
+          "text": "**Por que tantas mulheres não conseguem sair — e o que vamos construir pra mudar isso:** a permanência da mulher num relacionamento violento raramente é sobre falta de coragem — é sobre falta de opção real. Violência doméstica quase nunca começa física: começa psicológica, com o agressor desorientando a autoestima e a percepção de realidade da vítima ao longo de anos, controlando o acesso dela a dinheiro, e usando os próprios filhos como instrumento de ameaça. Quando essa mulher finalmente busca ajuda, ela já chega esgotada — e, na maioria das vezes, descobre que a rede de apoio que deveria existir simplesmente não existe: família e amigos nem sempre têm condição de acolher, e a mulher, afastada havia muitos anos do mercado de trabalho, encontra dificuldade real pra se reinserir e se sustentar sozinha. E o problema é maior do que os números oficiais mostram: as **155 Casas Abrigo** do país, presentes em apenas 2,5% dos municípios brasileiros, já não dão conta nem das mulheres que denunciam formalmente — e denúncia é, reconhecidamente, só uma fração da violência real, porque a maioria das vítimas nunca chega a denunciar. Ou seja: se a estrutura de acolhimento já é insuficiente pra quem denuncia, é insuficiente muitas vezes mais pra realidade completa da violência doméstica no Brasil. **Nosso governo vai expandir a rede de casas de acolhimento pra todo o país** , com estrutura completa — não só teto temporário, mas orientação jurídica, suporte psicológico contínuo e recolocação real no mercado de trabalho —, sendo o suporte que hoje, pra maioria dessas mulheres, não existe em lugar nenhum. E vamos investir também no outro lado do problema: a Lei Maria da Penha já permite que a Justiça determine tratamento e reeducação pro agressor, mas esse tipo de programa hoje é raro e mal financiado no Brasil. **Nosso governo vai dar escala nacional a esse tipo de tratamento** , porque reduzir reincidência do agressor também é proteger a próxima vítima.\n\n**Essa mesma rede vai proteger nossos idosos:** nossos idosos também merecem proteção real dentro de casa. O Brasil registrou **mais de 180 mil denúncias de violência contra idoso em 2025** , a maioria"
+        },
+        {
+          "chunk_id": "ce2f29680e2bb080_85",
+          "page": 42,
+          "section": "**IPVA de R$ 50 por Mês** > **Juventude**",
+          "text": "_Saúde mental, emprego, proteção digital e liberdade de escolha educacional_\n\n**Nosso governo vai dar ao jovem brasileiro o que os países mais desenvolvidos já dão aos deles: cuidado real com a saúde mental, oportunidade de primeiro emprego, proteção digital de verdade e liberdade de escolha na educação.**\n\nO jovem brasileiro enfrenta hoje uma combinação de dificuldades que nenhuma geração anterior enfrentou na mesma escala: desemprego mais que o dobro da média nacional, sofrimento mental generalizado, e um ambiente digital que molda a cabeça dele sem nenhuma transparência sobre como isso acontece. **Nosso governo trata juventude como prioridade de Estado** , não como pauta secundária — porque o jovem de hoje é quem vai sustentar o Brasil de amanhã."
+        },
+        {
+          "chunk_id": "02bfcc61b3d6d508_69",
+          "page": 34,
+          "section": "**IPVA de R$ 50 por Mês** > **Abraço Azul: Apoio Real à Família Atípica**",
+          "text": "**Abraço Azul: uma rede de apoio de verdade, não só um benefício em dinheiro:** o Brasil já oferece o BPC, benefício em dinheiro pra pessoa com deficiência de baixa renda — mas isso não resolve o problema real: a mãe atípica não consegue trabalhar, não tem tempo pra si mesma, e frequentemente enfrenta tudo isso sozinha depois do abandono do parceiro. **Nosso governo vai criar o Abraço Azul** , uma rede nacional presente nas principais cidades do país, oferecendo: apoio jurídico gratuito pra mãe que precisa garantir direito do filho; apoio psicológico gratuito pra mãe, não só pra criança; e espaço de cuidado qualificado — uma espécie de creche especializada em criança atípica — pra que a mãe consiga, finalmente, sair de casa, trabalhar ou simplesmente descansar, sabendo que o filho está em boas mãos. Isso vale pra criança pequena e também mais velha: o cuidado de uma pessoa autista não tem prazo de validade, e o apoio do Estado também não deveria ter.\n\n**Escola e creche especializada, pensada pra atender de verdade:** além de exigir profissional qualificado nas escolas regulares, **nosso governo vai investir em creche e escola com estrutura própria pra**\n\n**atender criança atípica** , em rede com o Abraço Azul — pra que existir uma opção de cuidado especializado deixe de ser privilégio de quem pode pagar clínica particular, e passe a ser direito de qualquer família brasileira."
+        }
+      ]
+    },
+    "clariana-barao": {
+      "candidate_name": "Clariana Barão",
+      "party": "CIDADANIA",
+      "covered": false,
+      "statements": [],
+      "sources": []
+    },
+    "edmilson-costa": {
+      "candidate_name": "Edmilson Costa",
+      "party": "PCB",
+      "covered": true,
+      "statements": [
+        {
+          "text": "A proposta do candidato inclui a desmilitarização da segurança pública e a criação de um ministério voltado à aplicação de medidas para garantir os direitos humanos, substituindo a segurança pública baseada na repressão.",
+          "citations": [
+            {
+              "chunk_id": "2d211800137b06e7_10",
+              "literal_excerpt": "Será desenvolvida uma política de segurança dos direitos humanos, no lugar da segurança pública baseada na repressão à classe trabalhadora, à população pobre e aos moradores das periferias, com a criação de um ministério voltado à aplicação das medidas necessárias à garantia desses direitos"
+            }
+          ]
+        },
+        {
+          "text": "O candidato propõe a legalização do aborto, com garantia de atendimento na rede pública de saúde, além de políticas públicas para combater o machismo e a misoginia.",
+          "citations": [
+            {
+              "chunk_id": "97ccbc80288b06a4_25",
+              "literal_excerpt": "Legalização do aborto, com garantia de atendimento na rede pública de saúde, bem como políticas públicas que possibilitem a emancipação da mulher dos trabalhos domésticos, zerando as filas de creches, ampliando a educação integral e efetuando a construção massiva de restaurantes e lavanderias populares. Criminalização da misoginia."
+            }
+          ]
+        },
+        {
+          "text": "A plataforma do candidato inclui a ampliação da licença-maternidade e paternidade para um ano, além de garantir a estabilidade para as pessoas responsáveis legais dos recém-nascidos.",
+          "citations": [
+            {
+              "chunk_id": "97ccbc80288b06a4_25",
+              "literal_excerpt": "Ampliação da licença-maternidade e paternidade para um ano. Direito à estabilidade para as pessoas responsáveis legais dos recém-nascidos."
+            }
+          ]
+        },
+        {
+          "text": "A plataforma do candidato inclui a defesa da liberdade de culto religioso, combate ao preconceito e aos ataques às religiões de matriz africana, além do fim do genocídio dos povos indígenas e do povo negro.",
+          "citations": [
+            {
+              "chunk_id": "7b7a477c32f70314_26",
+              "literal_excerpt": "Defesa da liberdade de culto religioso, com o combate ao preconceito e aos ataques às religiões de matriz africana e o fim do genocídio dos povos indígenas e do povo negro."
+            }
+          ]
+        },
+        {
+          "text": "O candidato propõe a ampliação das cotas para a população negra em 54%, refletindo o censo do IBGE, e a titulação imediata dos territórios quilombolas.",
+          "citations": [
+            {
+              "chunk_id": "7b7a477c32f70314_26",
+              "literal_excerpt": "Fim do vestibular nas universidades federais e ampliação das cotas (54% para a população negra, refletindo o censo do IBGE). Titulação imediata dos territórios quilombolas."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "2d211800137b06e7_10",
+          "page": 6,
+          "section": "**2. NA ECONOMIA:** > **3. NA ÁREA SOCIAL E NO MUNDO DO TRABALHO:**",
+          "text": "No campo, realizaremos a reforma agrária popular, e todos os latifúndios improdutivos, áreas de trabalho escravo ou as fazendas que não cumpram sua função social serão desapropriados sem indenização. Nossa proposta de reforma agrária também será para as periferias das cidades, com transferência de títulos da terra em pequenos lotes sem direito de revenda, fomento à organização de cooperativas com apoio de políticas públicas para a produção agroecológica, armazenamento e escoamento de gêneros para alimentação; implementação de políticas públicas de compras para fornecimento às redes escolares, hospitalares, restaurantes populares e outras redes semelhantes. Nas cidades, imóveis ociosos serão reformados e destinados à moradia popular, para ocupação imediata das famílias sem teto e vivendo de aluguel, processo que se complementará com a realização de um amplo programa de habitações populares até acabar com o déficit habitacional existente no Brasil.\n\nO governo do Poder Popular agirá com rigor no combate ao genocídio da população negra, pondo fim à política de “guerra às drogas”, para o que se faz necessária a completa desmilitarização da segurança pública, com unificação das polícias e instituição do ciclo completo junto com a desvinculação das forças de segurança do exército, sob bases curriculares e formativas completamente reestruturadas numa lógica democrática. Será desenvolvida uma **política de segurança dos direitos humanos** , no lugar da segurança pública baseada na repressão à classe trabalhadora, à população pobre e aos moradores das periferias, com a criação de um ministério voltado à aplicação das medidas necessárias à garantia desses direitos e a revogação completa da lei antiterrorismo (12.850/2013). Serão adotadas políticas públicas de combate radical ao machismo, à misoginia, ao racismo, à lgbtfobia, ao capacitismo, em defesa dos direitos das mulheres, da juventude, do povo negro, dos povos originários, quilombolas e das pessoas com deficiência."
+        },
+        {
+          "chunk_id": "97ccbc80288b06a4_25",
+          "page": 11,
+          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **10 – Combate às opressões, ao machismo e à violência contra as mulheres**",
+          "text": "O combate permanente a todas as formas de opressão (como o machismo, o racismo, a LGBTfobia) deve realizar-se não apenas em uma dimensão cultural e de valores, mas por meio da efetiva garantia dos direitos e condições dignas de vida desses grupos oprimidos. Ampliação da licença-maternidade e paternidade para um ano. Direito à estabilidade para as pessoas responsáveis legais dos recém-nascidos. Legalização do aborto, com garantia de atendimento na rede pública de saúde, bem como políticas públicas que possibilitem a emancipação da mulher dos trabalhos domésticos, zerando as filas de creches, ampliando a educação integral e efetuando a construção massiva de restaurantes e lavanderias populares. Criminalização da misoginia. Reestruturação dos currículos da educação básica para incluir o trabalho de reprodução e as tarefas domésticas, para meninos e meninas aprendam desde cedo as tarefas domésticas, reduzindo o impacto da divisão sexual do trabalho. Será uma prioridade do governo do Poder Popular acabar com baixíssima expectativa de vida da população Trans e Travesti, através de políticas de garantia de emprego, acesso a saúde pública, moradia e educação.\n\nUniversalização das cotas universitárias para a população Trans."
+        },
+        {
+          "chunk_id": "7b7a477c32f70314_26",
+          "page": 12,
+          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **11 – Enfrentamento radical ao racismo e defesa dos povos originários**",
+          "text": "Defesa da liberdade de culto religioso, com o combate ao preconceito e aos ataques às religiões de matriz africana e o fim do genocídio dos povos indígenas e do povo negro. Fim do vestibular nas universidades federais e ampliação das cotas (54% para a população negra, refletindo o censo do IBGE). Titulação imediata dos territórios quilombolas. Contra a criminalização das culturas periféricas e dos bailes funks, com a criação e destinação de espaços públicos para os bailes. Massificação de centros culturais, teatros, bibliotecas e outros equipamentos culturais nos bairros periféricos. Contra a redução da maioridade penal e ampliação das medidas socioeducativas. Revogação da Lei Antidrogas e fim da privatização dos presídios. Expropriação dos empregadores que estimulam e toleram racismo nos locais de trabalho. Apoio à carta aberta da FENATRAD, ampliação de direitos para as trabalhadoras domésticas. Demarcação e proteção integral de todos os territórios indígenas, que serão geridos por conselhos populares dos povos originários. Fim do Marco Temporal. No governo do Poder Popular, o Ministério dos Povos Indígenas terá orçamento robusto e poder decisório sobre a demarcação das terras indígenas. O Ministério por sua vez responderá a um conselho popular nacional dos povos indígenas, fruto de Encontros Nacionais dos Povos Indígenas."
+        },
+        {
+          "chunk_id": "827b8a4afa24ef4b_32",
+          "page": 14,
+          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **<mark>17 – Direitos Sociais e Trabalhistas, Previdência e Assistência Social</mark>**",
+          "text": "<mark>Recuperação gradual do poder de compra dos salários, especialmente do salário-mínimo, visando alcançar o piso do salário-mínimo do Dieese. Garantia do direito ao trabalho para todos, com redução da jornada de trabalho para 30 horas sem redução de salário e o fim da escala 6x1. Expansão da previdência pública para a universalidade, com a garantia da cobertura de aposentadorias, pensões e benefícios para todos e todas. Ampliação dos serviços de assistência para a infância, com o fortalecimento e a expansão dos conselhos tutelares, creches e orfanatos, o incentivo à adoção e o combate à exploração do trabalho infantil. Maior atenção aos adolescentes e adultos, com o fortalecimento e a expansão dos Caps e dos abrigos para pessoas em condição de rua, para mulheres vítimas de violência, além de abrigos e de serviço de acompanhamento para idosos e idosas. Será reforçado e ampliado o seguro-desemprego e garantido o provimento de auxílios emergenciais e outras formas de cobertura para situações de vulnerabilidade.</mark>"
+        },
+        {
+          "chunk_id": "4c84435ef01a1590_36",
+          "page": 15,
+          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **20 - Memória, Verdade, Justiça e Reparação** .",
+          "text": "Julgamento e punição dos responsáveis pelas torturas, assassinatos e outras violências cometidas pelos aparatos de repressão e seus agentes contra o povo brasileiro, desde a ditadura empresarial militar de 1964-1985 até os dias de hoje. Combate ao legado ideológico não apenas da ditadura, mas também da escravidão, com a abertura total dos arquivos dos órgãos de repressão, preservando a documentação existente e ampliando do acesso ao conhecimento sobre os períodos da escravidão, das ditaduras e sobre o genocídio da população negra e dos povos indígenas ainda em curso. Reconhecimento do Estado aos crimes cometidos pela ditadura, com a justiça e a reparação a todos os partidos (dentre os quais o PCB), organizações políticas e sociais, lutadoras e lutadores que sofreram com a perseguição política e as violências cometidas pelos agentes da repressão."
+        },
+        {
+          "chunk_id": "7639349fce5c4252_15",
+          "page": 8,
+          "section": "**2. NA ECONOMIA:** > **5. NAS RELAÇÕES INTERNACIONAIS:**",
+          "text": "A quinta das grandes transformações do governo do poder popular vai afirmar o internacionalismo e a autodeterminação dos povos. Diante da atual agressividade do imperialismo, o governo do poder popular fortalecerá todos os processos de integração, tanto regionais quanto internacionais, reafirmará a soberania dos povos e prestará ativa solidariedade a Cuba, Palestina, Venezuela, Irã, Saara Ocidental e todos os povos em luta contra o imperialismo. O governo do poder popular atuará visando a construção de uma nova ordem internacional, baseada na cooperação, na autodeterminação dos povos, no internacionalismo proletário, na paz entre as nações, e nas relações mutuamente vantajosos entre todas os países, com a promoção de esforços no sentido da criação de espaços comuns de integração voltados a estreitar os vínculos econômicos, sociais, culturais e de comunicação entre os povos da América Latina, a partir do fortalecimento de iniciativas como a ALBA e UNASUL. O governo do poder popular atuará visando a construção de uma nova ordem internacional, baseada na cooperação, na paz entre as nações, e nas relações mutuamente vantajosos entre todas os países. Propomos a realização de parcerias comerciais estratégicas priorizando o desenvolvimento industrial e tecnológico, assim como a retenção das riquezas e lucros em nosso país."
+        }
+      ]
+    },
+    "hertz-dias": {
+      "candidate_name": "Hertz Dias",
+      "party": "PSTU",
+      "covered": true,
+      "statements": [
+        {
+          "text": "Proporção de proteção às mulheres: criação de delegacias especializadas abertas 24 horas, casas-abrigo e rede de atendimento conforme a demanda, com recursos garantidos pelo Estado e sob controle das trabalhadoras e da população.",
+          "citations": [
+            {
+              "chunk_id": "8c44c0fb50ffc601_38",
+              "literal_excerpt": "delegacias especializadas abertas 24 horas, casas-abrigo e rede de atendimento conforme a demanda, com recursos garantidos pelo Estado e sob controle das trabalhadoras e da população."
+            }
+          ]
+        },
+        {
+          "text": "Punição efetiva aos agressores, com garantia de proteção às vítimas.",
+          "citations": [
+            {
+              "chunk_id": "8c44c0fb50ffc601_38",
+              "literal_excerpt": "Punição efetiva aos agressores, com garantia de proteção às vítimas"
+            }
+          ]
+        },
+        {
+          "text": "Campanhas massivas de combate à violência nas escolas, locais de trabalho e meios de comunicação.",
+          "citations": [
+            {
+              "chunk_id": "8c44c0fb50ffc601_38",
+              "literal_excerpt": "Campanhas massivas de combate à violência nas escolas, locais de trabalho e meios de comunicação"
+            }
+          ]
+        },
+        {
+          "text": "Organização de comissões de mulheres nos locais de trabalho, estudo e moradia para prevenir e enfrentar a violência.",
+          "citations": [
+            {
+              "chunk_id": "8c44c0fb50ffc601_38",
+              "literal_excerpt": "Organização de comissões de mulheres nos locais de trabalho, estudo e moradia para prevenir e enfrentar a violência."
+            }
+          ]
+        },
+        {
+          "text": "Prioridade de acesso ao emprego, renda e políticas públicas para mulheres negras.",
+          "citations": [
+            {
+              "chunk_id": "fb28294242965417_42",
+              "literal_excerpt": "Prioridade de acesso ao emprego, renda e políticas públicas para mulheres negras"
+            }
+          ]
+        },
+        {
+          "text": "Combate à superexploração das trabalhadoras negras.",
+          "citations": [
+            {
+              "chunk_id": "fb28294242965417_42",
+              "literal_excerpt": "Combate à superexploração das trabalhadoras negras"
+            }
+          ]
+        },
+        {
+          "text": "Garantia de direitos às trabalhadoras domésticas.",
+          "citations": [
+            {
+              "chunk_id": "fb28294242965417_42",
+              "literal_excerpt": "Garantia de direitos às trabalhadoras domésticas"
+            }
+          ]
+        },
+        {
+          "text": "Enfrentamento ao genocídio da população negra, que atinge diretamente as mulheres como vítimas e como mães.",
+          "citations": [
+            {
+              "chunk_id": "fb28294242965417_42",
+              "literal_excerpt": "Enfrentamento ao genocídio da população negra, que atinge diretamente as mulheres como vítimas e como mães."
+            }
+          ]
+        },
+        {
+          "text": "Expropriação imediata, sem indenização, de todas as fazendas do agronegócio que atuam sobre territórios indígenas e quilombolas.",
+          "citations": [
+            {
+              "chunk_id": "4b7a91ece00a4f6c_36",
+              "literal_excerpt": "Expropriação imediata, sem indenização, de todas as fazendas do agronegócio que atuam sobre territórios indígenas e quilombolas."
+            }
+          ]
+        },
+        {
+          "text": "Titulação já dos territórios quilombolas!",
+          "citations": [
+            {
+              "chunk_id": "4b7a91ece00a4f6c_36",
+              "literal_excerpt": "Titulação já dos territórios quilombolas!"
+            }
+          ]
+        },
+        {
+          "text": "Fim da escala 6×1! Pela redução da jornada para 36 horas semanais, escala 4×3, sem redução de salário.",
+          "citations": [
+            {
+              "chunk_id": "4b7a91ece00a4f6c_36",
+              "literal_excerpt": "Fim da escala 6×1! Pela redução da jornada para 36 horas semanais, escala 4×3, sem redução de salário."
+            }
+          ]
+        },
+        {
+          "text": "Fim das terceirizações. Salário igual para trabalho igual nos serviços públicos.",
+          "citations": [
+            {
+              "chunk_id": "4b7a91ece00a4f6c_36",
+              "literal_excerpt": "Fim das terceirizações. Salário igual para trabalho igual nos serviços públicos"
+            }
+          ]
+        },
+        {
+          "text": "Manutenção e ampliação de cotas para negros nas universidades e serviços públicos.",
+          "citations": [
+            {
+              "chunk_id": "4b7a91ece00a4f6c_36",
+              "literal_excerpt": "Manutenção e ampliação de cotas para negros nas universidades e serviços públicos"
+            }
+          ]
+        },
+        {
+          "text": "Combate à intolerância às religiões de matriz africana, como expressão do racismo religioso no Brasil.",
+          "citations": [
+            {
+              "chunk_id": "4b7a91ece00a4f6c_36",
+              "literal_excerpt": "Combate à intolerância às religiões de matriz africana, como expressão do racismo religioso no Brasil."
+            }
+          ]
+        },
+        {
+          "text": "Mais oportunidades de emprego e condições de trabalho e de estudo.",
+          "citations": [
+            {
+              "chunk_id": "d02f4af6f7ad26d7_47",
+              "literal_excerpt": "Mais oportunidades de emprego e condições de trabalho e de estudo."
+            }
+          ]
+        },
+        {
+          "text": "Garantia de intérprete de libras nas universidades e meios de comunicação.",
+          "citations": [
+            {
+              "chunk_id": "d02f4af6f7ad26d7_47",
+              "literal_excerpt": "Garantia de intérprete de libras nas universidades e meios de comunicação"
+            }
+          ]
+        },
+        {
+          "text": "Acessibilidade: rampas e elevadores para cadeirantes nos serviços públicos, bancos, supermercados.",
+          "citations": [
+            {
+              "chunk_id": "d02f4af6f7ad26d7_47",
+              "literal_excerpt": "Acessibilidade: rampas e elevadores para cadeirantes nos serviços públicos, bancos, supermercados"
+            }
+          ]
+        },
+        {
+          "text": "Espaços que abafem ruídos para autistas com sensibilidade auditiva, em especial nas escolas.",
+          "citations": [
+            {
+              "chunk_id": "d02f4af6f7ad26d7_47",
+              "literal_excerpt": "Espaços que abafem ruídos para autistas com sensibilidade auditiva, em especial nas escolas."
+            }
+          ]
+        },
+        {
+          "text": "Assistência médica gratuita e de qualidade no SUS.",
+          "citations": [
+            {
+              "chunk_id": "d02f4af6f7ad26d7_47",
+              "literal_excerpt": "Assistência médica gratuita e de qualidade no SUS"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "8c44c0fb50ffc601_38",
+          "page": 22,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Combate às opressões: abaixo o racismo, o machismo, a lgbtfobia, a xenofobia. Defesa dos povos indígenas! > BASTA DE FEMINICÍDIO E VIOLÊNCIA CONTRA AS MULHERES!",
+          "text": "Proteção real para as mulheres: delegacias especializadas abertas 24 horas, casas-abrigo e rede de atendimento conforme a demanda, com recursos garantidos pelo Estado e sob controle das trabalhadoras e da população.\n\nPunição efetiva aos agressores, com garantia de proteção às vítimas\n\nCampanhas massivas de combate à violência nas escolas, locais de trabalho e meios de comunicação\n\nOrganização de comissões de mulheres nos locais de trabalho, estudo e moradia para prevenir e enfrentar a violência.\n\n**21**\n\nEmprego, renda e moradia como condição concreta para romper ciclos de violência.\n\nCombate às ideologias misóginas e responsabilização das plataformas que lucram com a disseminação do ódio contra as mulheres."
+        },
+        {
+          "chunk_id": "fb28294242965417_42",
+          "page": 23,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Combate às opressões: abaixo o racismo, o machismo, a lgbtfobia, a xenofobia. Defesa dos povos indígenas! > MULHERES NEGRAS: NA BASE DA EXPLORAÇÃO E DA OPRESSÃO",
+          "text": "As mulheres negras expressam de forma mais brutal a combinação entre exploração de classe e opressões. São maioria no trabalho precário, no desemprego e entre as vítimas\n\n**22**\n\nda violência estatal e do feminicídio. Essa realidade é produto direto da formação histórica do país e da permanência do racismo no capitalismo brasileiro.\n\nPrioridade de acesso ao emprego, renda e políticas públicas para mulheres negras\n\nCombate à superexploração das trabalhadoras negras\n\nGarantia de direitos às trabalhadoras domésticas\n\nEnfrentamento ao genocídio da população negra, que atinge diretamente as mulheres como vítimas e como mães."
+        },
+        {
+          "chunk_id": "4c2401d6f21a5014_37",
+          "page": 22,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Combate às opressões: abaixo o racismo, o machismo, a lgbtfobia, a xenofobia. Defesa dos povos indígenas! > MULHERES",
+          "text": "As mulheres compõem uma parte decisiva da classe trabalhadora brasileira e estão entre as mais atingidas pela decadência econômica e social do país. São maioria nos trabalhos mais precarizados, informais e mal remunerados, concentradas nos setores de serviços, cuidado e reprodução social, recebendo salários inferiores mesmo quando exercem as mesmas funções.\n\nA reestruturação produtiva, a terceirização, a plataformização e a destruição de direitos aprofundaram essa realidade. Essa situação atinge de forma ainda mais brutal as mulheres negras, que ocupam a base da pirâmide social, combinando superexploração com racismo.\n\nAo mesmo tempo, o capitalismo se sustenta na dupla jornada das mulheres trabalhadoras. Milhões garantem gratuitamente a reprodução da força de trabalho por meio do trabalho doméstico e de cuidado, enquanto o capital reduz custos e amplia seus lucros. Em um cenário de crise, desemprego e cortes sociais, essa sobrecarga aumenta, ampliando a dependência econômica e aprisionando muitas mulheres em relações de violência.\n\nA violência contra as mulheres, incluindo o feminicídio, não é um fenômeno isolado nem meramente cultural. Está diretamente ligada à desigualdade material, à dependência econômica e à estrutura de poder da sociedade de classes. No Brasil, essa violência tem cor: as mulheres negras são as principais vítimas.\n\nA opressão das mulheres cumpre um papel funcional no capitalismo: divide a classe trabalhadora, rebaixa salários e amplia a exploração. Por isso, não será superada por políticas pontuais ou dentro dos limites do sistema. Ao mesmo tempo, não desaparecerá de forma automática com a luta econômica: exige medidas concretas, mobilização e auto-organização das mulheres trabalhadoras, ligadas à luta de toda a classe trabalhadora."
+        },
+        {
+          "chunk_id": "4b7a91ece00a4f6c_36",
+          "page": 21,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Combate às opressões: abaixo o racismo, o machismo, a lgbtfobia, a xenofobia. Defesa dos povos indígenas! > PROGRAMA PARA A QUESTÃO NEGRA",
+          "text": "Expropriação imediata, sem indenização, de todas as fazendas do agronegócio que atuam sobre territórios indígenas e quilombolas.\n\nTitulação já dos territórios quilombolas!\n\nFim da escala 6×1! Pela redução da jornada para 36 horas semanais, escala 4×3, sem redução de salário. O povo negro é maioria nos empregos precarizados e não aguenta mais essa superexploração.\n\nFim das terceirizações. Salário igual para trabalho igual nos serviços públicos\n\nManutenção e ampliação de cotas para negros nas universidades e serviços públicos\n\nCombate à intolerância às religiões de matriz africana, como expressão do racismo religioso no Brasil\n\nContra a criminalização das culturas periféricas: funk e batalhas de rima não são casos de polícia.\n\nContra a redução da maioridade penal\n\nDesmilitarização da pm e unificação das polícias sob controle dos trabalhadores\n\nRevogação da Lei Antidrogas e fim da privatização dos presídios. Desencarceramento em massa\n\n**20**\n\nImplementação efetiva da Lei 1645/2008, com ensino de história e cultura afro-brasileira e indígena em toda rede de ensino\n\nPunição severa (multas de caráter confiscatório ou mesmo expropriação) dos empregadores que estimulam ou toleram racismo nos locais de trabalho.\n\nQue o Banco do Brasil destine suas verbas para a agricultura familiar, quilombola e indígena, e não para o agronegócio escravista.\n\nExpropriação de todos os bilionários herdeiros de famílias escravocratas"
+        },
+        {
+          "chunk_id": "0d1184eaac3dd152_46",
+          "page": 25,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Combate às opressões: abaixo o racismo, o machismo, a lgbtfobia, a xenofobia. Defesa dos povos indígenas! > IMIGRANTES",
+          "text": "Basta de xenofobia e superexploração!\n\nDireito imediato à nacionalidade: legalização dos papéis de haitianos, bolivianos, venezuelanos, cubanos, angolanos e todos os africanos\n\nDireitos civis, trabalhistas e sociais\n\nA classe trabalhadora é uma só, seja brasileira, seja estrangeira."
+        },
+        {
+          "chunk_id": "d02f4af6f7ad26d7_47",
+          "page": 25,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Combate às opressões: abaixo o racismo, o machismo, a lgbtfobia, a xenofobia. Defesa dos povos indígenas! > PESSOAS COM DEFICIÊNCIA",
+          "text": "No Brasil, segundo o IBGE, são mais de 18 milhões de pessoas com deficiência, e elas terminam sendo discriminadas e oprimidas por uma forma de sociedade que se recusa a se adaptar às diferentes formas de existência humana, porque está voltada para a acumulação de capital.\n\n**24**\n\nMais oportunidades de emprego e condições de trabalho e de estudo. Mais cotas\n\nGarantia de intérprete de libras nas universidades e meios de comunicação\n\nAcessibilidade: rampas e elevadores para cadeirantes nos serviços públicos, bancos, supermercados\n\nEspaços que abafem ruídos para autistas com sensibilidade auditiva, em especial nas escolas.\n\nAssistência médica gratuita e de qualidade no sus\n\nTodas essas lutas – por soberania, trabalho, terra, meio ambiente, serviços públicos, segurança, contra as opressões de negros e negras, mulheres, das LGBTQIAPN+, povos indígenas – partem das necessidades imediatas da população.\n\nMas, ao avançarem, entram em conflito com os interesses dos grandes grupos econômicos, do sistema financeiro e da forma como a economia está organizada.\n\nÉ esse processo que coloca a necessidade de ir além das reivindicações imediatas e enfrentar as engrenagens do sistema que bloqueiam sua realização."
+        }
+      ]
+    },
+    "rui-costa-pimenta": {
+      "candidate_name": "Rui Costa Pimenta",
+      "party": "PCO",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe a formação de comitês de autodefesa para os trabalhadores da cidade, do campo e das comunidades de índios, garantindo o direito de autodefesa.",
+          "citations": [
+            {
+              "chunk_id": "01e775d55c4e1b87_70",
+              "literal_excerpt": "Formar comitês de autodefesa dos trabalhadores da cidade, do campo e das comunidades de índios"
+            }
+          ]
+        },
+        {
+          "text": "O candidato defende a reforma agrária com expropriação do latifúndio e demarcação das terras indígenas, garantindo o direito de autodefesa para os trabalhadores do campo e índios.",
+          "citations": [
+            {
+              "chunk_id": "1fb228f485278487_46",
+              "literal_excerpt": "Direito de autodefesa e armamento para os trabalhadores do campo e índios"
+            }
+          ]
+        },
+        {
+          "text": "O candidato defende a soberania e a unidade nacional, com o controle das organizações populares e dos índios sobre as riquezas do território amazônico e sua exploração em benefício do povo.",
+          "citations": [
+            {
+              "chunk_id": "42eea2a85444af4c_92",
+              "literal_excerpt": "Defesa da soberania e da unidade nacional, com o controle das organizações populares e dos índios sobre as riquezas do território amazônico e da sua exploração em benefício do povo"
+            }
+          ]
+        },
+        {
+          "text": "O candidato defende a liberdade de expressão e o direito de autodefesa para os trabalhadores da cidade e do campo.",
+          "citations": [
+            {
+              "chunk_id": "ca9c9c94a3905bd4_69",
+              "literal_excerpt": "Direito de autodefesa dos trabalhadores da cidade e do campo"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "1fb228f485278487_46",
+          "page": 4,
+          "section": "**04 Cancelar as privatizações e a destruição da economia nacional** <mark>LI</mark> > **Reforma Agrária com expropriação do latifúndio e demarcação das terras 06 dos índios**",
+          "text": "- Direito de autodefesa e armamento para os trabalhadores do campo e índios"
+        },
+        {
+          "chunk_id": "42eea2a85444af4c_92",
+          "page": 7,
+          "section": "**13 Fora o imperialismo da Amazônia e da América Latina** <mark>LI</mark>",
+          "text": "- Defesa da soberania e da unidade nacional, com o controle das organizações populares e dos índios sobre as riquezas do território amazônico e da sua exploração em benefício do povo"
+        },
+        {
+          "chunk_id": "ca9c9c94a3905bd4_69",
+          "page": 5,
+          "section": "**04 Cancelar as privatizações e a destruição da economia nacional** <mark>LI</mark> > **10 Abaixo a repressão. Liberdade de expressão e direito de autodefesa**",
+          "text": "- Direito de autodefesa dos trabalhadores da cidade e do campo"
+        },
+        {
+          "chunk_id": "b35d9d9e47bb7d1f_71",
+          "page": 6,
+          "section": "**04 Cancelar as privatizações e a destruição da economia nacional** <mark>LI</mark> > **10 Abaixo a repressão. Liberdade de expressão e direito de autodefesa**",
+          "text": "Pc<br><!-- End of picture text -->"
+        },
+        {
+          "chunk_id": "199e497fc38bc03b_100",
+          "page": 7,
+          "section": "**15 Abaixo a política de conciliação. Por um governo dos trabalhadores** <mark>LI</mark>",
+          "text": "- Defender os povos que se levantam em todo o mundo contra o imperialismo, de armas nas mãos e pelos meios que sejam necessários, como a Palestina, o Irã e a Rússia"
+        },
+        {
+          "chunk_id": "01e775d55c4e1b87_70",
+          "page": 5,
+          "section": "**04 Cancelar as privatizações e a destruição da economia nacional** <mark>LI</mark> > **10 Abaixo a repressão. Liberdade de expressão e direito de autodefesa**",
+          "text": "- Formar comitês de autodefesa dos trabalhadores da cidade, do campo e das comunidades de índios"
+        }
+      ]
+    },
+    "samara-martins": {
+      "candidate_name": "Samara Martins",
+      "party": "UP",
+      "covered": true,
+      "statements": [
+        {
+          "text": "Defesa da demarcação imediata de terras indígenas e garantia do direito originário aos povos indígenas.",
+          "citations": [
+            {
+              "chunk_id": "862129fbeabdbfb3_73",
+              "literal_excerpt": "Demarcação imediata de todas as terras indígenas e conclusão dos processos administrativos paralisados, garantindo proteção territorial efetiva e orçamento público suficiente para execução das demarcações."
+            }
+          ]
+        },
+        {
+          "text": "Fim do marco temporal e medidas que restrinjam os direitos indígenas às terras.",
+          "citations": [
+            {
+              "chunk_id": "862129fbeabdbfb3_73",
+              "literal_excerpt": "Fim do marco temporal e de qualquer medida que restrinja o direito originário dos povos indígenas às suas terras."
+            }
+          ]
+        },
+        {
+          "text": "Fortalecimento da Funai e órgãos públicos responsáveis pela política indigenista.",
+          "citations": [
+            {
+              "chunk_id": "862129fbeabdbfb3_73",
+              "literal_excerpt": "Fortalecimento da Funai e demais órgãos públicos responsáveis pela política indigenista, com concursos públicos, orçamento adequado e fim da terceirização de funções estratégicas."
+            }
+          ]
+        },
+        {
+          "text": "Educação indígena pública, gratuita e diferenciada, com formação de professores indígenas.",
+          "citations": [
+            {
+              "chunk_id": "e493a12a5dac097e_74",
+              "literal_excerpt": "Educação indígena pública, gratuita e diferenciada, com escolas nos territórios, formação e contratação de professores indígenas, valorização das línguas originárias e das culturas dos diferentes povos."
+            }
+          ]
+        },
+        {
+          "text": "Controle indígena sobre políticas que os afetam.",
+          "citations": [
+            {
+              "chunk_id": "e493a12a5dac097e_74",
+              "literal_excerpt": "Controle dos próprios povos indígenas sobre as políticas que lhes dizem respeito, fortalecendo suas organizações, conselhos e formas próprias de decisão."
+            }
+          ]
+        },
+        {
+          "text": "Combate ao racismo e à seletividade penal, enfrentamento ao encarceramento em massa.",
+          "citations": [
+            {
+              "chunk_id": "2aeee710dc0f51a7_138",
+              "literal_excerpt": "Combate ao racismo e à seletividade penal; Enfrentamento do encarceramento em massa e do abuso da prisão provisória."
+            }
+          ]
+        },
+        {
+          "text": "Fortalecimento de políticas de prevenção, combate e enfrentamento à violência contra a mulher.",
+          "citations": [
+            {
+              "chunk_id": "fd17fedf09fe433d_49",
+              "literal_excerpt": "Fortalecer políticas de prevenção, combate e enfrentamento à violência contra a mulher."
+            }
+          ]
+        },
+        {
+          "text": "Criminalização da misoginia e expansão de Delegacias da Mulher.",
+          "citations": [
+            {
+              "chunk_id": "fd17fedf09fe433d_49",
+              "literal_excerpt": "Criminalização da misoginia. Expansão das Delegacias da Mulher com funcionamento 24 horas, fortalecimento de casas-abrigo e casas de referência, suporte jurídico e psicológico e autonomia econômica para mulheres em situação de violência doméstica e familiar."
+            }
+          ]
+        },
+        {
+          "text": "Garantia de acesso à saúde para mulheres.",
+          "citations": [
+            {
+              "chunk_id": "fd17fedf09fe433d_49",
+              "literal_excerpt": "tratando a saúde da mulher como questão de saúde pública."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "862129fbeabdbfb3_73",
+          "page": 35,
+          "section": "**JUVENTUDE** > **as terras indígenas e insistem em desrespeitar seus direitos.**",
+          "text": "**Apesar de toda essa violência, os povos indígenas seguem lutando por direitos e pela liberdade e ocupam um importante papel no exército dos explorados e oprimidos. Uma das suas principais reivindicações é a demarcação e posse de suas terras, o respeito à sua cultura, às suas línguas e costumes.**\n\n**Recentemente, os povos indígenas do baixo e médio Tapajós deram um grande exemplo de resistência e luta ao derrotar o decreto no 12.600/2025 de 28 de agosto de 2025, que incluía no Plano Nacional de Desestatização 3 “empreendimentos hidroviários”: (1). Rio Madeira: aproximadamente 1.075 km; (2). Rio Tocantins: aproximadamente 1.731 km; e, (3). Rio Tapajós: aproximadamente 250 km. O Governo Federal se viu obrigado a revogar integralmente o decreto de privatização dos rios, diante de mais de 30 dias de ocupação dos povos indígenas no terminal portuário Cargill em Santarém-PA.**\n\n**Sobre isso, defendemos:**\n\n**• Demarcação imediata de todas as terras indígenas e conclusão dos processos administrativos paralisados, garantindo proteção territorial efetiva e orçamento público suficiente para execução das demarcações. Retirada de grileiros, garimpeiros, madeireiros e demais invasores.**\n\n**• Fim do marco temporal e de qualquer medida que restrinja o direito originário dos povos indígenas às suas terras.**\n\n**• Fortalecimento da Funai e demais órgãos públicos responsáveis pela política indigenista, com concursos públicos, orçamento adequado e fim da terceirização de funções estratégicas.**\n\n**• Garantia de saúde indígena integralmente pública, fortalecendo o SUS, ampliando equipes nos territórios e respeitando as práticas tradicionais de cuidado.**\n\n**esses direitos devem ser garantidos na prática e defendidos de qualquer tentativa de impedir a organização independente dos trabalhadores.**\n\n**Essa liberdade política, embora formalmente reconhecida, perde força quando o poder econômico permite que grandes empresários e grupos privados tenham influência muito maior sobre as eleições do que a maioria da população.**"
+        },
+        {
+          "chunk_id": "d7cbcf4d7f535eda_60",
+          "page": 31,
+          "section": "**JUVENTUDE** > COMBATE AO RACISMO",
+          "text": "**não negra e o risco relativo de uma pessoa negra ser assassinada aumentou 15,6% entre 2013 e 2023.**\n\n**A população negra no país é de 56%. No entanto, mesmo sendo a maioria da população brasileira, está entre as principais vítimas do capitalismo: são 73% entre os desempregados, 43% da população que não tem acesso a esgotamento sanitário e constituem quase 90% dos mortos pela violência policial.**\n\n**Segundo o Atlas da Violência 2025, em 2023 uma pessoa negra tinha 2,7 vezes mais chances de ser vítima de homicídio do que uma pessoa**\n\n**No sistema prisional, não é diferente: Segundo o Anuário Brasileiro de Segurança Pública 2026, o Brasil chegou a 964.668 pessoas encarceradas em 2025, crescimento de 314,5% desde 2000. Desse enorme contingente, 69,6% dos presos são negros.**\n\n**Vale lembrar que o racismo surgiu no período da dominação europeia, com a escravização dos povos sequestrados do continente africano, e continuou com o sistema capitalista. Sua manutenção visa sustentar a escravidão assalariada, controlar e hierarquizar**\n\n**os trabalhadores para diminuir os salários e aumentar a exploração.**\n\n**A burguesia racista classifica negros e negras como inferiores e criminosos para defender o crescimento da repressão e do fascismo na sociedade. Desse modo, a questão do racismo contra a população negra permanece como um dos problemas estruturais mais importantes da sociedade brasileira.**\n\n**Não é possível superar as profundas desigualdades sociais do país sem enfrentar o racismo, a violência que atinge desproporcionalmente a população negra e as desigualdades históricas de renda, trabalho, educação e acesso aos direitos.**\n\n**A luta contra o racismo é, portanto, inseparável da luta por profundas transformações econômicas e sociais e pela construção de uma sociedade verdadeiramente igualitária.**\n\n**A UP tem propostas para enfrentar essa situação:**\n\n**• Estabelecer políticas de reparação histórica e cultural, alterando nome de ruas e monumentos que cultuam figuras de escravistas, ditadores e genocidas. No seu lugar devemos levantar nomes de heróis explorados e oprimidos.**"
+        },
+        {
+          "chunk_id": "11f3895064df1299_70",
+          "page": 34,
+          "section": "**JUVENTUDE** > A LUTA ANTICAPACITISTA EM DEFESA DOS DIREITOS DAS PESSOAS COM DEFICIÊNCIA",
+          "text": "**A população de pessoas com deficiência é de 14,4 milhões (IBGE, 2022). Somam-se a esses dados pessoas com dificuldade, permanente ou não, na visão, audição, coordenação motora (equilíbrio e força nas mãos, braços ou pernas, por exemplo), déficits sensoriais e na interação social, entre outros.**\n\n**Essa população não somente é vista como descartável pelo capitalismo, como também enfrenta barreiras no acesso à educação e no ingresso e permanência no mercado de trabalho.**\n\n**Das pessoas com deficiência acima de 15 anos, 2,9 milhões são analfabetos, quatro vezes mais do que a média da população sem deficiência, e 63,1% não concluíram o ensino fundamental.**\n\n**É urgente o combate ao capacitismo em todos os espaços e a luta por uma sociedade onde haja respeito a todas as pessoas. Por isso, a luta anticapacitista é parte da luta pelo socialismo. Por isso, a UP defende: com deficiência, ampliando centros públicos de reabilitação, diagnóstico, fisioterapia, terapia ocupacional, fonoaudiologia, saúde mental e fornecimento gratuito de órteses, próteses e tecnologias assistivas.**\n\n**• Fortalecer e ampliar o Benefício de Prestação Continuada (BPC). Ampliar critério de renda para acesso ao benefício, considerando efetivamente os gastos da família com medicamentos, alimentação especial, transporte, cuidadores e tecnologias assistivas; combater**\n\n**cortes arbitrários e burocracias que excluam quem necessita do benefício;**\n\n**• Garantir acesso à educação inclusiva desde a creche até a universidade para toda a população PCD. Ampliar o ensino de libras em toda a rede pública de ensino;**\n\n**• Ampliar a produção nacional de materiais em braile para baratear seu acesso à população cega;**"
+        },
+        {
+          "chunk_id": "2aeee710dc0f51a7_138",
+          "page": 50,
+          "section": "DAS POLÍCIAS SEGURANÇA PÚBLICA E DESMILITARIZAÇÃO",
+          "text": "**• Combate ao racismo e à seletividade penal; Enfrentamento do encarceramento em massa e do abuso da prisão provisória. Responsabilização dos agentes do Estado que cometeram violações de direitos humanos.**\n\n<!-- Start of picture text -->\noe, Bear pee<br>TRANSPORTE PÚBLICO r , - F F ‘tw<br>E MOBILIDADE URBANA<br><!-- End of picture text -->"
+        },
+        {
+          "chunk_id": "fd17fedf09fe433d_49",
+          "page": 27,
+          "section": "JULGAMENTO, PRISÃO E CONFISCO DOS BENS DE TODOS OS CORRUPTOS > **EMANCIPAÇÃO DAS MULHERES TRABALHADORAS**",
+          "text": "**Defendemos que o cuidado deve ser tratado como uma responsabilidade coletiva da sociedade e assumido pelo poder público por meio de políticas universais, como oferta de creches públicas, lavanderias coletivas, restaurantes populares, casas de convivência para idosos, escolas em tempo integral.**\n\n**As mulheres sempre estiveram à frente das grandes lutas populares de nosso país. Foram protagonistas na resistência à ditadura, na construção do SUS, na conquista de direitos trabalhistas, na luta por moradia, educação e democracia.**\n\n**Sustentam grande parte das organizações comunitárias, dos movimentos populares e das iniciativas de solidariedade nas periferias e, por isso, fortaleceremos a participação das mulheres na formulação das políticas públicas.**\n\n**Construir uma sociedade justa exige enfrentar todas as formas de exploração e opressão que atingem as mulheres trabalhadoras. Não basta combater os efeitos da violência. É preciso transformar as condições que a produzem e reproduzem diariamente.**\n\n**A emancipação das mulheres deve ser uma prioridade permanente, articulando políticas de segurança, saúde, assistência social, educação, trabalho e habitação para garantir que nenhuma mulher tenha sua liberdade limitada pela violência, pela pobreza ou pela discriminação. Emancipar as mulheres é parte inseparável da emancipação da classe trabalhadora.**\n\n**Não haverá um Brasil verdadeiramente democrático enquanto metade do povo continuar submetida à violência, à desigualdade e à discriminação. Por isso, a luta pela igualdade**\n\n**das mulheres também é parte fundamental da construção de uma sociedade socialista.**\n\n**mulheres, tratando a saúde da mulher como questão de saúde pública.**\n\n**• Enfrentamento sem trégua à violência machista: Fortalecer políticas de prevenção, combate e enfrentamento à violência contra a mulher. Criminalização da misoginia. Expansão das Delegacias da Mulher com funcionamento 24 horas, fortalecimento de casas-abrigo e casas de referência, suporte jurídico e psicológico e autonomia econômica para mulheres em situação de violência doméstica e familiar. Fortalecimento de iniciativas populares já existentes. Integrar União, estados e municípios em protocolos nacionais de enfrentamento à violência;**\n\n**• Igualdade salarial rígida: Aplicação severa de punição às empresas que pagarem salários inferiores às mulheres no desempenho das mesmas funções exercidas por homens.**"
+        },
+        {
+          "chunk_id": "e493a12a5dac097e_74",
+          "page": 36,
+          "section": "**JUVENTUDE** > **as terras indígenas e insistem em desrespeitar seus direitos.**",
+          "text": "**• Educação indígena pública, gratuita e diferenciada, com escolas nos territórios, formação e contratação de professores indígenas, valorização das línguas originárias e das culturas dos diferentes povos.**\n\n**• Controle dos próprios povos indígenas sobre as políticas que lhes dizem respeito, fortalecendo suas organizações, conselhos e formas próprias de decisão. Nenhuma política territorial deve ser definida sem sua participação direta.**\n\n**O próprio Supremo Tribunal Federal, ao proibir as doações empresariais na ADI 4.650, concluiu que esse modelo favorece a influência do poder econômico e ameaçava a igualdade política.**\n\n**No entanto, apesar das empresas não poderem mais doar para as campanhas eleitorais, ainda é permitido aos empresários e seus “laranjas” fazerem doações de maneira descarada e volumosa, portanto foi mantida a lógica da “captura do político pelo poder econômico”.**\n\n<!-- Start of picture text -->\nAMPLA LIBERDADE DE<br>EXPRESSÃO E RELIGIOSA,<br>LIVRE ORGANIZAÇÃO<br>PARA OS TRABALHADORES<br>E O POVO; FIM DAS<br>DOAÇÕES DE CAPITALISTAS<br>PARA CAM PAN H AS<br>E L E I TO RAIS<br><!-- End of picture text -->\n\n**Assim, a máxima popular “quem paga a banda, escolhe a música” se materializa após a eleição quando os milionários, grandes doadores de campanhas, querem seus retornos financeiros, afinal os super ricos não fazem doações, fazem investimentos.**\n\n**É preciso combater todas as formas de abuso do poder econômico, garantindo que a força de uma candidatura venha de suas propostas, de sua organização e do apoio popular, e não da riqueza dos grandes capitalistas.**\n\n**A liberdade de expressão, de crença e de organização política e sindical são direitos indispensáveis para que trabalhadores e o povo possam defender seus interesses e busquem participar efetivamente da vida política.**"
+        }
+      ]
+    },
+    "wilson-grassi": {
+      "candidate_name": "Veterinário Wilson Grassi",
+      "party": "DEMOCRATA",
+      "covered": false,
+      "statements": [],
+      "sources": []
+    },
+    "augusto-cury": {
+      "candidate_name": "Escritor Augusto Cury",
+      "party": "SOLIDARIEDADE",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe garantir direitos humanos através do treinamento contínuo para todos os integrantes.",
+          "citations": [
+            {
+              "chunk_id": "1961d6a65cedec3c_1287",
+              "literal_excerpt": "Todos os integrantes receberão treinamento contínuo em direitos humanos"
+            }
+          ]
+        },
+        {
+          "text": "O candidato compromete-se com a igualdade e autonomia das mulheres, fundamentado em três grandes compromissos.",
+          "citations": [
+            {
+              "chunk_id": "a9b27ad3139f88ed_262",
+              "literal_excerpt": "Garantir igualdade e autonomia"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "2e55c96cfd87cf31_353",
+          "page": 98,
+          "section": "Conteúdos essenciais",
+          "text": "- Metas e execução;"
+        },
+        {
+          "chunk_id": "e7b61721acd5b1fd_1004",
+          "page": 161,
+          "section": "ME > **2. UNIVERSALIZAÇÃO DA MEDICINA DIGITAL**",
+          "text": "- Pessoas com deficiência;"
+        },
+        {
+          "chunk_id": "1961d6a65cedec3c_1287",
+          "page": 188,
+          "section": "Todos os integrantes receberão treinamento contínuo em",
+          "text": "- Direitos humanos;"
+        },
+        {
+          "chunk_id": "1916dc4e591a7c64_1345",
+          "page": 191,
+          "section": "Todos os resultados serão acompanhados por indicadores transparentes, como",
+          "text": "- Redução da violência contra a mulher;"
+        },
+        {
+          "chunk_id": "a9b27ad3139f88ed_262",
+          "page": 87,
+          "section": "Mulheres Vivas, fundamentado em três grandes compromissos",
+          "text": "- Garantir igualdade e autonomia;"
+        },
+        {
+          "chunk_id": "79c438ce8c843ae4_816",
+          "page": 143,
+          "section": "valor agregado, como > **7. UM PROJETO PARA TRANSFORMAR O BRASIL**",
+          "text": "- Reduzir desigualdades regionais;"
         }
       ]
     }

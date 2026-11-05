@@ -2,7 +2,7 @@
   "theme": "infrastructure_transport",
   "theme_name": "Infraestrutura e Transporte",
   "description": "Rodovias, ferrovias, portos, aeroportos, mobilidade urbana, logística e obras de infraestrutura energética e de comunicações.",
-  "generated_at": "2026-11-04T23:49:55.971436",
+  "generated_at": "2026-11-05T02:35:01.329514",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "1.0.0",
   "candidates": {
@@ -21,29 +21,38 @@
           ]
         },
         {
-          "text": "O governo Lula investiu R$ 23,3 bilhões em saneamento e R$ 3,5 bilhões em retomada de obras de anos anteriores.",
+          "text": "O governo continuará a fortalecer o planejamento das ações e dos investimentos em infraestrutura, com uma visão nacional e de longo prazo.",
           "citations": [
             {
-              "chunk_id": "ab18e661c6b11747_77",
-              "literal_excerpt": "A partir de 2023, foram R$ 23,3 bilhões para novas obras de abastecimento de água, esgotamento sanitário e gestão de resíduos sólidos, além de R$ 3,5 bilhões para retomada e conclusão de obras inacabadas de anos anteriores."
+              "chunk_id": "12a6c2fda0388ed6_63",
+              "literal_excerpt": "Fortalecer o planejamento das ações e dos investimentos em infraestrutura, com uma visão nacional e de longo prazo, proporcionará um desenvolvimento mais equilibrado e sustentável nas diferentes regiões do país."
             }
           ]
         },
         {
-          "text": "O Novo PAC prevê a renovação de frota de ônibus de 144 municípios, com a aquisição de 3.942 ônibus Euro 6, 203 ônibus elétricos e 39 veículos sobre trilhos.",
+          "text": "O Novo PAC manterá a estratégia de incrementar a participação de fontes renováveis, ampliar os investimentos em armazenamento e flexibilidade do sistema elétrico, e acelerar a substituição progressiva de combustíveis fósseis por biocombustíveis e combustíveis de baixa intensidade de carbono.",
           "citations": [
             {
-              "chunk_id": "ab18e661c6b11747_77",
-              "literal_excerpt": "Além disso, finalizamos estudos e focaremos em investimentos na integração das regiões metropolitanas e das médias cidades do país."
+              "chunk_id": "2904a832a9681ba1_76",
+              "literal_excerpt": "A carteira do Novo PAC reúne R$ 595 bilhões em investimentos em geração e transmissão de energia elétrica petróleo, gás, fertilizantes, indústria naval e refino. Esses investimentos contribuem para segurança energética, para reduzir a dependência externa de combustíveis e fertilizantes e para acelerar o crescimento econômico, reduzir pressões inflacionárias num cenário geopolítico conturbado e gerar empregos qualificados."
             }
           ]
         },
         {
-          "text": "O Novo PAC incluirá a expansão de metrôs, trens e VLTs, bem como a criação de outros 296 km de corredores exclusivos de ônibus no padrão BRT.",
+          "text": "O governo continuará a investir em saneamento básico, buscando priorizar periferias historicamente negligenciadas.",
           "citations": [
             {
-              "chunk_id": "ab18e661c6b11747_77",
-              "literal_excerpt": "A atual carteira, entre retomada de obras e novos investimentos, resultará em mais 233 km de metrôs, trens e VLTs e outros 296 km de corredores exclusivos de ônibus no padrão BRT."
+              "chunk_id": "2ad4acb8bb7b1fad_55",
+              "literal_excerpt": "Continuaremos, no próximo mandato, a perseguir o objetivo de apoiar estados e municípios a universalizar acesso à água tratada e ao esgotamento sanitário, buscando priorizar periferias historicamente negligenciadas."
+            }
+          ]
+        },
+        {
+          "text": "O governo continuará a investir em transporte coletivo de alta capacidade e na modernização e eletrificação progressiva das frotas do transporte coletivo.",
+          "citations": [
+            {
+              "chunk_id": "2ad4acb8bb7b1fad_55",
+              "literal_excerpt": "Nosso compromisso é continuar apoiando investimentos em transporte coletivo de alta capacidade e na modernização e eletrificação progressiva das frotas do transporte coletivo. Manteremos a diretriz de apoiar investimentos que gerem demanda para a indústria nacional de equipamentos de transporte, integrando política urbana e política industrial."
             }
           ]
         }
@@ -54,6 +63,12 @@
           "page": 53,
           "section": "Índice > **Investimentos em logística**",
           "text": "E tudo isso aconteceu articulando os objetivos de industrialização contidos na Nova Indústria Brasil (NIB), no Plano de Transição Ecológica (PTE) e no desenvolvimento regional. Dessa forma, o Novo PAC estimulou a geração de empregos de qualidade, como na indústria naval e na produção de trens, e em setores que colaboram com a sustentabilidade ambiental, como na geração de energia eólica e solar, na garantia de recursos hídricos no Nordeste brasileiro e nos investimentos em saneamento.\n\nA nova edição do Novo PAC manterá a articulação dos investimentos públicos e privados em infraestrutura logística, dando sequência a obras públicas e concessões. Manteremos o ritmo nas concessões rodoviárias e intensificaremos as de ferrovias em duas frentes: leilão de novos projetos e repactuação dos contratos existentes.\n\nEm relação aos aeroportos, tendo em vista que as principais infraestruturas já estão concedidas, daremos continuidade ao fortalecimento dos investimentos em aeroportos regionais e medidas de incentivo a novas rotas aéreas.\n\n**53**\n\nAlém disso, daremos prosseguimento à política de novos arrendamentos nos portos organizados, bem como aos processos de concessão da manutenção dos canais de acesso e outros serviços portuários.\n\nEnfim, poucos países possuem tantas oportunidades econômicas com a consolidação de sua infraestrutura. O Brasil tem a possibilidade de cumprir essa missão articulando um plano de desenvolvimento com geração de empregos de qualidade, sustentabilidade ambiental e integração regional."
+        },
+        {
+          "chunk_id": "12a6c2fda0388ed6_63",
+          "page": 52,
+          "section": "Índice > **Investimentos em logística**",
+          "text": "Fortalecer o planejamento das ações e dos investimentos em infraestrutura, com uma visão nacional e de longo prazo, proporcionará um desenvolvimento mais equilibrado e sustentável nas diferentes regiões do país. A expansão e o aperfeiçoamento do Novo PAC e a contínua revisão dos planos nacional e setoriais\n\n**52**\n\nde longo prazo da logística e suas vertentes rodoviária, ferroviária, hidroviária, aérea e marítima serão importantes instrumentos para tornar a infraestrutura mais integrada, priorizando investimentos com maior potencial de redução das desigualdades e descarbonização.\n\nO Novo PAC alcançou o objetivo de retomar os investimentos públicos e privados em infraestrutura no País. No ano de 2025, alcançamos o recorde de investimento em infraestrutura, R$ 280 bilhões e devemos fechar 2026 com nova marca ainda maior, R$ 300 bilhões.\n\nAo organizar a carteira de investimentos estratégicos, o Novo PAC orientou as expectativas dos agentes públicos e privados e desencadeou um ciclo virtuoso de investimento. Os dados de execução apontam a realização de R$1,3 trilhão, com empreendimentos que chegaram a 99% dos municípios. Batemos o recorde de concessões, quadruplicando o número de leilões de rodovias em relação ao governo anterior e alcançando 46% de todas as concessões rodoviárias já realizadas no país.\n\nE tudo isso aconteceu articulando os objetivos de industrialização contidos na Nova Indústria Brasil (NIB), no Plano de Transição Ecológica (PTE) e no desenvolvimento regional. Dessa forma, o Novo PAC estimulou a geração de empregos de qualidade, como na indústria naval e na produção de trens, e em setores que colaboram com a sustentabilidade ambiental, como na geração de energia eólica e solar, na garantia de recursos hídricos no Nordeste brasileiro e nos investimentos em saneamento.\n\nA nova edição do Novo PAC manterá a articulação dos investimentos públicos e privados em infraestrutura logística, dando sequência a obras públicas e concessões. Manteremos o ritmo nas concessões rodoviárias e intensificaremos as de ferrovias em duas frentes: leilão de novos projetos e repactuação dos contratos existentes."
         },
         {
           "chunk_id": "8f27a4199b8aac51_87",
@@ -68,22 +83,16 @@
           "text": "O Novo PAC levou à mobilização de um volume histórico de investimentos, previstos em R$1,3 trilhão até o final de 2026, articulando recursos do orçamento federal, das empresas estatais, do setor privado e de financiamentos. São investimentos em rodovias, ferrovias, portos, aeroportos, energia, infraestrutura urbana, habitação, saneamento básico, saúde, educação, inclusão digital e\n\n**11**\n\nconectividade. Batemos recordes de investimentos em infraestrutura e em leilões de concessões de logística e energia.\n\nO País voltou a crescer com redução das desigualdades, algo que só ocorreu nos nossos governos. A política de valorização real do salário-mínimo e o mercado de trabalho aquecido levaram a uma expansão da massa salarial e do consumo. Alcançamos a maior renda real do trabalho e o menor desemprego da série histórica. O Bolsa Família foi recriado e expandido com benefícios especiais para crianças e adolescentes. A desigualdade, medida pelo coeficiente de Gini, atingiu o menor patamar histórico de 0,504, enquanto a pobreza extrema recuou para o menor nível da série de 4,6% da população."
         },
         {
-          "chunk_id": "ab18e661c6b11747_77",
+          "chunk_id": "2904a832a9681ba1_76",
+          "page": 63,
+          "section": "Índice > **Micro, pequenas e médias empresas** > **10. Ampliar a Segurança Energética e liderar a transição para uma economia de baixo carbono**",
+          "text": "Neste governo, fortalecemos a governança integrada do setor energético, ampliando a coordenação das políticas de energia elétrica, petróleo, gás, biocombustíveis e hidrogênio verde em torno de uma estratégia nacional coerente de longo prazo em direção à transição energética justa.\n\nCriamos a Política Nacional de Transição Energética (PNTE) para orientar a transformação da matriz energética rumo a uma estrutura que combine oferta estável, redução de emissões e desenvolvimento econômico e socioambiental.\n\nO governo avançou na modernização do setor elétrico, conciliando expansão da infraestrutura, segurança energética, competitividade e modicidade tarifária. Houve forte expansão das fontes solar e eólica na geração elétrica. Retomou os investimentos em petróleo e gás. Fortaleceu o papel do gás natural e do biometano e estimulou fortemente a produção e o desenvolvimento de biocombustíveis rumo à necessária transição energética justa.\n\n**63**\n\nA carteira do Novo PAC reúne R$ 595 bilhões em investimentos em geração e transmissão de energia elétrica petróleo, gás, fertilizantes, indústria naval e refino. Esses investimentos contribuem para segurança energética, para reduzir a dependência externa de combustíveis e fertilizantes e para acelerar o crescimento econômico, reduzir pressões inflacionárias num cenário geopolítico conturbado e gerar empregos qualificados.\n\nNo próximo mandato, continuaremos atuando para, em simultâneo, assegurar segurança energética, avançar na transição energética justa e combater a pobreza energética. Com planejamento e coordenação estratégica, o Brasil garantirá a energia necessária a seu desenvolvimento.\n\nDaremos sequência à estratégia de incrementar a participação de fontes renováveis, ampliar os investimentos em armazenamento e flexibilidade do sistema elétrico, e acelerar a substituição progressiva de combustíveis fósseis por biocombustíveis e combustíveis de baixa intensidade de carbono, incluindo derivados de hidrogênio."
+        },
+        {
+          "chunk_id": "2ad4acb8bb7b1fad_55",
           "page": 46,
           "section": "Índice > **Esporte** > **7. Fortalecer o direito à cidade**",
-          "text": "O governo Lula investiu de forma consistente em saneamento. A partir de 2023, foram R$ 23,3 bilhões para novas obras de abastecimento de água, esgotamento sanitário e gestão de resíduos sólidos, além de R$ 3,5 bilhões para retomada e conclusão de obras inacabadas de anos anteriores. Continuaremos, no próximo mandato, a perseguir o objetivo de apoiar estados e municípios a universalizar acesso à água tratada e ao esgotamento sanitário, buscando priorizar periferias historicamente negligenciadas.\n\nA mobilidade urbana é um dos maiores desafios para tornar as médias e grandes cidades espaços mais inclusivos. O tempo perdido em deslocamentos, a precariedade do transporte coletivo, o elevado custo das tarifas e a saturação dos sistemas de transporte reduzem a qualidade de vida da população e comprometem a produtividade da economia. Com o Novo PAC, o governo federal voltou a investir em infraestrutura de transporte e renovação de frota. A atual carteira, entre retomada de obras e novos investimentos, resultará em mais 233 km de metrôs, trens e VLTs e outros 296 km de corredores exclusivos de ônibus no padrão BRT. Permitirá também renovar a frota de ônibus de 144 municípios, com a aquisição de 3.942 ônibus Euro 6, 203 ônibus elétricos e 39 veículos sobre trilhos. Além disso, finalizamos estudos e focaremos em investimentos na integração das regiões metropolitanas e das médias cidades do país."
-        },
-        {
-          "chunk_id": "d2710b71ab3706bd_2",
-          "page": 3,
-          "section": "Índice",
-          "text": "|**DIRETRIZES**<br>**PARA**<br>**O**<br>**PROGRAMA**<br>**DE**<br>**TRANSFORMAÇÃO**<br>**DO**|**BRASIL:**|\n|---|---|\n|10. AMPLIAR A SEGURANÇA ENERGÉTICA E LIDERAR A TRANSIÇÃO PARA UMA ECONOMIA|DE BAIXO|\n|CARBONO ............................................................................................................................................................................................................................|.................63|\n|11. PROMOVER A SUSTENTABILIDADE AMBIENTAL E CLIMÁTICA .......................................................................................|.................69|\n|12. VALORIZAR O TRABALHO EM SUAS MÚLTIPLAS FORMAS ................................................................................................|..................73|\n|13. DEFENDER A SOBERANIA NACIONAL E O PROTAGONISMO INTERNACIONAL DO BRASIL ......................|.................77|"
-        },
-        {
-          "chunk_id": "dd9128b08fb87577_74",
-          "page": 44,
-          "section": "Índice > **Esporte** > **7. Fortalecer o direito à cidade**",
-          "text": "No governo Lula 3, as cidades brasileiras readquiriram centralidade no planejamento e execução de investimentos federais. O direito à cidade exige uma reforma urbana que integre habitação, saneamento, mobilidade, uso do solo, gestão de riscos, adaptação às mudanças climáticas, meio ambiente urbano, cultura, comunicação e desenvolvimento econômico local. Cidades criativas articulam inovação, tecnologia, cultura e participação social em torno de suas vocações e potencialidades. As históricas desigualdades territoriais, as crescentes demandas por infraestrutura e serviços urbanos, associados aos impactos das mudanças climáticas, exigem contínuos aperfeiçoamentos nas políticas públicas, capazes de aprofundar a integração entre planejamento, investimento e participação social.\n\nCom uma carteira de projetos de R$ 118 bilhões no Novo PAC, a infraestrutura urbana voltou a receber atenção para assegurar um desenvolvimento urbano inclusivo, com base em cidades mais inteligentes, sustentáveis e resilientes.\n\nFizemos isto recuperando a institucionalidade responsável pela política urbana no Governo Federal, recriando o Ministério das Cidades, e reinstituindo o diálogo com setor produtivo, movimentos sociais e estados e municípios, do que é exemplar a retomada da Conferência Nacional das Cidades. Dialogamos continuamente com governos estaduais e municipais, para que a carteira de investimento refletisse as prioridades de cada local. Qualificamos, desta forma, os empreendimentos apoiados. E este método cooperativo federativo mostrou\n\n**44**"
+          "text": "O governo Lula investiu de forma consistente em saneamento. A partir de 2023, foram R$ 23,3 bilhões para novas obras de abastecimento de água, esgotamento sanitário e gestão de resíduos sólidos, além de R$ 3,5 bilhões para retomada e conclusão de obras inacabadas de anos anteriores. Continuaremos, no próximo mandato, a perseguir o objetivo de apoiar estados e municípios a universalizar acesso à água tratada e ao esgotamento sanitário, buscando priorizar periferias historicamente negligenciadas.\n\nA mobilidade urbana é um dos maiores desafios para tornar as médias e grandes cidades espaços mais inclusivos. O tempo perdido em deslocamentos, a precariedade do transporte coletivo, o elevado custo das tarifas e a saturação dos sistemas de transporte reduzem a qualidade de vida da população e comprometem a produtividade da economia. Com o Novo PAC, o governo federal voltou a investir em infraestrutura de transporte e renovação de frota. A atual carteira, entre retomada de obras e novos investimentos, resultará em mais 233 km de metrôs, trens e VLTs e outros 296 km de corredores exclusivos de ônibus no padrão BRT. Permitirá também renovar a frota de ônibus de 144 municípios, com a aquisição de 3.942 ônibus Euro 6, 203 ônibus elétricos e 39 veículos sobre trilhos. Além disso, finalizamos estudos e focaremos em investimentos na integração das regiões metropolitanas e das médias cidades do país.\n\nNosso compromisso é continuar apoiando investimentos em transporte coletivo de alta capacidade e na modernização e eletrificação progressiva das frotas do transporte coletivo. Manteremos a diretriz de apoiar investimentos que gerem demanda para a indústria nacional de equipamentos de transporte, integrando política urbana e política industrial.\n\n**46**"
         }
       ]
     },
@@ -93,34 +102,34 @@
       "covered": true,
       "statements": [
         {
-          "text": "O candidato propõe modernizar os marcos regulatórios e adotar um novo modelo de financiamento para toda a infraestrutura, com fundo lastreado na securitização de ativos e imóveis da União, uso intensivo de PPPs e concessões, e financiamentos do BNDES exclusivamente para obras em território brasileiro.",
+          "text": "O candidato propõe modernizar os marcos regulatórios e adotar um novo modelo de financiamento para toda a infraestrutura, com fundo lastreado na securitização de ativos e imóveis da União, uso intensivo de PPPs e concessões e financiamentos do BNDES exclusivamente para obras em território brasileiro.",
           "citations": [
             {
-              "chunk_id": "8fd6c82ccfcce38d",
+              "chunk_id": "21c2409a57444bb7_106",
               "literal_excerpt": "modernizar os marcos regulatórios e adotar um novo modelo de financiamento para toda a infraestrutura, com fundo lastreado na securitização de ativos e imóveis da União, uso intensivo de PPPs e concessões e financiamentos do BNDES"
             }
           ]
         },
         {
-          "text": "O candidato planeja investir R$ 900 bilhões em quatro anos em rodovias, hidrovias, portos, aeroportos e ferrovias.",
+          "text": "O investimento em infraestrutura será de R$ 900 bilhões em quatro anos, com foco em rodovias, hidrovias, portos, aeroportos e ferrovias.",
           "citations": [
             {
-              "chunk_id": "8fd6c82ccfcce38d",
+              "chunk_id": "21c2409a57444bb7_106",
               "literal_excerpt": "vamos investir R$ 900 bilhões em quatro anos em rodovias, hidrovias, portos, aeroportos e ferrovias"
             }
           ]
         },
         {
-          "text": "O candidato pretende criar os Corredores Logísticos Inteligentes de integração nacional, com foco em reduzir o custo da logística, e destravar projetos como a Ferrogrão e o trem de cargas que ligará.",
+          "text": "Serão criados os Corredores Logísticos Inteligentes de integração nacional, com foco em reduzir o custo da logística, desenvolvendo os corredores de escoamento do Centro-Oeste até os portos.",
           "citations": [
             {
-              "chunk_id": "8fd6c82ccfcce38d",
-              "literal_excerpt": "Criaremos os Corredores Logísticos Inteligentes de integração nacional, com foco em reduzir o custo da logística, hoje em 15,5% do PIB, muito acima dos 8,8% dos Estados Unidos, desenvolvendo os corredores de escoamento do Centro-Oeste até os portos. No transporte ferroviário, vamos destravar a Ferrogrão; adotar o trem de cargas que ligará"
+              "chunk_id": "21c2409a57444bb7_106",
+              "literal_excerpt": "Criaremos os Corredores Logísticos Inteligentes de integração nacional, com foco em reduzir o custo da logística, hoje em 15,5% do PIB, muito acima dos 8,8% dos Estados Unidos, desenvolvendo os corredores de escoamento do Centro-Oeste até os portos."
             }
           ]
         },
         {
-          "text": "O candidato planeja implantar o Trem do Nordeste, uma malha de passageiros ligando capitais da região, para aproximar cidades, movimentar o turismo e integrar o Nordeste, e concluir a Transnordestina e ampliar seu escopo para contemplar a Paraíba e o Rio Grande do Norte.",
+          "text": "O trem de cargas Ferrogrão será destravado, e serão implantados o Trem do Nordeste, a Transnordestina e suas ampliações para contemplar a Paraíba e o Rio Grande do Norte.",
           "citations": [
             {
               "chunk_id": "7d5bf06bb000b726",
@@ -129,16 +138,22 @@
           ]
         },
         {
-          "text": "O candidato pretende trabalhar para destravar, sempre com responsabilidade ambiental, projetos de infraestrutura fluvial, como a Hidrovia do Tapajós, com planejamento e diálogo prévio com as comunidades locais, cumprindo a lei e levando sempre em consideração o interesse maior da sociedade.",
+          "text": "Projetos de infraestrutura fluvial, como a Hidrovia do Tapajós, serão destravados com planejamento e diálogo prévio com as comunidades locais, cumprindo a lei e levando em consideração o interesse maior da sociedade.",
           "citations": [
             {
               "chunk_id": "7d5bf06bb000b726",
-              "literal_excerpt": "Vamos trabalhar para destravar, sempre com responsabilidade ambiental, os projetos de infraestrutura fluvial que escoam a produção do país, como a Hidrovia do Tapajós, com planejamento e diálogo prévio com as comunidades locais, cumprindo a lei e levando sempre em consideração o interesse maior da sociedade."
+              "literal_excerpt": "destravar, sempre com responsabilidade ambiental, os projetos de infraestrutura fluvial que escoam a produção do país, como a Hidrovia do Tapajós, com planejamento e diálogo prévio com as comunidades locais, cumprindo a lei e levando sempre em consideração o interesse maior da sociedade."
             }
           ]
         }
       ],
       "sources": [
+        {
+          "chunk_id": "21c2409a57444bb7_106",
+          "page": 50,
+          "section": "**BRASIL QUE CRESCE** > **Logística e transporte**",
+          "text": "_a obra que escoa a safra, baixa o preço e gera emprego_\n\nO Brasil perde uma fortuna no caminho entre quem produz e quem consome. Nossa estratégia de infraestrutura se apoia na iniciativa privada: o Estado garante **segurança jurídica, regras tarifárias estáveis e previsíveis** e respeito à lógica das decisões econômicas privadas, sem intervenções que distorçam os incentivos de mercado, e é sobre essa base que o investimento privado assume a construção e a operação. Vamos **modernizar os marcos regulatórios** e adotar um **novo modelo de financiamento para toda a infraestrutura** , com **fundo lastreado na securitização de ativos e imóveis da União** , **uso intensivo de PPPs e concessões** e **financiamentos do BNDES**\n\n**exclusivamente para obras em território brasileiro** . Com a consolidação fiscal e a queda da taxa de juros, hoje no maior patamar em 19 anos, o investimento alcançará novo patamar.\n\nVamos investir **R$ 900 bilhões em quatro anos** em rodovias, hidrovias, portos, aeroportos e ferrovias. Criaremos os **Corredores Logísticos Inteligentes** de integração nacional, com foco em reduzir o custo da logística, hoje em 15,5% do PIB, muito acima dos 8,8% dos Estados Unidos, desenvolvendo os corredores de escoamento do Centro-Oeste até os portos. No transporte ferroviário, vamos **destravar a Ferrogrão** ; adotar o **trem de cargas que ligará**\n\n**Mato Grosso, o oeste do Paraná e Santa Catarina** ; **implantar o Trem do Nordeste** , uma malha de passageiros ligando capitais da região, para aproximar cidades, movimentar o turismo e integrar o Nordeste; e **concluir a Transnordestina e ampliar o seu escopo** para que a Paraíba e o Rio Grande do Norte sejam contemplados.\n\nVamos trabalhar para destravar, sempre com responsabilidade ambiental, os **projetos de infraestrutura fluvial** que escoam a produção do país, como a Hidrovia do Tapajós, com planejamento e diálogo prévio com as comunidades locais, cumprindo a lei e levando sempre em consideração o interesse maior da sociedade."
+        },
         {
           "chunk_id": "8fd6c82ccfcce38d",
           "page": 50,
@@ -146,13 +161,13 @@
           "text": "_a obra que escoa a safra, baixa o preço e gera emprego_\n\nO Brasil perde uma fortuna no caminho entre quem produz e quem consome. Nossa estratégia de infraestrutura se apoia na iniciativa privada: o Estado garante **segurança jurídica, regras tarifárias estáveis e previsíveis** e respeito à lógica das decisões econômicas privadas, sem intervenções que distorçam os incentivos de mercado, e é sobre essa base que o investimento privado assume a construção e a operação. Vamos **modernizar os marcos regulatórios** e adotar um **novo modelo de financiamento para toda a infraestrutura** , com **fundo lastreado na securitização de ativos e imóveis da União** , **uso intensivo de PPPs e concessões** e **financiamentos do BNDES**\n\n**exclusivamente para obras em território brasileiro** . Com a consolidação fiscal e a queda da taxa de juros, hoje no maior patamar em 19 anos, o investimento alcançará novo patamar.\n\nVamos investir **R$ 900 bilhões em quatro anos** em rodovias, hidrovias, portos, aeroportos e ferrovias. Criaremos os **Corredores Logísticos Inteligentes** de integração nacional, com foco em reduzir o custo da logística, hoje em 15,5% do PIB, muito acima dos 8,8% dos Estados Unidos, desenvolvendo os corredores de escoamento do Centro-Oeste até os portos. No transporte ferroviário, vamos **destravar a Ferrogrão** ; adotar o **trem de cargas que ligará**"
         },
         {
-          "chunk_id": "7941d5a8eed608e8",
+          "chunk_id": "7941d5a8eed608e8_103",
           "page": 49,
           "section": "**BRASIL QUE CRESCE**",
           "text": "_o país que dá condições a quem quer trabalhar e produzir_\n\nOs capítulos anteriores trataram da vida de cada família, e do que muda nela desde o primeiro dia, sem depender de esperar por nada. Este capítulo trata de outra coisa: do país que cresce por baixo dessa vida e faz cada conquista ir mais longe. A internet é infraestrutura tão essencial quanto a estrada e a energia, e a conexão que dá acesso a tudo já vem tratada no Brasil sem Fila. A casa própria já vem no Brasil que Prospera; mas é a infraestrutura deste capítulo que faz chegar a esse bairro a estrada, o transporte e o emprego ao redor. O preço no mercado já cai no Brasil Mais Barato; mas é a energia e a logística baratas que sustentam essa queda no tempo. O brasileiro não precisa esperar o país crescer para viver melhor. Mas, quando o país cresce, o que ele conquistou vale mais, dura mais e alcança mais gente.\n\nVamos fazer o Brasil crescer, e esse é um compromisso central do nosso governo. O país cresceu, em média, 2% ao ano nas últimas duas décadas, menos do que o mundo. Nossa meta é dobrar esse ritmo e alcançar um crescimento sustentado de 4% ao ano ao longo da próxima década, apoiado no investimento privado, na segurança jurídica e na competitividade do agro, da indústria e dos serviços. Não é promessa vazia: é o resultado de escolhas concretas, e é delas que trata este capítulo. O papel do Estado aqui não é ser o empresário, é ser o país que funciona, para que quem produz possa produzir e para que o esforço de cada um renda ainda mais."
         },
         {
-          "chunk_id": "4ab3251a552e693c",
+          "chunk_id": "4ab3251a552e693c_107",
           "page": 51,
           "section": "**BRASIL QUE CRESCE** > **Mobilidade urbana**",
           "text": "_menos tempo no trânsito, mais tempo em casa_\n\nMilhões de brasileiros perdem, todo dia, horas dentro de um ônibus lotado para ir e voltar do trabalho. É tempo roubado da família, do descanso e do estudo. Vamos pensar o desenvolvimento das cidades para **reduzir o deslocamento da população** , com o **transporte coletivo como base** da mobilidade e parcerias que diminuam o tempo de viagem do trabalhador, valorizando os contratos que conciliam moradia e infraestrutura no mesmo projeto. Os bancos públicos priorizarão o financiamento de **linhas de metrô,**\n\n**transporte sobre trilhos e ônibus movidos a eletricidade e biocombustíveis** .\n\nMenos tempo no trânsito é mais tempo em casa, e uma cidade que se atravessa rápido é uma cidade que trabalha melhor e polui menos."
@@ -164,16 +179,10 @@
           "text": "**Mato Grosso, o oeste do Paraná e Santa Catarina** ; **implantar o Trem do Nordeste** , uma malha de passageiros ligando capitais da região, para aproximar cidades, movimentar o turismo e integrar o Nordeste; e **concluir a Transnordestina e ampliar o seu escopo** para que a Paraíba e o Rio Grande do Norte sejam contemplados.\n\nVamos trabalhar para destravar, sempre com responsabilidade ambiental, os **projetos de infraestrutura fluvial** que escoam a produção do país, como a Hidrovia do Tapajós, com planejamento e diálogo prévio com as comunidades locais, cumprindo a lei e levando sempre em consideração o interesse maior da sociedade."
         },
         {
-          "chunk_id": "260b0abacb700daf",
-          "page": 10,
-          "section": "**APRESENTAÇÃO** > **A jornada do cidadão**",
-          "text": "<!-- Start of picture text -->\npatriménio<br>Conquista<br>Brasil que Prospera<br>Ferramentas<br>Brasil que Prepara<br>Renda<br>Brasil Mais Barato<br>Tempo<br>Brasil sem Fila<br>Protegao<br>Brasil sem Medo<br>Fortalecer as mulheres é fortalecer a familia<br>Brasil por Elas, presente em toda a jornada<br>O pais que sustenta a subida<br>\\ _ Brasil que Cresce: infraestrutura, energia, agro, tecnologia e o Brasil no mundo J<br>Regras estaveis Contas em ordem<br>Brasil que Cumpre a Constituic¢éo Brasil que Nao Volta Atras<br><!-- End of picture text -->"
-        },
-        {
-          "chunk_id": "69d15c418830a0e1",
-          "page": 11,
-          "section": "**APRESENTAÇÃO** > **Brasil sem Fila** , seu tempo é seu",
-          "text": "Um governo que facilita a vida, e não que cria obstáculos. Um Tesouraço da Burocracia para integrar serviços, reunir o atendimento em um só lugar e acabar com o que trava o cidadão e o empreendedor.\n\n**Brasil Mais Barato** , para sobrar dinheiro no fim do mês\n\nMenos imposto no que a família consome, conta de luz mais simples e mais barata, custo de transporte menor na prateleira do supermercado e crédito que não afunda o orçamento.\n\n**Brasil que Prepara** , para sua família ter as ferramentas para vencer\n\nEducação de verdade, saúde acessível, esporte que forma e apoio no cuidado com crianças e idosos. Ninguém constrói futuro sem preparo e sem tempo.\n\n**Brasil que Prospera** , para você conquistar o que é seu\n\nProteção social como ponto de partida, trabalho que compensa, negócio próprio, a CAIXA como ferramenta de crédito e mobilidade social, e a casa própria. A jornada em que o cidadão conquista o que é seu pelo próprio esforço.\n\n**Brasil que Cresce** , o país que dá condições a quem quer trabalhar e produzir Segurança jurídica, infraestrutura, energia, agronegócio, tecnologia, minerais críticos, meio ambiente, turismo e inserção no mundo. O país que funciona por baixo da vida de cada família e faz cada conquista ir mais longe.\n\n**Brasil que Cumpre a Constituição** , regras que valem para todos e não mudam no meio do jogo"
+          "chunk_id": "47fcb5f74d8caa3c_119",
+          "page": 59,
+          "section": "**BRASIL QUE CRESCE** > **Turismo: uma vocação que rende**",
+          "text": "_o que o Brasil tem de sobra e aproveita de menos_\n\nO Brasil tem no turismo uma vocação natural e uma de suas maiores riquezas: praias, florestas, patrimônio histórico e cultural, festas e belezas que o mundo inteiro quer conhecer. Mesmo assim, aproveitamos apenas uma fração desse potencial. Toda a infraestrutura que este plano já prevê, dos aeroportos e rodovias às ferrovias, como o Trem do Nordeste, trabalha a favor do turismo: são as vias que levam o visitante mais longe, com mais facilidade e menor custo. Vamos somar a isso a promoção do destino Brasil e a valorização das\n\nvocações de cada região, para que o turismo gere renda e emprego, sobretudo nas cidades do interior e nas regiões que mais precisam de oportunidade.\n\nMas nada disso se sustenta sem segurança. Um país que quer receber o turista, brasileiro e estrangeiro, precisa ser um país seguro, porque ninguém visita, investe ou volta a um lugar onde não se sente protegido. Por isso as ações do Brasil sem Medo, prioridade deste plano, são também a base para o turismo florescer: segurança e turismo caminham juntos."
         }
       ]
     },
@@ -186,25 +195,25 @@
           "text": "Avançar na aprovação e implementação dos marcos legais da infraestrutura que ainda permanecem inacabados, como ferrovias e hidrovias.",
           "citations": [
             {
-              "chunk_id": "c76a2581e726c5dc",
+              "chunk_id": "c76a2581e726c5dc_87",
               "literal_excerpt": "Avançar na aprovação e implementação dos marcos legais da infraestrutura que ainda permanecem inacabados em diferentes setores, como ferrovias e hidrovias."
             }
           ]
         },
         {
-          "text": "Conceder aos ativos de infraestrutura economicamente viáveis à iniciativa privada a construção, operação e manutenção, e garantir a presença do Estado via PPPs em investimentos públicos onde o mercado não chega sozinho.",
+          "text": "Conceder à iniciativa privada a construção, operação e manutenção dos ativos com viabilidade econômica e, onde o mercado não chega sozinho, garantir a presença do Estado via PPPs, unindo investimento público com execução privada eficiente.",
           "citations": [
             {
-              "chunk_id": "15ce88fddf06871f",
+              "chunk_id": "15ce88fddf06871f_60",
               "literal_excerpt": "Conceder à iniciativa privada a construção, operação e manutenção dos ativos com viabilidade econômica e, onde o mercado não chega sozinho, garantir a presença do Estado via PPPs, unindo investimento público com execução privada eficiente."
             }
           ]
         },
         {
-          "text": "Revisar os marcos regulatórios da infraestrutura para eliminar restrições, burocracias e exigências que limitam os investimentos nos setores, facilitando a atração de novas empresas e a formulação de novos projetos, especialmente no setor de transportes e energia.",
+          "text": "Revisar os marcos regulatórios da infraestrutura para eliminar restrições, burocracias e exigências que limitam os investimentos nos setores, facilitando a atração de novas empresas e a formulação de novos projetos, permitindo serviços melhores e preços mais baixos, especialmente no setor de transportes e energia.",
           "citations": [
             {
-              "chunk_id": "15ce88fddf06871f",
+              "chunk_id": "15ce88fddf06871f_60",
               "literal_excerpt": "Revisar os marcos regulatórios, facilitando a operação do setor privado em todas as áreas da infraestrutura, especialmente transportes e energia:"
             }
           ]
@@ -212,10 +221,16 @@
       ],
       "sources": [
         {
-          "chunk_id": "3d79d73d8bc3b437",
+          "chunk_id": "3d79d73d8bc3b437_0",
           "page": 1,
           "section": "",
           "text": "IMPLACAVEL Propostas concretas para os maiores problemas do país ����� ����������"
+        },
+        {
+          "chunk_id": "7f28b7a8c05bdd0a_98",
+          "page": 30,
+          "section": "**_ROMEU ZEMA_** > SUPERAR OS DESAFIOS DOS DIFERENTES SETORES DA INFRAESTRUTURA > **Fortalecer a mobilidade urbana como política nacional de infraestrutura:**",
+          "text": "Integrar o planejamento da mobilidade urbana ao Ministério da Infraestrutura, articulando-o com os demais modais e com a logística nacional, e instituir uma política nacional de implantação e expansão dos sistemas estruturantes de transporte coletivo de alta capacidade, com o Governo Federal apoiando a estruturação dos projetos, a coordenação federativa e o cofinanciamento dos investimentos em parceria com estados e municípios, de modo a acelerar a expansão de redes de metrô, trens urbanos, VLTs e outros sistemas de transporte de massa nas principais regiões metropolitanas do país."
         },
         {
           "chunk_id": "7f28b7a8c05bdd0a",
@@ -224,28 +239,762 @@
           "text": "Integrar o planejamento da mobilidade urbana ao Ministério da Infraestrutura, articulando-o com os demais modais e com a logística nacional, e instituir uma política nacional de implantação e expansão dos sistemas estruturantes de transporte coletivo de alta capacidade, com o Governo Federal apoiando a estruturação dos projetos, a coordenação federativa e o cofinanciamento dos investimentos em parceria com estados e municípios, de modo a acelerar a expansão de redes de metrô, trens urbanos, VLTs e outros sistemas de transporte de massa nas principais regiões metropolitanas do país."
         },
         {
-          "chunk_id": "c76a2581e726c5dc",
+          "chunk_id": "c76a2581e726c5dc_87",
           "page": 27,
           "section": "**_ROMEU ZEMA_** > GARANTIR SEGURANÇA JURÍDICA PARA INVESTIDORES E OPERADORES > **Aprimorar os marcos legais dos setores da infraestrutura, priorizando a abertura dos mercados, proteção do capital privado e a facilitação de investimentos:**",
           "text": "Avançar na aprovação e implementação dos marcos legais da infraestrutura que ainda permanecem inacabados em diferentes setores, como ferrovias e hidrovias."
         },
         {
-          "chunk_id": "15ce88fddf06871f",
+          "chunk_id": "15ce88fddf06871f_60",
           "page": 19,
           "section": "**_ROMEU ZEMA_** > PROVOCAR UM CHOQUE DE INVESTIMENTOS PRIVADOS EM INFRAESTRUTURA > **Conceder os ativos de infraestrutura economicamente viáveis e realizar investimentos públicos preferencialmente por meio de PPPs:**",
           "text": "Conceder à iniciativa privada a construção, operação e manutenção dos ativos com viabilidade econômica e, onde o mercado não chega sozinho, garantir a presença do Estado via PPPs, unindo investimento público com execução privada eficiente.\n\n**Revisar os marcos regulatórios, facilitando a operação do setor privado em todas as áreas da infraestrutura, especialmente transportes e energia:**\n\nRevisar os marcos regulatórios da infraestrutura para eliminar restrições, burocracias e exigências que limitam os investimentos nos setores, facilitando a atração de novas empresas e a formulação de novos projetos, permitindo serviços melhores e preços mais baixos, especialmente no setor de transportes e energia."
         },
         {
-          "chunk_id": "9cf470fad6877c5f",
+          "chunk_id": "9cf470fad6877c5f_93",
           "page": 29,
           "section": "**_ROMEU ZEMA_** > FORTALECER A INDEPENDÊNCIA DA REGULAÇÃO E A GOVERNANÇA DA INFRAESTRUTURA > **Reunificar o Ministério da Infraestrutura:**",
           "text": "Concentrar o planejamento e a execução da política nacional de infraestrutura e dos diferentes modais em uma única pasta, fortalecendo a coordenação logística nacional, eliminando sobreposições institucionais e promovendo uma visão integrada da infraestrutura de transportes ."
+        }
+      ]
+    },
+    "ronaldo-caiado": {
+      "candidate_name": "Ronaldo Caiado",
+      "party": "PSD",
+      "covered": true,
+      "statements": [
+        {
+          "text": "Integrar o transporte público coletivo à carteira nacional de projetos e aos instrumentos de financiamento de longo prazo da infraestrutura, respeitando o pacto federativo: a titularidade é dos Municípios e dos Estados, cabendo à União coordenar, legislar e criar as condições de financiamento que faltam.",
+          "citations": [
+            {
+              "chunk_id": "261476495e14828a_424",
+              "literal_excerpt": "Integrar o transporte público coletivo à carteira nacional de projetos e aos instrumentos de financiamento de longo prazo da infraestrutura, respeitando o pacto federativo: a titularidade é dos Municípios e dos Estados, cabendo à União coordenar, legislar e criar as condições de financiamento que faltam."
+            }
+          ]
         },
         {
-          "chunk_id": "fedf1dd48560c915",
+          "text": "Infraestrutura resiliente, mobilidade e cidades.",
+          "citations": [
+            {
+              "chunk_id": "fda4ab038838b3d5_354",
+              "literal_excerpt": "Infraestrutura resiliente, mobilidade e cidades"
+            }
+          ]
+        },
+        {
+          "text": "Priorizar corredores rodoviários, ferroviários, hidroviários e portuários, interconexões elétricas, gás e telecomunicações, conectando regiões brasileiras ao Pacífico e aos mercados vizinhos, com viabilidade econômica e governança de projetos aferidas caso a caso.",
+          "citations": [
+            {
+              "chunk_id": "8e5b464fcd481a43_643",
+              "literal_excerpt": "Priorizar corredores rodoviários, ferroviários, hidroviários e portuários, interconexões elétricas, gás e telecomunicações, conectando regiões brasileiras ao Pacífico e aos mercados vizinhos, com viabilidade econômica e governança de projetos aferidas caso a caso."
+            }
+          ]
+        },
+        {
+          "text": "Manter um calendário permanente e previsível de leilões (dando continuidade ao Programa de Parcerias em Investimentos, o PPI) em rodovias, ferrovias, portos, aeroportos, saneamento, energia e infraestrutura social, como hospitais, escolas e iluminação pública. Atacar o gargalo real da agenda, que é a capacidade de estruturar bons projetos, apoiando tecnicamente estados e municípios a desenvolver suas próprias parcerias, e usar a concessão de ativos públicos maduros para financiar a infraestrutura nova. Assegurar que as outorgas geradas pelas concessões sejam reinvestidas no próprio setor, reduzindo gargalos e ampliando a eficiência, em vez de dispersar-se no orçamento geral.",
+          "citations": [
+            {
+              "chunk_id": "4c346fc359b562eb_420",
+              "literal_excerpt": "Manter um calendário permanente e previsível de leilões (dando continuidade ao Programa de Parcerias em Investimentos, o PPI) em rodovias, ferrovias, portos, aeroportos, saneamento, energia e infraestrutura social, como hospitais, escolas e iluminação pública. Atacar o gargalo real da agenda, que é a capacidade de estruturar bons projetos, apoiando tecnicamente estados e municípios a desenvolver suas próprias parcerias, e usar a concessão de ativos públicos maduros para financiar a infraestrutura nova. Assegurar que as outorgas geradas pelas concessões sejam reinvestidas no próprio setor, reduzindo gargalos e ampliando a eficiência, em vez de dispersar-se no orçamento geral."
+            }
+          ]
+        },
+        {
+          "text": "Concluir e integrar Transnordestina, FIOL, ferrovias, portos, cabotagem, rodovias de conexão, terminais e aeroportos regionais com base em demanda e retorno. Resolver acessos urbanos e portuários, ampliar armazenagem e conectar polos produtivos ao mercado interno, à América do Sul, à Europa, à África e à América do Norte.",
+          "citations": [
+            {
+              "chunk_id": "a893fab43ae51724_570",
+              "literal_excerpt": "Concluir e integrar Transnordestina, FIOL, ferrovias, portos, cabotagem, rodovias de conexão, terminais e aeroportos regionais com base em demanda e retorno. Resolver acessos urbanos e portuários, ampliar armazenagem e conectar polos produtivos ao mercado interno, à América do Sul, à Europa, à África e à América do Norte."
+            }
+          ]
+        },
+        {
+          "text": "Rebalancear a matriz de transportes, hoje excessivamente concentrada no modal rodoviário, com prioridade a ferrovias, hidrovias, cabotagem e terminais intermodais, conectando as regiões produtoras aos portos e colocando o custo logístico do país em trajetória firme de queda. Atualizar a metodologia da tabela de pisos mínimos do frete rodoviário, defasada desde 2022, para refletir os custos reais da atividade e dar previsibilidade tanto ao transportador quanto ao embarcador. Cada real economizado em logística é competitividade devolvida ao produtor brasileiro. Elevar a eficiência do transporte de cargas com digitalização e inteligência de dados, aplicando os mesmos instrumentos para desburocratizar processos ao longo de toda a cadeia de infraestrutura.",
+          "citations": [
+            {
+              "chunk_id": "456a19882d0c33d7_423",
+              "literal_excerpt": "Rebalancear a matriz de transportes, hoje excessivamente concentrada no modal rodoviário, com prioridade a ferrovias, hidrovias, cabotagem e terminais intermodais, conectando as regiões produtoras aos portos e colocando o custo logístico do país em trajetória firme de queda. Atualizar a metodologia da tabela de pisos mínimos do frete rodoviário, defasada desde 2022, para refletir os custos reais da atividade e dar previsibilidade tanto ao transportador quanto ao embarcador. Cada real economizado em logística é competitividade devolvida ao produtor brasileiro. Elevar a eficiência do transporte de cargas com digitalização e inteligência de dados, aplicando os mesmos instrumentos para desburocratizar processos ao longo de toda a cadeia de infraestrutura."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "261476495e14828a_424",
+          "page": 48,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Propostas para 2027–2030** > **13. Mobilidade urbana articulada à rede de infraestrutura**",
+          "text": "Integrar o transporte público coletivo à carteira nacional de projetos e aos instrumentos de financiamento de longo prazo da infraestrutura, respeitando o pacto federativo: a titularidade é dos Municípios e dos Estados, cabendo à União coordenar, legislar e criar as condições de financiamento que faltam. As diretrizes, instrumentos e as metas do setor estão detalhados no Tema 18 · Mobilidade Urbana."
+        },
+        {
+          "chunk_id": "fda4ab038838b3d5_354",
+          "page": 43,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Propostas para 2027–2030** > **4. Reindustrialização a partir de eixos de oportunidade e transformação produtiva**",
+          "text": "- Infraestrutura resiliente, mobilidade e cidades"
+        },
+        {
+          "chunk_id": "8e5b464fcd481a43_643",
+          "page": 74,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Propostas para 2027–2030** > **12. Integração sul-americana: física, energética e econômica**",
+          "text": "Priorizar corredores rodoviários, ferroviários, hidroviários e portuários, interconexões elétricas, gás e telecomunicações, conectando regiões brasileiras ao Pacífico e aos mercados vizinhos, com viabilidade econômica e governança de projetos aferidas caso a caso."
+        },
+        {
+          "chunk_id": "4c346fc359b562eb_420",
+          "page": 47,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Propostas para 2027–2030** > **9. Ampliação das concessões e parcerias público-privadas**",
+          "text": "Manter um calendário permanente e previsível de leilões (dando continuidade ao Programa de Parcerias em Investimentos, o PPI) em rodovias, ferrovias, portos, aeroportos, saneamento, energia e infraestrutura social, como hospitais, escolas e iluminação pública. Atacar o gargalo real da agenda, que é a capacidade de estruturar bons projetos, apoiando tecnicamente estados e municípios a desenvolver suas próprias parcerias, e usar a concessão de ativos públicos maduros para financiar a infraestrutura nova. Assegurar que as outorgas geradas pelas concessões sejam reinvestidas no próprio setor, reduzindo gargalos e ampliando a eficiência, em vez de dispersar-se no orçamento geral."
+        },
+        {
+          "chunk_id": "a893fab43ae51724_570",
+          "page": 65,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Propostas para 2027–2030** > **8. Corredores logísticos e integração atlântica**",
+          "text": "Concluir e integrar Transnordestina, FIOL, ferrovias, portos, cabotagem, rodovias de conexão, terminais e aeroportos regionais com base em demanda e retorno. Resolver acessos urbanos e portuários, ampliar armazenagem e conectar polos produtivos ao mercado interno, à América do Sul, à Europa, à África e à América do Norte."
+        },
+        {
+          "chunk_id": "456a19882d0c33d7_423",
+          "page": 48,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Propostas para 2027–2030** > **12. Logística integrada para reduzir o Custo Brasil**",
+          "text": "Rebalancear a matriz de transportes, hoje excessivamente concentrada no modal rodoviário, com prioridade a ferrovias, hidrovias, cabotagem e terminais intermodais, conectando as regiões produtoras aos portos e colocando o custo logístico do país em trajetória firme de queda. Atualizar a metodologia da tabela de pisos mínimos do frete rodoviário, defasada desde 2022, para refletir os custos reais da atividade e dar previsibilidade tanto ao transportador quanto ao embarcador. Cada real economizado em logística é competitividade devolvida ao produtor brasileiro. Elevar a eficiência do transporte de cargas com digitalização e inteligência de dados, aplicando os mesmos instrumentos para desburocratizar processos ao longo de toda a cadeia de infraestrutura."
+        }
+      ]
+    },
+    "renan-santos": {
+      "candidate_name": "Renan Santos",
+      "party": "MISSÃO",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe a construção de ferrovias, incluindo a meta mínima de 40 mil km de malha, com a conclusão antecipada da Ferrovia Alcântara-Açailândia, a conclusão da Ferrovia de Integração Oeste-Leste (FIOL), o início imediato das obras da Ferrogrão e a viabilização da Ferrovia Transoceânica.",
+          "citations": [
+            {
+              "chunk_id": "2052ee33ed2e71a8_98",
+              "literal_excerpt": "meta mínima de 40 mil km de malha; conclusão antecipada da Ferrovia Alcântara-Açailândia, conclusão da Ferrovia de Integração Oeste-Leste (FIOL), início imediato das obras da Ferrogrão e viabilização da Ferrovia Transoceânica."
+            }
+          ]
+        },
+        {
+          "text": "O candidato destaca a necessidade de investimento em infraestrutura, com a participação do investimento em infraestrutura no PIB caindo de cerca de 4% nos anos 1980 para aproximadamente 2% atualmente, muito aquém do necessário para uma modernização adequada.",
+          "citations": [
+            {
+              "chunk_id": "b877350ffa4175fe_88",
+              "literal_excerpt": "A participação do investimento em infraestrutura no O PIB caiu de cerca de 4% nos anos 1980 para aproximadamente 2% atualmente, muito aquém do necessário para uma modernização adequada."
+            }
+          ]
+        },
+        {
+          "text": "O candidato prioriza a expansão da infraestrutura aeroportuária no Norte, com a conectividade aeroportuária regional.",
+          "citations": [
+            {
+              "chunk_id": "b208439dbf9483f2_100",
+              "literal_excerpt": "priorizar a conectividade do Norte, com expansão da infraestrutura aeroportuária regional."
+            }
+          ]
+        },
+        {
+          "text": "O candidato propõe a modernização e expansão de portos no Norte e Nordeste, incluindo a conclusão da expansão do Porto de Alcântara, a expansão do Porto de Ilhéus, a aceleração do Porto de Itaqui, e a modernização da frota naval.",
+          "citations": [
+            {
+              "chunk_id": "055fc1d9633e1e64_99",
+              "literal_excerpt": "aumento da capacidade no Norte e Nordeste, conclusão da expansão do Porto de Alcântara, expansão do Porto de Ilhéus, aceleração do Porto de Itaqui, e modernização da frota naval."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "2052ee33ed2e71a8_98",
+          "page": 24,
+          "section": "**REFORMAS DE BASE** > Nesse sentido, propomos seis diretrizes principais",
+          "text": "- Ferrovias: meta mínima de 40 mil km de malha; conclusão antecipada da Ferrovia Alcântara-Açailândia, conclusão da Ferrovia de Integração Oeste-Leste (FIOL), início imediato das obras da Ferrogrão e viabilização da Ferrovia Transoceânica."
+        },
+        {
+          "chunk_id": "b877350ffa4175fe_88",
+          "page": 23,
+          "section": "**REFORMAS DE BASE** > Assim, o capítulo é dividido em três partes > **O PROBLEMA**",
+          "text": "Brasil enfrenta um déficit crítico em sua infraestrutura, com impacto direto sobre a produtividade econômica e sobre o bem-estar da população. A participação do investimento em infraestrutura no O PIB caiu de cerca de 4% nos anos 1980 para aproximadamente 2% atualmente, muito aquém do necessário para uma modernização adequada. Estradas estão congestionadas, energia é cara e pouco confiável, cidades são mal planejadas e, segundo a Confederação Nacional do Transporte, a maior parte da extensão rodoviária do país apresenta índices insatisfatórios de conservação, pavimento, sinalização e geometria.\n\nA comparação com outras nações continentais expõe o atraso brasileiro: enquanto os Estados Unidos possuem cerca de 250 mil km de malha ferroviária e a China cerca de 160 mil km, o Brasil tem apenas 30 mil km. Em rodovias, os corredores de escoamento do agronegócio, a exemplo da BR-163 no eixo do Arco Norte, sofrem com pavimentação precária e concessões arrastadas; já eixos de integração regional, como a BR-319, que liga a Amazônia Ocidental ao restante do país, permanecem inacabados por entraves de licenciamento, e mesmo a BR-101, espinha dorsal do litoral, acumula trechos críticos. O Plano Nacional de Logística (PNL) prevê uma série de melhorias e metas. Historicamente, no entanto, os cenários otimistas desses planos jamais são concretizados."
+        },
+        {
+          "chunk_id": "c609657e8bf93287_97",
+          "page": 24,
+          "section": "**REFORMAS DE BASE** > Nesse sentido, propomos seis diretrizes principais",
+          "text": "Além disso, nos comprometemos com obras e modais específicos que deverão ser priorizados:"
+        },
+        {
+          "chunk_id": "b208439dbf9483f2_100",
+          "page": 24,
+          "section": "**REFORMAS DE BASE** > Nesse sentido, propomos seis diretrizes principais",
+          "text": "- Aeroportos: priorizar a conectividade do Norte, com expansão da infraestrutura aeroportuária regional."
+        },
+        {
+          "chunk_id": "055fc1d9633e1e64_99",
+          "page": 24,
+          "section": "**REFORMAS DE BASE** > Nesse sentido, propomos seis diretrizes principais",
+          "text": "- Portos: aumento da capacidade no Norte e Nordeste, conclusão da expansão do Porto de Alcântara, expansão do Porto de Ilhéus, aceleração do Porto de Itaqui, e modernização da frota naval."
+        },
+        {
+          "chunk_id": "67b9939c8ed6852d_87",
+          "page": 23,
+          "section": "**REFORMAS DE BASE** > Assim, o capítulo é dividido em três partes > **MISSÃO RONDON**",
+          "text": "_Recuperação e modernização da infraestrutura brasileira_"
+        }
+      ]
+    },
+    "pablo-marcal": {
+      "candidate_name": "Pablo Marçal",
+      "party": "PRTB",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe o lançamento do Plano Nacional de Garantir segurança energética, elaborando um novo marco de exploração de minerais críticos e modernizando o modelo de concessão de ferrovias e rodovias.",
+          "citations": [
+            {
+              "chunk_id": "dcca82c6cc1ac8b1_72",
+              "literal_excerpt": "Lançar o Plano Nacional de Garantir segurança energética de Elaborar modelo de exploração da Novo marco de minerais críticos Infraestrutura Integrada longo prazo Margem Equatorial Destravar o potencial de Modernizar modelo de concessão"
+            }
+          ]
+        },
+        {
+          "text": "A proposta inclui a modernização tecnológica das Forças Armadas, a integração ferroviária nacional e a definição do papel estratégico das Forças Armadas no desenvolvimento e proteção da nação.",
+          "citations": [
+            {
+              "chunk_id": "dcca82c6cc1ac8b1_72",
+              "literal_excerpt": "Integração ferroviária nacional **Rodovias Aeroportos** Corredor Norte-Sul completo Modernização tecnológica das Integração ferroviária Concessão e duplicação de eixos Forças Armadas Ampliação da conectividade agroindustrial estratégicos Definição do claro papel das Forcas Armadas no desenvolvimento e proteção da nação"
+            }
+          ]
+        },
+        {
+          "text": "A proposta envolve a modernização dos portos, incluindo a criação de uma janela única portuária, a adensamento da cadeia de suprimento e a posição do Brasil como destino preferencial do turismo global.",
+          "citations": [
+            {
+              "chunk_id": "7a710d11c5c9e3dd_75",
+              "literal_excerpt": "Modernização dos corredores de Posicionar o Brasil como destino Adensar cadeia de suprimento de exportação preferencial do turismo global partes, pecas e componentes"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "dcca82c6cc1ac8b1_72",
+          "page": 23,
+          "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES** > **MISSÃO 5:** Modernizar os fundamentos produtivos brasileiros",
+          "text": "**Objetivo:** Reposicionar o Brasil entre as nações mais influentes do mundo **Estratégia:** Recuperar a competitividade nacional e aumentar a produtividade\n\n**Infraestrutura Energia Petróleo e Gás Mineração** Lançar o Plano Nacional de Garantir segurança energética de Elaborar modelo de exploração da Novo marco de minerais críticos Infraestrutura Integrada longo prazo Margem Equatorial Destravar o potencial de Modernizar modelo de concessão Incentivar produção de energia a crescimento mineral brasileiro de infraestrutura partir de resíduos, waste to energy Programa Nacional de Terras Raras (WTE) Promover a finalização das mais de 20 mil obras públicas federais **Automotivo** inacabadas **Água Semicondutores** Modernizar modelo de concessão Programa Brasil Mobilidade 2035 de infraestrutura Infraestrutura hídrica estratégica Estratégia Nacional de Revogar normas complexas Microeletrônica Universalizar o acesso a agua e **Ferrovias** Política nacional para híbridos flex Parcerias internacionais para esgoto transferência tecnológica **Defesa** Integração ferroviária nacional **Rodovias Aeroportos** Corredor Norte-Sul completo Modernização tecnológica das Integração ferroviária Concessão e duplicação de eixos Forças Armadas Ampliação da conectividade agroindustrial estratégicos Definição do claro papel das Forcas regional Armadas no desenvolvimento e proteção da nação\n\n**Objetivo:** Reposicionar o Brasil entre as nações mais influentes do mundo **Estratégia:** Recuperar a competitividade nacional e aumentar a produtividade\n\n**Agronegócio**"
+        },
+        {
+          "chunk_id": "e4312facf9ddf8c0_35",
+          "page": 14,
+          "section": "**MARÇAL PRESIDENTE** > O nosso compromisso é garantir",
+          "text": "- Priorização dos investimentos públicos em infraestrutura, educação, segurança e tecnologia;"
+        },
+        {
+          "chunk_id": "77e3f03322d2006f_20",
+          "page": 10,
+          "section": "**MARÇAL PRESIDENTE** > **POTÊNCIA PARA LIDERAR. CAPACIDADE PARA PROSPERAR** > © MUNDO ESTA MUDANDO",
+          "text": "anga nas instituicdes. W = Emergentes Mundo Leis instaveis, decisées imprevisiveis e WT emergem no mundo 9 PotencialMatriz energéticaem renovaveis. limpa‘ ee diversificadabioenergia Fos OFPRODUTIVIDADE BOE HORS TRABAED DOTRABALHOADA: TITa GastoGaineceseeBaixa piblico eficiéncia elevadoion doeocedade: Estado com retorno aquem Lya AbundanciaNOVA., OPORTUNIDADEde recursos naturais e alimentos Localizacdo geografica privilegiada Brasil (2023) Emergentes Mundo SQ __ Estabilidade democratica e institucional g uss 16,0 = uss246 uss 37.0 5% ; ai teal <& sPorta de entrada para América do Sul Infraestrutura insuficiente e cara (2) € rota natural de integracao global 7 Gs Logistica ineficiente que aumenta o {Q} Populag&o jovem e empreendedora “gay Mercato sonmuetder rotunts CONSEQUENCIAS custo Brasil e reduz a competitividade. (Gh ee eee == — Entre os 10 maiores mercados do mundo & i8 Q aAv RESULTADO:. ambiental e energética POUCOSPOUCOSPODEM PAISESIR TEMTAO TANTO.LONGE. a eess Sikalame MENOSMENOS OPORTUNIDADES, INVESTIMENTO, MENOS MENOS PRODUTIVIDADE,PROSPERIDADE. Gy PODEMOSDO SERSECUL PR **O** TAGONISTASXxI."
+        },
+        {
+          "chunk_id": "ba69fba51b646594_9",
+          "page": 3,
+          "section": "**MARÇAL PRESIDENTE** > PLANO DE GOVERNO > **ROTEIRO** > **PLANO DE GOVERNO. 7 MISSÕES**",
+          "text": "5. Modernizar os fundamentos produtivos brasileiros"
+        },
+        {
+          "chunk_id": "fdf11f8c92769b8d_21",
+          "page": 10,
+          "section": "**MARÇAL PRESIDENTE** > **POTÊNCIA PARA LIDERAR. CAPACIDADE PARA PROSPERAR** > © MUNDO ESTA MUDANDO",
+          "text": "O CAMINHO Y= Responsabilidade FP} Liberdade - Ambiente de negécios - E CLARO **a** toll fiscal i,7 econdmica SS’ simples e previsivel\n\n(2, Investimento em pessoas, _J}_A}__Infraestrutura moderna Q Empresatiagao e cultura Slee{GIP tecnologia e inovacao AMIN= eintegrada Uacam) de produtividade"
+        },
+        {
+          "chunk_id": "7a710d11c5c9e3dd_75",
+          "page": 24,
+          "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES** > **MISSÃO 5:** Modernizar os fundamentos produtivos brasileiros > **Portos**",
+          "text": "Dobrar fluxo turístico internacional Lançar a Nova Política Industrial Janela única portuária Brasileira Modernização dos corredores de Posicionar o Brasil como destino Adensar cadeia de suprimento de exportação preferencial do turismo global partes, pecas e componentes Isenção de visto para mercados Apoiar a competitividade de estratégicos industrias de forte capital e de Programa Nacional de Aviação mão de obra intensiva Regional **Habitação** Dobrar conectividade internacional Intensificar campanhas de marketing Programa de Liberdade para nacional e internacional para tornar Adquirir Residência (LAR) para as cinco regiões do país mais adequar e corrigir as imperfeições conhecidas e desejadas pelos visitantes dos programas habitacionais"
+        }
+      ]
+    },
+    "leonardo-avalanche": {
+      "candidate_name": "Leonardo Avalanche",
+      "party": "PRTB",
+      "covered": true,
+      "statements": [
+        {
+          "text": "Nosso governo vai acelerar a implementação dessa legislação já existente, com meta de ampliação da malha ferroviária operada pelo setor privado.",
+          "citations": [
+            {
+              "chunk_id": "45094aec52ab28e8_54",
+              "literal_excerpt": "Nosso governo vai acelerar a implementação dessa legislação já existente, com meta de ampliação da malha ferroviária operada pelo setor privado."
+            }
+          ]
+        },
+        {
+          "text": "Nosso governo vai investir em porto, terminal e dragagem para viabilizar uso comercial de trechos hoje subutilizados do sistema hidroviário nacional.",
+          "citations": [
+            {
+              "chunk_id": "45094aec52ab28e8_54",
+              "literal_excerpt": "Nosso governo vai investir em porto, terminal e dragagem para viabilizar uso comercial de trechos hoje subutilizados do sistema hidroviário nacional."
+            }
+          ]
+        },
+        {
+          "text": "O Brasil perde competitividade todos os dias devido a uma matriz de transporte desequilibrada, com 61% a 65% de carga transportada por rodovia, enquanto nos Estados Unidos esse índice é de 43%.",
+          "citations": [
+            {
+              "chunk_id": "af5176f8803bd659_53",
+              "literal_excerpt": "Entre 61% e 65% de toda a carga transportada no Brasil usa rodovia. Nos Estados Unidos, país de dimensão territorial comparável, esse índice é de 43%; na China, 32%; na Austrália, a ferrovia sozinha responde por 55% do total transportado."
+            }
+          ]
+        },
+        {
+          "text": "O custo logístico brasileiro consome 12% do PIB — nos Estados Unidos, esse número é 8%. A diferença de 4 pontos percentuais de PIB, todo ano, é o preço direto de uma matriz de transporte desequilibrada.",
+          "citations": [
+            {
+              "chunk_id": "af5176f8803bd659_53",
+              "literal_excerpt": "O custo logístico brasileiro consome 12% do PIB — nos Estados Unidos, esse número é 8%. A diferença de 4 pontos percentuais de PIB, todo ano, é o preço direto de uma matriz de transporte desequilibrada."
+            }
+          ]
+        },
+        {
+          "text": "Plano nacional de investimento em rodovia, hidrovia e, principalmente, ferrovia, com foco em ampliar a malha ferroviária operada pelo setor privado.",
+          "citations": [
+            {
+              "chunk_id": "45094aec52ab28e8_54",
+              "literal_excerpt": "Nosso governo vai acelerar a implementação dessa legislação já existente, com meta de ampliação da malha ferroviária operada pelo setor privado."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "45094aec52ab28e8_54",
           "page": 26,
-          "section": "**_ROMEU ZEMA_** > AMPLIAR A LIBERDADE DE TRABALHO > INFRAESTRUTURA E SANEAMENTO",
-          "text": "O resultado recai sobre quem produz e quem consome: a logística vira um imposto invisível embutido no preço de tudo. A competitividade do país despenca e o cidadão paga mais caro e perde tempo em estradas, ferrovias, hidrovias, portos e transporte urbano que não acompanham suas necessidades. Conectar o Brasil de ponta a ponta requer um robusto plano de investimentos em infraestrutura, com a participação fundamental do capital privado, previsibilidade para quem investe e capacidade de enfrentar os desafios dos diferentes setores. Para isso, apresentamos soluções em quatro eixos centrais:"
+          "section": "**IPVA de R$ 50 por Mês** > **Infraestrutura Pesada: Rodovias, Hidrovias e Ferrovias**",
+          "text": "**Ferrovia:** o Marco Legal das Ferrovias, em vigor desde 2021, permite a operadores privados construir e operar trechos ferroviários de menor porte (as chamadas \"shortlines\"), num modelo baseado na desregulamentação do setor ferroviário adotada nos Estados Unidos em 1980. Nesse país, o resultado acumulado em quatro décadas foi: frete 48% mais barato em termos reais, volume transportado 80% maior, produtividade do setor 150% maior, e participação da ferrovia na matriz de transporte subindo de 30% para 43%. No Brasil, o mesmo marco legal já existe, mas sua aplicação segue lenta, travada em excesso de burocracia regulatória. **Nosso governo vai acelerar a implementação dessa legislação já existente** , com meta de ampliação da malha ferroviária operada pelo setor privado.\n\n**Hidrovia:** o Brasil tem a 3a maior extensão de hidrovias navegáveis do mundo. Mesmo assim, a infraestrutura portuária fluvial é mínima: só na Hidrovia Paraguai-Paraná, o Brasil opera 11 portos e terminais, contra 48 na Argentina e 44 no Paraguai — países de território muito menor. Há apenas 17 obras de infraestrutura hidroviária planejadas no Brasil até 2030, contra 54 na Argentina. Como comparação internacional de escala, os Estados Unidos operam 41 mil km de hidrovia interior, com 608 barragens e 257 eclusas, sistema que responde por 43% da movimentação dos 400 maiores portos americanos — com destaque para grão, oleaginosa e fertilizante. **Nosso governo vai investir em porto,**\n\n**terminal e dragagem** para viabilizar uso comercial de trechos hoje subutilizados do sistema hidroviário nacional."
+        },
+        {
+          "chunk_id": "5ec8a1af97510667_55",
+          "page": 27,
+          "section": "**IPVA de R$ 50 por Mês** > **Infraestrutura Pesada: Rodovias, Hidrovias e Ferrovias**",
+          "text": "**Efeito sobre o transporte rodoviário de carga:** ampliar ferrovia e hidrovia traz mais segurança pro caminhoneiro, concentrando o transporte rodoviário nas distâncias curtas e médias — permitindo que o pai de família volte pra casa todos os dias, em vez de enfrentar os riscos de uma viagem longa por dias seguidos. Isso é excelente pro Brasil, e o histórico internacional confirma: nos Estados Unidos, quando a participação da ferrovia na matriz de transporte subiu de 30% para 43% após a desregulamentação de 1980, o transporte rodoviário continuou crescendo junto, forte, ao lado da ferrovia. No Brasil, o cenário é ainda mais favorável ao caminhoneiro: com menos concorrência no trajeto de longuíssima distância, o frete nas rotas remanescentes tende a ficar ainda mais valorizado. **Reconhecemos que é o caminhoneiro quem movimenta o Brasil hoje, e por isso a proposta garante estrada em melhor estado de conservação, frete mais valorizado e IPVA zero pra categoria.**\n\n**Por que funciona:** país que investe em logística reduz custo de produto, aumenta competitividade de exportação e gera emprego direto em obra e operação por décadas. Ferrovia e hidrovia são hoje os modais com maior diferença entre capacidade instalada e capacidade utilizada no Brasil — ou seja, onde o retorno sobre investimento tende a ser mais rápido. Reequilibrar essa matriz é uma questão de competitividade nacional, não só de infraestrutura setorial."
+        },
+        {
+          "chunk_id": "af5176f8803bd659_53",
+          "page": 26,
+          "section": "**IPVA de R$ 50 por Mês** > **Infraestrutura Pesada: Rodovias, Hidrovias e Ferrovias**",
+          "text": "_Reequilibrar a matriz de transporte de cargas do Brasil — com IPVA zero pro caminhoneiro_\n\n**Se o caminhoneiro parar, o Brasil para. Valorização de verdade começa por estrada, hidrovia e ferrovia à altura de quem move o país todos os dias.**\n\nTodo produto que chega até você percorreu, antes, um trajeto físico real. O alimento na prateleira, a água tratada, o cimento e o aço de uma obra, o combustível no posto, o insumo que abastece uma fábrica, o remédio na farmácia — nada disso se move sozinho. Alguém dirigiu horas numa estrada, uma balsa navegou um trecho de rio, ou uma composição inteira rodou sobre trilho pra que esse produto chegasse ao destino. É esse deslocamento físico, silencioso e constante, que sustenta a economia do país — e é exatamente nele que o Brasil perde competitividade todos os dias.\n\nEntre 61% e 65% de toda a carga transportada no Brasil usa rodovia. Nos Estados Unidos, país de dimensão territorial comparável, esse índice é de 43%; na China, 32%; na Austrália, a ferrovia sozinha responde por 55% do total transportado. **O custo logístico brasileiro consome 12% do PIB — nos Estados Unidos, esse número é 8%.** A diferença de 4 pontos percentuais de PIB, todo ano, é o preço direto de uma matriz de transporte desequilibrada.\n\n**Custo comparado por modal:** transportar carga por ferrovia custa, em média, 2,5 vezes menos por tonelada do que por rodovia. Por hidrovia, o custo cai para cerca de 3,5 vezes menos. O modal rodoviário também responde por 86% das emissões de CO2 do setor de transporte no país. Esses três números, juntos, explicam por que o custo final de qualquer produto — do grão ao alimento na prateleira — chega mais caro no Brasil do que precisaria.\n\n**Na prática:** plano nacional de investimento em rodovia, hidrovia e, principalmente, ferrovia, com o objetivo de reduzir a dependência do modal rodoviário para transporte de carga pesada em longa distância, liberando a rodovia para o que ela faz com mais eficiência: transporte de curta e média distância, com entrega direta e maior capilaridade."
+        },
+        {
+          "chunk_id": "464edd444148d13d_2",
+          "page": 2,
+          "section": "**APRESENTAÇÃO** > **Um Compromisso com o Brasil**",
+          "text": "O Brasil atravessa um momento decisivo de sua história. País de dimensão continental, de riqueza natural extraordinária e de um povo reconhecido mundialmente pela capacidade de trabalho e superação, o Brasil segue, ainda assim, aquém do que sua grandeza permite. Falta ao país aquilo que nenhuma nação verdadeiramente desenvolvida abre mão: **planejamento sério, execução responsável e compromisso genuíno** com quem trabalha, produz e sustenta a nação todos os dias.\n\nEste Plano de Governo nasce do reconhecimento da distância entre o potencial brasileiro e a realidade vivida por milhões de famílias. Cada proposta aqui reunida faz parte de um mesmo projeto de reconstrução nacional, que trata com a mesma seriedade a segurança pública, a economia, a educação, a saúde, a proteção à mulher e à criança, a defesa nacional e o meio ambiente.\n\nAs dezenove propostas reunidas neste documento foram construídas a partir de estudo técnico, de experiência internacional já comprovada e da escuta direta das principais demandas da sociedade brasileira. Cada uma delas representa um compromisso concreto: **transformar diagnóstico em ação, e ação em resultado mensurável** para o povo brasileiro.\n\nGovernar o Brasil exige mais do que boa intenção — exige método, disciplina, coragem institucional e, acima de tudo, responsabilidade com o mandato que se pretende exercer. É esse o espírito que orienta cada página deste documento, construído e assumido em conjunto com o Partido Renovador Trabalhista Brasileiro (PRTB).\n\nEsse compromisso se sustenta sobre três pilares que atravessam a história do nosso povo e continuam vivos em cada família brasileira: **Deus, pátria e família** . É a fé que sustenta o brasileiro nos momentos mais difíceis, é o amor à pátria que nos une diante das diferenças, e é a família que forma o caráter de cada geração. Nenhum projeto de governo é sério se não parte desses valores.\n\nO Brasil é diverso em região, em crença, em opinião — mas somos, antes de tudo, um só povo e uma só nação. É esse espírito de unidade, acima de qualquer divisão, que este plano de governo busca representar: um Brasil que se reconstrói junto, sem deixar ninguém pra trás."
+        },
+        {
+          "chunk_id": "0a41631c833d745b_98",
+          "page": 46,
+          "section": "**IPVA de R$ 50 por Mês** > **Saneamento Básico e Coleta de Lixo**",
+          "text": "**Por que funciona:** ser um país de primeiro mundo é impossível sem enfrentar poluição ambiental, sem garantir saneamento básico, sem dar dignidade mínima ao brasileiro. Água tratada, esgoto coletado e lixo recolhido não são luxo — são o mínimo que qualquer pessoa precisa pra sobreviver com saúde, assim como comida na mesa. **Nosso governo vai investir o dinheiro que falta, vai fiscalizar como esse dinheiro é gasto, vai auxiliar prefeitura e estado a executar a obra na prática, e vai olhar caso a**\n\n**caso pra família em situação de terreno irregular** — sem permitir que exista mais inércia diante de problema que o governo tem, sim, capacidade de resolver. **Isso não é gasto, é investimento** : retorno econômico real pro país, retorno de ver o brasileiro acordar com dignidade dentro da própria casa, e retorno de o Brasil se tornar referência pra outros países, não mais um país que fica pra trás nesse tema. O Brasil tem riqueza de sobra pra isso — e nosso governo não vai mais aceitar que o brasileiro deixe de desfrutar de uma vida digna diante de tudo que o próprio Brasil produz."
+        },
+        {
+          "chunk_id": "1622c628dc6cc616_10",
+          "page": 5,
+          "section": "**Imposto Único de 3,5%** > **Comparação internacional — carga tributária**",
+          "text": "|**País**<br>Brasil (atual)|**Carga tributária**<br>33% a 34% do PIB|**Estrutura**<br>Múltiplos tributos federais, estaduais<br>e municipais|\n|---|---|---|\n|Estados Unidos|Federal empresas: 21% · Estadual:<br>0-12% · Vendas: 7-8% (média)|Sistema federal segmentado por<br>estado|\n|Paraguai|Modelo \"10-10-10\": 10% IRE, 10% IVA,<br>10% IRPF|Sistema simplificado, alíquota única<br>por categoria|\n|**Brasil**<br>**(proposta**<br>**Avalanche)**|**3,5% único**|**Um**<br>**único**<br>**tributo,**<br>**sem**<br>**sobreposição**|"
+        }
+      ]
+    },
+    "clariana-barao": {
+      "candidate_name": "Clariana Barão",
+      "party": "CIDADANIA",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato Clariana Barão propõe a expansão de infraestruturas como ferrovias, hidrovias, portos e cabotagem, além de planejar a infraestrutura com foco em metas e indicadores específicos.",
+          "citations": [
+            {
+              "chunk_id": "32c7ef9d13f9fb4f_31",
+              "literal_excerpt": "Ferrovias, hidrovias, portos e cabotagem"
+            },
+            {
+              "chunk_id": "32f602c71c0e52c0_39",
+              "literal_excerpt": "Planejamento plurianual orientado a metas"
+            }
+          ]
+        },
+        {
+          "text": "A expansão de conectividade também faz parte das propostas para infraestrutura e transporte, conforme mencionado no plano de governo.",
+          "citations": [
+            {
+              "chunk_id": "842fd784b20d1ea3_35",
+              "literal_excerpt": "Expansão de conectividade"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "32c7ef9d13f9fb4f_31",
+          "page": 5,
+          "section": "**PLANO DE GOVERNO** > **2. Economia - prosperidade que protege** > **2.3 Infraestrutura e logística**",
+          "text": "- Ferrovias, hidrovias, portos e cabotagem"
+        },
+        {
+          "chunk_id": "32f602c71c0e52c0_39",
+          "page": 6,
+          "section": "**PLANO DE GOVERNO** > **2. Economia - prosperidade que protege** > **2.5 Responsabilidade fiscal com foco em resultado**",
+          "text": "- Planejamento plurianual orientado a metas"
+        },
+        {
+          "chunk_id": "842fd784b20d1ea3_35",
+          "page": 5,
+          "section": "**PLANO DE GOVERNO** > **2. Economia - prosperidade que protege** > **2.4 Energia, conectividade e competitividade**",
+          "text": "- Expansão de conectividade"
+        },
+        {
+          "chunk_id": "f1b2a2bb2ef00628_121",
+          "page": 14,
+          "section": "**PLANO DE GOVERNO** > **6. Estado que funciona** > **6.5 Federalismo de resultados**",
+          "text": "Indicadores sugeridos: adesão federativa; metas compartilhadas; custo por serviço; redução de desigualdades regionais."
+        },
+        {
+          "chunk_id": "aa2c4be2035afd4a_0",
+          "page": 1,
+          "section": "**PLANO DE GOVERNO**",
+          "text": "Proteger Hoje, Transformar o Amanhã\n\n**Versão estruturada para desenvolvimento programático, debate técnico e posterior definição de metas quantitativas.**\n\nNota metodológica: os indicadores abaixo são propostos para acompanhamento. Metas numéricas finais devem ser calibradas com diagnóstico oficial, linha de base, estimativa fiscal, competências federativas e avaliação jurídica."
+        },
+        {
+          "chunk_id": "475f97334151cd8a_33",
+          "page": 5,
+          "section": "**PLANO DE GOVERNO** > **2. Economia - prosperidade que protege** > **2.3 Infraestrutura e logística**",
+          "text": "Indicadores sugeridos: custo logístico; tempo de transporte; investimento contratado; qualidade da infraestrutura."
+        }
+      ]
+    },
+    "edmilson-costa": {
+      "candidate_name": "Edmilson Costa",
+      "party": "PCB",
+      "covered": true,
+      "statements": [
+        {
+          "text": "Estatização completa do sistema de transportes em grande escala, sob o controle de Conselhos Populares: serão reestatizados portos, aeroportos, ferrovias e rodovias.",
+          "citations": [
+            {
+              "chunk_id": "bb59e6a6f01c9157_23",
+              "literal_excerpt": "Estatização completa do sistema de transportes em grande escala, sob o controle de Conselhos Populares: serão reestatizados portos, aeroportos, ferrovias e rodovias."
+            }
+          ]
+        },
+        {
+          "text": "Modernização e ampliação da malha ferroviária e hidroviária nacional, reduzindo o custo do transporte das mercadorias e racionalizando os fluxos comerciais no interior do país.",
+          "citations": [
+            {
+              "chunk_id": "bb59e6a6f01c9157_23",
+              "literal_excerpt": "Modernização e ampliação da malha ferroviária e hidroviária nacional, reduzindo o custo do transporte das mercadorias e racionalizando os fluxos comerciais no interior do país."
+            }
+          ]
+        },
+        {
+          "text": "Estímulo à encampação pública pelos municípios de todo o transporte de passageiros nas cidades, centralizando e renovando a estrutura de transporte, com a modernização e ampliação da frota de ônibus, a produção de veículos leves sobre trilhos, ampliação dos metrôs, trens e barcas, especialmente nas grandes metrópoles, de forma a garantir a tarifa zero para toda a população.",
+          "citations": [
+            {
+              "chunk_id": "bb59e6a6f01c9157_23",
+              "literal_excerpt": "Estímulo à encampação pública pelos municípios de todo o transporte de passageiros nas cidades, centralizando e renovando a estrutura de transporte, com a modernização e ampliação da frota de ônibus, a produção de veículos leves sobre trilhos, ampliação dos metrôs, trens e barcas, especialmente nas grandes metrópoles, de forma a garantir a tarifa zero para toda a população."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "bb59e6a6f01c9157_23",
+          "page": 11,
+          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **<mark>8 – Transportes públicos para todas e todos</mark>**",
+          "text": "<mark>Estatização completa do sistema de transportes em grande escala, sob o controle de Conselhos Populares: serão reestatizados portos, aeroportos, ferrovias e rodovias. Modernização e ampliação da malha ferroviária e hidroviária nacional, reduzindo o custo do transporte das mercadorias e racionalizando os fluxos comerciais no interior do país. Estímulo à encampação pública pelos municípios de todo o transporte de passageiros nas cidades, centralizando e renovando a estrutura de transporte, com a modernização e ampliação da frota de ônibus, a produção de veículos leves sobre trilhos, ampliação dos metrôs, trens e barcas, especialmente nas grandes metrópoles, de forma a garantir a tarifa zero para toda a população.</mark>"
+        },
+        {
+          "chunk_id": "7639349fce5c4252_15",
+          "page": 8,
+          "section": "**2. NA ECONOMIA:** > **5. NAS RELAÇÕES INTERNACIONAIS:**",
+          "text": "A quinta das grandes transformações do governo do poder popular vai afirmar o internacionalismo e a autodeterminação dos povos. Diante da atual agressividade do imperialismo, o governo do poder popular fortalecerá todos os processos de integração, tanto regionais quanto internacionais, reafirmará a soberania dos povos e prestará ativa solidariedade a Cuba, Palestina, Venezuela, Irã, Saara Ocidental e todos os povos em luta contra o imperialismo. O governo do poder popular atuará visando a construção de uma nova ordem internacional, baseada na cooperação, na autodeterminação dos povos, no internacionalismo proletário, na paz entre as nações, e nas relações mutuamente vantajosos entre todas os países, com a promoção de esforços no sentido da criação de espaços comuns de integração voltados a estreitar os vínculos econômicos, sociais, culturais e de comunicação entre os povos da América Latina, a partir do fortalecimento de iniciativas como a ALBA e UNASUL. O governo do poder popular atuará visando a construção de uma nova ordem internacional, baseada na cooperação, na paz entre as nações, e nas relações mutuamente vantajosos entre todas os países. Propomos a realização de parcerias comerciais estratégicas priorizando o desenvolvimento industrial e tecnológico, assim como a retenção das riquezas e lucros em nosso país."
+        },
+        {
+          "chunk_id": "8aae53c521541578_4",
+          "page": 3,
+          "section": "**Construir o Poder Popular, rumo ao Socialismo** > **Introdução**",
+          "text": "Acreditamos plenamente que as propostas que integram o Programa Político do PCB são viáveis porque o Brasil está maduro para o Socialismo. Todas as transformações revolucionárias realizadas no Século XX se deram em países agrárias, partindo de um patamar de baixo desenvolvimento das forças produtivas, o que dificultou acentuadamente o processo de mudanças. O Brasil pelo contrário, é uma nação industrializada, com terra e água em abundância, força de trabalho jovem, matériasprimas e terra raras necessárias para o desenvolvimento econômico e social calcado no atendimento às necessidades da população e não nos interesses e lucros da burguesia interna e do imperialismo."
+        },
+        {
+          "chunk_id": "4fb9cc51a1f241b8_12",
+          "page": 7,
+          "section": "**2. NA ECONOMIA:** > **4. NOS SERVIÇOS PÚBLICOS E NO MEIO AMBIENTE:**",
+          "text": "A educação básica pública brasileira constitui o maior sistema educacional da América Latina e um dos maiores do mundo. Segundo os dados mais recentes do Censo Escolar, o país conta com aproximadamente 2,4 milhões de professores e professoras atuando na educação básica, distribuídos entre a educação infantil, os anos iniciais e finais do ensino fundamental e o ensino médio. Esses profissionais atendem mais de 46 milhões de estudantes em todo o território nacional. É preciso implantar em definitivo o Piso Salarial Profissional Nacional como vencimento básico do primeiro nível da carreira, produzindo reflexos em toda a estrutura remuneratória da categoria, preservando assim os planos de carreira, valorizando a formação, reconhecendo o tempo de serviço e impedindo o achatamento salarial.\n\n**_Na cultura_** , será desenvolvida uma política que estimule a criatividade, experimentação e as mais diversas expressões da juventude e dos artistas brasileiros; resgate da cultura popular e de massas, buscando romper com os interesses dos monopólios dominantes nacionais e internacionais e com a mercantilização da cultura e das artes. O sistema capitalista brasileiro mercantilizou e elitizou a cultura e transformou a indústria cultural capitalista num instrumento de luta ideológica permanente para a defesa de seus interesses. A cultura popular ficou sufocada em pequenos núcleos de resistência nos bairros populares, em pequenos grupos nas cidades e a grande maioria da população é obrigada a consumir diariamente essa cultura alienante e manipulada cujo objetivo é perpetuar os privilégios e os interesses das classes dominantes.\n\n**_No transporte_** será implantada a tarifa zero com transporte 100% público em todo território nacional, acabando com a política de emendas parlamentares para contribuir com o custeio, processo que se complementará com ampliação da malha ferroviária e hidroviária. Defendemos a expansão da malha metro-ferroviária de transporte de passageiros e cargas por todo o país; passe-livre para estudantes e trabalhadores isentos do imposto de renda e implementação do transporte público 24 horas nas médias e grandes cidades."
+        },
+        {
+          "chunk_id": "412f58e968cfd938_31",
+          "page": 13,
+          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **16 – Uma política econômica anticapitalista**",
+          "text": "**Revogação de todas as contrarreformas neoliberais** , como a previdenciária e a trabalhista e do Arcabouço Fiscal, bem como da autonomia do Banco Central. Fim das terceirizações, das privatizações e de todas as flexibilizações legais e tributárias em favor dos grandes capitalistas. Revogação de todos os cortes orçamentários nos setores de interesse social. **Criação da Lei de Responsabilidade Social** , que assegure recursos para educação, saúde, saneamento, programas sociais e investimentos públicos. Revogação da Lei de Responsabilidade Fiscal. Restrição dos privilégios e vencimentos dos altos mandatários dos poderes civis e militares. Reestatização das empresas estratégicas, com a adoção de uma política de massivos investimentos públicos e ensino técnico de qualidade, visando a ampliação dos setores de tecnologia/informática e telecomunicações, com vistas à criação de empregos. Reestruturação da dívida interna a partir da criação de uma Comissão Especial para analisar todo o processo de constituição da dívida, bem como suspensão do pagamento dos juros pelo período em estiver sendo realizada a investigação. Recuperar as prerrogativas do BNDES como\n\ninstrumento financiador do governo e supridor das necessidades de liquidez da economia. **Reforma tributária** : redução da tributação sobre o consumo, com cobrança progressiva de impostos, de acordo com o rendimento de cada contribuinte, além da criação de um imposto especial sobre lucros e dividendos, grandes fortunas, transações financeiras e heranças."
+        },
+        {
+          "chunk_id": "64df32d9d4d43450_14",
+          "page": 8,
+          "section": "**2. NA ECONOMIA:** > **4. NOS SERVIÇOS PÚBLICOS E NO MEIO AMBIENTE:**",
+          "text": "<mark>Será promovida a integração das políticas ambientais com as políticas industrial, de energia, de ciência e tecnologia, de educação, de agropecuária, de comércio exterior, de cidades e outras. Serão reforçadas as ações voltadas para a redução das emissões de gases do efeito estufa, o combate ao desmatamento, a promoção de ações de reflorestamento, de fortalecimento e ampliação da coleta e do reaproveitamento de resíduos sólidos (lixo). Promoveremos o fim dos “lixões” descobertos, a redução da escala da atividade pecuária e da geração de energia pela queima de combustíveis fósseis, com estímulo a programas de reciclagem de materiais, de reuso e de remanufatura de produtos. Serão adotadas restrições crescentes à produção e ao consumo de produtos descartáveis de plástico. Serão expandidas as reservas florestais e as áreas de proteção ambiental atuais, com a revisão do Código Florestal, ampliação das matas ciliares e da cobertura florestal, proteção e recuperação de nascentes, de rios, lagos e fontes, manguezais, restingas e outros sistemas naturais. Será operada implantação de taxação sobre emissões de gases poluentes e sobre e outros danos ambientais, como a contaminação dos solos e das águas. Serão reativados e reforçados os órgãos de fiscalização e controle ambiental.</mark>"
+        }
+      ]
+    },
+    "hertz-dias": {
+      "candidate_name": "Hertz Dias",
+      "party": "PSTU",
+      "covered": true,
+      "statements": [
+        {
+          "text": "Defendemos outra lógica: transporte público, estatal, de qualidade e voltado às necessidades da população, e não aos interesses das empresas.",
+          "citations": [
+            {
+              "chunk_id": "b02136ed3a0314ef_22",
+              "literal_excerpt": "Defendemos outra lógica: transporte público, estatal, de qualidade e voltado às necessidades da população, e não aos interesses das empresas."
+            }
+          ]
+        },
+        {
+          "text": "Tarifa zero no transporte público",
+          "citations": [
+            {
+              "chunk_id": "b02136ed3a0314ef_22",
+              "literal_excerpt": "Tarifa zero no transporte público"
+            }
+          ]
+        },
+        {
+          "text": "Estatização dos sistemas de transporte urbano e reversão das concessões privadas",
+          "citations": [
+            {
+              "chunk_id": "b02136ed3a0314ef_22",
+              "literal_excerpt": "Estatização dos sistemas de transporte urbano e reversão das concessões privadas"
+            }
+          ]
+        },
+        {
+          "text": "Reversão de privatizações e criação de empresas estatais para gerir os setores estratégicos de transporte",
+          "citations": [
+            {
+              "chunk_id": "f1cd7c2159037098_48",
+              "literal_excerpt": "Expropriação imediata (em grande parte dos casos, reversão de privatização) das grandes empresas privadas dos setores de mineração, petróleo, energia, siderurgia, celulose e das grandes comercializadoras e centralizadoras do agronegócio, incorporando seus ativos ao patrimônio público nacional."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "b02136ed3a0314ef_22",
+          "page": 13,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Direitos, serviços públicos e melhores condições de vida > TRANSPORTE PÚBLICO",
+          "text": "O transporte público é um direito social e condição fundamental para o acesso ao trabalho, à educação, à saúde, à cultura e ao lazer. Mas, ao articular território, trabalho e acesso a direitos, mostra como a organização da cidade está subordinada ao lucro e não às necessidades da população.\n\nAvançam processos de privatização e concessão de metrôs, estradas e ferrovias, aprofundando a mercantilização da mobilidade.\n\nHoje, setores empresariais passam a defender a tarifa zero como forma de ampliar subsídios estatais, garantindo lucros sem assegurar qualidade, expansão da rede ou condições dignas de trabalho. Nesse modelo, o Estado paga mais caro por um serviço que permanece sob controle privado, enquanto a população segue enfrentando superlotação, longas filas e deslocamentos exaustivos.\n\nDefendemos outra lógica: transporte público, estatal, de qualidade e voltado às necessidades da população, e não aos interesses das empresas.\n\n**12**\n\nTarifa zero no transporte público\n\nTransporte público estatal, sob controle público e dos trabalhadores\n\nEstatização dos sistemas de transporte urbano e reversão das concessões privadas\n\nContra a privatização de metrôs, estradas e ferrovias\n\nFim dos subsídios públicos às empresas privadas de transporte\n\nAmpliação e integração da rede (ônibus, metrô, trem)\n\nGarantia de qualidade, manutenção adequada e ampliação do número de linhas\n\nRedução do tempo de deslocamento da população trabalhadora\n\nPrioridade para transporte coletivo sobre o individual\n\nCondições dignas de trabalho para os trabalhadores do transporte"
+        },
+        {
+          "chunk_id": "61c0228b51f7fdc9_53",
+          "page": 30,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Por um governo socialista da classe trabalhadora e dos povos originários, quilombolas, mulheres e juventude pobre e negra, sem capitalistas",
+          "text": "Então o problema deixa de ser apenas como conquistar uma reivindicação isolada. Surge a necessidade de unificar as lutas, fortalecer a mobilização e disputar a maioria da classe trabalhadora e de seus aliados para um caminho de enfrentamento dos monopólios, do imperialismo e do próprio Estado burguês.\n\nÉ nesse sentido que este programa não é um conjunto de promessas eleitorais para que outros governem por nós. É um guia para a ação, para a luta, para a organização, para a elevação da consciência e para a mobilização com independência de classe.\n\nNão se trata de dizer ao povo “vote em nós e faremos por vocês”. Trata-se de nos organizarmos para lutar, enfrentar o capital, impor nossas reivindicações e desenvolver a capacidade da própria classe trabalhadora – em especial da classe operária – e de seus aliados de governarem diretamente a sociedade.\n\nA classe operária, que é diversa, ocupa um papel decisivo porque está no coração da produção, da energia, da mineração, da indústria, dos transportes, da logística e dos grandes serviços que movem o país. Ao lado dela estão os demais setores da classe trabalhadora e do proletariado, assim como os seus aliados do campo e da cidade, os povos indígenas, os quilombolas, os camponeses pobres, os sem-terra. Também os movimentos populares, em especial o imenso setor popular dos bairros proletários e das periferias das grandes cidades. É essa força social organizada que pode enfrentar os monopólios, paralisar o funcionamento normal da sociedade burguesa e reorganizar o país sobre novas bases.\n\nPor isso, a mobilização direta deve ser prioritária em relação à ação institucional. Não somos cretinos antiparlamentares. A disputa eleitoral e institucional pode ter importância tática e, se realizada à maneira revolucionária, pode servir, e muito, para denunciar os monopólios, fortalecer lutas e ampliar a consciência política. Mas deve estar subordinada à mobilização, à ação direta, à auto-organização e à estratégia de conquista do poder político pela classe trabalhadora e seus aliados."
+        },
+        {
+          "chunk_id": "ab8da085a5c9ce80_52",
+          "page": 29,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Por um governo socialista da classe trabalhadora e dos povos originários, quilombolas, mulheres e juventude pobre e negra, sem capitalistas",
+          "text": "As tarefas colocadas por este programa não são frases para um futuro distante. São necessidades reais da classe trabalhadora e dos setores oprimidos: emprego, salário, terra, moradia, transporte, saúde, educação, aposentadoria, soberania nacional, controle das riquezas do país, enfrentamento dos monopólios, fim da violência policial e reorganização da economia em função das necessidades da maioria da população.\n\nMas essas medidas, quando tomadas a sério e levadas à luta, chocam-se diretamente com os interesses que comandam o Brasil.\n\nDefender uma Petrobras 100% estatal, sem entregar bilhões em lucros e dividendos a acionistas privados e estrangeiros, significa enfrentar bancos, Bolsa de Valores, imperialismo e grandes meios de comunicação. Estatizar a Vale sob controle dos trabalhadores significa enfrentar mineradoras, acionistas, Judiciário, Congresso e\n\n**28**\n\ngovernos que protegem os monopólios. Colocar as terras raras, a energia e os setores estratégicos sob controle nacional significa enfrentar o capital estrangeiro e a burguesia brasileira associada aos imperialismos. Defender uma educação totalmente pública, sem fundações empresariais definindo a política educacional, significa enfrentar o poder econômico dentro do próprio Estado.\n\nDa mesma forma, exigir o fim da matança e do encarceramento em massa da juventude pobre e negra, a desmilitarização da PM, a eleição de delegados pelas comunidades e o controle popular da segurança significa enfrentar o braço armado do Estado burguês nas periferias, assim como as relações entre repressão, milícias, tráfico, poder econômico e poder político.\n\nAs lutas começam muitas vezes separadas: contra o aumento de tarifas de transporte, contra a privatização de um rio, uma greve por salário, uma ocupação por moradia, uma luta contra privatizações, contra chacinas policiais, contra demissões ou pela defesa da educação pública. Mas, quando essas lutas começam a se encontrar e a se ampliar, surgem obstáculos cada vez maiores, mas também tomamos consciência da força que tem a classe trabalhadora mobilizada, unificada e organizada. Os monopólios, o imperialismo e seus aparatos entram em cena para bloquear qualquer mudança profunda."
+        },
+        {
+          "chunk_id": "e9ac03db67ad9cc6_17",
+          "page": 10,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Direitos, serviços públicos e melhores condições de vida > SAÚDE, EDUCAÇÃO, MORADIA, TRANSPORTE PÚBLICO, APOSENTADORIA",
+          "text": "Assim como no trabalho, na terra e no meio ambiente, a luta por serviços públicos de qualidade leva a um confronto direto com a forma como a riqueza é apropriada e distribuída na sociedade.\n\nOs direitos sociais e os serviços públicos fazem parte das condições de vida da classe trabalhadora. Não são áreas separadas, mas dimensões de uma mesma realidade: determinam quanto custa viver, em que condições a população trabalha, se desloca, se reproduz e envelhece.\n\nSão também o principal instrumento de garantia de direitos – e, por isso, um dos terrenos centrais de disputa na sociedade.\n\nHoje, esses direitos são atacados por um modelo que transforma tudo em mercadoria. A privatização, as Parcerias Público-Privadas (PPPs,) a precarização e o subfinanciamento transferem recursos públicos para grandes empresas, enquanto a população paga mais caro por serviços piores.\n\n**09**\n\nA crise ambiental e urbana agrava esse cenário: enchentes, falta de saneamento, aumento do custo de vida e expansão desordenada das cidades recaem diretamente sobre os trabalhadores.\n\nPor isso, a luta por direitos e serviços públicos de qualidade é também parte da disputa sobre quem controla os recursos, o território e a organização da sociedade.\n\nÉ resultado de um modelo que subordina tudo aos interesses do capital. Esse processo não ocorre de forma isolada: ele está diretamente ligado à forma como os recursos produzidos na sociedade são apropriados por grandes grupos econômicos."
+        },
+        {
+          "chunk_id": "e1aee8d4f7ade114_1",
+          "page": 2,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > POR UM BRASIL SOBERANO E SOCIALISTA",
+          "text": "O Brasil é um país rico, figurando entre as dez maiores economias do mundo segundo o Fundo Monetário Internacional (FMI). Ao mesmo tempo, é um dos países mais desiguais do planeta, com mais de dois terços da população recebendo até dois salários mínimos segundo o IBGE. A vida real da classe trabalhadora e do povo pobre, assim, não reflete os dados oficiais e o discurso do governo, de um suposto aumento da renda e baixa na inflação. Ao contrário, o custo de vida só aumenta a cada dia. A inflação, principalmente dos produtos mais básicos como os alimentos, corroi o poder de compra das famílias, assim como o elevado preço dos aluguéis, inflacionado pela especulação imobiliária, ou a alta na conta de luz, no esteio da privatização do setor elétrico no país.\n\nEssa grande maioria da população, que custa a fazer com que os salários cheguem até o final do mês, dependem de serviços públicos cada vez mais precários. Na Saúde, o SUS, uma conquista da classe trabalhadora, sofre um verdadeiro processo de destruição. Filas extensas, exames e agendamento com especialistas são hoje um verdadeiro calvário para a grande maioria da população. O ensino público segue pelo mesmo caminho, da educação básica às universidades públicas.\n\nComo se não bastasse, a violência urbana vem se transformando num dos principais problemas das famílias. Nas periferias e nos grandes centros urbanos, a violência policial por meio, principalmente, da Polícia Militar, submete toda uma população a um estado de exceção permanente, com execuções sumárias, chacinas e o encarceramento em massa, sob a justificativa da “guerra às drogas”. Essa mesma população, muitas vezes, sobrevive sob o domínio do crime organizado, transfigurado hoje em verdadeiras empresas capitalistas que exploram e oprimem populações inteiras. No dia a dia, o trabalhador sai de casa sem saber se vai voltar devido à criminalidade urbana.\n\nMas por que num país tão rico a imensa maioria do povo ganha tão pouco e vive cada vez pior?"
+        },
+        {
+          "chunk_id": "f1cd7c2159037098_48",
+          "page": 26,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > As medidas de um plano econômico dos trabalhadores > REESTATIZAÇÃO DAS EMPRESAS ESTRATÉGICAS: PELO CONTROLE SOCIAL DOS SETORES ESTRATÉGICOS",
+          "text": "Expropriação imediata (em grande parte dos casos, reversão de privatização) das grandes empresas privadas dos setores de mineração, petróleo, energia, siderurgia, celulose e das grandes comercializadoras e centralizadoras do agronegócio, incorporando seus ativos ao patrimônio público nacional.\n\nProibição da privatização de empresas estratégicas e reversão das privatizações realizadas nos setores considerados essenciais à soberania econômica, militar e social.\n\nPetrobras 100% estatal e sob controle dos trabalhadores já!\n\nDestinação prioritária dos excedentes dessas empresas à criação e expansão de setores de alta complexidade tecnológica, especialmente nos ramos de refino e de separação de alta pureza de terras raras e minerais críticos, máquinas e equipamentos associadas à estrutura produtiva nacional, infraestrutura digital, química fina e defesa.\n\nAs terras raras são nossas! Pela criação de uma empresa estatal de terras raras sob controle dos trabalhadores\n\n**25**\n\nLimitação em 25% da distribuição de dividendos das grandes empresas privadas remanescentes, com reinvestimento obrigatório do excedente produtivo no território nacional.\n\nExpropriação integral da produção nacional de ouro e metais preciosos estratégicos, com incorporação automática às reservas cambiais públicas com vistas à redução da dependência das reservas em dólar e títulos estrangeiros, sejam eles originários, sejam de que país for.\n\nCriação de fundos públicos de investimento produtivo, abastecidos pelos excedentes das empresas expropriadas, e não por impostos, voltados à industrialização, inovação tecnológica e expansão da infraestrutura nacional organicamente associados a todas as universidades e institutos públicos de pesquisa e desenvolvimento.\n\nBancos públicos 100% estatais e reestruturados de modo a se adequarem a uma estratégia nacional de desenvolvimento.\n\nAo passo que essas medidas entrem em pauta, elas colocam diretamente o enfrentamento com os grandes grupos econômicos, o sistema financeiro e o imperialismo, que se apoiam justamente na apropriação desses excedentes."
+        }
+      ]
+    },
+    "rui-costa-pimenta": {
+      "candidate_name": "Rui Costa Pimenta",
+      "party": "PCO",
+      "covered": false,
+      "statements": [],
+      "sources": []
+    },
+    "samara-martins": {
+      "candidate_name": "Samara Martins",
+      "party": "UP",
+      "covered": true,
+      "statements": [
+        {
+          "text": "Investimento prioritário em trens, metrôs e VLTs elétricos e de alta capacidade, integrando o país e reduzindo a emissão de poluentes.",
+          "citations": [
+            {
+              "chunk_id": "b0aa5382a9245c1d_140",
+              "literal_excerpt": "• Plano Nacional de Malha Ferroviária e Metroviária: Investimento prioritário em trens, metrôs e VLTs elétricos e de alta capacidade, integrando o país e reduzindo a emissão de poluentes."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "230b49059b736515_175",
+          "page": 59,
+          "section": "FIM DA ESPOLIAÇÃO IMPERIALISTA SOBRE A ECONOMIA NACIONAL",
+          "text": "**Energética do Piauí (Cepisa), a Boa Vista Energia de Roraima, a Centrais Elétricas de Rondônia (Ceron), a Companhia de Eletricidade do Acre (Eletroacre) e deu início à privatização da Eletrobras, finalizada por Bolsonaro, em 2022. Em 2019, o governo do ex-capitão fascista entregou ao capital privado metade da capacidade nacional de refino com a venda de oito refinarias da Petrobras, além da unidade de industrialização de xisto no Paraná e da fábrica de lubrificantes Lubnor, no Ceará.**\n\n**Foi mais um crime contra o povo brasileiro, pois, segundo a Associação dos Engenheiros da Petrobras (Aepet), nenhuma grande petroleira no mundo se desfaz de suas unidades de refino, uma das partes mais rentáveis da exploração do petróleo.**\n\n**Em abril de 2019, o governo vendeu 90% da Transportadora Associada de Gás (TAG), rede de gasodutos do Norte e Nordeste, subsidiária da Petrobras, à francesa Engie. Agora, a Petrobras vai alugar essa rede e pagar durante 30 anos um valor altíssimo.**\n\n**Em julho do mesmo ano, o governo privatizou a BR Distribuidora, que tinha 27,4% de participação no mercado nacional, 7.703 postos de gasolina, 95 unidades operacionais e atua em 99 aeroportos.**\n\n**O atual governo Lula seguiu a política de concessões e parcerias públicoprivadas (PPPs) e Programa de Parcerias de Investimentos” (PPI), que, de fato, entregam a interesses privados o grosso da infraestrutura do país, como privatização de rodovias, e a tentativa de privatização dos sistemas de trens urbanos e**\n\n**metrôs nas regiões metropolitanas de Porto Alegre e Recife.**"
+        },
+        {
+          "chunk_id": "2aeee710dc0f51a7_138",
+          "page": 50,
+          "section": "DAS POLÍCIAS SEGURANÇA PÚBLICA E DESMILITARIZAÇÃO",
+          "text": "**• Combate ao racismo e à seletividade penal; Enfrentamento do encarceramento em massa e do abuso da prisão provisória. Responsabilização dos agentes do Estado que cometeram violações de direitos humanos.**\n\n<!-- Start of picture text -->\noe, Bear pee<br>TRANSPORTE PÚBLICO r , - F F ‘tw<br>E MOBILIDADE URBANA<br><!-- End of picture text -->"
+        },
+        {
+          "chunk_id": "b0aa5382a9245c1d_140",
+          "page": 52,
+          "section": "DOS ESTATIZAÇÃO MEIOS DE TRANSPORTE COLETIVO",
+          "text": "**• Plano Nacional de Malha Ferroviária e Metroviária: Investimento prioritário em trens, metrôs e VLTs elétricos e de alta capacidade, integrando o país e reduzindo a emissão de poluentes.**\n\n<!-- Start of picture text -->"
+        },
+        {
+          "chunk_id": "1ee39675ca2df6e3_116",
+          "page": 46,
+          "section": "**JUVENTUDE** > **REFORMA AGRÁRIA POPULAR E REFORMA e garantir sua função social, o que vimos nos últimos anos foi a paralisação da de terras e, consequentemente, o URBANA**",
+          "text": "- **Integrar habitação, mobilidade, saneamento, meio ambiente, emprego, cultura, educação e saúde no planejamento urbano.**"
+        },
+        {
+          "chunk_id": "6e43a9cd260df0fb_139",
+          "page": 51,
+          "section": "DOS ESTATIZAÇÃO MEIOS DE TRANSPORTE COLETIVO",
+          "text": "**O povo brasileiro gasta, em média, 2 horas por dia no transporte coletivo. Nas grandes capitais, essa média pode chegar até 3 horas por dia. Isto acontece porque a burguesia brasileira e seus representantes no Estado decidiram que a prioridade nas cidades é em transporte individual por carro ou o transporte coletivo rodoviário.**\n\n**Os capitalistas impuseram seu controle sobre as empresas de ônibus em várias cidades e a cada ano se aliam a governos e prefeituras para impor ao povo aumentos abusivos na passagem. No Brasil, quem ganha salário mínimo gasta, em média, 18% da renda com o transporte público, segundo um estudo publicado pela UnB.**\n\n**Os monopólios privados do transporte coletivo impedem também qualquer expansão da rede de metrôs e trens no Brasil, e para isso conta com apoio dos governos de plantão. Para se ter uma ideia, segundo a ANPTrilhos, em 2023 foram construídos apenas**\n\n<!-- Start of picture text -->\nsamaraQ()PRESIDENTEVICE RAQUEL<br><!-- End of picture text -->\n\n<!-- Start of picture text -->\n74<br><!-- End of picture text -->\n\n**4,1Km de novas linhas de metrô e trem urbano no Brasil inteiro.**\n\n**O governo federal também tem culpa no cartório: não só não combateu os barões do transporte, como também tem dado seguimento ao projeto de privatização das linhas de metrôs da CBTU em Recife e da Transurb em Porto Alegre.**\n\n**A única alternativa para superar esses problemas, portanto, é reverter completamente a atual tendência das políticas de transporte coletivo no país. Por isso defendemos:**\n\n**• Estatização das Empresas de Transporte Coletivo: Fim das concessões e dos cartéis privados de ônibus. Criação de empresas públicas municipais e estaduais para operar frotas estatizadas.**\n\n**• Passe Livre para Toda a População: O transporte deve ser tratado como direito fundamental constitucional, e não como negócio. Transição progressiva para a tarifa zero no transporte coletivo urbano e intermunicipal.**\n\n**• Fortalecimento e reestatização integral das unidades da CBTU (Companhia Brasileira de Trens Urbanos), reestatizando todas as linhas e empresas de metrôs e trens privatizadas**"
+        },
+        {
+          "chunk_id": "229998cb20395d6d_180",
+          "page": 63,
+          "section": "FIM DA ESPOLIAÇÃO IMPERIALISTA SOBRE A ECONOMIA NACIONAL > - ef “ae a rr! **MEIO AMBIENTE, TRANSIÇÃO ECOLÓGICA E DEFESA DA NATUREZA**",
+          "text": "**Defendemos um modelo de produção que possibilite desenvolvimento econômico, social, humano, tecnológico e biotecnológico, mas mantendo a floresta em pé, garantindo que os recursos minerais e toda biodiversidade ainda existente permitam ao povo o usufruto dos seus benefícios climáticos, medicinais, culturais e etc.**\n\n**São propostas da UP:**\n\n**• Vincular a reindustrialização a metas de redução de poluentes, eficiência energética, economia solidária, tecnologias limpas e recuperação de áreas degradadas;**\n\n**• Criar frentes emergenciais de trabalho para recuperação ambiental, reflorestamento, proteção de nascentes, prevenção de incêndios, manejo de resíduos e adaptação urbana;**\n\n**• Proibição de Agrotóxicos Banidos no Exterior: Banimento do uso de pesticidas perigosos à saúde e ao meio ambiente, com incentivo à transição para a produção agroecológica e diversificada;**\n\n**• Demarcação e posse imediata de todas as terras indígenas e quilombolas; garantir aos indígenas escolas diferenciadas, incentivar e apoiar às línguas indígenas; defender a cultura e os direitos dos povos originários e tradicionais.**\n\n**• Realizar programa de transição de matrizes energéticas e de extração de matérias primas que respeite a conservação da natureza e evite catástrofes ambientais;**\n\n**• Combater desmatamento ilegal, garimpo, grilagem, contaminação por mercúrio e crimes ambientais de grandes empresas;**\n\n**• Proteger Amazônia, Cerrado, Caatinga, Mata Atlântica, Pantanal e Pampa, reconhecendo que cada bioma exige políticas próprias e participação das populações que nele vivem;**\n\n**• Garantir que as decisões sobre terras, florestas, rios e riquezas minerais sejam submetidas ao interesse público e à participação das populações amazônicas e dos demais biomas;**"
+        }
+      ]
+    },
+    "wilson-grassi": {
+      "candidate_name": "Veterinário Wilson Grassi",
+      "party": "DEMOCRATA",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe a retomada e conclusão dos corredores ferroviários de carga prioritários, com cronograma físico publicado e marco de entrega por trecho.",
+          "citations": [
+            {
+              "chunk_id": "3516af9a89e9283c_323",
+              "literal_excerpt": "- Programa Brasil nos Trilhos: retomada e conclusão dos corredores ferroviários de carga prioritários, com cronograma físico publicado e marco de entrega por trecho."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "3df41886851b5f5b_348",
+          "page": 48,
+          "section": "WILSON GRASSI > **PRAZO** > **Eixo 12 — Infraestrutura, energia e meio ambiente** > **12.3 Meio ambiente e clima** > **Mineração em terra indígena: sair da clandestinidade**",
+          "text": "|**INSTRUMENTO**|Lei orçamentária; contratos de concessão e regime de autorização<br>ferroviária; regulação setorial; projeto de lei de regulamentação do art. 231,<br>§3o, da Constituição; ato administrativo dos órgãos ambientais.|\n|---|---|\n|**COMO MEDIR**|Custo logístico por corredor e participação do modal ferroviário na matriz de<br>transporte de carga; quilômetros de ferrovia entregues por trecho; cobertura<br>de coleta e tratamento de esgoto; tarifa média de energia; área de<br>desmatamento ilegal detectada; percentual de licenciamentos concluídos no<br>prazo.|\n|**PRAZO**|Critérios de priorização e painel de prazos publicados no primeiro ano;<br>projeto de regulamentação do art. 231, §3o no primeiro ano; metas físicas<br>ferroviárias ao longo do mandato.|"
+        },
+        {
+          "chunk_id": "66121af1cda5832f_181",
+          "page": 28,
+          "section": "WILSON GRASSI > **PRAZO** > **Eixo 4 — Saúde Única** > **4.4 Preparo para emergência sanitária**",
+          "text": "> **PRAZO** Programas estruturados no primeiro ano; metas de cobertura ao longo do mandato."
+        },
+        {
+          "chunk_id": "901df89ec2d74f2d_315",
+          "page": 45,
+          "section": "WILSON GRASSI > **PRAZO** > **Eixo 11 — Estado digital, desburocratização e transparência** > **11.4 Transparência ativa**",
+          "text": "- Publicação em formato aberto, e em tempo real quando possível, da execução orçamentária, dos contratos e das metas deste plano."
+        },
+        {
+          "chunk_id": "2b83823d406cc6a1_330",
+          "page": 46,
+          "section": "WILSON GRASSI > **PRAZO** > **Eixo 12 — Infraestrutura, energia e meio ambiente** > **12.1 Logística: o Brasil nos trilhos**",
+          "text": "— **46** —"
+        },
+        {
+          "chunk_id": "3516af9a89e9283c_323",
+          "page": 46,
+          "section": "WILSON GRASSI > **PRAZO** > **Eixo 12 — Infraestrutura, energia e meio ambiente** > **12.1 Logística: o Brasil nos trilhos**",
+          "text": "- Programa Brasil nos Trilhos: retomada e conclusão dos corredores ferroviários de carga prioritários, com cronograma físico publicado e marco de entrega por trecho."
+        },
+        {
+          "chunk_id": "003ad81c6a90d96b_7",
+          "page": 4,
+          "section": "WILSON GRASSI > SUED HAIDAR > **1. Como este plano está organizado**",
+          "text": "São três partes. O diagnóstico, que expõe o que trava o país na leitura desta candidatura. Os onze eixos de governo, com as propostas. E a governança do plano no final: os primeiros cem dias, os indicadores e os compromissos de transparência.\n\nAo fim de cada eixo há um quadro com três linhas, dizendo por qual instrumento a coisa se faz, como se mede e em quanto tempo. É pouco a se exigir de quem pede voto, mas quase ninguém entrega."
+        }
+      ]
+    },
+    "augusto-cury": {
+      "candidate_name": "Escritor Augusto Cury",
+      "party": "SOLIDARIEDADE",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe a modernização da logística nacional, incluindo rodovias, ferrovias, hidrovias, portos e aeroportos, formando a espinha dorsal da economia brasileira. O objetivo é implantar um grande programa nacional de integração logística para reduzir o custo do transporte de cargas, aumentar a competitividade do agronegócio, da indústria e do comércio e conectar de forma eficiente todas as regiões do país.",
+          "citations": [
+            {
+              "chunk_id": "a0339669ec4f371e_109",
+              "literal_excerpt": "Rodovias, ferrovias, hidrovias, portos e aeroportos formam a espinha dorsal da economia brasileira. Implantaremos um grande programa nacional de integração logística para reduzir o custo do transporte de cargas, aumentar a competitividade do agronegócio, da indústria e do comércio e conectar de forma eficiente todas as regiões do país."
+            }
+          ]
+        },
+        {
+          "text": "O candidato também propõe a modernização do sistema de armazenagem, estimulando a construção e ampliação de armazéns por meio de incentivos fiscais e parcerias, permitindo que o produtor e as agroindústrias possam armazenar suas safras e negociá-la no momento mais adequado.",
+          "citations": [
+            {
+              "chunk_id": "a0339669ec4f371e_109",
+              "literal_excerpt": "Estimularemos, por meio de incentivos fiscais e parcerias, a construção e ampliação de armazéns, permitindo que o produtor e as agroindústrias possam armazenar suas safras e negociá-la no momento mais adequado."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "0b0c1dd21fdd01fc_508",
+          "page": 108,
+          "section": "Poderá existir uma escada de crédito > **6. COMUNIDADE 4.0**",
+          "text": "Urbanização e infraestrutura."
+        },
+        {
+          "chunk_id": "a0339669ec4f371e_109",
+          "page": 50,
+          "section": "E > **PRINCIPAIS TESES PARA CONSTRUIR O BRASIL DOS NOSSOS SONHOS** > **b) Modernização da logística nacional**",
+          "text": "Rodovias, ferrovias, hidrovias, portos e aeroportos formam a espinha dorsal da economia brasileira. Implantaremos um grande programa nacional de integração logística para reduzir o custo do transporte de cargas, aumentar a competitividade do agronegócio, da indústria e do comércio e conectar de forma eficiente todas as regiões do país.\n\nAlém dos transportes, enfrentaremos o gargalo da armazenagem, que hoje pressiona os preços de venda e gera perdas no escoamento das safras. Estimularemos, por meio de incentivos fiscais e parcerias, a construção e ampliação de armazéns, permitindo que o produtor e as agroindústrias possam armazenar suas safras e negociá-la no momento mais adequado."
+        },
+        {
+          "chunk_id": "58121a0061782070_404",
+          "page": 100,
+          "section": "Conteúdos essenciais > **Serviços locais:**",
+          "text": "40. Logística urbana"
+        },
+        {
+          "chunk_id": "3e51f64666923406_520",
+          "page": 109,
+          "section": "Os projetos poderão envolver",
+          "text": "- Mobilidade e acessibilidade;"
+        },
+        {
+          "chunk_id": "832a3ad01fa81c2d_920",
+          "page": 152,
+          "section": "Entre eles > **12. GOVERNANÇA E AVALIAÇÃO**",
+          "text": "O PEE terá metas anuais, indicadores e transparência."
+        },
+        {
+          "chunk_id": "24ce959b08ef7146_79",
+          "page": 41,
+          "section": "E > **PRINCIPAIS TESES PARA CONSTRUIR O BRASIL DOS NOSSOS SONHOS** > **f) Cinco Corredores Estratégicos de Exportação**",
+          "text": "Criaremos cinco Corredores Estratégicos de Exportação, distribuídos pelas macrorregiões brasileiras, por exemplo, no Ceará, na Bahia, no Rio de Janeiro, em São Paulo e no Rio Grande do Sul, e articulados a portos, aeroportos, ferrovias e centros de armazenagem. Haverá a criação de novos benefícios tributários para quem exportar. Além disso, se promoverá a eliminação dos obstáculos que hoje\n\nencarecem a exportação brasileira: estabeleceremos prazo legal máximo para a devolução dos créditos tributários acumulados pelo exportador, encerrando a prática de financiar o Estado com o capital de giro de quem gera divisas para o país. Os corredores contarão com aduana integralmente digital, prazos garantidos de liberação de cargas, licenciamento acelerado, coordenação única entre os órgãos anuentes e prioridade nos investimentos de infraestrutura. A meta será elevar a participação brasileira no comércio mundial e ampliar o valor agregado das exportações, deixando de exportar apenas matéria-prima."
         }
       ]
     }

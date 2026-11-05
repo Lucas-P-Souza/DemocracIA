@@ -2,7 +2,7 @@
   "theme": "political_institutional_reform",
   "theme_name": "Reforma Política e Institucional",
   "description": "Reforma administrativa, combate à corrupção, transparência governamental, digitalização de serviços públicos e gestão de estado.",
-  "generated_at": "2026-11-05T00:10:58.162778",
+  "generated_at": "2026-11-05T03:57:06.360798",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "1.0.0",
   "candidates": {
@@ -16,63 +16,634 @@
     "flavio-bolsonaro": {
       "candidate_name": "Flávio Bolsonaro",
       "party": "PL",
+      "covered": false,
+      "statements": [],
+      "sources": []
+    },
+    "zema": {
+      "candidate_name": "Romeu Zema",
+      "party": "NOVO",
       "covered": true,
       "statements": [
         {
-          "text": "O candidato propõe aprofundar a reforma política, visando a representatividade e a proximidade entre o eleitor e o eleito, além de fortalecer a nitidez programática e a densidade dos partidos.",
+          "text": "Reformar as instituições é reaproximar as pessoas do poder, devolver a política a quem vota, tornar o Congresso mais eficiente e transparente e garantir um ambiente de liberdade em que cada brasileiro possa pensar, falar e escrever sem medo.",
           "citations": [
             {
-              "chunk_id": "83ebf6298a59670b",
-              "literal_excerpt": "A reforma política é urgente e será prioridade. O modelo atual favorece a perpetuação de políticas de 'meia-entrada', o capitalismo de compadrio e a falta de atenção às necessidades básicas da população."
+              "chunk_id": "afb921d291a0acb8_268",
+              "literal_excerpt": "Reformar as instituições é reaproximar as pessoas do poder, devolver a política a quem vota, tornar o Congresso mais eficiente e transparente e garantir um ambiente de liberdade em que cada brasileiro possa pensar, falar e escrever sem medo."
+            }
+          ]
+        },
+        {
+          "text": "Tornar a transparência a regra na gestão pública, avançando com a digitalização do governo e a divulgação dos dados em formato aberto, acabando com a possibilidade de sigilos de 100 anos e ampliando as informações divulgadas sobre as despesas públicas, incluindo notas fiscais, uso de imóveis e repasses a organizações da sociedade civil conveniadas.",
+          "citations": [
+            {
+              "chunk_id": "af95f50acf087917_25",
+              "literal_excerpt": "Tornar a transparência a regra na gestão pública, avançando com a digitalização do governo e a divulgação dos dados em formato aberto, acabando com a possibilidade de sigilos de 100 anos e ampliando as informações divulgadas sobre as despesas públicas, incluindo notas fiscais, uso de imóveis e repasses a organizações da sociedade civil conveniadas."
+            }
+          ]
+        },
+        {
+          "text": "Aumentar a qualidade de entrega dos serviços públicos por meio da digitalização do governo, permitindo que o cidadão resolva suas demandas sem burocracia e sem precisar enfrentar filas ou deslocamentos, com prazo máximo definido e público para a entrega de cada serviço.",
+          "citations": [
+            {
+              "chunk_id": "6039aed1fe89132f_143",
+              "literal_excerpt": "Aumentar a qualidade de entrega dos serviços públicos por meio da digitalização do governo, permitindo que o cidadão resolva suas demandas sem burocracia e sem precisar enfrentar filas ou deslocamentos, com prazo máximo definido e público para a entrega de cada serviço."
+            }
+          ]
+        },
+        {
+          "text": "Fazer uma Reforma Administrativa para enxugar a estrutura do Governo Federal e deixá-la mais eficiente, reduzindo os ministérios, cortando cargos comissionados e revisando as autarquias e fundações do governo.",
+          "citations": [
+            {
+              "chunk_id": "5fd20ced37cdd80d_43",
+              "literal_excerpt": "Fazer uma Reforma Administrativa para enxugar a estrutura do Governo Federal e deixá-la mais eficiente, reduzindo os ministérios, cortando cargos comissionados e revisando as autarquias e fundações do governo."
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "4385089606e3d881",
-          "page": 69,
-          "section": "**BRASIL QUE NÃO VOLTA ATRÁS** > **Enxugar a Máquina e Profissionalizar a Gestão Pública**",
-          "text": "A máquina pública não pertence a quem está no poder: pertence ao cidadão que a paga. Um Estado bem gerido custa menos e serve melhor. Daremos continuidade à **reforma administrativa** que já colocamos em discussão, para modernizar o funcionamento do Estado e a carreira do servidor. E faremos **uma ampla revisão normativa infralegal** , na gestão pública e nas áreas tributária, previdenciária e trabalhista, que elimine o excesso de regras que trava a economia e encarece a máquina. Isso inclui o **corte de no mínimo 10**\n\n**ministérios** , a **redução de cargos comissionados** e de **despesas administrativas** e o **combate aos penduricalhos e supersalários** que corroem o orçamento, tudo com um objetivo: mais eficiência e racionalidade para servir à sociedade. A tecnologia é nossa aliada nessa tarefa: a digitalização dos serviços públicos, que devolve tempo ao cidadão no Brasil sem Fila, é também o que permite um Estado mais ágil e menos custoso por dentro.\n\nVamos também **profissionalizar as agências reguladoras** , fortalecendo os critérios técnicos na indicação de seus dirigentes, com avaliações periódicas e um amplo revogaço regulatório, preservada a segurança jurídica."
+          "chunk_id": "afb921d291a0acb8_268",
+          "page": 73,
+          "section": "**_ROMEU ZEMA_** > PROFISSIONALIZAR A GESTÃO E A GOVERNANÇA DO TURISMO > REFORMA INSTITUCIONAL",
+          "text": "O resultado é um Estado em que o poder está longe do cidadão, o dinheiro público sustenta a própria classe política e as decisões que mais importam escapam do controle de quem deveria mandar: o eleitor. Reformar as instituições é reaproximar as pessoas do poder, devolver a política a quem vota, tornar o Congresso mais eficiente e transparente e garantir um ambiente de liberdade em que cada brasileiro possa pensar, falar e escrever sem medo. Por isso, apresentamos soluções em quatro eixos centrais:"
         },
         {
-          "chunk_id": "b9ffe44cfdd0eb2c",
-          "page": 70,
-          "section": "**BRASIL QUE NÃO VOLTA ATRÁS** > **Enxugar a Máquina e Profissionalizar a Gestão Pública**",
-          "text": "Vamos **blindar os fundos de pensão das estatais da indicação política** , porque a aposentadoria do trabalhador não pode virar cofre de projeto de poder. E vamos retomar o **Programa Nacional de Desestatização** com critério, avaliando caso a caso onde a presença do Estado deixou de fazer sentido. Estatal não é palanque nem cabide de apadrinhado: é patrimônio do brasileiro, e vai ser tratada como tal.\n\nÉ assim que se **combate a corrupção** de forma duradoura: organizando o Estado para preveni-la. Comando técnico no lugar do apadrinhamento, estatais e fundos de pensão protegidos da indicação política e transparência sobre cada gasto são medidas que fecham as portas ao desvio. Um Estado bem estruturado é a forma mais eficaz de combater a corrupção."
+          "chunk_id": "af95f50acf087917_25",
+          "page": 10,
+          "section": "**_ROMEU ZEMA_** > ELIMINAR PRIVILÉGIOS E MORDOMIAS DA ELITE POLÍTICA > TORNAR A TRANSPARÊNCIA A REGRA NO GOVERNO > **Acabar com sigilo de 100 anos e ampliar a transparência pública:**",
+          "text": "Tornar a transparência a regra na gestão pública, avançando com a digitalização do governo e a divulgação dos dados em formato aberto, acabando com a possibilidade de sigilos de 100 anos e ampliando as informações divulgadas sobre as despesas públicas, incluindo notas fiscais, uso de imóveis e repasses a organizações da sociedade civil conveniadas."
         },
         {
-          "chunk_id": "5897165709d72dc8",
-          "page": 12,
-          "section": "**APRESENTAÇÃO** > **Brasil sem Fila** , seu tempo é seu",
-          "text": "Instituições fortes, cada Poder dentro de seus limites e um Tesouraço na Censura para garantir a liberdade de criticar sem medo. Regras iguais para todos: ninguém está acima da Constituição.\n\n**Brasil que Não Volta Atrás** , para que isso seja permanente\n\nTesouraço nos gastos públicas: equilíbrio fiscal, reforma do Estado, combate à corrupção e menos impostos. A garantia que tudo o que foi prometido tem lastro."
+          "chunk_id": "6039aed1fe89132f_143",
+          "page": 41,
+          "section": "**_ROMEU ZEMA_** > TORNAR O ESTADO DIGITAL E TRANSPARENTE > **Melhorar a prestação de serviços públicos por meios digitais:**",
+          "text": "Aumentar a qualidade de entrega dos serviços públicos por meio da digitalização do governo, permitindo que o cidadão resolva suas demandas sem burocracia e sem precisar enfrentar filas ou deslocamentos, com prazo máximo definido e público para a entrega de cada serviço."
         },
         {
-          "chunk_id": "257166940bc94e98",
-          "page": 24,
-          "section": "**BRASIL SEM FILA** > **Estado Digital: todos os serviços na palma da mão**",
-          "text": "_uma porta só, sem sair de casa_\n\nHoje, o brasileiro precisa adivinhar qual órgão resolve o seu problema e depois provar a esse órgão aquilo que outro órgão já sabe. É o cidadão fazendo o trabalho de integração que o Estado deveria ter feito.\n\nVamos **digitalizar 100% dos serviços públicos do Governo Federal passíveis de digitalização** , sob o princípio do _digital by design_ , e **eliminar a exigência de reapresentar documentos que o Estado já possui** . Se o governo já tem a informação, não vai pedir de novo.\n\nA **identidade digital única** , com autenticação integrada ao Gov.br, permitirá que assistentes automatizados montem a trilha de serviços de cada cidadão, **inclusive por comando de voz** , o que facilita a vida de quem tem mais idade ou menos familiaridade com tecnologia. Em vez de o cidadão procurar o serviço, o serviço passa a encontrá-lo. **Vamos assegurar que esses serviços sejam simples, intuitivos e acessíveis a qualquer cidadão** .\n\nO Brasil se tornou uma das maiores referências mundiais em governo digital, graças ao trabalho do governo Bolsonaro. Vamos aprofundar essa liderança e fazê-la chegar a cada brasileiro, onde quer que ele viva, até que nenhum serviço público exija sair de casa ou perder o dia de trabalho."
+          "chunk_id": "6039aed1fe89132f",
+          "page": 41,
+          "section": "**_ROMEU ZEMA_** > TORNAR O ESTADO DIGITAL E TRANSPARENTE > **Melhorar a prestação de serviços públicos por meios digitais:**",
+          "text": "Aumentar a qualidade de entrega dos serviços públicos por meio da digitalização do governo, permitindo que o cidadão resolva suas demandas sem burocracia e sem precisar enfrentar filas ou deslocamentos, com prazo máximo definido e público para a entrega de cada serviço."
         },
         {
-          "chunk_id": "c808a80cb6ab37fc",
-          "page": 68,
-          "section": "**BRASIL QUE NÃO VOLTA ATRÁS**",
-          "text": "_para que tudo isso seja permanente, e não uma bolha que estoura_\n\nUm plano de governo não vale pelo que promete, mas pelo que consegue sustentar. De nada adianta baixar imposto hoje se a conta volta amanhã, nem prometer serviço melhor se o Estado gasta mais do que arrecada e joga a fatura para os filhos e netos de quem trabalha. Este capítulo é a garantia de que tudo o que foi prometido nos anteriores tem lastro, e não vai virar uma bolha que estoura depois da eleição. É o compromisso com quem paga a conta: o cidadão.\n\nO contraste é claro. A gestão atual elevou a relação entre a dívida bruta e o PIB em **13 pontos percentuais em quatro anos** , sem enfrentar nenhuma pandemia, e o resultado veio na forma de inflação fora da meta, a **maior taxa de juros em 19 anos** e **30 novos impostos ou aumentos de alíquota** . Nós fizemos o oposto: mesmo diante da maior pandemia em cem anos, **reduzimos em 4 pontos percentuais** esse mesmo indicador. Já demos o exemplo, e vamos dar de novo.\n\nNossa bandeira é um **grande TESOURAÇO** : um corte profundo e por todos os lados, que enxuga a máquina, coloca as contas em ordem e reduz os impostos que pesam sobre quem produz. E é também um Estado organizado para prevenir a corrupção: com transparência, mérito e regras claras, fecha-se o espaço para o desvio. É o que detalham as próximas páginas."
+          "chunk_id": "5fd20ced37cdd80d_43",
+          "page": 15,
+          "section": "**_ROMEU ZEMA_** > REALIZAR UM CHOQUE FISCAL NOS GASTOS DO GOVERNO > **Fazer uma ampla Reforma Administrativa que reduza gastos e deixe o governo enxuto e eficiente:**",
+          "text": "Fazer uma Reforma Administrativa para enxugar a estrutura do Governo Federal e deixá-la mais eficiente, reduzindo os ministérios, cortando cargos comissionados e revisando as autarquias e fundações do governo."
         },
         {
-          "chunk_id": "83ebf6298a59670b",
-          "page": 66,
-          "section": "**BRASIL QUE CUMPRE A CONSTITUIÇÃO** > **Reforma política**",
-          "text": "A reforma política é urgente e será prioridade. O modelo atual favorece a perpetuação de políticas de \"meia-entrada\", o capitalismo de compadrio e a falta de atenção às necessidades básicas da população. Houve, recentemente, uma queda importante no número de partidos com assento no parlamento, mas é preciso ir além, para que os partidos tenham de fato nitidez programática e densidade. O foco deve ser a representatividade e a proximidade entre o eleitor e o eleito, superando o sistema atual em que a desconexão perdura ao longo de toda a legislatura de quatro anos."
+          "chunk_id": "5fd20ced37cdd80d",
+          "page": 15,
+          "section": "**_ROMEU ZEMA_** > REALIZAR UM CHOQUE FISCAL NOS GASTOS DO GOVERNO > **Fazer uma ampla Reforma Administrativa que reduza gastos e deixe o governo enxuto e eficiente:**",
+          "text": "Fazer uma Reforma Administrativa para enxugar a estrutura do Governo Federal e deixá-la mais eficiente, reduzindo os ministérios, cortando cargos comissionados e revisando as autarquias e fundações do governo."
         }
       ]
     },
-    "zema": {
-      "candidate_name": "Romeu Zema",
-      "party": "NOVO",
+    "ronaldo-caiado": {
+      "candidate_name": "Ronaldo Caiado",
+      "party": "PSD",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe aprimorar políticas de inclusão em concursos e formação, respeitando decisões judiciais e mérito, e estimular programas empresariais de diversidade com metas voluntárias, transparência e foco em recrutamento, desenvolvimento e liderança, sem burocracia simbólica.",
+          "citations": [
+            {
+              "chunk_id": "8772559a3dfb6027_595",
+              "literal_excerpt": "Aprimorar políticas de inclusão em concursos e formação, respeitando decisões judiciais e mérito. Estimular programas empresariais de diversidade com metas voluntárias, transparência e foco em recrutamento, desenvolvimento e liderança, sem burocracia simbólica."
+            }
+          ]
+        },
+        {
+          "text": "O candidato defende a identificação do impacto de políticas e gastos sobre mulheres, publicando indicadores de segurança, saúde, trabalho e cuidado, e revisando programas por resultado, com recursos direcionados por diagnóstico territorial.",
+          "citations": [
+            {
+              "chunk_id": "105d02a59b19297d_524",
+              "literal_excerpt": "Identificar impacto de políticas e gastos sobre mulheres e publicar indicadores de segurança, saúde, trabalho e cuidado. Programas serão revisados por resultado, e recursos seguirão diagnóstico territorial, não apenas distribuição histórica."
+            }
+          ]
+        },
+        {
+          "text": "O candidato estabelece princípios de execução que incluem transparência e gestão por resultados, com metas públicas, indicadores comparáveis, monitoramento contínuo e avaliação periódica.",
+          "citations": [
+            {
+              "chunk_id": "640ed3d28f1fc9f0_666",
+              "literal_excerpt": "estabelecer metas públicas, indicadores comparáveis, monitoramento contínuo e avaliação periódica de acesso, qualidade, eficiência e desfechos."
+            }
+          ]
+        },
+        {
+          "text": "O candidato incorpora avaliação de impacto, transparência de dados, participação social, auditoria e mecanismos de correção em todas as políticas, ajustando metas quando necessário.",
+          "citations": [
+            {
+              "chunk_id": "81a85e867fc44333_845",
+              "literal_excerpt": "Toda política deverá incorporar avaliação de impacto, transparência de dados, participação social, auditoria e mecanismos de correção. Metas deverão ser ajustadas quando a linha de base oficial revelar inviabilidade técnica ou, ao contrário, oportunidade de ambição maior."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "640ed3d28f1fc9f0_666",
+          "page": 76,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > |**MODELO A SUPERAR**|**DIREÇÃO 2027–2030**| > **Princípios de execução**",
+          "text": "- Transparência e gestão por resultados: estabelecer metas públicas, indicadores comparáveis, monitoramento contínuo e avaliação periódica de acesso, qualidade, eficiência e desfechos."
+        },
+        {
+          "chunk_id": "81a85e867fc44333_845",
+          "page": 94,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Governança e implementação**",
+          "text": "Toda política deverá incorporar avaliação de impacto, transparência de dados, participação social, auditoria e mecanismos de correção. Metas deverão ser ajustadas quando a linha de base oficial revelar inviabilidade técnica ou, ao contrário, oportunidade de ambição maior."
+        },
+        {
+          "chunk_id": "bebb8a4f5c43e935_331",
+          "page": 41,
+          "section": "**TEMA 13 · ESPORTE: SAÚDE, EDUCAÇÃO, INCLUSÃO E ALTO RENDIMENTO** > **Indicadores de acompanhamento**",
+          "text": "- Distribuição territorial, transparência e adicionalidade dos recursos públicos e incentivados."
+        },
+        {
+          "chunk_id": "c783bc6ffa0f8845_606",
+          "page": 68,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Indicadores de acompanhamento**",
+          "text": "- Representação e progressão em serviços públicos e programas de formação."
+        },
+        {
+          "chunk_id": "8772559a3dfb6027_595",
+          "page": 68,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Propostas para 2027–2030** > **7. Igualdade de oportunidades no serviço público e empresas**",
+          "text": "Aprimorar políticas de inclusão em concursos e formação, respeitando decisões judiciais e mérito. Estimular programas empresariais de diversidade com metas voluntárias, transparência e foco em recrutamento, desenvolvimento e liderança, sem burocracia simbólica."
+        },
+        {
+          "chunk_id": "105d02a59b19297d_524",
+          "page": 60,
+          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Propostas para 2027–2030** > **15. Dados e orçamento para mulheres**",
+          "text": "Identificar impacto de políticas e gastos sobre mulheres e publicar indicadores de segurança, saúde, trabalho e cuidado. Programas serão revisados por resultado, e recursos seguirão diagnóstico territorial, não apenas distribuição histórica. Estabelecer coordenação permanente, cofinanciamento por metas e painel público territorial de serviços, recursos e resultados, preservando dados pessoais e a segurança das vítimas."
+        }
+      ]
+    },
+    "renan-santos": {
+      "candidate_name": "Renan Santos",
+      "party": "MISSÃO",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe a instituição de um sistema de metas baseado em três famílias de indicadores: resultados setoriais, integridade de gestão e eficiência fiscal, para o Marco Gerencial Nacional.",
+          "citations": [
+            {
+              "chunk_id": "88981f7acb7fcdc6_62",
+              "literal_excerpt": "Marco Gerencial Nacional: Instituição de um sistema de metas baseado em três famílias de indicadores: resultados setoriais (IDEB, cobertura vacinal, saneamento, crescimento econômico), integridade de gestão e eficiência fiscal."
+            }
+          ]
+        },
+        {
+          "text": "O candidato propõe a reforma nas licitações, com fortalecimento dos Tribunais de Contas, profissionalização dos quadros técnicos e possibilidade de consórcios entre pequenos municípios para PPPs.",
+          "citations": [
+            {
+              "chunk_id": "4aa4fc999fa7145d_94",
+              "literal_excerpt": "reforma nas licitações, com fortalecimento dos Tribunais de Contas, profissionalização dos quadros técnicos e possibilidade de consórcios entre pequenos municípios para PPPs;"
+            }
+          ]
+        },
+        {
+          "text": "O candidato propõe a Lei de Responsabilidade Gerencial, que condiciona recursos partidários e até a elegibilidade dos políticos a metas objetivas de desempenho em indicadores econômicos e sociais, como saneamento, saúde, educação e emprego.",
+          "citations": [
+            {
+              "chunk_id": "2faba2162034e6eb_14",
+              "literal_excerpt": "Lei de Responsabilidade Gerencial, nosso projeto que condiciona recursos partidários e até a elegibilidade dos políticos a metas objetivas de desempenho em indicadores econômicos e sociais, como saneamento, saúde, educação e emprego."
+            }
+          ]
+        },
+        {
+          "text": "O candidato propõe a substituição do Bolsa Família por frentes de trabalho remuneradas para a população em idade economicamente ativa, como parte das Frentes Cidadas.",
+          "citations": [
+            {
+              "chunk_id": "19b2e403c234ab81_70",
+              "literal_excerpt": "substituem o Bolsa Familia: trabalho remunerado em prol da justica tributaria, legislacao trabalhista, regulacio financeira e comunidade governanga"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "88981f7acb7fcdc6_62",
+          "page": 18,
+          "section": "**ESTADO NOVO** > D > **PROPOSTAS E SOLUÇÕES DA MISSÃO**",
+          "text": "- Marco Gerencial Nacional: Instituição de um sistema de metas baseado em três famílias de indicadores: resultados setoriais (IDEB, cobertura vacinal, saneamento, crescimento econômico), integridade de gestão e eficiência fiscal. O sistema permitirá intervenções graduais do poder federal nos municípios que não cumprirem essas metas, evitando o colapso administrativo."
+        },
+        {
+          "chunk_id": "9a66cad85ad51ce8_253",
+          "page": 45,
+          "section": "**REFORMAS DE BASE** > O terceiro é > **PROPOSTAS E SOLUÇÕES DA MISSÃO**",
+          "text": "O objetivo deste capítulo é apresentar um conjunto estruturado de propostas que formam um projeto estratégico integrado em que cada dimensão (militar, diplomática, econômica, territorial e institucional) reforça as outras. As 13 propostas estratégicas principais abordam especificamente os desafios identificados: o vácuo de liderança no Sul Global, o colapso da soberania territorial pela captura do narcotráfico, a subordinação a grandes potências, a fragilidade das instituições democráticas e a vulnerabilidade econômica causada pela dependência do dólar. Juntas, essas propostas constituem um roteiro para a retomada da autonomia estratégica brasileira e o exercício de uma liderança regional genuína baseada em pragmatismo institucional, não em ideologia conjuntural."
+        },
+        {
+          "chunk_id": "4aa4fc999fa7145d_94",
+          "page": 24,
+          "section": "**REFORMAS DE BASE** > Nesse sentido, propomos seis diretrizes principais",
+          "text": "- **4** reforma nas licitações, com fortalecimento dos Tribunais de Contas, profissionalização dos quadros técnicos e possibilidade de consórcios entre pequenos municípios para PPPs;"
+        },
+        {
+          "chunk_id": "2faba2162034e6eb_14",
+          "page": 6,
+          "section": "**INTRODUÇÃO** > **Um livro como plano de governo** > **SOBRE ESTE RESUMO**",
+          "text": "O par de capítulos que seguem, “Quem Paga a Banda” e “Escolhe a Música”, trata dos nossos planos mais ambiciosos de reforma institucional: o primeiro desenvolve nossa ideia de grande consolidação territorial, reduzindo o número de municípios e reequilibrando o pacto federativo; o segundo apresenta a Lei de Responsabilidade Gerencial, nosso projeto que condiciona recursos partidários e até a elegibilidade dos políticos a metas objetivas de desempenho em indicadores econômicos e sociais, como saneamento, saúde, educação e emprego. Essas medidas respondem a uma realidade incômoda: oligarquias regionais poderosas acumulam poder desproporcional no Congresso e dominam seus estados sem garantir à população uma qualidade de vida digna. É preciso, portanto, revisar radicalmente um pacto federativo que hoje premia justamente os estados mais mal administrados do país.\n\nAo todo, os quatro capítulos iniciais colocam o Brasil no rumo certo: liberam espaço fiscal para investimentos e redução de impostos, eliminam a constante ameaça do crime e o medo de andar nas ruas, e reestruturam o sistema de incentivos da nossa política para que os representantes eleitos passem a de fato servir o povo, em vez de aproveitarem-se dele. São reformas radicais, que rompem com as regras adotadas por sucessivos governos da esquerda e do centrão há mais de vinte anos, efetivamente refundando nossa concepção de Estado nacional.\n\nEm seguida, a segunda parte do _Livro Amarelo_ trata das Reformas de Base – não os fracassados projetos de João Goulart, mas uma nova onda de transformações modernizantes que injetem dinamismo na nossa economia; um salto qualitativo nos serviços públicos. O capítulo 5, “Produtividade pela Cidadania”, elenca uma série de reformas microeconômicas e regulatórias que podem destravar o nosso crescimento, com destaque para a reforma do assistencialismo e a substituição do Bolsa Família por frentes de trabalho remuneradas para a população em idade economicamente ativa."
+        },
+        {
+          "chunk_id": "1960dfec20c1ed09_220",
+          "page": 40,
+          "section": "**REFORMAS DE BASE** > As propostas para esses níveis incluem",
+          "text": "No plano financeiro e institucional, o documento propõe uma arquitetura de financiamento inovadora e um cronograma de implementação com fases claramente demarcadas. As propostas-chave incluem:"
+        },
+        {
+          "chunk_id": "19b2e403c234ab81_70",
+          "page": 20,
+          "section": "**REFORMAS DE BASE** > **CAPÍTULO V ECONOMIA E ASSISTENCIALISMO** > **A RESPOSTA DA MISSÃO**",
+          "text": "<!-- Start of picture text -->\nFrentes Cidadas 4 eixos de reforma<br>substituem o Bolsa Familia: trabalho remunerado em prol da justica tributaria, legislacao trabalhista, regulacio financeira e<br>comunidade governanga<br><!-- End of picture text -->"
+        }
+      ]
+    },
+    "pablo-marcal": {
+      "candidate_name": "Pablo Marçal",
+      "party": "PRTB",
       "covered": false,
       "statements": [],
       "sources": []
+    },
+    "leonardo-avalanche": {
+      "candidate_name": "Leonardo Avalanche",
+      "party": "PRTB",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe a implementação de uma Reforma Política que inclui a criação de um imposto único de 3,5% e a valorização do motorista de aplicativo.",
+          "citations": [
+            {
+              "chunk_id": "c96a2e7fd7d7461d_21",
+              "literal_excerpt": "Financiamento 100% pelo governo, com 0% de imposto, taxa justa e dignidade pra quem move a cidade"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "ce2f29680e2bb080_85",
+          "page": 42,
+          "section": "**IPVA de R$ 50 por Mês** > **Juventude**",
+          "text": "_Saúde mental, emprego, proteção digital e liberdade de escolha educacional_\n\n**Nosso governo vai dar ao jovem brasileiro o que os países mais desenvolvidos já dão aos deles: cuidado real com a saúde mental, oportunidade de primeiro emprego, proteção digital de verdade e liberdade de escolha na educação.**\n\nO jovem brasileiro enfrenta hoje uma combinação de dificuldades que nenhuma geração anterior enfrentou na mesma escala: desemprego mais que o dobro da média nacional, sofrimento mental generalizado, e um ambiente digital que molda a cabeça dele sem nenhuma transparência sobre como isso acontece. **Nosso governo trata juventude como prioridade de Estado** , não como pauta secundária — porque o jovem de hoje é quem vai sustentar o Brasil de amanhã."
+        },
+        {
+          "chunk_id": "464edd444148d13d_2",
+          "page": 2,
+          "section": "**APRESENTAÇÃO** > **Um Compromisso com o Brasil**",
+          "text": "O Brasil atravessa um momento decisivo de sua história. País de dimensão continental, de riqueza natural extraordinária e de um povo reconhecido mundialmente pela capacidade de trabalho e superação, o Brasil segue, ainda assim, aquém do que sua grandeza permite. Falta ao país aquilo que nenhuma nação verdadeiramente desenvolvida abre mão: **planejamento sério, execução responsável e compromisso genuíno** com quem trabalha, produz e sustenta a nação todos os dias.\n\nEste Plano de Governo nasce do reconhecimento da distância entre o potencial brasileiro e a realidade vivida por milhões de famílias. Cada proposta aqui reunida faz parte de um mesmo projeto de reconstrução nacional, que trata com a mesma seriedade a segurança pública, a economia, a educação, a saúde, a proteção à mulher e à criança, a defesa nacional e o meio ambiente.\n\nAs dezenove propostas reunidas neste documento foram construídas a partir de estudo técnico, de experiência internacional já comprovada e da escuta direta das principais demandas da sociedade brasileira. Cada uma delas representa um compromisso concreto: **transformar diagnóstico em ação, e ação em resultado mensurável** para o povo brasileiro.\n\nGovernar o Brasil exige mais do que boa intenção — exige método, disciplina, coragem institucional e, acima de tudo, responsabilidade com o mandato que se pretende exercer. É esse o espírito que orienta cada página deste documento, construído e assumido em conjunto com o Partido Renovador Trabalhista Brasileiro (PRTB).\n\nEsse compromisso se sustenta sobre três pilares que atravessam a história do nosso povo e continuam vivos em cada família brasileira: **Deus, pátria e família** . É a fé que sustenta o brasileiro nos momentos mais difíceis, é o amor à pátria que nos une diante das diferenças, e é a família que forma o caráter de cada geração. Nenhum projeto de governo é sério se não parte desses valores.\n\nO Brasil é diverso em região, em crença, em opinião — mas somos, antes de tudo, um só povo e uma só nação. É esse espírito de unidade, acima de qualquer divisão, que este plano de governo busca representar: um Brasil que se reconstrói junto, sem deixar ninguém pra trás."
+        },
+        {
+          "chunk_id": "1622c628dc6cc616_10",
+          "page": 5,
+          "section": "**Imposto Único de 3,5%** > **Comparação internacional — carga tributária**",
+          "text": "|**País**<br>Brasil (atual)|**Carga tributária**<br>33% a 34% do PIB|**Estrutura**<br>Múltiplos tributos federais, estaduais<br>e municipais|\n|---|---|---|\n|Estados Unidos|Federal empresas: 21% · Estadual:<br>0-12% · Vendas: 7-8% (média)|Sistema federal segmentado por<br>estado|\n|Paraguai|Modelo \"10-10-10\": 10% IRE, 10% IVA,<br>10% IRPF|Sistema simplificado, alíquota única<br>por categoria|\n|**Brasil**<br>**(proposta**<br>**Avalanche)**|**3,5% único**|**Um**<br>**único**<br>**tributo,**<br>**sem**<br>**sobreposição**|"
+        },
+        {
+          "chunk_id": "8bc96d03717c1b49_20",
+          "page": 10,
+          "section": "**Zerar a Fila do SUS**",
+          "text": "**De onde sai o dinheiro: combater a corrupção, pois já temos dinheiro suficiente:** o Ministério da Saúde já tem um dos maiores orçamentos do governo federal — R$ 271,3 bilhões previstos para 2026, o **segundo maior orçamento entre todos os ministérios** , atrás só da Previdência Social. O brasileiro já contribui o suficiente pra ter a melhor saúde do mundo. O problema é que boa parte desse dinheiro se perde no caminho por corrupção: contrato superfaturado, licitação fraudada e desvio de verba pública tiram do paciente o remédio e a cirurgia que já deveriam ser dele por direito. E, além da corrupção, ainda tem a má gestão dos próprios remédios — estudos mostram que **entre 10% e 20% de todos os medicamentos comprados por instituições públicas no Brasil são desperdiçados** , jogados fora por vencimento ou compra malfeita. Não existe nada mais desumano do que roubar ou desperdiçar dinheiro que deveria virar remédio, cirurgia e atendimento — quem faz isso está, na prática, tirando anos de vida do brasileiro que depende do SUS. Por isso, **nosso governo vai combater a corrupção na saúde com todo o rigor** e acabar com a má gestão que desperdiça remédio — o dinheiro já está lá, falta só parar de roubar e de desperdiçar ele.\n\n**Por que funciona: o problema do SUS nunca foi falta de dinheiro** — o Brasil arrecada o suficiente. O problema é contrato superfaturado e licitação fraudada, dinheiro público desviado enquanto gente morre esperando na fila. Isso vai acabar nessa gestão: quem rouba dinheiro da saúde pública está tirando o remédio e a vaga de cirurgia de alguém que precisa. Com gestão séria, tecnologia de ponta e fim da corrupção nos contratos, o dinheiro que já existe passa a chegar de verdade no hospital, no posto de saúde e no paciente. **O SUS é uma conquista incrível do povo brasileiro, mas pra ser incrível de verdade ele precisa funcionar** — e é isso que nosso governo vai fazer acontecer, unindo tecnologia de controle de estoque de remédios e gestão eficiente de cirurgias, pra que fila, falta de remédio e descaso deixem de fazer parte da vida de quem mais precisa do sistema público de saúde. **Nosso governo não vai fechar os olhos pra quem mais precisa.**"
+        },
+        {
+          "chunk_id": "824b0f3b2d0ffc8c_92",
+          "page": 44,
+          "section": "**IPVA de R$ 50 por Mês** > **Juventude** > com o resultado.",
+          "text": "**Por que funciona:** país nenhum se desenvolve abandonando a própria juventude. Emprego de verdade, patrimônio desde cedo, proteção digital com transparência e liberdade de escolha educacional são, juntos, a base pra formar um jovem brasileiro mais preparado, mais protegido e mais livre pra decidir o próprio futuro — **o oposto de um país que trata sua juventude como pauta secundária, enquanto o mundo desenvolvido já trata como prioridade de Estado** ."
+        },
+        {
+          "chunk_id": "c96a2e7fd7d7461d_21",
+          "page": 11,
+          "section": "**Valorização do Motorista de Aplicativo**",
+          "text": "_Financiamento 100% pelo governo, com 0% de imposto, taxa justa e dignidade pra quem move a cidade_\n\n**Chega de trabalhar o dia inteiro e ver mais da metade do que você fatura sumir entre taxa do aplicativo, aluguel do carro e gasolina. É hora de o motorista ser dono do próprio carro — e do próprio trabalho.**"
+        }
+      ]
+    },
+    "clariana-barao": {
+      "candidate_name": "Clariana Barão",
+      "party": "CIDADANIA",
+      "covered": false,
+      "statements": [],
+      "sources": []
+    },
+    "edmilson-costa": {
+      "candidate_name": "Edmilson Costa",
+      "party": "PCB",
+      "covered": true,
+      "statements": [
+        {
+          "text": "Instituição do Orçamento Popular 100% deliberativo, onde os trabalhadores decidirão onde o governo aplicará os recursos.",
+          "citations": [
+            {
+              "chunk_id": "19124a2eee5fafbd_5",
+              "literal_excerpt": "Instituiremos o Orçamento Popular 100% deliberativo, ou seja, os trabalhadores decidirão onde o governo aplicará os recursos."
+            }
+          ]
+        },
+        {
+          "text": "Convocação de uma Assembleia Constituinte de Novo Tipo, com metade dos membros eleitos pelas organizações sociais e populares e a outra metade pelo voto universal.",
+          "citations": [
+            {
+              "chunk_id": "19124a2eee5fafbd_5",
+              "literal_excerpt": "O governo do Poder Popular convocará, no prazo de dois anos, uma Assembleia Constituinte de Novo Tipo, cuja representação deverá refletir a maioria social do país: metade de seus membros será eleita pelas organizações sociais e populares através de grandes Encontros da Classe Trabalhadora (ENCLATs) e a outra metade pelo voto universal."
+            }
+          ]
+        },
+        {
+          "text": "Extinção do Senado e substituição por um Parlamento Unicameral, com os mesmos critérios de representação da Constituinte.",
+          "citations": [
+            {
+              "chunk_id": "19124a2eee5fafbd_5",
+              "literal_excerpt": "O Senado será extinto e substituído por um Parlamento Unicameral, com os mesmos critérios da Constituinte."
+            }
+          ]
+        },
+        {
+          "text": "Instituição de Conselhos Populares eleitos nos locais de trabalho, moradia e estudo, como instrumentos permanentes de participação popular.",
+          "citations": [
+            {
+              "chunk_id": "3caa309bbaa92c50_6",
+              "literal_excerpt": "Serão instituídos os Conselhos Populares, eleitos nos locais de trabalho, moradia e estudo, como instrumentos permanentes de participação popular."
+            }
+          ]
+        },
+        {
+          "text": "Possibilidade de revogação dos mandatos dos representantes eleitos após o primeiro ano de mandato para cargos executivos e após 6 meses para cargos legislativos, mediante coleta de assinaturas de pelo menos 1% do eleitorado.",
+          "citations": [
+            {
+              "chunk_id": "19124a2eee5fafbd_5",
+              "literal_excerpt": "Revogaremos a reforma eleitoral de Eduardo Cunha (Lei 13165/2015 e Emenda Constitucional 91/2016), junto com a cláusula de barreira e o financiamento privado eleitoral."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "412f58e968cfd938_31",
+          "page": 13,
+          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **16 – Uma política econômica anticapitalista**",
+          "text": "**Revogação de todas as contrarreformas neoliberais** , como a previdenciária e a trabalhista e do Arcabouço Fiscal, bem como da autonomia do Banco Central. Fim das terceirizações, das privatizações e de todas as flexibilizações legais e tributárias em favor dos grandes capitalistas. Revogação de todos os cortes orçamentários nos setores de interesse social. **Criação da Lei de Responsabilidade Social** , que assegure recursos para educação, saúde, saneamento, programas sociais e investimentos públicos. Revogação da Lei de Responsabilidade Fiscal. Restrição dos privilégios e vencimentos dos altos mandatários dos poderes civis e militares. Reestatização das empresas estratégicas, com a adoção de uma política de massivos investimentos públicos e ensino técnico de qualidade, visando a ampliação dos setores de tecnologia/informática e telecomunicações, com vistas à criação de empregos. Reestruturação da dívida interna a partir da criação de uma Comissão Especial para analisar todo o processo de constituição da dívida, bem como suspensão do pagamento dos juros pelo período em estiver sendo realizada a investigação. Recuperar as prerrogativas do BNDES como\n\ninstrumento financiador do governo e supridor das necessidades de liquidez da economia. **Reforma tributária** : redução da tributação sobre o consumo, com cobrança progressiva de impostos, de acordo com o rendimento de cada contribuinte, além da criação de um imposto especial sobre lucros e dividendos, grandes fortunas, transações financeiras e heranças."
+        },
+        {
+          "chunk_id": "19124a2eee5fafbd_5",
+          "page": 3,
+          "section": "**Construir o Poder Popular, rumo ao Socialismo** > **1. NA POLÍTICA:**",
+          "text": "A primeira grande transformação consiste na reconstrução radical do sistema político brasileiro. Instituiremos o Orçamento Popular 100% deliberativo, ou seja, os trabalhadores decidirão onde o governo aplicará os recursos. O governo do Poder Popular convocará, no prazo de dois anos, uma Assembleia Constituinte de Novo Tipo, cuja representação deverá refletir a maioria social do país: metade de seus membros será eleita pelas organizações sociais e populares através de grandes Encontros da Classe\n\nTrabalhadora (ENCLATs) e a outra metade pelo voto universal. O Senado será extinto e substituído por um Parlamento Unicameral, com os mesmos critérios da Constituinte. Visando aprofundar as liberdades democráticas e implantar mecanismos de democracia direta, serão instituídos os Conselhos Populares, eleitos nos locais de trabalho, moradia e estudo, como instrumentos permanentes de participação popular.\n\nPara garantir que os representantes eleitos cumpram os programas e reivindicações de quem os elegeu, os mandatos poderão ser revogados pela população através de referendos, garantindo-se assim uma representação de acordo com os interesses populares. Nos cargos executivos (presidência, governos estaduais e prefeituras) poderão ser revogados após o primeiro ano de mandato e nos cargos legislativos (senadores, deputados e vereadores) após 6 meses de mandato, sendo realizados após a coleta de assinaturas de pelo menos 1% do eleitorado. Revogaremos a reforma eleitoral de Eduardo Cunha (Lei 13165/2015 e Emenda Constitucional 91/2016), junto com a cláusula de barreira e o financiamento privado eleitoral."
+        },
+        {
+          "chunk_id": "3caa309bbaa92c50_6",
+          "page": 4,
+          "section": "**Construir o Poder Popular, rumo ao Socialismo** > **1. NA POLÍTICA:**",
+          "text": "Visando aprofundar as liberdades democráticas e implantar mecanismos de democracia direta, serão instituídos os Conselhos Populares, eleitos nos locais de trabalho, moradia e estudo, como instrumentos permanentes de participação popular. O governo popular realizará a democratização dos meios de comunicação, com a transformação dos monopólios privados de comunicações em cooperativas dos trabalhadores e o fortalecimento da Empresa Brasileira de Comunicação (EBC), sob a direção de um Conselho de Trabalhadores. Haverá forte regulação das Big Techs e redes sociais imperialistas, com ampliação dos investimentos públicos para a criação de redes sociais estatais nacionais. O Judiciário também será democratizado, com mandatos por tempo definido para os Tribunais Regionais e Superiores."
+        },
+        {
+          "chunk_id": "93b0029465a581a5_29",
+          "page": 13,
+          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **14 – Democratização do Judiciário**",
+          "text": "O Judiciário brasileiro tem sido, ao longo dos tempos, um instrumento das classes dominantes para punir os pobres e proteger os ricos, adotando uma lógica de atuação reacionária e antipopular e um funcionamento corporativo sob o qual viceja a corrupção, e no qual os magistrados que cometem crimes raramente são punidos. Os membros dos tribunais superiores são nomeados por governantes de plantão, com mandato vitalício, o que consolida os interesses corporativos, antidemocráticos e antipopulares na instituição judiciária. Para reverter essa situação propomos uma reforma estrutural profunda de todo o judiciário brasileiro (incluindo necessariamente o Ministério Público), tanto do ponto de vista da legislação, quanto do controle social e transparência sobre a atividade da justiça e, especialmente, que os juízes nomeados para os tribunais regionais e superiores tenham mandato fixo sob controle social: mandatos de 10 anos elegíveis e revogáveis pelo Poder Popular em sua respectiva jurisdição. Fim de todas as verbas e penduricalhos que ultrapassarem o teto constitucional."
+        },
+        {
+          "chunk_id": "827b8a4afa24ef4b_32",
+          "page": 14,
+          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **<mark>17 – Direitos Sociais e Trabalhistas, Previdência e Assistência Social</mark>**",
+          "text": "<mark>Recuperação gradual do poder de compra dos salários, especialmente do salário-mínimo, visando alcançar o piso do salário-mínimo do Dieese. Garantia do direito ao trabalho para todos, com redução da jornada de trabalho para 30 horas sem redução de salário e o fim da escala 6x1. Expansão da previdência pública para a universalidade, com a garantia da cobertura de aposentadorias, pensões e benefícios para todos e todas. Ampliação dos serviços de assistência para a infância, com o fortalecimento e a expansão dos conselhos tutelares, creches e orfanatos, o incentivo à adoção e o combate à exploração do trabalho infantil. Maior atenção aos adolescentes e adultos, com o fortalecimento e a expansão dos Caps e dos abrigos para pessoas em condição de rua, para mulheres vítimas de violência, além de abrigos e de serviço de acompanhamento para idosos e idosas. Será reforçado e ampliado o seguro-desemprego e garantido o provimento de auxílios emergenciais e outras formas de cobertura para situações de vulnerabilidade.</mark>"
+        },
+        {
+          "chunk_id": "18b10239539683e2_7",
+          "page": 4,
+          "section": "**2. NA ECONOMIA:**",
+          "text": "A segunda grande transformação a ser realizada pelo governo do Poder Popular será a nacionalização, o controle público e a estatização do sistema monetário e financeiro. Criaremos ainda o _Banco dos Trabalhadores_ , que será responsável pela gestão dos fundos previdenciários e de seguridade social dos trabalhadores e das trabalhadoras. A dívida pública será reestruturada e seu passivo será substituído por títulos de longo prazo. Também será criada uma Comissão Especial para investigar a origem da dívida e, durante o período de investigação, serão suspensos os pagamentos dos juros e amortizações da dívida.\n\nAs empresas estratégicas privatizadas serão retomadas para o patrimônio público, será investigado todo o processo de privatizações, com a punição dos responsáveis por adoção de medidas ilícitas, através da criação de uma comissão da verdade das privatizações. O governo popular retomará o controle do câmbio e do comércio exterior e realizará uma reforma tributária com impostos progressivos, com isenção do imposto de renda para quem ganha até 1 salário-mínimo do Dieese. Será desenvolvida uma nova política industrial, com estímulo à introdução dos ramos constitutivos das fronteiras tecnológicas.\n\nAgiremos para promover a revogação do Arcabouço Fiscal, da Lei de Responsabilidade Fiscal, da Lei das Estatais (13.303/2016), a retomada do Banco Central (fim da autonomia), desmontando todo fiscalismo e arcabouço jurídico e institucional neoliberal\n\nque trava os investimentos sociais. Faremos uma reestruturação tanto no Conselho Monetário Nacional quanto na diretoria do Banco Central. Ampliaremos o CNM com representações das centrais sindicais, Contraf, BNDES, Cofecon e Dieese. A diretoria do Banco Central será composta por representantes dos trabalhadores do Bacen junto com pessoas indicadas pelas centrais sindicais, pelas entidades dos bancários, Cofecon e pelo Dieese."
+        }
+      ]
+    },
+    "hertz-dias": {
+      "candidate_name": "Hertz Dias",
+      "party": "PSTU",
+      "covered": false,
+      "statements": [],
+      "sources": []
+    },
+    "rui-costa-pimenta": {
+      "candidate_name": "Rui Costa Pimenta",
+      "party": "PCO",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe a eleição direta de todos os postos de gestão nas escolas, além de garantir a eleição dos diretores e de todos os postos de direção nas escolas, e a implementação de um governo tripartite (estudantes, professores e funcionários) nas universidades.",
+          "citations": [
+            {
+              "chunk_id": "ba6784a49a125077_52",
+              "literal_excerpt": "eleição direta de todos os postos de gestão"
+            },
+            {
+              "chunk_id": "276437cec04f5567_57",
+              "literal_excerpt": "eleição dos diretores e de todos os postos de direção nas escolas; governo tripartite (estudantes, professores e funcionários) nas Universidades"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "ba6784a49a125077_52",
+          "page": 5,
+          "section": "**04 Cancelar as privatizações e a destruição da economia nacional** <mark>LI</mark> > **Barrar a destruição da educação e conquistar ensino público, gratuito e de 08 qualidade**",
+          "text": "- Abaixo a ditadura nas escolas e a perseguição aos professores e estudantes; eleição direta de todos os postos de gestão"
+        },
+        {
+          "chunk_id": "28fa537be0bbf878_36",
+          "page": 4,
+          "section": "**04 Cancelar as privatizações e a destruição da economia nacional** <mark>LI</mark> > **05 Fim da destruição dos serviços públicos e dos ataques ao funcionalismo**",
+          "text": "- Mais verbas para a saúde e educação e demais serviços essenciais"
+        },
+        {
+          "chunk_id": "51f8a5b6efae8fbd_54",
+          "page": 5,
+          "section": "**04 Cancelar as privatizações e a destruição da economia nacional** <mark>LI</mark> > **Barrar a destruição da educação e conquistar ensino público, gratuito e de 08 qualidade**",
+          "text": "- Revogação de todas as \"reformas\" do regime golpista contra a educação e o ensino público"
+        },
+        {
+          "chunk_id": "12a23d10e3a467ba_11",
+          "page": 2,
+          "section": "**02 Reduzir a jornada e acabar com o desemprego** <mark>LI</mark>",
+          "text": "- Proibição das demissões; ocupação e controle dos trabalhadores sobre as empresas que demitam ou ameacem fechar"
+        },
+        {
+          "chunk_id": "ec1864595fc2fba6_34",
+          "page": 4,
+          "section": "**04 Cancelar as privatizações e a destruição da economia nacional** <mark>LI</mark> > **05 Fim da destruição dos serviços públicos e dos ataques ao funcionalismo**",
+          "text": "O ataque aos serviços públicos é parte fundamental da destruição da vida de todo o povo. É preciso lutar contra essa política de toda a direita e defender os direitos do funcionalismo, lutar contra a terceirização e o corte nos gastos públicos."
+        },
+        {
+          "chunk_id": "276437cec04f5567_57",
+          "page": 5,
+          "section": "**04 Cancelar as privatizações e a destruição da economia nacional** <mark>LI</mark> > **Barrar a destruição da educação e conquistar ensino público, gratuito e de 08 qualidade**",
+          "text": "- Escolas e Universidades sob o controle da comunidade escolar: eleição dos diretores e de todos os postos de direção nas escolas; governo tripartite (estudantes, professores e funcionários) nas Universidades"
+        }
+      ]
+    },
+    "samara-martins": {
+      "candidate_name": "Samara Martins",
+      "party": "UP",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe a revogação das reformas trabalhista e previdenciária, além de combater a terceirização irrestrita e os arcabouços fiscais, visando reduzir os altos salários dos cargos políticos e da alta magistratura.",
+          "citations": [
+            {
+              "chunk_id": "3a87eba500142595_18",
+              "literal_excerpt": "Reduzir os altos salários dos cargos políticos e da alta magistratura é, portanto, uma medida de combate aos privilégios e à enorme distância existente entre os representantes do Estado e a população trabalhadora."
+            }
+          ]
+        },
+        {
+          "text": "A candidata defende a submissão do patrimônio público à máxima transparência, fiscalização e controle popular, fortalecendo os órgãos públicos de fiscalização e colocando o orçamento, as empresas estatais e os recursos públicos sob efetivo controle democrático e popular.",
+          "citations": [
+            {
+              "chunk_id": "26c8f36721368cbc_47",
+              "literal_excerpt": "O patrimônio público deve estar submetido à máxima transparência, fiscalização e controle popular, fortalecendo os órgãos públicos de fiscalização e colocando o orçamento, as empresas estatais e os recursos públicos sob efetivo controle democrático e popular."
+            },
+            {
+              "chunk_id": "9259803aaf4170ab_45",
+              "literal_excerpt": "• Fortalecer os órgãos públicos de fiscalização e estabelecer o controle popular sobre o orçamento público."
+            }
+          ]
+        },
+        {
+          "text": "A candidata propõe o confisco imediato dos bens de sonegadores, corruptos e empresas envolvidas em fraudes contra o patrimônio público, revertendo esses valores para o fundo público de infraestrutura social.",
+          "citations": [
+            {
+              "chunk_id": "0456c727834046ee_43",
+              "literal_excerpt": "A corrupção não pode continuar sendo economicamente vantajosa. Quando bilhões de reais estão envolvidos, a simples aplicação de multas pode transformar a punição em mais um custo empresarial. Assim, a corrupção só deixa de ser lucrativa quando seus responsáveis passarem a perder aquilo que acumularam ilegalmente. Em resumo, quem rouba o povo deve responder pelo crime; quem compra, financia ou organiza a corrupção também. O dinheiro roubado do povo deve voltar para o povo. Nossas propostas:"
+            },
+            {
+              "chunk_id": "0456c727834046ee_43",
+              "literal_excerpt": "• Confisco imediato dos bens de sonegadores, corruptos e empresas envolvidas em fraudes contra o patrimônio público, revertendo esses valores para o fundo público de infraestrutura social."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "786d06a97c432229_131",
+          "page": 49,
+          "section": "DAS POLÍCIAS SEGURANÇA PÚBLICA E DESMILITARIZAÇÃO",
+          "text": "**Nesse sentido, nossas propostas são:**"
+        },
+        {
+          "chunk_id": "0456c727834046ee_43",
+          "page": 24,
+          "section": "JULGAMENTO, PRISÃO E CONFISCO DOS BENS DE TODOS OS CORRUPTOS",
+          "text": "**Os altos índices corrupção no Brasil estão ligados a uma estrutura econômica e política em que grandes empresas, grupos financeiros, empresários compram favores, fraudam licitações, superfaturam contratos, utilizando o poder econômico para capturar o Estado.**\n\n**Um exemplo recente é o caso Banco Master, em que, em novembro de 2025, o Banco Central decretou a liquidação extrajudicial do banco e de outras instituições do conglomerado, porém, mesmo antes do BC intervir,**\n\n**os investigadores perceberam diversas movimentações irregulares.**\n\n**A maior delas foi uma operação de venda de carteira de crédito ao BRB (Banco Regional de Brasília), pertencente ao Distrito Federal, por R$ 12 bilhões. Os contratos vinculados eram falsos, resultando num prejuízo para o BRB.**\n\n**O caso Master é um exemplo concreto da dimensão que irregularidades financeiras podem alcançar, da importância de recuperar patrimônio quando as responsabilidades forem comprovadas e que o combate à corrupção deve atingir também os grandes esquemas financeiros e empresariais.**\n\n**A corrupção não pode continuar sendo economicamente vantajosa. Quando bilhões de reais estão envolvidos, a simples aplicação de multas pode transformar a punição em mais um custo empresarial. Assim, a corrupção só deixa de ser lucrativa quando seus responsáveis passarem a perder aquilo que acumularam ilegalmente.**\n\n**Em resumo, quem rouba o povo deve responder pelo crime; quem compra, financia ou organiza a corrupção também. O dinheiro roubado do povo deve voltar para o povo. Nossas propostas:**\n\n**• Confisco imediato dos bens de sonegadores, corruptos e empresas envolvidas em fraudes contra o patrimônio público, revertendo esses valores para o fundo público de infraestrutura social.**"
+        },
+        {
+          "chunk_id": "26c8f36721368cbc_47",
+          "page": 25,
+          "section": "JULGAMENTO, PRISÃO E CONFISCO DOS BENS DE TODOS OS CORRUPTOS",
+          "text": "**O patrimônio público deve estar submetido à máxima transparência, fiscalização e controle popular, fortalecendo os órgãos públicos de fiscalização e colocando o orçamento, as empresas estatais e os recursos públicos sob efetivo controle democrático e popular.**"
+        },
+        {
+          "chunk_id": "9259803aaf4170ab_45",
+          "page": 25,
+          "section": "JULGAMENTO, PRISÃO E CONFISCO DOS BENS DE TODOS OS CORRUPTOS",
+          "text": "**• Fortalecer os órgãos públicos de fiscalização e estabelecer o controle popular sobre o orçamento público.**"
+        },
+        {
+          "chunk_id": "3a87eba500142595_18",
+          "page": 13,
+          "section": ". ‘ . **EMPREGO, RENDA E TRABALHO** > REVOGAR AS REFORMAS TRABALHISTA E PREVIDENCIÁRIA, A TERCEIRIZAÇÃO IRRESTRITA E O ARCABOUÇO FISCAL",
+          "text": "**Em 2026, por exemplo, deputados federais e senadores recebem R$ 46.366,19 mensais, valor que também corresponde ao atual teto constitucional do funcionalismo e ao subsídio dos ministros do STF.**\n\n**No Judiciário, o problema é agravado pelos chamados “supersalários” e penduricalhos. Levantamento divulgado em 2026, com dados referentes a 2025, apontou que 91,6% dos magistrados analisados receberam acima do teto constitucional e que os gastos extrateto examinados cresceram de R$ 5,5 bilhões em 2022 para R$ 17,5 bilhões em 2025. a 2025, apontou que 91,6% dos**\n\n**magistrados analisados receberam acima do teto constitucional e que os gastos extrateto examinados cresceram de R$5,5 bilhões em 2022 para R$17,5 bilhões em 2025.**\n\n**Reduzir os altos salários dos cargos políticos e da alta magistratura é, portanto, uma medida de combate aos privilégios e à enorme distância existente entre os representantes do Estado e a população trabalhadora.**\n\n**Da mesma forma, defendemos que governantes e legisladores utilizem a educação e a saúde pública. Quem governa e decide quanto será investido no SUS e nas escolas públicas deve conhecer diretamente esses serviços e ter interesse concreto em garantir que funcionem com qualidade.**\n\n**É absurdo que os governantes sigam usufruindo de serviços inacessíveis à maioria. Os políticos eleitos devem estar submetidos à mesma realidade e aos mesmos serviços que eles administram e destinam ao povo brasileiro.**\n\n**São nossas propostas:**"
+        },
+        {
+          "chunk_id": "2aeee710dc0f51a7_138",
+          "page": 50,
+          "section": "DAS POLÍCIAS SEGURANÇA PÚBLICA E DESMILITARIZAÇÃO",
+          "text": "**• Combate ao racismo e à seletividade penal; Enfrentamento do encarceramento em massa e do abuso da prisão provisória. Responsabilização dos agentes do Estado que cometeram violações de direitos humanos.**\n\n<!-- Start of picture text -->\noe, Bear pee<br>TRANSPORTE PÚBLICO r , - F F ‘tw<br>E MOBILIDADE URBANA<br><!-- End of picture text -->"
+        }
+      ]
+    },
+    "wilson-grassi": {
+      "candidate_name": "Veterinário Wilson Grassi",
+      "party": "DEMOCRATA",
+      "covered": false,
+      "statements": [],
+      "sources": []
+    },
+    "augusto-cury": {
+      "candidate_name": "Escritor Augusto Cury",
+      "party": "SOLIDARIEDADE",
+      "covered": true,
+      "statements": [
+        {
+          "text": "O candidato propõe a modernização do Estado brasileiro, visando maior eficiência, transparência e orientação para resultados. Isso inclui a redução de burocracia e a integração de serviços públicos por meio de plataformas digitais.",
+          "citations": [
+            {
+              "chunk_id": "268a98a9db3d5c57_152",
+              "literal_excerpt": "O Estado será reorganizado para se tornar mais eficiente, digital, transparente e orientado a resultados. A burocracia excessiva será reduzida, e os serviços públicos serão integrados por meio de plataformas digitais."
+            }
+          ]
+        },
+        {
+          "text": "A candidatura defende uma reforma administrativa que visa simplificar estruturas, eliminar sobreposições de funções, criar um ministério da segurança e modernizar carreiras públicas, valorizando servidores competentes e implementando mecanismos de avaliação de desempenho.",
+          "citations": [
+            {
+              "chunk_id": "8eebfc50fdd3e7cc_60",
+              "literal_excerpt": "A ampla reforma administrativa buscará simplificar estruturas, eliminar sobreposições de funções, estudos para redução de ministérios e criação do ministério da segurança para reduzir a criminalidade. Além disso, modernizar carreiras públicas, valorizar os servidores competentes e criar mecanismos permanentes de avaliação de desempenho."
+            }
+          ]
+        },
+        {
+          "text": "A candidatura apoia a modernização e a digitalização, sugerindo que a ANCOOP (Agência Nacional de Controle de Operações) terá funções relacionadas a essas áreas.",
+          "citations": [
+            {
+              "chunk_id": "718a8ea8d29deade_764",
+              "literal_excerpt": "- apoiar a modernização e a digitalização;"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "2e55c96cfd87cf31_353",
+          "page": 98,
+          "section": "Conteúdos essenciais",
+          "text": "- Metas e execução;"
+        },
+        {
+          "chunk_id": "268a98a9db3d5c57_152",
+          "page": 61,
+          "section": "E > **PRINCIPAIS TESES PARA CONSTRUIR O BRASIL DOS NOSSOS SONHOS** > **d) Modernização do Estado brasileiro**",
+          "text": "O Estado será reorganizado para se tornar mais eficiente, digital, transparente e orientado a resultados. A burocracia excessiva será reduzida, e os serviços públicos serão integrados por meio de plataformas digitais."
+        },
+        {
+          "chunk_id": "8eebfc50fdd3e7cc_60",
+          "page": 37,
+          "section": "E > **PRINCIPAIS TESES PARA CONSTRUIR O BRASIL DOS NOSSOS SONHOS** > **d) Reforma administrativa**",
+          "text": "O Estado brasileiro precisa tornar-se mais eficiente, moderno e orientado para resultados. Uma ampla reforma administrativa buscará simplificar estruturas, eliminar sobreposições de funções, estudos para redução de ministérios e criação do ministério da segurança para reduzir a criminalidade. Além disso, modernizar carreiras públicas, valorizar os servidores competentes e criar mecanismos permanentes de avaliação de desempenho. O objetivo será promover maior eficiência na gestão pública e elevar a qualidade dos serviços prestados à população, preservando direitos e valorizando aqueles que contribuem para a construção de um Estado mais eficiente e comprometido com o cidadão."
+        },
+        {
+          "chunk_id": "76ed2612f104a38e_122",
+          "page": 53,
+          "section": "E > **PRINCIPAIS TESES PARA CONSTRUIR O BRASIL DOS NOSSOS SONHOS** > **e) Cultura nacional de integridade**",
+          "text": "Mais do que punir a corrupção, precisamos preveni-la. Implantaremos programas permanentes de ética pública, integridade administrativa e educação cidadã, fortalecendo valores republicanos desde a escola até a alta administração pública. Promoveremos a adoção de programas de Compliance e governança corporativa no setor público, modernizando legislações burocráticas que geram brechas para desvios. A transparência dos dados governamentais, cruzada com a tecnologia, será o maior filtro contra o uso indevido do dinheiro público."
+        },
+        {
+          "chunk_id": "832a3ad01fa81c2d_920",
+          "page": 152,
+          "section": "Entre eles > **12. GOVERNANÇA E AVALIAÇÃO**",
+          "text": "O PEE terá metas anuais, indicadores e transparência."
+        },
+        {
+          "chunk_id": "718a8ea8d29deade_764",
+          "page": 138,
+          "section": "A ANCOOP terá como funções",
+          "text": "- apoiar a modernização e a digitalização;"
+        }
+      ]
     }
   }
 }

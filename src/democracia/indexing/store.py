@@ -65,6 +65,21 @@ def upsert_chunks(chunks: list[Chunk], embeddings: list[list[float]]) -> None:
         )
 
 
+def update_chunks_metadata(chunks: list[Chunk]) -> None:
+    client = get_client()
+    collection = get_collection(client)
+
+    ids = [c.chunk_id for c in chunks]
+    metadatas = [_prepare_metadata(c) for c in chunks]
+
+    batch_size = 5000
+    for i in range(0, len(chunks), batch_size):
+        collection.update(
+            ids=ids[i : i + batch_size],
+            metadatas=metadatas[i : i + batch_size],  # type: ignore[arg-type]
+        )
+
+
 def query_dense(
     embedding: Sequence[float], candidate: str | None = None, k: int = 30
 ) -> list[dict]:
