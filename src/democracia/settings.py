@@ -19,6 +19,7 @@ class Settings(BaseSettings):
     rerank_top_k_per_candidate: int = 4
     rrf_k: int = 60
     gate_threshold: float = 0.002
+    topic_drift_threshold: float = 0.42
     seed: int = 42
 
     device_policy: Literal["sequential", "cpu_retrieval"] = "sequential"

@@ -13,7 +13,7 @@ from pydantic import ValidationError
 
 from democracia.generation.llm_client import LLMClient, get_llm_client
 from democracia.generation.prompts import build_generation_messages
-from democracia.generation.verify import verify_answer
+from democracia.generation.verify import filter_topic_drift, verify_answer
 from democracia.retrieval.gate import passes_gate
 from democracia.retrieval.search import search
 from democracia.schemas import Answer, GeneratedAnswer, RetrievedChunk, Statement
@@ -172,6 +172,10 @@ def answer(
             continue
 
         verified, discarded = verify_answer(parsed, chunks)
+        if embedder is not None and verified:
+            verified, drift_discarded = filter_topic_drift(verified, question, embedder)
+            discarded += drift_discarded
+
         unique_verified: list[Statement] = []
         seen_cand_texts: set[str] = set()
         for v in verified:
