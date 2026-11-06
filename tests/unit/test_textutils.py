@@ -23,6 +23,10 @@ def test_normalize_unicode_ligatures() -> None:
     assert normalize("ﬁ") == "fi"
 
 
+def test_normalize_strips_html_tags() -> None:
+    assert normalize("Palavra<br>outra <sup>2</sup> <mark>marca</mark>") == "palavra outra 2 marca"
+
+
 def test_normalize_empty_and_none() -> None:
     assert normalize("") == ""
     assert normalize(None) == ""

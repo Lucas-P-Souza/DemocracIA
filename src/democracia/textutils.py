@@ -9,6 +9,7 @@ def normalize(text: str | None) -> str:
 
     text = unicodedata.normalize("NFKC", text).lower()
     text = "".join(c for c in unicodedata.normalize("NFD", text) if unicodedata.category(c) != "Mn")
+    text = re.sub(r"<[^>]+>", " ", text)
     text = re.sub(r"-\s*\n\s*([a-z])", r"\1", text)
     text = re.sub(r"[*_#`~]", "", text)
     text = re.sub(r"\s+", " ", text)

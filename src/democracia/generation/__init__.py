@@ -6,10 +6,11 @@ from democracia.generation.llm_client import (
     get_llm_client,
 )
 from democracia.generation.pipeline import answer
-from democracia.generation.verify import verify_answer
+from democracia.generation.verify import filter_topic_drift, verify_answer
 
 __all__ = [
     "answer",
+    "filter_topic_drift",
     "verify_answer",
     "LLMClient",
     "OllamaClient",

@@ -1,11 +1,12 @@
 from __future__ import annotations
 
+import re
 from typing import TYPE_CHECKING
 
 if TYPE_CHECKING:
     from democracia.schemas import RetrievedChunk
 
-PROMPT_VERSION = "1.1.0"
+PROMPT_VERSION = "1.2.0"
 
 SYSTEM_PROMPT = (
     "Você é um assistente neutro e factual especializado em responder perguntas "
@@ -21,18 +22,74 @@ SYSTEM_PROMPT = (
     "3. Cada afirmação deve conter pelo menos uma citação ('citations') com o 'chunk_id' "
     "e o 'literal_excerpt' correspondendo a uma cópia textual fiel (mínimo de 20 caracteres) "
     "presente naquele trecho.\n"
-    "4. Se o contexto não responder diretamente à pergunta ou for insuficiente, marque "
+    "4. Em dados estruturados em tabela, respeite os cabeçalhos: extraia propostas apenas "
+    "da coluna cujo título guarde correspondência direta com o tema perguntado, sem misturar "
+    "colunas vizinhas que tratem de outros assuntos.\n"
+    "5. Respeite o recorte específico da pergunta: se a pergunta delimitar uma etapa, segmento "
+    "ou modalidade específica (ex.: educação básica), extraia apenas propostas desse recorte, "
+    "descartando modalidades ou níveis educacionais não solicitados.\n"
+    "6. Se o contexto não responder diretamente à pergunta ou for insuficiente, marque "
     "'no_base: true' e retorne 'statements: []'.\n"
-    "5. Mantenha tom estritamente imparcial, conciso e neutro."
+    "7. Mantenha tom estritamente imparcial, conciso e neutro."
 )
+
+
+def unpack_markdown_tables(text: str) -> str:
+    lines = text.strip().split("\n")
+    output_parts: list[str] = []
+    i = 0
+    while i < len(lines):
+        line = lines[i].strip()
+        if line.startswith("|") and line.endswith("|"):
+            current_table: list[str] = []
+            while (
+                i < len(lines)
+                and lines[i].strip().startswith("|")
+                and lines[i].strip().endswith("|")
+            ):
+                current_table.append(lines[i].strip())
+                i += 1
+            if len(current_table) >= 2:
+                raw_headers = [c.strip(" *") for c in current_table[0].split("|")[1:-1]]
+                rows: list[list[str]] = []
+                for row_line in current_table[1:]:
+                    if re.match(r"^\|(\s*[-:]+\s*\|)+$", row_line):
+                        continue
+                    cells = [c.strip() for c in row_line.split("|")[1:-1]]
+                    rows.append(cells)
+
+                col_texts: dict[int, list[str]] = {idx: [] for idx in range(len(raw_headers))}
+                for row in rows:
+                    for idx, cell in enumerate(row):
+                        clean_cell = cell.replace("<br>", " ").strip()
+                        if clean_cell and idx in col_texts:
+                            col_texts[idx].append(clean_cell)
+
+                unpacked: list[str] = []
+                for idx, header in enumerate(raw_headers):
+                    h_name = header if header else f"Coluna {idx + 1}"
+                    content = " ".join(col_texts[idx])
+                    if content:
+                        unpacked.append(f"[{h_name}]: {content}")
+                if unpacked:
+                    output_parts.append("\n".join(unpacked))
+                else:
+                    output_parts.extend(current_table)
+            else:
+                output_parts.extend(current_table)
+        else:
+            output_parts.append(lines[i])
+            i += 1
+    return "\n".join(output_parts)
 
 
 def format_context_chunk(item: RetrievedChunk) -> str:
     chunk = item.chunk
+    formatted_text = unpack_markdown_tables(chunk.text)
     return (
         f"[chunk_id={chunk.chunk_id} | Candidato: {chunk.candidate} | "
         f"Página: {chunk.start_page} | Seção: {chunk.section_path}]\n"
-        f"{chunk.text}"
+        f"{formatted_text}"
     )
 
 
@@ -69,10 +126,11 @@ def build_generation_messages(
         f"PERGUNTA: {question}\n\n"
         f"DIRETRIZES DE RESPOSTA:\n"
         f"1. Extraia propostas que respondam DIRETAMENTE à pergunta. Não traga outros temas.\n"
-        f"2. Se não houver propostas sobre o tema, retorne 'no_base: true' e 'statements: []'.\n"
-        f"3. Extraia de 1 a 3 propostas concretas e distintas (nunca repita a mesma proposta).\n"
-        f"4. Inicie cada afirmação com o nome do candidato (ex: '{target_name} propõe...').\n"
-        f"5. O trecho literal ('literal_excerpt') deve ser fiel e objetivo (20 a 150 caracteres).\n"
+        f"2. Respeite o recorte da pergunta (ex.: em educação básica, ignore ensino superior).\n"
+        f"3. Se não houver propostas sobre o tema, retorne 'no_base: true' e 'statements: []'.\n"
+        f"4. Extraia de 1 a 3 propostas concretas e distintas (nunca repita a mesma proposta).\n"
+        f"5. Inicie cada afirmação com o nome do candidato (ex: '{target_name} propõe...').\n"
+        f"6. O trecho literal ('literal_excerpt') deve ser fiel e objetivo (20 a 150 caracteres).\n"
         f"Gere a resposta estruturada conforme o esquema JSON solicitado."
     )
     messages.append({"role": "user", "content": user_content})

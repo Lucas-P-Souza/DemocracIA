@@ -1,8 +1,12 @@
 from __future__ import annotations
 
+from typing import Any
+
+import numpy as np
 from rapidfuzz import fuzz
 
 from democracia.schemas import Citation, GeneratedAnswer, RetrievedChunk, Statement
+from democracia.settings import settings
 from democracia.textutils import normalize
 
 MIN_EXCERPT_LENGTH = 20
@@ -56,3 +60,30 @@ def verify_answer(
             discarded_statements_count += 1
 
     return verified_statements, discarded_statements_count
+
+
+def filter_topic_drift(
+    statements: list[Statement],
+    question: str,
+    embedder: Any,
+    min_similarity: float | None = None,
+) -> tuple[list[Statement], int]:
+    """Filter out statements that drift away from the question's semantic topic."""
+    threshold = min_similarity if min_similarity is not None else settings.topic_drift_threshold
+    if not statements or embedder is None:
+        return statements, 0
+
+    q_emb = embedder.encode_query(question)
+    texts = [s.text for s in statements]
+    s_embs = embedder.encode_documents(texts)
+
+    kept: list[Statement] = []
+    discarded = 0
+    for s, s_emb in zip(statements, s_embs, strict=False):
+        sim = float(np.dot(q_emb, s_emb))
+        if sim >= threshold:
+            kept.append(s)
+        else:
+            discarded += 1
+
+    return kept, discarded

@@ -340,7 +340,7 @@ def test_build_generation_messages_prompt_version_and_guidelines() -> None:
         build_generation_messages,
     )
 
-    assert PROMPT_VERSION == "1.1.0"
+    assert PROMPT_VERSION == "1.2.0"
     assert "NUNCA gere afirmações genéricas" in SYSTEM_PROMPT
 
     chunk_text = "Construiremos vinte novas Unidades Básicas de Saúde integradas na região."
@@ -430,3 +430,62 @@ def test_answer_processes_all_eligible_candidates() -> None:
 
     assert len(fake_client.calls) == 3
     assert result.abstain is False
+
+
+def test_unpack_markdown_tables() -> None:
+    from democracia.generation.prompts import unpack_markdown_tables
+
+    raw_table = (
+        "|**Família**|**Educação**|\n"
+        "|---|---|\n"
+        "|Programa Família|Alfabetização no 2o ano|\n"
+        "|Apoio a pais|Escola em tempo integral|"
+    )
+    unpacked = unpack_markdown_tables(raw_table)
+
+    assert "[Família]: Programa Família Apoio a pais" in unpacked
+    assert "[Educação]: Alfabetização no 2o ano Escola em tempo integral" in unpacked
+
+    plain_text = "Texto comum sem tabelas."
+    assert unpack_markdown_tables(plain_text) == plain_text
+
+
+def test_filter_topic_drift() -> None:
+    import numpy as np
+
+    from democracia.generation.verify import filter_topic_drift
+
+    class FakeEmbedder:
+        def encode_query(self, text: str) -> np.ndarray:
+            return np.array([1.0, 0.0])
+
+        def encode_documents(self, texts: list[str]) -> np.ndarray:
+            embs = []
+            for t in texts:
+                if "educacao" in t:
+                    embs.append([0.9, 0.1])
+                else:
+                    embs.append([0.1, 0.9])
+            return np.array(embs)
+
+    statements = [
+        Statement(
+            text="Proposta sobre educacao infantil",
+            citations=[Citation(chunk_id="c1", literal_excerpt="trecho de teste sobre educacao")],
+        ),
+        Statement(
+            text="Proposta sobre violencia domestica",
+            citations=[Citation(chunk_id="c2", literal_excerpt="trecho de teste sobre violencia")],
+        ),
+    ]
+
+    kept, discarded = filter_topic_drift(
+        statements,
+        question="O que propõem para educacao?",
+        embedder=FakeEmbedder(),
+        min_similarity=0.5,
+    )
+
+    assert len(kept) == 1
+    assert kept[0].text == "Proposta sobre educacao infantil"
+    assert discarded == 1
