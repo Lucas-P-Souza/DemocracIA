@@ -340,7 +340,7 @@ def test_build_generation_messages_prompt_version_and_guidelines() -> None:
         build_generation_messages,
     )
 
-    assert PROMPT_VERSION == "1.2.0"
+    assert PROMPT_VERSION == "1.3.0"
     assert "NUNCA gere afirmações genéricas" in SYSTEM_PROMPT
 
     chunk_text = "Construiremos vinte novas Unidades Básicas de Saúde integradas na região."
@@ -489,3 +489,99 @@ def test_filter_topic_drift() -> None:
     assert len(kept) == 1
     assert kept[0].text == "Proposta sobre educacao infantil"
     assert discarded == 1
+
+
+def test_verify_answer_matches_unpacked_table_column() -> None:
+    raw_table = (
+        "|**Família**|**Educação**|\n"
+        "|---|---|\n"
+        "|Programa Família|Alfabetização no 2o ano|\n"
+        "|Apoio a pais|Escola em tempo integral|"
+    )
+    retrieved = [_make_retrieved_chunk("chunk_tbl_01", raw_table, theme="educacao")]
+    generated = GeneratedAnswer(
+        no_base=False,
+        statements=[
+            Statement(
+                text="Alfabetização focada e ampliação do tempo integral.",
+                citations=[
+                    Citation(
+                        chunk_id="chunk_tbl_01",
+                        literal_excerpt="Alfabetização no 2o ano Escola em tempo integral",
+                    )
+                ],
+            )
+        ],
+    )
+
+    verified, discarded_count = verify_answer(generated, retrieved)
+
+    assert len(verified) == 1
+    assert discarded_count == 0
+    assert verified[0].citations[0].literal_excerpt == (
+        "Alfabetização no 2o ano Escola em tempo integral"
+    )
+
+
+def test_filter_topic_drift_dual_anchor_retrieval_support() -> None:
+    import numpy as np
+
+    from democracia.generation.verify import filter_topic_drift
+
+    class DualAnchorEmbedder:
+        def encode_query(self, text: str) -> np.ndarray:
+            return np.array([1.0, 0.0])
+
+        def encode_documents(self, texts: list[str]) -> np.ndarray:
+            # Unit-normalized vector with cosine similarity 0.35 to q_emb [1.0, 0.0]
+            y = float(np.sqrt(1.0 - 0.35**2))
+            return np.array([[0.35, y]] * len(texts))
+
+    statements = [
+        Statement(
+            text="Instalação de bloqueadores de sinal celular em presídios",
+            citations=[
+                Citation(
+                    chunk_id="c1",
+                    literal_excerpt="Instalação de bloqueadores de sinal celular em presídios",
+                )
+            ],
+        )
+    ]
+
+    kept, discarded = filter_topic_drift(
+        statements,
+        question="O que propõem para segurança pública?",
+        embedder=DualAnchorEmbedder(),
+        min_similarity=0.40,
+    )
+
+    assert len(kept) == 1
+    assert discarded == 0
+
+
+def test_deduplication_and_cross_candidate_attribution() -> None:
+    from democracia.generation.pipeline import (
+        _is_cross_candidate_attribution,
+        _statement_dedup_key,
+    )
+
+    k1 = _statement_dedup_key("Lula propõe a criação de um fundo regional de desenvolvimento.")
+    k2 = _statement_dedup_key("Lula defende a criação de um fundo regional de desenvolvimento")
+    assert k1 == k2
+
+    metadata = [
+        {"slug": "lula", "ballot_name": "Lula", "aliases": []},
+        {"slug": "flavio-bolsonaro", "ballot_name": "Flávio Bolsonaro", "aliases": ["Bolsonaro"]},
+    ]
+
+    assert (
+        _is_cross_candidate_attribution(
+            "Flávio Bolsonaro propõe corte de tributos", "lula", metadata
+        )
+        is True
+    )
+    assert (
+        _is_cross_candidate_attribution("Lula propõe expansão do crédito", "lula", metadata)
+        is False
+    )
