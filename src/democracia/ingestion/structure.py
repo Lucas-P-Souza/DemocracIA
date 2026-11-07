@@ -3,11 +3,25 @@ from typing import Literal
 
 from democracia.schemas import Block, PageText
 
+_TOP_LEVEL_PATTERN = re.compile(
+    r"^(?:\*\*)?(?:TEMA|EIXO|DIRETRIZ|CAPÍTULO|CAPITULO|PILAR|PARTE)\s+\d+\b",
+    re.IGNORECASE,
+)
+
+
+def _is_toc_title(title: str) -> bool:
+    norm = re.sub(r"[\d\W_]+", "", title).lower()
+    return norm in ("sumario", "indice", "sumariogeral", "indicegeral")
+
 
 def _is_heuristic_heading(line: str) -> bool:
     stripped = line.strip()
-    if not stripped or len(stripped) >= 80 or stripped.endswith("."):
+    if not stripped or len(stripped) >= 120 or stripped.endswith("."):
         return False
+
+    clean = stripped.replace("*", "").strip()
+    if _TOP_LEVEL_PATTERN.match(clean):
+        return True
 
     is_upper = stripped.isupper() and any(c.isalpha() for c in stripped)
     ends_with_colon = stripped.endswith(":")
@@ -78,6 +92,11 @@ def structure_pages(pages: list[PageText]) -> list[Block]:
                 )
                 level = len(header_match.group(1))
                 title = header_match.group(2).strip()
+                clean_title = title.replace("*", "").strip()
+                if _TOP_LEVEL_PATTERN.match(clean_title):
+                    level = 1
+                if section_stack and _is_toc_title(section_stack[0][1]):
+                    section_stack.clear()
                 while section_stack and section_stack[-1][0] >= level:
                     section_stack.pop()
                 section_stack.append((level, title))
@@ -92,8 +111,11 @@ def structure_pages(pages: list[PageText]) -> list[Block]:
                     current_type,
                     current_lines,
                 )
-                level = 2
                 title = stripped.rstrip(":").strip()
+                clean_title = title.replace("*", "").strip()
+                level = 1 if _TOP_LEVEL_PATTERN.match(clean_title) else 2
+                if section_stack and _is_toc_title(section_stack[0][1]):
+                    section_stack.clear()
                 while section_stack and section_stack[-1][0] >= level:
                     section_stack.pop()
                 section_stack.append((level, title))

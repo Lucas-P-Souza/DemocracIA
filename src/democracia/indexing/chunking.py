@@ -51,22 +51,53 @@ def _build_chunk(
 
 
 def _split_table(block: Block, candidate: Candidate, max_tokens: int) -> list[Chunk]:
-    lines = block.text.split("\n")
-    if len(lines) <= 2:
+    lines = [line.strip() for line in block.text.split("\n") if line.strip()]
+    if not lines:
         return []
 
-    header = lines[0]
-    separator = lines[1]
-    header_tokens = _count_tokens(f"{header}\n{separator}")
+    if len(lines) == 1:
+        return [
+            _build_chunk(
+                candidate,
+                block.page_number,
+                block.page_number,
+                block.section_path,
+                "table",
+                lines[0],
+            )
+        ]
+
+    has_separator = bool(len(lines) > 1 and re.match(r"^\|?[\s\-:|]+\|?$", lines[1]))
+    if has_separator:
+        header_lines = [lines[0], lines[1]]
+        data_rows = lines[2:]
+    else:
+        header_lines = [lines[0]]
+        data_rows = lines[1:]
+
+    if not data_rows:
+        return [
+            _build_chunk(
+                candidate,
+                block.page_number,
+                block.page_number,
+                block.section_path,
+                "table",
+                "\n".join(lines),
+            )
+        ]
+
+    header_text = "\n".join(header_lines)
+    header_tokens = _count_tokens(header_text)
 
     chunks: list[Chunk] = []
-    current_lines = [header, separator]
+    current_lines = list(header_lines)
     current_tokens = header_tokens
     start_page = block.page_number
 
-    for row in lines[2:]:
+    for row in data_rows:
         row_tokens = _count_tokens(row)
-        if current_tokens + row_tokens > max_tokens and len(current_lines) > 2:
+        if current_tokens + row_tokens > max_tokens and len(current_lines) > len(header_lines):
             chunks.append(
                 _build_chunk(
                     candidate,
@@ -77,14 +108,14 @@ def _split_table(block: Block, candidate: Candidate, max_tokens: int) -> list[Ch
                     "\n".join(current_lines),
                 )
             )
-            current_lines = [header, separator, row]
+            current_lines = list(header_lines) + [row]
             current_tokens = header_tokens + row_tokens
             start_page = block.page_number
         else:
             current_lines.append(row)
             current_tokens += row_tokens
 
-    if len(current_lines) > 2:
+    if len(current_lines) > len(header_lines):
         chunks.append(
             _build_chunk(
                 candidate,
@@ -260,7 +291,7 @@ def chunk_blocks(blocks: list[Block], candidate: Candidate) -> list[Chunk]:
     i = 0
     while i < len(chunks):
         chunk = chunks[i]
-        if chunk.token_count < 30 and chunk.chunk_type == "text":
+        if chunk.token_count < 35 and chunk.chunk_type in ("text", "list"):
             if re.fullmatch(r"[\d\W_]+", chunk.text.strip()):
                 i += 1
                 continue
@@ -268,33 +299,45 @@ def chunk_blocks(blocks: list[Block], candidate: Candidate) -> list[Chunk]:
             if (
                 final_chunks
                 and final_chunks[-1].section_path == chunk.section_path
-                and final_chunks[-1].chunk_type == "text"
+                and final_chunks[-1].chunk_type in ("text", "list")
             ):
                 prev = final_chunks.pop()
-                merged_text = f"{prev.text}\n\n{chunk.text}"
+                merged_type = (
+                    "list" if (prev.chunk_type == "list" and chunk.chunk_type == "list") else "text"
+                )
+                delimiter = (
+                    "\n" if (prev.chunk_type == "list" and chunk.chunk_type == "list") else "\n\n"
+                )
+                merged_text = f"{prev.text}{delimiter}{chunk.text}"
                 final_chunks.append(
                     _build_chunk(
                         candidate,
                         prev.start_page,
                         chunk.end_page,
                         chunk.section_path,
-                        "text",
+                        merged_type,
                         merged_text,
                     )
                 )
             elif (
                 i + 1 < len(chunks)
                 and chunks[i + 1].section_path == chunk.section_path
-                and chunks[i + 1].chunk_type == "text"
+                and chunks[i + 1].chunk_type in ("text", "list")
             ):
                 nxt = chunks[i + 1]
-                merged_text = f"{chunk.text}\n\n{nxt.text}"
+                merged_type = (
+                    "list" if (chunk.chunk_type == "list" and nxt.chunk_type == "list") else "text"
+                )
+                delimiter = (
+                    "\n" if (chunk.chunk_type == "list" and nxt.chunk_type == "list") else "\n\n"
+                )
+                merged_text = f"{chunk.text}{delimiter}{nxt.text}"
                 chunks[i + 1] = _build_chunk(
                     candidate,
                     chunk.start_page,
                     nxt.end_page,
                     chunk.section_path,
-                    "text",
+                    merged_type,
                     merged_text,
                 )
             else:

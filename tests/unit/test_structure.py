@@ -64,3 +64,34 @@ More text.
 
     assert blocks[1].section_path == "Another Heuristic Title"
     assert "More text." in blocks[1].text
+
+
+def test_top_level_theme_headers_reset_hierarchy() -> None:
+    md = """# **SUMÁRIO**
+TOC content.
+
+### **TEMA 1 · INTRODUÇÃO**
+Text under Tema 1.
+
+## **Diagnóstico**
+Diagnóstico text.
+
+**TEMA 2 · GOVERNAR UM PAÍS DIVIDIDO**
+Text under Tema 2.
+"""
+    pages = [
+        PageText(
+            candidate="test",
+            page_number=1,
+            markdown=md,
+            extraction_method="layout",
+            char_count=150,
+        )
+    ]
+    blocks = structure_pages(pages)
+
+    paths = [b.section_path for b in blocks]
+    assert paths[0] == "**SUMÁRIO**"
+    assert paths[1] == "**TEMA 1 · INTRODUÇÃO**"
+    assert paths[2] == "**TEMA 1 · INTRODUÇÃO** > **Diagnóstico**"
+    assert paths[3] == "**TEMA 2 · GOVERNAR UM PAÍS DIVIDIDO**"
