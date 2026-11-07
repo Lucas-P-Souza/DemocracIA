@@ -40,7 +40,7 @@ class OllamaClient:
         options = {
             "temperature": temperature,
             "num_ctx": settings.ollama_num_ctx,
-            "num_predict": 2048,
+            "num_predict": 512,
             "seed": settings.seed,
         }
         format_param: Any = schema.model_json_schema() if schema else None
@@ -57,7 +57,7 @@ class OllamaClient:
                 content = response.message.content
                 if content:
                     return content
-                return "{}"
+                return '{"no_base": true, "statements": []}'
             except Exception as e:
                 last_error = e
                 logger.warning("Ollama request attempt %d failed: %s", attempt + 1, e)

@@ -28,6 +28,41 @@ def _normalize_token(text: str) -> str:
     return stripped.lower().strip()
 
 
+def _statement_dedup_key(text: str) -> str:
+    norm = _normalize_token(text)
+    norm = re.sub(
+        r"^[a-z0-9\s\-]+?\s*(?:propoe|defende|rejeita|apoia|opoe-se a|planeja|pretende)\s*:?\s*",
+        "",
+        norm,
+    )
+    norm = re.sub(r"[^\w\s]", "", norm)
+    cleaned = " ".join(norm.split())
+    return cleaned if len(cleaned) >= 5 else _normalize_token(text)
+
+
+def _is_cross_candidate_attribution(
+    text: str, current_slug: str, all_meta: list[dict[str, Any]]
+) -> bool:
+    norm_text = _normalize_token(text)
+    for other in all_meta:
+        other_slug = other.get("slug")
+        if not other_slug or other_slug == current_slug:
+            continue
+        names = [other.get("name", ""), other.get("ballot_name", "")] + list(
+            other.get("aliases", [])
+        )
+        for name in names:
+            if not name:
+                continue
+            norm_name = _normalize_token(name)
+            if len(norm_name) < 3:
+                continue
+            pattern = rf"^{re.escape(norm_name)}(?:\s|$)"
+            if re.search(pattern, norm_text):
+                return True
+    return False
+
+
 @lru_cache(maxsize=1)
 def _load_candidates_metadata() -> list[dict[str, Any]]:
     config_path = settings.data_dir.parent / "config" / "candidates.yaml"
@@ -119,12 +154,18 @@ def answer(
     for cand, items in search_results.items():
         if not items:
             continue
+        passing_chunks = [
+            item
+            for item in items
+            if item.rerank_score is None or passes_gate(item.rerank_score, settings.gate_threshold)
+        ]
+        if not passing_chunks:
+            continue
         best_score = max(
-            (item.rerank_score for item in items if item.rerank_score is not None),
-            default=None,
+            (item.rerank_score for item in passing_chunks if item.rerank_score is not None),
+            default=1.0,
         )
-        if best_score is not None and passes_gate(best_score, settings.gate_threshold):
-            scored_eligible.append((cand, best_score, items))
+        scored_eligible.append((cand, best_score, passing_chunks))
 
     if not scored_eligible:
         return Answer(
@@ -136,7 +177,8 @@ def answer(
             sources=[],
         )
 
-    cand_meta = {c.get("slug"): c for c in _load_candidates_metadata() if "slug" in c}
+    cand_metadata_list = _load_candidates_metadata()
+    cand_meta = {c.get("slug"): c for c in cand_metadata_list if "slug" in c}
     all_verified: list[Statement] = []
     total_discarded = 0
     all_sources: list[RetrievedChunk] = []
@@ -177,14 +219,20 @@ def answer(
             discarded += drift_discarded
 
         unique_verified: list[Statement] = []
-        seen_cand_texts: set[str] = set()
+        seen_cand_keys: set[str] = set()
         for v in verified:
             if not v.candidate:
                 v.candidate = cand
-            norm_text = _normalize_token(v.text)
-            if norm_text in seen_cand_texts:
+            if cand_metadata_list and _is_cross_candidate_attribution(
+                v.text, cand, cand_metadata_list
+            ):
+                discarded += 1
                 continue
-            seen_cand_texts.add(norm_text)
+            key = _statement_dedup_key(v.text)
+            if key in seen_cand_keys:
+                discarded += 1
+                continue
+            seen_cand_keys.add(key)
             unique_verified.append(v)
 
         if unique_verified:

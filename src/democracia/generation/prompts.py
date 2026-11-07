@@ -6,7 +6,7 @@ from typing import TYPE_CHECKING
 if TYPE_CHECKING:
     from democracia.schemas import RetrievedChunk
 
-PROMPT_VERSION = "1.2.0"
+PROMPT_VERSION = "1.3.0"
 
 SYSTEM_PROMPT = (
     "Você é um assistente neutro e factual especializado em responder perguntas "
@@ -17,8 +17,8 @@ SYSTEM_PROMPT = (
     "no contexto que respondam DIRETAMENTE ao tema da pergunta. É proibido usar conhecimento "
     "prévio, opinar, fazer conjecturas ou desviar para outros tópicos não solicitados.\n"
     "2. Cada afirmação no campo 'statements' deve explicar de forma concreta uma proposta, "
-    "medida, meta ou diretriz contida no plano. NUNCA gere afirmações genéricas ou repetidas. "
-    "Explique O QUE o candidato propõe ou defende concretamente com base no texto.\n"
+    "medida, meta, diretriz ou posicionamento oficial (inclusive de rejeição ou veto a medidas) "
+    "contido no plano. NUNCA gere afirmações genéricas ou repetidas.\n"
     "3. Cada afirmação deve conter pelo menos uma citação ('citations') com o 'chunk_id' "
     "e o 'literal_excerpt' correspondendo a uma cópia textual fiel (mínimo de 20 caracteres) "
     "presente naquele trecho.\n"
@@ -120,8 +120,38 @@ def build_generation_messages(
         party_suffix = f" ({candidate_party})" if candidate_party else ""
         cand_header = f"CANDIDATO EM ANÁLISE: {candidate_name}{party_suffix}\n\n"
 
+    comp_keywords = ("diferenca", "diferença", "compare", "comparar", "versus", " vs ")
+    norm_q = question.lower()
+    is_comparative = any(kw in norm_q for kw in comp_keywords)
+    comp_note = ""
+    if is_comparative:
+        comp_note = (
+            f"NOTA DE ESCOPO: A pergunta é comparativa. Analise EXCLUSIVAMENTE as propostas "
+            f"do candidato {target_name} para o tema, sem compará-lo com terceiros nesta etapa.\n\n"
+        )
+
+    json_skeleton = (
+        "FORMATO DE SAÍDA OBRIGATÓRIO (JSON estrito):\n"
+        "{\n"
+        '  "no_base": false,\n'
+        '  "statements": [\n'
+        "    {\n"
+        f'      "text": "{target_name} propõe/defende/rejeita <medida concreta>...",\n'
+        '      "citations": [\n'
+        "        {\n"
+        '          "chunk_id": "<chunk_id do trecho>",\n'
+        '          "literal_excerpt": "<trecho textual fiel com 20 a 150 caracteres>"\n'
+        "        }\n"
+        "      ]\n"
+        "    }\n"
+        "  ]\n"
+        "}\n"
+        'Caso não haja propostas sobre o tema, retorne: {"no_base": true, "statements": []}'
+    )
+
     user_content = (
         f"{cand_header}"
+        f"{comp_note}"
         f"CONTEXTO DOS PLANOS DE GOVERNO:\n\n{context_str}\n\n"
         f"PERGUNTA: {question}\n\n"
         f"DIRETRIZES DE RESPOSTA:\n"
@@ -129,9 +159,10 @@ def build_generation_messages(
         f"2. Respeite o recorte da pergunta (ex.: em educação básica, ignore ensino superior).\n"
         f"3. Se não houver propostas sobre o tema, retorne 'no_base: true' e 'statements: []'.\n"
         f"4. Extraia de 1 a 3 propostas concretas e distintas (nunca repita a mesma proposta).\n"
-        f"5. Inicie cada afirmação com o nome do candidato (ex: '{target_name} propõe...').\n"
-        f"6. O trecho literal ('literal_excerpt') deve ser fiel e objetivo (20 a 150 caracteres).\n"
-        f"Gere a resposta estruturada conforme o esquema JSON solicitado."
+        f"5. Inicie cada afirmação com o nome do candidato e a postura adequada "
+        f"(ex: '{target_name} propõe...', '{target_name} defende...').\n"
+        f"6. O trecho literal ('literal_excerpt') deve ter entre 20 e 150 caracteres.\n\n"
+        f"{json_skeleton}"
     )
     messages.append({"role": "user", "content": user_content})
 
