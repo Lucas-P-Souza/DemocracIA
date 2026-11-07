@@ -18,6 +18,16 @@ def dehyphenate(text: str) -> str:
     )
 
 
+def repair_ligatures(text: str) -> str:
+    """Repair words fractured by intra-word bold or italic formatting or font ligatures."""
+    pattern = (
+        r"([a-zA-ZáéíóúâêôãõçÁÉÍÓÚÂÊÔÃÕÇ])\*{1,2}\s*"
+        r"([a-zA-ZáéíóúâêôãõçÁÉÍÓÚÂÊÔÃÕÇ]+?)\s*\*{1,2}"
+        r"([a-zA-ZáéíóúâêôãõçÁÉÍÓÚÂÊÔÃÕÇ])"
+    )
+    return re.sub(pattern, r"\1\2\3", text)
+
+
 def collapse_whitespace(text: str) -> str:
     text = re.sub(r"[ \t]+", " ", text)
     text = re.sub(r"\n{3,}", "\n\n", text)
@@ -71,6 +81,7 @@ def clean_pages(pages: list[PageText]) -> list[PageText]:
     for page in pages:
         page.markdown = normalize_unicode(page.markdown)
         page.markdown = dehyphenate(page.markdown)
+        page.markdown = repair_ligatures(page.markdown)
         page.markdown = collapse_whitespace(page.markdown)
 
     return remove_repeated_lines(pages)

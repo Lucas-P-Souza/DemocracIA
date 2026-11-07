@@ -44,3 +44,48 @@ def test_chunk_blocks() -> None:
     assert chunks[1].chunk_type == "table"
     assert chunks[1].section_path == "Section 2"
     assert "| A | B |" in chunks[1].text
+
+
+def test_chunk_blocks_preserves_short_tables_and_merges_short_lists() -> None:
+    from democracia.indexing.chunking import _split_table
+
+    candidate = Candidate(
+        slug="test",
+        name="Test",
+        party="Test Party",
+        party_acronym="TP",
+        pdf_filename="test.pdf",
+    )
+
+    short_table_block = Block(
+        candidate="test",
+        page_number=1,
+        section_path="Section T",
+        block_type="table",
+        text="| Only Header |\n| Only Value |",
+    )
+    chunks = _split_table(short_table_block, candidate, max_tokens=100)
+    assert len(chunks) == 1
+    assert "Only Value" in chunks[0].text
+
+    list_blocks = [
+        Block(
+            candidate="test",
+            page_number=2,
+            section_path="Section L",
+            block_type="list",
+            text="- First short bullet point",
+        ),
+        Block(
+            candidate="test",
+            page_number=2,
+            section_path="Section L",
+            block_type="list",
+            text="- Second short bullet point",
+        ),
+    ]
+
+    list_chunks = chunk_blocks(list_blocks, candidate)
+    assert len(list_chunks) == 1
+    assert "- First short bullet point" in list_chunks[0].text
+    assert "- Second short bullet point" in list_chunks[0].text
