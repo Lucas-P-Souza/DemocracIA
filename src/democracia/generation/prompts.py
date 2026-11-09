@@ -136,7 +136,7 @@ def build_generation_messages(
         '  "no_base": false,\n'
         '  "statements": [\n'
         "    {\n"
-        f'      "text": "{target_name} propõe/defende/rejeita <medida concreta>...",\n'
+        f'      "text": "{target_name} propõe <medida concreta>...",\n'
         '      "citations": [\n'
         "        {\n"
         '          "chunk_id": "<chunk_id do trecho>",\n'

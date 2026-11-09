@@ -1,4 +1,5 @@
 import re
+import unicodedata
 from typing import Literal
 
 from democracia.schemas import Block, PageText
@@ -10,8 +11,17 @@ _TOP_LEVEL_PATTERN = re.compile(
 
 
 def _is_toc_title(title: str) -> bool:
-    norm = re.sub(r"[\d\W_]+", "", title).lower()
-    return norm in ("sumario", "indice", "sumariogeral", "indicegeral")
+    decomposed = unicodedata.normalize("NFKD", title)
+    stripped = "".join(c for c in decomposed if not unicodedata.combining(c)).lower()
+    norm = re.sub(r"[\d\W_]+", "", stripped)
+    return norm in (
+        "sumario",
+        "indice",
+        "sumariogeral",
+        "indicegeral",
+        "tabeladeconteudo",
+        "sumariodeconteudo",
+    )
 
 
 def _is_heuristic_heading(line: str) -> bool:
@@ -23,8 +33,8 @@ def _is_heuristic_heading(line: str) -> bool:
     if _TOP_LEVEL_PATTERN.match(clean):
         return True
 
-    is_upper = stripped.isupper() and any(c.isalpha() for c in stripped)
-    ends_with_colon = stripped.endswith(":")
+    is_upper = stripped.isupper() and any(c.isalpha() for c in stripped) and len(clean) >= 4
+    ends_with_colon = stripped.endswith(":") and len(clean) >= 4
     return is_upper or ends_with_colon
 
 
