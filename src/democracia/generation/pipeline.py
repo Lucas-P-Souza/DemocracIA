@@ -40,6 +40,16 @@ def _statement_dedup_key(text: str) -> str:
     return cleaned if len(cleaned) >= 5 else _normalize_token(text)
 
 
+def _clean_statement_text(text: str) -> str:
+    cleaned = text.strip()
+    verb_pattern = (
+        r"\b(prop[oõ]e|defende|rejeita|apoia|op[oõ]e-se a)\s*/\s*"
+        r"(?:prop[oõ]e|defende|rejeita|apoia|reeja|\S+)*"
+    )
+    cleaned = re.sub(verb_pattern, r"\1", cleaned, flags=re.IGNORECASE)
+    return cleaned.strip()
+
+
 def _is_cross_candidate_attribution(
     text: str, current_slug: str, all_meta: list[dict[str, Any]]
 ) -> bool:
@@ -228,6 +238,7 @@ def answer(
             ):
                 discarded += 1
                 continue
+            v.text = _clean_statement_text(v.text)
             key = _statement_dedup_key(v.text)
             if key in seen_cand_keys:
                 discarded += 1
@@ -237,7 +248,11 @@ def answer(
 
         if unique_verified:
             all_verified.extend(unique_verified)
-            all_sources.extend(chunks)
+            cited_chunk_ids = {
+                cit.chunk_id for stmt in unique_verified for cit in stmt.citations if cit.chunk_id
+            }
+            used_chunks = [c for c in chunks if c.chunk.chunk_id in cited_chunk_ids]
+            all_sources.extend(used_chunks if used_chunks else chunks)
         total_discarded += discarded
 
     if not all_verified:

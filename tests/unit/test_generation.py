@@ -585,3 +585,47 @@ def test_deduplication_and_cross_candidate_attribution() -> None:
         _is_cross_candidate_attribution("Lula propõe expansão do crédito", "lula", metadata)
         is False
     )
+
+
+def test_clean_statement_text() -> None:
+    from democracia.generation.pipeline import _clean_statement_text
+
+    raw = "Samara Martins propõe/defende/reeja a redução da alíquota."
+    cleaned = _clean_statement_text(raw)
+    assert cleaned == "Samara Martins propõe a redução da alíquota."
+
+    raw2 = "Candidato propõe/defende a reforma."
+    assert _clean_statement_text(raw2) == "Candidato propõe a reforma."
+
+
+def test_answer_only_retains_cited_sources() -> None:
+    from unittest.mock import patch
+
+    from democracia.generation.pipeline import answer
+
+    chunk1 = _make_retrieved_chunk("chunk_cited", "Texto com proposta relevante.", candidate="c1")
+    chunk1.rerank_score = 0.90
+    chunk2 = _make_retrieved_chunk("chunk_uncited", "Texto geral sem proposta.", candidate="c1")
+    chunk2.rerank_score = 0.50
+
+    statement = GeneratedAnswer(
+        no_base=False,
+        statements=[
+            Statement(
+                text="Candidato propõe proposta relevante.",
+                citations=[
+                    Citation(
+                        chunk_id="chunk_cited",
+                        literal_excerpt="Texto com proposta relevante.",
+                    )
+                ],
+            )
+        ],
+    )
+    fake_client = FakeLLMClient(responses=[statement.model_dump_json()])
+
+    with patch("democracia.generation.pipeline.search", return_value={"c1": [chunk1, chunk2]}):
+        res = answer("Pergunta?", candidates=["c1"], client=fake_client)
+
+    assert len(res.sources) == 1
+    assert res.sources[0].chunk.chunk_id == "chunk_cited"

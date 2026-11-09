@@ -95,3 +95,26 @@ Text under Tema 2.
     assert paths[1] == "**TEMA 1 · INTRODUÇÃO**"
     assert paths[2] == "**TEMA 1 · INTRODUÇÃO** > **Diagnóstico**"
     assert paths[3] == "**TEMA 2 · GOVERNAR UM PAÍS DIVIDIDO**"
+
+
+def test_accented_indice_cleared_on_next_section() -> None:
+    md = """# Índice
+Sumário de conteúdo.
+
+## **COMPROMISSO COM O PROJETO DE NAÇÃO**
+Texto de diretrizes fundamentais.
+"""
+    pages = [
+        PageText(
+            candidate="lula",
+            page_number=1,
+            markdown=md,
+            extraction_method="layout",
+            char_count=100,
+        )
+    ]
+    blocks = structure_pages(pages)
+
+    assert len(blocks) == 2
+    assert blocks[0].section_path == "Índice"
+    assert blocks[1].section_path == "**COMPROMISSO COM O PROJETO DE NAÇÃO**"
