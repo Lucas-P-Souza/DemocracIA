@@ -1,4 +1,4 @@
-from democracia.textutils import normalize
+from democracia.textutils import normalize, normalize_with_offsets
 
 
 def test_normalize_basic_whitespace() -> None:
@@ -30,3 +30,27 @@ def test_normalize_strips_html_tags() -> None:
 def test_normalize_empty_and_none() -> None:
     assert normalize("") == ""
     assert normalize(None) == ""
+
+
+def test_normalize_with_offsets_neutralizes_markup_and_spacing() -> None:
+    text = "Criar o **Programa Escola nas Férias** , com “arte” – música<br>e esporte."
+    normalized, offsets = normalize_with_offsets(text)
+
+    assert normalized == 'criar o programa escola nas ferias, com "arte" - musica e esporte.'
+    assert len(offsets) == len(normalized)
+
+
+def test_normalize_with_offsets_maps_back_to_source_span() -> None:
+    text = "Ampliar a ﬁscalização ambien-\ntal na Amazônia."
+    normalized, offsets = normalize_with_offsets(text)
+    needle = "fiscalizacao ambiental"
+    start = normalized.index(needle)
+
+    span = text[offsets[start] : offsets[start + len(needle) - 1] + 1]
+
+    assert span == "ﬁscalização ambien-\ntal"
+
+
+def test_normalize_with_offsets_empty() -> None:
+    assert normalize_with_offsets("") == ("", [])
+    assert normalize_with_offsets("  ** ") == ("", [])
