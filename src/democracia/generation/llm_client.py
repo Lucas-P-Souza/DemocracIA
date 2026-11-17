@@ -27,9 +27,14 @@ class LLMClient(Protocol):
 
 
 class OllamaClient:
-    def __init__(self, model: str | None = None, host: str | None = None) -> None:
+    def __init__(
+        self,
+        model: str | None = None,
+        host: str | None = None,
+        timeout: float | None = None,
+    ) -> None:
         self.model = model or settings.llm_model
-        self.client = ollama.Client(host=host)
+        self.client = ollama.Client(host=host, timeout=timeout or settings.ollama_timeout_seconds)
 
     def generate(
         self,

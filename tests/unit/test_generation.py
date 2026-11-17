@@ -322,6 +322,17 @@ def test_verify_answer_filters_invalid_citation_within_statement() -> None:
     )
 
 
+def test_ollama_client_sets_request_timeout() -> None:
+    from democracia.generation.llm_client import OllamaClient
+    from democracia.settings import settings
+
+    default_client = OllamaClient(model="qwen2.5:3b-instruct")
+    assert default_client.client._client.timeout.read == settings.ollama_timeout_seconds
+
+    custom_client = OllamaClient(model="qwen2.5:3b-instruct", timeout=30.0)
+    assert custom_client.client._client.timeout.read == 30.0
+
+
 def test_fake_llm_client_default_response() -> None:
     client = FakeLLMClient()
     messages = [{"role": "user", "content": "Qual a proposta para a segurança pública?"}]

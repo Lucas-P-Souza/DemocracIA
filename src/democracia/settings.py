@@ -13,6 +13,7 @@ class Settings(BaseSettings):
     llm_model: str = "qwen2.5:3b-instruct"
     comparator_model: str = "qwen2.5:7b-instruct"
     ollama_num_ctx: int = 8192
+    ollama_timeout_seconds: float = 180.0
     chunk_target_tokens: int = 500
     chunk_max_tokens: int = 600
     chunk_overlap_ratio: float = 0.12
