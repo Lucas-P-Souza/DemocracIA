@@ -2,7 +2,9 @@ from typing import Literal
 
 from pydantic import BaseModel
 
-DiscardReason = Literal["unverified_citation", "topic_drift", "cross_attribution", "duplicate"]
+DiscardReason = Literal[
+    "unverified_citation", "unsupported_number", "topic_drift", "cross_attribution", "duplicate"
+]
 
 
 class Candidate(BaseModel):
