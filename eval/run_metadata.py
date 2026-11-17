@@ -14,7 +14,7 @@ def git_revision() -> str:
             check=True,
         ).stdout.strip()
         dirty = subprocess.run(
-            ["git", "status", "--porcelain", "--untracked-files=no"],
+            ["git", "status", "--porcelain", "--untracked-files=no", "--", ".", ":!eval/reports"],
             cwd=PROJECT_ROOT,
             capture_output=True,
             text=True,
