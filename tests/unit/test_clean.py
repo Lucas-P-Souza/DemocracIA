@@ -1,9 +1,11 @@
 from democracia.ingestion.clean import (
     collapse_whitespace,
     dehyphenate,
+    inline_hyphenated_words,
     normalize_unicode,
     remove_repeated_lines,
     repair_ligatures,
+    unwrap_picture_text,
 )
 from democracia.schemas import PageText
 
@@ -50,3 +52,45 @@ def test_repair_ligatures() -> None:
         repair_ligatures("Proposta com **destaque em negrito** mantida.")
         == "Proposta com **destaque em negrito** mantida."
     )
+
+
+def test_remove_repeated_lines_drops_styled_page_numbers() -> None:
+    page = PageText(
+        candidate="a",
+        page_number=12,
+        markdown="O investimento em saneamento\n\n**12**\n\n— 3 —\n\nPágina 14\n\nserá ampliado.",
+        extraction_method="layout",
+        char_count=80,
+    )
+
+    cleaned = remove_repeated_lines([page])[0].markdown
+
+    assert "12" not in cleaned
+    assert "— 3 —" not in cleaned
+    assert "Página 14" not in cleaned
+    assert "O investimento em saneamento" in cleaned
+    assert "será ampliado." in cleaned
+
+
+def test_repair_ligatures_keeps_separate_bold_phrases() -> None:
+    assert repair_ligatures("**Saúde** e **Educação**") == "**Saúde** e **Educação**"
+    assert repair_ligatures("em 4 anos** e **zerar a fila") == "em 4 anos** e **zerar a fila"
+
+
+def test_dehyphenate_keeps_compounds_used_inline() -> None:
+    keep = inline_hyphenated_words(["O salário-mínimo e a parceria público-privada."])
+
+    assert dehyphenate("o salário-\nmínimo", keep) == "o salário-mínimo"
+    assert dehyphenate("a educa-\nção básica", keep) == "a educação básica"
+
+
+def test_unwrap_picture_text_keeps_readable_text_and_drops_noise() -> None:
+    readable = (
+        "<!-- Start of picture text -->\nMetas para ampliar o atendimento"
+        " nas unidades básicas<br><!-- End of picture text -->"
+    )
+    noise = "<!-- Start of picture text -->\né RD<br>A ad<br>4 p sare<!-- End of picture text -->"
+
+    assert "Metas para ampliar o atendimento" in unwrap_picture_text(readable)
+    assert "picture text" not in unwrap_picture_text(readable)
+    assert unwrap_picture_text(noise).strip() == ""
