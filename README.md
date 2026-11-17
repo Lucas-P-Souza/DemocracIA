@@ -143,7 +143,7 @@ DemocracIA/
 ├── src/democracia/
 │   ├── app/                     # Streamlit application
 │   │   ├── Home.py              # Main landing page with neutrality disclaimer
-│   │   ├── helpers.py           # Answer markdown formatting and query rewrite
+│   │   ├── helpers.py           # Answer markdown formatting and candidate labels
 │   │   └── pages/
 │   │       ├── 1_Chatbot.py     # Interactive verifiable chat page
 │   │       ├── 2_Comparador.py  # Side-by-side thematic comparator page
@@ -151,7 +151,7 @@ DemocracIA/
 │   ├── classify/                # PyTorch classifier heads and dataset pipeline
 │   ├── comparator/              # Offline thematic comparison builder
 │   ├── game/                    # Entity masking, leakage filter and game engine
-│   ├── generation/              # LLM clients, prompt engineering and citation verification
+│   ├── generation/              # LLM clients, prompts, query rewriting and citation verification
 │   ├── indexing/                # Chunking, embedder and Chroma/BM25 storage
 │   ├── ingestion/               # PDF extraction, cleaning and block parser
 │   ├── retrieval/               # Hybrid RRF search, cross-encoder reranker and gate
