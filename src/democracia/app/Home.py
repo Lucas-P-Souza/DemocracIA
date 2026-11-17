@@ -1,18 +1,8 @@
 from __future__ import annotations
 
 import streamlit as st
-import yaml
 
-from democracia.settings import PROJECT_ROOT
-
-
-def load_candidates() -> list[dict[str, object]]:
-    config_file = PROJECT_ROOT / "config" / "candidates.yaml"
-    if not config_file.exists():
-        return []
-    with open(config_file, encoding="utf-8") as f:
-        data = yaml.safe_load(f) or {}
-    return data.get("candidates", [])
+from democracia.app.helpers import load_candidates
 
 
 def main() -> None:
@@ -24,17 +14,16 @@ def main() -> None:
 
     st.title("DemocracIA — Eleições Presidenciais 2026")
     st.markdown(
-        "**Assistente de Inteligência Artificial para consulta factual e auditável "
-        "dos Planos de Governo registrados no TSE.**"
+        "**Consulta aos planos de governo protocolados pelos candidatos no TSE, "
+        "com citações conferidas no texto original.**"
     )
 
     st.info(
         "**Aviso de Neutralidade e Uso Cívico:**\n\n"
-        "Esta ferramenta tem finalidade exclusivamente informativa e educacional. "
-        "As respostas baseiam-se unicamente no texto integral dos documentos oficiais protocolados "
-        "pelos candidatos no Tribunal Superior Eleitoral (TSE). O sistema não emite opiniões, "
-        "não faz juízos de valor e não recomenda voto. Todas as declarações são validadas "
-        "por guardrails de verificação literal de citações."
+        "Ferramenta independente e educacional, sem vínculo com o TSE. Não recomenda voto. "
+        "As respostas são geradas por IA a partir dos planos de governo protocolados no TSE e "
+        "podem conter erros — confira sempre a fonte citada. Cada citação é conferida "
+        "literalmente no texto do plano; quando nada verificável é encontrado, o sistema se abstém."
     )
 
     st.markdown("### Candidatos Carregados no Sistema")
@@ -46,13 +35,14 @@ def main() -> None:
         cols = st.columns(len(candidates))
         for idx, cand in enumerate(candidates):
             with cols[idx]:
-                st.markdown(f"#### {cand.get('ballot_name', cand.get('name'))}")
-                st.markdown(f"**Nome:** {cand.get('name')}")
-                st.markdown(f"**Partido:** {cand.get('party')} ({cand.get('party_acronym')})")
-                st.markdown(f"**Número:** {cand.get('number', '-')}")
-                source_url = cand.get("source_url")
-                if source_url:
-                    st.markdown(f"[Fonte Oficial TSE]({source_url})")
+                st.markdown(f"#### {cand.ballot_name or cand.name}")
+                if cand.status_note:
+                    st.caption(cand.status_note)
+                st.markdown(f"**Nome:** {cand.name}")
+                st.markdown(f"**Partido:** {cand.party} ({cand.party_acronym})")
+                st.markdown(f"**Número:** {cand.number or '-'}")
+                if cand.source_url:
+                    st.markdown(f"[Plano de governo no TSE]({cand.source_url})")
 
     st.markdown("---")
     st.markdown("### Módulos Disponíveis")

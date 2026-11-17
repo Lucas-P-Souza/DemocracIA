@@ -1,14 +1,19 @@
 from __future__ import annotations
 
 import streamlit as st
-import yaml
 
-from democracia.app.helpers import format_answer_markdown, rewrite_query
+from democracia.app.helpers import (
+    answer_history_summary,
+    candidate_label,
+    format_answer_markdown,
+    load_candidates,
+)
 from democracia.generation.llm_client import get_llm_client
 from democracia.generation.pipeline import answer
+from democracia.generation.query_rewrite import rewrite_query
 from democracia.indexing.embed import Embedder
 from democracia.retrieval.rerank import Reranker
-from democracia.settings import PROJECT_ROOT, settings
+from democracia.settings import settings
 
 
 @st.cache_resource
@@ -21,29 +26,18 @@ def get_reranker() -> Reranker:
     return Reranker(settings.rerank_model, fp16=True)
 
 
-def load_candidate_options() -> dict[str, str]:
-    config_file = PROJECT_ROOT / "config" / "candidates.yaml"
-    if not config_file.exists():
-        return {}
-    with open(config_file, encoding="utf-8") as f:
-        data = yaml.safe_load(f) or {}
-    options = {}
-    for c in data.get("candidates", []):
-        display = f"{c.get('ballot_name', c.get('name'))} ({c.get('party_acronym')})"
-        options[c["slug"]] = display
-    return options
-
-
 def main() -> None:
     st.set_page_config(page_title="DemocracIA — Chatbot", layout="wide")
 
     st.title("Chatbot com Citações Verificadas")
     st.caption(
-        "Consulte os planos de governo com garantia de verificabilidade por código. "
-        "Cada afirmação vincula-se a citações literais dos documentos do TSE."
+        "Ferramenta independente e educacional. Não recomenda voto. As respostas são geradas "
+        "por IA a partir dos planos de governo protocolados no TSE e podem conter erros — "
+        "confira sempre a fonte citada."
     )
 
-    candidate_options = load_candidate_options()
+    candidates_by_slug = {c.slug: c for c in load_candidates()}
+    candidate_options = {slug: candidate_label(c) for slug, c in candidates_by_slug.items()}
 
     with st.sidebar:
         st.subheader("Configurações da Consulta")
@@ -73,18 +67,24 @@ def main() -> None:
                 with st.expander("Fontes documentais comprovadas"):
                     for src in msg["sources"]:
                         st.markdown(
-                            f"**{src['candidate'].upper()}** — Página {src['page']} "
+                            f"**{src['label']}** — Página {src['page']} "
                             f"(*{src['section']}*)\n\n"
                             f"> {src['text']}"
                         )
 
-    user_query = st.chat_input("Dúvida sobre os planos de governo (ex: propostas de saúde)")
+    user_query = st.chat_input(
+        "Dúvida sobre os planos de governo (ex: propostas de saúde)",
+        disabled=not selected_candidates,
+    )
+    if not selected_candidates:
+        st.warning("Selecione ao menos um candidato para enviar perguntas.")
 
     if user_query:
         st.chat_message("user").markdown(user_query)
 
         chat_history = [
-            {"role": m["role"], "content": m["content"]} for m in st.session_state["messages"]
+            {"role": m["role"], "content": m.get("history", m["content"])}
+            for m in st.session_state["messages"]
         ]
 
         llm_client = get_llm_client(component="chatbot")
@@ -102,13 +102,13 @@ def main() -> None:
 
                 result = answer(
                     question=rewritten_query,
-                    candidates=selected_candidates if selected_candidates else None,
+                    candidates=selected_candidates,
                     client=llm_client,
                     embedder=embedder,
                     reranker=reranker,
                 )
 
-                formatted_text = format_answer_markdown(result)
+                formatted_text = format_answer_markdown(result, candidates_by_slug)
                 st.markdown(formatted_text)
 
                 sources_payload: list[dict[str, object]] = []
@@ -120,15 +120,17 @@ def main() -> None:
                             if cid in seen_chunks:
                                 continue
                             seen_chunks.add(cid)
+                            meta = candidates_by_slug.get(s.chunk.candidate)
+                            label = candidate_label(meta) if meta else s.chunk.candidate
                             src_info = {
-                                "candidate": s.chunk.candidate,
+                                "label": label,
                                 "page": s.chunk.start_page,
                                 "section": s.chunk.section_path,
                                 "text": s.chunk.text,
                             }
                             sources_payload.append(src_info)
                             st.markdown(
-                                f"**{s.chunk.candidate.upper()}** — Página {s.chunk.start_page} "
+                                f"**{label}** — Página {s.chunk.start_page} "
                                 f"(*{s.chunk.section_path}*)\n\n"
                                 f"> {s.chunk.text}"
                             )
@@ -143,6 +145,7 @@ def main() -> None:
             {
                 "role": "assistant",
                 "content": formatted_text,
+                "history": answer_history_summary(result, candidates_by_slug),
                 "sources": sources_payload,
             }
         )

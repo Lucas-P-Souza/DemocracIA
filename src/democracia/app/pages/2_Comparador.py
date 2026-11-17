@@ -1,10 +1,9 @@
 from __future__ import annotations
 
 import streamlit as st
-import yaml
 
+from democracia.app.helpers import candidate_label, load_candidates
 from democracia.comparator import load_comparator_themes, load_comparison
-from democracia.settings import PROJECT_ROOT
 
 
 def _page_label(source: dict) -> str:
@@ -12,31 +11,19 @@ def _page_label(source: dict) -> str:
     return f"Páginas {start}–{end}" if end and end != start else f"Página {start}"
 
 
-def load_candidate_options() -> dict[str, str]:
-    config_file = PROJECT_ROOT / "config" / "candidates.yaml"
-    if not config_file.exists():
-        return {}
-    with open(config_file, encoding="utf-8") as f:
-        data = yaml.safe_load(f) or {}
-    options: dict[str, str] = {}
-    for c in data.get("candidates", []):
-        display = f"{c.get('ballot_name', c.get('name'))} ({c.get('party_acronym')})"
-        options[c["slug"]] = display
-    return options
-
-
 def main() -> None:
     st.set_page_config(page_title="DemocracIA — Comparador Temático", layout="wide")
 
     st.title("Comparador Temático Multi-Candidato")
     st.caption(
-        "Compare lado a lado as propostas oficiais dos candidatos por eixo temático. "
-        "Todos os tópicos são pré-computados offline e auditados por "
-        "guardrails de verificação de citações."
+        "Ferramenta independente e educacional. Não recomenda voto. Os resumos são gerados "
+        "por IA a partir dos planos de governo protocolados no TSE, com citações conferidas "
+        "literalmente no texto, e podem conter erros — confira sempre a fonte citada."
     )
 
     themes = load_comparator_themes()
-    candidate_options = load_candidate_options()
+    candidates_by_slug = {c.slug: c for c in load_candidates()}
+    candidate_options = {slug: candidate_label(c) for slug, c in candidates_by_slug.items()}
 
     if not themes:
         st.error("Nenhum tema encontrado em config/themes.yaml.")
@@ -97,6 +84,9 @@ def main() -> None:
         with cols[idx]:
             st.markdown(f"### {cand_data.get('candidate_name', slug)}")
             st.markdown(f"**Partido:** `{cand_data.get('party', '-')}`")
+            meta = candidates_by_slug.get(slug)
+            if meta is not None and meta.status_note:
+                st.caption(meta.status_note)
 
             if not cand_data.get("covered", False):
                 st.info(

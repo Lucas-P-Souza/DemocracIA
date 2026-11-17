@@ -1,8 +1,11 @@
 from __future__ import annotations
 
-from democracia.app.helpers import format_answer_markdown, rewrite_query
-from democracia.generation.llm_client import FakeLLMClient
-from democracia.schemas import Answer, Citation, Statement
+from democracia.app.helpers import (
+    answer_history_summary,
+    format_answer_markdown,
+    load_candidates,
+)
+from democracia.schemas import Answer, Candidate, Chunk, Citation, RetrievedChunk, Statement
 
 
 def test_format_answer_markdown_abstention() -> None:
@@ -27,7 +30,8 @@ def test_format_answer_markdown_abstention_with_discarded_statements() -> None:
         discarded_statements_count=2,
     )
     result = format_answer_markdown(ans)
-    assert "2 afirmação(ões) gerada(s) foram descartadas" in result
+    assert "2 afirmação(ões) gerada(s) pelo modelo foram descartadas" in result
+    assert "verificação automática" in result
 
 
 def test_format_answer_markdown_verified_statements() -> None:
@@ -57,44 +61,10 @@ def test_format_answer_markdown_verified_statements() -> None:
     formatted = format_answer_markdown(ans)
     assert "• Construção de cinco novas unidades de saúde. [1]" in formatted
     assert "• Reforma estrutural dos postos de atendimento. [1][2]" in formatted
-    assert "1 afirmação(ões) sem citação comprovada" in formatted
-
-
-def test_rewrite_query_without_history() -> None:
-    query = "Quais as propostas para segurança pública?"
-    result = rewrite_query(query, history=[])
-    assert result == query
-
-
-def test_rewrite_query_with_history_and_client() -> None:
-    client = FakeLLMClient(
-        responses=['"Quais as propostas de Lula e Zema para a segurança pública?"']
-    )
-    history = [
-        {"role": "user", "content": "O que Lula propõe para a segurança?"},
-        {"role": "assistant", "content": "Lula propõe policiamento comunitário."},
-    ]
-    follow_up = "E o Zema?"
-    result = rewrite_query(follow_up, history=history, client=client)
-
-    assert result == "Quais as propostas de Lula e Zema para a segurança pública?"
-    assert len(client.calls) == 1
-
-
-def test_rewrite_query_fallback_on_error() -> None:
-    class FailingClient:
-        def generate(self, *args, **kwargs) -> str:
-            raise RuntimeError("API timeout")
-
-    history = [{"role": "user", "content": "Pergunta anterior"}]
-    follow_up = "E o outro?"
-    result = rewrite_query(follow_up, history=history, client=FailingClient())  # type: ignore[arg-type]
-    assert result == follow_up
+    assert "1 afirmação(ões) gerada(s) pelo modelo foram descartadas" in formatted
 
 
 def test_format_answer_markdown_multiple_candidates() -> None:
-    from democracia.schemas import Chunk, RetrievedChunk
-
     chunk_a = Chunk(
         chunk_id="chk_lula_01",
         candidate="lula",
@@ -142,3 +112,85 @@ def test_format_answer_markdown_multiple_candidates() -> None:
     assert "### Flávio Bolsonaro (PL)" in formatted or "### FLAVIO-BOLSONARO" in formatted
     assert "• Fortalecimento do policiamento comunitário. [1]" in formatted
     assert "• Criação do sistema nacional de fronteira. [2]" in formatted
+
+
+def test_format_answer_markdown_lists_discard_reasons() -> None:
+    ans = Answer(
+        question="Quais as propostas para o ensino médio?",
+        abstain=True,
+        abstain_reason="Nenhuma afirmação verificável.",
+        discarded_statements_count=3,
+        discard_reasons={"unverified_citation": 1, "topic_drift": 2},
+    )
+    result = format_answer_markdown(ans)
+    assert "1 citação não encontrada literalmente no plano" in result
+    assert "2 fora do tema da pergunta" in result
+    assert "sem citação comprovada" not in result
+
+
+def test_load_candidates_sorted_by_ballot_name_with_status() -> None:
+    candidates = load_candidates()
+    names = [c.ballot_name or c.name for c in candidates]
+    assert names[0] == "Clariana Barão"
+    assert names.index("Flávio Bolsonaro") < names.index("Lula") < names.index("Romeu Zema")
+
+    by_slug = {c.slug: c for c in candidates}
+    assert by_slug["pablo-marcal"].status == "rejected"
+    assert by_slug["leonardo-avalanche"].status == "withdrawn"
+    assert by_slug["leonardo-avalanche"].status_note
+    assert by_slug["lula"].status == "registered"
+    assert by_slug["lula"].status_note is None
+
+
+def test_format_answer_markdown_shows_status_note() -> None:
+    marcal = Candidate(
+        slug="pablo-marcal",
+        name="Pablo Henrique Costa Marçal",
+        ballot_name="Pablo Marçal",
+        party="Partido Renovador Trabalhista Brasileiro",
+        party_acronym="PRTB",
+        pdf_filename="pablo-marcal.pdf",
+        status="rejected",
+        status_note="Registro de candidatura indeferido pelo TSE em 11/09/2026",
+    )
+    chunk = Chunk(
+        chunk_id="chk_marcal_01",
+        candidate="pablo-marcal",
+        party="PRTB",
+        start_page=4,
+        end_page=4,
+        section_path="Educação",
+        chunk_type="text",
+        text="Implantar escolas de tempo integral em todos os municípios.",
+        token_count=12,
+    )
+    ans = Answer(
+        question="O que Pablo Marçal propõe para a educação?",
+        abstain=False,
+        verified_statements=[
+            Statement(
+                candidate="pablo-marcal",
+                text="Implantação de escolas de tempo integral.",
+                citations=[
+                    Citation(chunk_id="chk_marcal_01", literal_excerpt="escolas de tempo integral")
+                ],
+            )
+        ],
+        sources=[RetrievedChunk(chunk=chunk)],
+    )
+
+    formatted = format_answer_markdown(ans, {"pablo-marcal": marcal})
+    assert "Registro de candidatura indeferido pelo TSE em 11/09/2026" in formatted
+    assert "• Implantação de escolas de tempo integral. [1]" in formatted
+
+    summary = answer_history_summary(ans, {"pablo-marcal": marcal})
+    assert summary == "Pablo Marçal: Implantação de escolas de tempo integral."
+
+
+def test_answer_history_summary_is_empty_for_abstention() -> None:
+    ans = Answer(
+        question="Quais as propostas para o setor aeroportuário?",
+        abstain=True,
+        abstain_reason="O plano não aborda o tema.",
+    )
+    assert answer_history_summary(ans, {}) == ""
