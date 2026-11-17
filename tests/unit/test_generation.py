@@ -58,7 +58,7 @@ def test_verify_answer_exact_match_accepted() -> None:
     assert verified[0].citations[0].chunk_id == "chunk_saude_01"
 
 
-def test_verify_answer_fuzzy_match_accepted() -> None:
+def test_verify_answer_rejects_misspelled_excerpt() -> None:
     chunk_text = (
         "Investimento prioritário na reforma estrutural das escolas técnicas estaduais "
         "com laboratórios modernos."
@@ -83,11 +83,88 @@ def test_verify_answer_fuzzy_match_accepted() -> None:
 
     verified, discarded_count = verify_answer(generated, retrieved)
 
-    assert len(verified) == 1
-    assert discarded_count == 0
-    assert verified[0].citations[0].literal_excerpt == (
-        "reforma estrutural das escolas tecnicas estaduais com laboratoris"
+    assert verified == []
+    assert discarded_count == 1
+
+
+def test_verify_answer_ignores_markup_and_returns_source_span() -> None:
+    chunk_text = (
+        "Criaremos o **Programa Escola nas Férias** , oferecendo esporte, arte, música "
+        "e literatura nas escolas públicas."
     )
+    retrieved = [_make_retrieved_chunk("chunk_edu_02", chunk_text, theme="educacao")]
+    generated = GeneratedAnswer(
+        no_base=False,
+        statements=[
+            Statement(
+                text="Programa de férias com esporte e cultura nas escolas.",
+                citations=[
+                    Citation(
+                        chunk_id="chunk_edu_02",
+                        literal_excerpt="programa escola nas ferias, oferecendo esporte, arte",
+                    )
+                ],
+            )
+        ],
+    )
+
+    verified, _ = verify_answer(generated, retrieved)
+
+    assert len(verified) == 1
+    assert verified[0].citations[0].literal_excerpt == (
+        "Programa Escola nas Férias , oferecendo esporte, arte"
+    )
+
+
+def test_verify_answer_rejects_flipped_verb() -> None:
+    chunk_text = (
+        "Com o objetivo de reduzir efetivamente a carga tributária sobre a produção "
+        "e o consumo das famílias."
+    )
+    retrieved = [_make_retrieved_chunk("chunk_fiscal_01", chunk_text, theme="tributos")]
+    generated = GeneratedAnswer(
+        no_base=False,
+        statements=[
+            Statement(
+                text="Aumento da carga tributária sobre a produção.",
+                citations=[
+                    Citation(
+                        chunk_id="chunk_fiscal_01",
+                        literal_excerpt="objetivo de aumentar efetivamente a carga tributária",
+                    )
+                ],
+            )
+        ],
+    )
+
+    verified, discarded_count = verify_answer(generated, retrieved)
+
+    assert verified == []
+    assert discarded_count == 1
+
+
+def test_verify_answer_rejects_excerpt_extending_chunk() -> None:
+    chunk_text = "Ampliar o acesso à atenção primária em todas as regiões."
+    retrieved = [_make_retrieved_chunk("chunk_saude_03", chunk_text)]
+    generated = GeneratedAnswer(
+        no_base=False,
+        statements=[
+            Statement(
+                text="Privatização integral do SUS.",
+                citations=[
+                    Citation(
+                        chunk_id="chunk_saude_03",
+                        literal_excerpt=chunk_text + " e privatizar integralmente o SUS",
+                    )
+                ],
+            )
+        ],
+    )
+
+    verified, discarded_count = verify_answer(generated, retrieved)
+
+    assert verified == []
+    assert discarded_count == 1
 
 
 def test_verify_answer_rejects_missing_chunk_id() -> None:
@@ -241,7 +318,7 @@ def test_verify_answer_filters_invalid_citation_within_statement() -> None:
     assert discarded_count == 0
     assert len(verified[0].citations) == 1
     assert (
-        verified[0].citations[0].literal_excerpt == "implantação de prontuário eletrônico unificado"
+        verified[0].citations[0].literal_excerpt == "Implantação de prontuário eletrônico unificado"
     )
 
 
@@ -334,14 +411,10 @@ def test_answer_pipeline_successful_generation() -> None:
 
 
 def test_build_generation_messages_prompt_version_and_guidelines() -> None:
-    from democracia.generation.prompts import (
-        PROMPT_VERSION,
-        SYSTEM_PROMPT,
-        build_generation_messages,
-    )
+    from democracia.generation.prompts import SYSTEM_PROMPT, build_generation_messages
 
-    assert PROMPT_VERSION == "1.3.0"
     assert "NUNCA gere afirmações genéricas" in SYSTEM_PROMPT
+    assert "letra por letra" in SYSTEM_PROMPT
 
     chunk_text = "Construiremos vinte novas Unidades Básicas de Saúde integradas na região."
     fake_retrieved = [_make_retrieved_chunk("chunk_saude_01", chunk_text)]
@@ -443,8 +516,8 @@ def test_unpack_markdown_tables() -> None:
     )
     unpacked = unpack_markdown_tables(raw_table)
 
-    assert "[Família]: Programa Família Apoio a pais" in unpacked
-    assert "[Educação]: Alfabetização no 2o ano Escola em tempo integral" in unpacked
+    assert "Família: Programa Família; Educação: Alfabetização no 2o ano" in unpacked
+    assert "Família: Apoio a pais; Educação: Escola em tempo integral" in unpacked
 
     plain_text = "Texto comum sem tabelas."
     assert unpack_markdown_tables(plain_text) == plain_text
@@ -491,7 +564,7 @@ def test_filter_topic_drift() -> None:
     assert discarded == 1
 
 
-def test_verify_answer_matches_unpacked_table_column() -> None:
+def test_verify_answer_matches_table_row_but_not_mixed_rows() -> None:
     raw_table = (
         "|**Família**|**Educação**|\n"
         "|---|---|\n"
@@ -503,24 +576,31 @@ def test_verify_answer_matches_unpacked_table_column() -> None:
         no_base=False,
         statements=[
             Statement(
-                text="Alfabetização focada e ampliação do tempo integral.",
+                text="Apoio a pais combinado com escola em tempo integral.",
+                citations=[
+                    Citation(
+                        chunk_id="chunk_tbl_01",
+                        literal_excerpt="Família: Apoio a pais; Educação: Escola em tempo integral",
+                    )
+                ],
+            ),
+            Statement(
+                text="Alfabetização junto com escola integral.",
                 citations=[
                     Citation(
                         chunk_id="chunk_tbl_01",
                         literal_excerpt="Alfabetização no 2o ano Escola em tempo integral",
                     )
                 ],
-            )
+            ),
         ],
     )
 
     verified, discarded_count = verify_answer(generated, retrieved)
 
     assert len(verified) == 1
-    assert discarded_count == 0
-    assert verified[0].citations[0].literal_excerpt == (
-        "Alfabetização no 2o ano Escola em tempo integral"
-    )
+    assert verified[0].text.startswith("Apoio a pais")
+    assert discarded_count == 1
 
 
 def test_filter_topic_drift_dual_anchor_retrieval_support() -> None:
@@ -668,3 +748,142 @@ def test_answer_reports_discard_reasons() -> None:
     assert res.discard_reasons["unverified_citation"] == 1
     assert res.discard_reasons["duplicate"] == 1
     assert res.discarded_statements_count == 2
+
+
+def test_filter_unsupported_numbers() -> None:
+    from democracia.generation.verify import filter_unsupported_numbers
+
+    chunk_text = "Elevar o investimento em saneamento para 1,5% do PIB e construir vinte estações."
+    retrieved = [_make_retrieved_chunk("chunk_san_01", chunk_text, theme="saneamento")]
+    citation = Citation(chunk_id="chunk_san_01", literal_excerpt="investimento em saneamento")
+    statements = [
+        Statement(text="Investimento de 1,5% do PIB em saneamento.", citations=[citation]),
+        Statement(text="Construção de 20 estações de tratamento.", citations=[citation]),
+        Statement(text="Investimento de 1,17% do PIB em saneamento.", citations=[citation]),
+    ]
+
+    kept, discarded = filter_unsupported_numbers(statements, retrieved)
+
+    assert [s.text for s in kept] == [
+        "Investimento de 1,5% do PIB em saneamento.",
+        "Construção de 20 estações de tratamento.",
+    ]
+    assert discarded == 1
+
+
+def _single_citation_answer(
+    chunk_id: str, excerpt: str, text: str = "Afirmação."
+) -> GeneratedAnswer:
+    return GeneratedAnswer(
+        no_base=False,
+        statements=[
+            Statement(text=text, citations=[Citation(chunk_id=chunk_id, literal_excerpt=excerpt)])
+        ],
+    )
+
+
+def test_verify_answer_rejects_excerpt_cut_inside_a_word() -> None:
+    chunk_text = "Defendemos a desmilitarização da segurança pública e a meta de 1,57% do PIB."
+    retrieved = [_make_retrieved_chunk("chunk_seg_01", chunk_text, theme="seguranca")]
+
+    prefix_cut = _single_citation_answer("chunk_seg_01", "militarização da segurança pública")
+    number_cut = _single_citation_answer("chunk_seg_01", "segurança pública e a meta de 1,5")
+
+    assert verify_answer(prefix_cut, retrieved) == ([], 1)
+    assert verify_answer(number_cut, retrieved) == ([], 1)
+
+
+def test_verify_answer_rejects_excerpt_joining_table_rows() -> None:
+    raw_table = (
+        "|Medida|Posição|\n|---|---|\n|Aumentar impostos|Rejeita|\n|Reduzir gastos públicos|Apoia|"
+    )
+    retrieved = [_make_retrieved_chunk("chunk_tbl_02", raw_table, theme="tributos")]
+
+    cross_row = _single_citation_answer("chunk_tbl_02", "Rejeita reduzir gastos públicos")
+    same_row = _single_citation_answer(
+        "chunk_tbl_02", "Medida: Reduzir gastos públicos; Posição: Apoia"
+    )
+
+    assert verify_answer(cross_row, retrieved) == ([], 1)
+    verified, _ = verify_answer(same_row, retrieved)
+    assert len(verified) == 1
+
+
+def test_verify_answer_accepts_superscript_ordinals_and_list_items() -> None:
+    chunk_text = (
+        "O Brasil ocupa a 3<sup>a</sup> posição no ranking.\n"
+        "- Ampliar creches\n- Reformar escolas\n"
+        "- Combater o desmatamento\n- Ilegal ocupação de terras será punida"
+    )
+    retrieved = [_make_retrieved_chunk("chunk_edu_03", chunk_text, theme="educacao")]
+
+    def accepted(excerpt: str) -> bool:
+        return bool(verify_answer(_single_citation_answer("chunk_edu_03", excerpt), retrieved)[0])
+
+    assert accepted("O Brasil ocupa a 3ª posição no ranking")
+    assert accepted("Ampliar creches - Reformar escolas")
+    assert accepted("- Ampliar creches • Reformar escolas")
+    assert not accepted("Ampliar creches Reformar escolas")
+    assert not accepted("Combater o desmatamento ilegal ocupação de terras")
+
+
+def test_filter_unsupported_numbers_distinguishes_decimals_and_scales() -> None:
+    from democracia.generation.verify import filter_unsupported_numbers
+
+    chunk_text = (
+        "Destinar 1,5% do PIB ao saneamento, criar 10 mil vagas, construir vinte "
+        "estações e pagar R$ 1,50 por litro."
+    )
+    retrieved = [_make_retrieved_chunk("chunk_san_02", chunk_text, theme="saneamento")]
+    citation = Citation(chunk_id="chunk_san_02", literal_excerpt="Destinar 1,5% do PIB")
+
+    def kept(text: str) -> bool:
+        statement = Statement(text=text, citations=[citation])
+        return bool(filter_unsupported_numbers([statement], retrieved)[0])
+
+    assert kept("Destinar 1,5% do PIB ao saneamento.")
+    assert kept("Criar 10.000 vagas.")
+    assert kept("Criar 10 mil vagas.")
+    assert not kept("Criar 10 vagas.")
+    assert kept("Criar dez mil vagas.")
+    assert kept("Construir 20 estações.")
+    assert not kept("Destinar 15% do PIB ao saneamento.")
+    assert not kept("Criar 1000 vagas.")
+    assert not kept("Construir trinta estações.")
+    assert not kept("Pagar R$ 150 por litro.")
+
+
+def test_verify_answer_rejects_hyphen_prefix_cut_pipe_and_headerless_mixing() -> None:
+    prose = "Defendemos a não-intervenção militar em países vizinhos da América do Sul."
+    headerless = "|Aumentar impostos|Rejeitamos|\n|Reduzir gastos públicos|Apoiamos|"
+    retrieved = [
+        _make_retrieved_chunk("chunk_ext_01", prose, theme="externa"),
+        _make_retrieved_chunk("chunk_tbl_03", headerless, theme="tributos"),
+    ]
+
+    def accepted(chunk_id: str, excerpt: str) -> bool:
+        return bool(verify_answer(_single_citation_answer(chunk_id, excerpt), retrieved)[0])
+
+    assert not accepted("chunk_ext_01", "intervenção militar em países vizinhos")
+    assert accepted("chunk_ext_01", "não-intervenção militar em países vizinhos")
+    assert not accepted("chunk_tbl_03", "Rejeitamos| |Reduzir gastos públicos")
+    assert not accepted("chunk_tbl_03", "Aumentar impostos: Reduzir gastos públicos")
+    assert accepted("chunk_tbl_03", "Reduzir gastos públicos; Apoiamos")
+
+
+def test_filter_unsupported_numbers_checks_numbered_identifiers() -> None:
+    from democracia.generation.verify import filter_unsupported_numbers
+
+    chunk_text = "Duplicar a BR-163, acabar com a escala 6x1 e reforçar a vigilância da Covid."
+    retrieved = [_make_retrieved_chunk("chunk_inf_01", chunk_text, theme="infraestrutura")]
+    citation = Citation(chunk_id="chunk_inf_01", literal_excerpt="Duplicar a BR-163")
+
+    def kept(text: str) -> bool:
+        statement = Statement(text=text, citations=[citation])
+        return bool(filter_unsupported_numbers([statement], retrieved)[0])
+
+    assert kept("Duplicação da BR-163.")
+    assert kept("Fim da escala 6x1.")
+    assert kept("Vigilância da COVID-19.")
+    assert not kept("Duplicação da BR-364.")
+    assert not kept("Fim da escala 6x2.")

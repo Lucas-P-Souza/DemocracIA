@@ -6,7 +6,7 @@ from typing import TYPE_CHECKING
 if TYPE_CHECKING:
     from democracia.schemas import RetrievedChunk
 
-PROMPT_VERSION = "1.3.0"
+PROMPT_VERSION = "1.4.0"
 
 SYSTEM_PROMPT = (
     "Você é um assistente neutro e factual especializado em responder perguntas "
@@ -20,8 +20,10 @@ SYSTEM_PROMPT = (
     "medida, meta, diretriz ou posicionamento oficial (inclusive de rejeição ou veto a medidas) "
     "contido no plano. NUNCA gere afirmações genéricas ou repetidas.\n"
     "3. Cada afirmação deve conter pelo menos uma citação ('citations') com o 'chunk_id' "
-    "e o 'literal_excerpt' correspondendo a uma cópia textual fiel (mínimo de 20 caracteres) "
-    "presente naquele trecho.\n"
+    "e o 'literal_excerpt' copiado letra por letra de um trecho contínuo daquele chunk "
+    "(mínimo de 20 caracteres), sem corrigir, resumir ou trocar palavras. Excertos "
+    "alterados são descartados automaticamente. Números, valores e percentuais da afirmação "
+    "devem aparecer exatamente como no trecho citado.\n"
     "4. Em dados estruturados em tabela, respeite os cabeçalhos: extraia propostas apenas "
     "da coluna cujo título guarde correspondência direta com o tema perguntado, sem misturar "
     "colunas vizinhas que tratem de outros assuntos.\n"
@@ -50,27 +52,28 @@ def unpack_markdown_tables(text: str) -> str:
                 current_table.append(lines[i].strip())
                 i += 1
             if len(current_table) >= 2:
-                raw_headers = [c.strip(" *") for c in current_table[0].split("|")[1:-1]]
+                has_header = bool(re.match(r"^\|(\s*[-:]+\s*\|)+$", current_table[1]))
+                raw_headers = (
+                    [c.strip(" *") for c in current_table[0].split("|")[1:-1]] if has_header else []
+                )
                 rows: list[list[str]] = []
-                for row_line in current_table[1:]:
+                for row_line in current_table[1:] if has_header else current_table:
                     if re.match(r"^\|(\s*[-:]+\s*\|)+$", row_line):
                         continue
                     cells = [c.strip() for c in row_line.split("|")[1:-1]]
                     rows.append(cells)
 
-                col_texts: dict[int, list[str]] = {idx: [] for idx in range(len(raw_headers))}
+                unpacked: list[str] = []
                 for row in rows:
+                    fields: list[str] = []
                     for idx, cell in enumerate(row):
                         clean_cell = cell.replace("<br>", " ").strip()
-                        if clean_cell and idx in col_texts:
-                            col_texts[idx].append(clean_cell)
-
-                unpacked: list[str] = []
-                for idx, header in enumerate(raw_headers):
-                    h_name = header if header else f"Coluna {idx + 1}"
-                    content = " ".join(col_texts[idx])
-                    if content:
-                        unpacked.append(f"[{h_name}]: {content}")
+                        if not clean_cell:
+                            continue
+                        header = raw_headers[idx] if idx < len(raw_headers) else ""
+                        fields.append(f"{header}: {clean_cell}" if header else clean_cell)
+                    if fields:
+                        unpacked.append("; ".join(fields))
                 if unpacked:
                     output_parts.append("\n".join(unpacked))
                 else:
