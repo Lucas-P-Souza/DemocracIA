@@ -118,3 +118,27 @@ Texto de diretrizes fundamentais.
     assert len(blocks) == 2
     assert blocks[0].section_path == "Índice"
     assert blocks[1].section_path == "**COMPROMISSO COM O PROJETO DE NAÇÃO**"
+
+
+def test_sentence_headings_stay_in_body_and_headings_prefix_first_block() -> None:
+    page = PageText(
+        candidate="zema",
+        page_number=5,
+        markdown=(
+            "## Segurança Pública\n\n"
+            "###### **Classificar as facções criminosas como organizações terroristas:**\n"
+            "Medida para endurecer o combate ao crime organizado.\n\n"
+            "- Item com detalhe\n\n"
+            "Texto em prosa depois da lista."
+        ),
+        extraction_method="layout",
+        char_count=200,
+    )
+
+    blocks = structure_pages([page])
+
+    assert all(b.section_path == "Segurança Pública" for b in blocks)
+    assert blocks[0].text.startswith("Segurança Pública\n")
+    assert "Classificar as facções criminosas" in blocks[0].text
+    assert blocks[-1].block_type == "paragraph"
+    assert blocks[-1].text == "Texto em prosa depois da lista."
