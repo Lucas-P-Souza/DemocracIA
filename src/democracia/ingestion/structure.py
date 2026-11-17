@@ -19,6 +19,9 @@ def is_toc_title(title: str) -> bool:
         "indice",
         "sumariogeral",
         "indicegeral",
+        "indicetematico",
+        "indicesumario",
+        "sumarioindice",
         "tabeladeconteudo",
         "sumariodeconteudo",
     )
@@ -27,6 +30,7 @@ def is_toc_title(title: str) -> bool:
 CONTENT_HEADING_MIN_LEVEL = 4
 CONTENT_HEADING_MIN_WORDS = 7
 CONTENT_COLON_LINE_MIN_WORDS = 8
+INFERRED_HEADING_LEVEL = 7
 
 
 def _is_heuristic_heading(line: str) -> bool:
@@ -42,6 +46,7 @@ def _is_heuristic_heading(line: str) -> bool:
     ends_with_colon = (
         stripped.endswith(":")
         and len(clean) >= 4
+        and "," not in clean
         and len(clean.split()) < CONTENT_COLON_LINE_MIN_WORDS
     )
     return is_upper or ends_with_colon
@@ -60,13 +65,14 @@ class _BlockBuilder:
         self.lines: list[str] = []
         self.block_type: Literal["paragraph", "list", "table"] = "paragraph"
         self.pending_heading: str | None = None
+        self.heading_without_content = False
 
     def flush(self, page_number: int) -> None:
         text = "\n".join(self.lines).strip()
         self.lines.clear()
         if not text:
             return
-        if self.pending_heading:
+        if self.pending_heading and self.block_type != "table":
             text = f"{self.pending_heading}\n{text}"
             self.pending_heading = None
         path = " > ".join(title for _, title in self.section_stack)
@@ -79,15 +85,34 @@ class _BlockBuilder:
                 text=text,
             )
         )
+        self.heading_without_content = False
 
     def open_section(self, page_number: int, level: int, title: str) -> None:
+        """Push a heading; consecutive headings with no text between them are combined.
+
+        A title broken over several same-level heading lines ("PESSOAS COM DEFICIÊNCIA OU" +
+        "DOENÇAS RARAS") becomes one title; a deeper heading right after its parent keeps both
+        in the text of the first block.
+        """
         self.flush(page_number)
+        follows_heading = self.heading_without_content and bool(self.section_stack)
+        if follows_heading and self.section_stack[-1][0] == level:
+            _, previous = self.section_stack.pop()
+            title = f"{previous} {title}"
         if self.section_stack and is_toc_title(self.section_stack[0][1]):
             self.section_stack.clear()
         while self.section_stack and self.section_stack[-1][0] >= level:
             self.section_stack.pop()
         self.section_stack.append((level, title))
-        self.pending_heading = None if is_toc_title(title) else title
+        if is_toc_title(title):
+            self.pending_heading = None
+        elif (
+            follows_heading and self.pending_heading and not title.startswith(self.pending_heading)
+        ):
+            self.pending_heading = f"{self.pending_heading}\n{title}"
+        else:
+            self.pending_heading = title
+        self.heading_without_content = True
 
     def add_line(
         self, page_number: int, line: str, block_type: Literal["paragraph", "list", "table"]
@@ -130,7 +155,7 @@ def structure_pages(pages: list[PageText]) -> list[Block]:
             if _is_heuristic_heading(stripped):
                 title = stripped.rstrip(":").strip()
                 clean_title = title.replace("*", "").strip()
-                level = 1 if _TOP_LEVEL_PATTERN.match(clean_title) else 2
+                level = 1 if _TOP_LEVEL_PATTERN.match(clean_title) else INFERRED_HEADING_LEVEL
                 builder.open_section(page_number, level, title)
                 continue
 

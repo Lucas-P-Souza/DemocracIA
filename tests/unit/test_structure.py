@@ -142,3 +142,53 @@ def test_sentence_headings_stay_in_body_and_headings_prefix_first_block() -> Non
     assert "Classificar as facções criminosas" in blocks[0].text
     assert blocks[-1].block_type == "paragraph"
     assert blocks[-1].text == "Texto em prosa depois da lista."
+
+
+def _page(markdown: str, page_number: int = 1) -> PageText:
+    return PageText(
+        candidate="c",
+        page_number=page_number,
+        markdown=markdown,
+        extraction_method="layout",
+        char_count=len(markdown),
+    )
+
+
+def test_consecutive_same_level_headings_are_combined() -> None:
+    blocks = structure_pages(
+        [_page("## PESSOAS COM DEFICIÊNCIA OU\n## DOENÇAS RARAS\nAmpliar o diagnóstico precoce.")]
+    )
+
+    assert blocks[0].section_path == "PESSOAS COM DEFICIÊNCIA OU DOENÇAS RARAS"
+    assert blocks[0].text.startswith("PESSOAS COM DEFICIÊNCIA OU DOENÇAS RARAS\n")
+
+
+def test_heading_is_not_prefixed_to_tables_and_waits_for_text() -> None:
+    blocks = structure_pages(
+        [
+            _page(
+                "## Metas Fiscais\n| Ano | Meta |\n|---|---|\n| 2027 | 0,5% |\n\nTexto explicativo."
+            )
+        ]
+    )
+
+    assert blocks[0].block_type == "table"
+    assert blocks[0].text.startswith("| Ano")
+    assert blocks[1].text == "Metas Fiscais\nTexto explicativo."
+
+
+def test_heading_after_table_is_not_merged_with_previous_heading() -> None:
+    blocks = structure_pages(
+        [_page("## Saúde\n| A | B |\n|---|---|\n| 1 | 2 |\n\n## Educação\nCreches.")]
+    )
+
+    assert blocks[-1].section_path == "Educação"
+
+
+def test_inferred_headings_do_not_become_parents_of_markdown_headings() -> None:
+    blocks = structure_pages(
+        [_page("## Saúde\nNa saúde, a prioridade será:\nFilas menores.\n\n## Educação\nCreches.")]
+    )
+
+    assert blocks[-1].section_path == "Educação"
+    assert all("prioridade será" not in b.section_path for b in blocks)

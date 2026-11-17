@@ -291,3 +291,11 @@ def test_table_of_contents_filter_only_matches_top_level_toc() -> None:
     assert _is_table_of_contents(chunk("**SUMÁRIO**"))
     assert _is_table_of_contents(chunk("Índice > Capítulo 1"))
     assert not _is_table_of_contents(chunk("TEMA 25 SAÚDE > Sumário executivo"))
+
+
+def test_table_of_contents_filter_matches_thematic_index() -> None:
+    from democracia.ingestion.structure import is_toc_title
+
+    assert is_toc_title("**ÍNDICE TEMÁTICO**")
+    assert is_toc_title("ÍNDICE Sumário")
+    assert not is_toc_title("Sumário executivo")

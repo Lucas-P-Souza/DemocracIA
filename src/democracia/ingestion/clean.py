@@ -11,12 +11,13 @@ _PICTURE_TEXT_RE = re.compile(
 )
 _PAGE_NUMBER_RE = re.compile(r"(?:p[áa]g(?:ina)?\.?\s*)?\d{1,4}(?:\s*/\s*\d{1,4})?", re.IGNORECASE)
 _WORD_RE = re.compile(rf"[{_LETTERS}]+")
+_SCALE_ABBREVIATIONS = frozenset({"mil", "tri"})
 _VOWELS = frozenset("aeiouáéíóúâêôãõàAEIOUÁÉÍÓÚÂÊÔÃÕÀ")
 
 
 def normalize_unicode(text: str) -> str:
     text = unicodedata.normalize("NFKC", text)
-    return re.sub(r"[\xa0 -   　]", " ", text)
+    return re.sub(r"[\xa0\u2002-\u200a\u202f\u205f\u3000]", " ", text)
 
 
 def inline_hyphenated_words(texts: list[str]) -> frozenset[str]:
@@ -73,25 +74,39 @@ def collapse_whitespace(text: str) -> str:
 
 
 def is_readable_text(text: str, min_words: int = 4, min_ratio: float = 0.6) -> bool:
-    """Heuristic check that OCR or picture text is language rather than recognition noise."""
-    tokens = [t for t in re.split(r"\s+", text) if len(t) >= 2]
-    if not tokens:
+    """Heuristic check that OCR or picture text is language rather than recognition noise.
+
+    Numeric and currency tokens are neutral, so figure-heavy tables ("R$ 973 bi") are kept
+    as long as their labels are real words.
+    """
+    tokens = [t.strip(".,;:!?()\"'") for t in re.split(r"\s+", text)]
+    textual = [
+        t
+        for t in tokens
+        if len(t) >= 3 and not re.search(r"\d|R\$|%", t) and t.lower() not in _SCALE_ABBREVIATIONS
+    ]
+    if not textual:
         return False
     wordlike = [
         t
-        for t in tokens
-        if (match := _WORD_RE.fullmatch(t.strip(".,;:!?()\"'")))
+        for t in textual
+        if (match := _WORD_RE.fullmatch(t))
         and len(match.group()) >= 3
         and any(c in _VOWELS for c in match.group())
     ]
-    return len(wordlike) >= min_words and len(wordlike) / len(tokens) >= min_ratio
+    return len(wordlike) >= min_words and len(wordlike) / len(textual) >= min_ratio
 
 
 def unwrap_picture_text(text: str) -> str:
-    """Keep readable text found inside pictures and drop extractor markers and noise."""
+    """Keep readable text found inside pictures and drop extractor markers and noise.
+
+    Picture text is flattened to plain lines: cell pipes from detected pseudo-tables and
+    hard breaks inside a line are turned into spaces.
+    """
 
     def _replace(match: re.Match[str]) -> str:
-        inner = re.sub(r"<br\s*/?>", "\n", match.group(1))
+        inner = re.sub(r"<br\s*/?>", " ", match.group(1))
+        inner = inner.replace("|", " ")
         return f"\n{inner.strip()}\n" if is_readable_text(inner) else "\n"
 
     return _PICTURE_TEXT_RE.sub(_replace, text)

@@ -4,6 +4,7 @@ from functools import lru_cache
 
 from transformers import AutoTokenizer
 
+from democracia.ingestion.clean import is_readable_text
 from democracia.schemas import Block, Candidate, Chunk
 from democracia.settings import settings
 
@@ -14,6 +15,7 @@ def _get_tokenizer():
 
 
 MIN_CHUNK_TEXT_TOKENS = 35
+MIN_TABLE_ALNUM_CHARS = 6
 
 
 def _generate_chunk_id(slug: str, start_page: int, section_path: str, text: str) -> str:
@@ -293,8 +295,15 @@ def chunk_blocks(blocks: list[Block], candidate: Candidate) -> list[Chunk]:
 
     flush_group()
 
-    final_chunks = _merge_small_chunks(chunks, candidate)
+    final_chunks = [c for c in _merge_small_chunks(chunks, candidate) if _has_content(c)]
     return _deduplicate_ids(final_chunks)
+
+
+def _has_content(chunk: Chunk) -> bool:
+    """Drop OCR noise and empty pseudo-tables that carry no searchable language."""
+    if chunk.chunk_type == "table":
+        return sum(c.isalnum() for c in chunk.text) >= MIN_TABLE_ALNUM_CHARS
+    return is_readable_text(chunk.text, min_words=3, min_ratio=0.5)
 
 
 def _merge_small_chunks(chunks: list[Chunk], candidate: Candidate) -> list[Chunk]:

@@ -136,3 +136,21 @@ def test_chunk_ids_do_not_depend_on_position() -> None:
     after = chunk_blocks([seguranca, saude, educacao], _candidate())
 
     assert {c.chunk_id for c in before} <= {c.chunk_id for c in after}
+
+
+def test_chunk_blocks_drops_noise_and_suffixes_only_repeated_ids() -> None:
+    repeated = "Fortalecer a atenção primária em todos os municípios brasileiros."
+    blocks = [
+        _block(repeated),
+        _block("é RD\nA ad", section="Capa"),
+        _block("| |\n|---|\n| a |", "table", section="Imagem"),
+        _block(repeated, section="Educação"),
+        _block(repeated, section="Saúde"),
+    ]
+
+    chunks = chunk_blocks(blocks, _candidate())
+    ids = [c.chunk_id for c in chunks]
+
+    assert all(c.section_path not in ("Capa", "Imagem") for c in chunks)
+    assert len(ids) == len(set(ids))
+    assert sum("_" in chunk_id for chunk_id in ids) == 1

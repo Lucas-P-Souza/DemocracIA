@@ -94,3 +94,10 @@ def test_unwrap_picture_text_keeps_readable_text_and_drops_noise() -> None:
     assert "Metas para ampliar o atendimento" in unwrap_picture_text(readable)
     assert "picture text" not in unwrap_picture_text(readable)
     assert unwrap_picture_text(noise).strip() == ""
+
+
+def test_is_readable_text_keeps_figure_tables_and_rejects_noise() -> None:
+    from democracia.ingestion.clean import is_readable_text
+
+    assert is_readable_text("Desindexação previdenciária e BPC R$ 455 bi Total da PEC R$ 973 bi")
+    assert not is_readable_text("é RD A ad 4 p sare")
