@@ -232,3 +232,13 @@ def test_build_comparisons_rebuilds_when_theme_question_changes(comparator_env: 
 def test_build_comparisons_rejects_unknown_or_excluded_theme(comparator_env: Path) -> None:
     with pytest.raises(ValueError):
         build_comparisons(theme_id="others", client=FakeLLMClient())
+
+
+def test_build_comparisons_uses_the_comparator_model_by_default(comparator_env: Path) -> None:
+    from democracia.settings import settings
+
+    fake = FakeLLMClient(responses=[_lula_answer()])
+    with patch("democracia.comparator.build.get_llm_client", return_value=fake) as factory:
+        build_comparisons(embedder=_ConstantEmbedder(), reranker=object())  # type: ignore[arg-type]
+
+    factory.assert_called_once_with(component="comparator", model=settings.comparator_model)

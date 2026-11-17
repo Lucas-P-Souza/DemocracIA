@@ -169,7 +169,7 @@ def build_comparisons(
     candidates = load_candidates()
     fingerprint = index_fingerprint()
 
-    llm = client or get_llm_client(component="comparator")
+    llm = client or get_llm_client(component="comparator", model=settings.comparator_model)
     model_name = getattr(llm, "model", settings.llm_model)
     own_embedder = embedder is None
     own_reranker = reranker is None
