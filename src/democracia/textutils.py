@@ -5,7 +5,7 @@ FOOTNOTE_TAG_RE = re.compile(r"<sup>\s*\d{1,3}\s*</sup>", re.IGNORECASE)
 INLINE_TAG_RE = re.compile(r"</?(?:sup|sub|b|i|em|strong|span|u)\b[^<>]{0,40}>", re.IGNORECASE)
 BLOCK_TAG_RE = re.compile(r"<!--.*?-->|</?[a-zA-Z][a-zA-Z0-9]*\b[^<>]{0,80}>", re.DOTALL)
 _LINE_BREAK_HYPHEN_RE = re.compile(r"-[ \t]*\n[ \t]*(?=[^\W\d_])")
-_BULLET_RE = re.compile(r"(?m)(?:^|(?<=\s))[-\u2022\u2013\u2014*+](?=[ \t])")
+_BULLET_RE = re.compile(r"(?m)(?:^|(?<=\s))[-\u2022\u2013\u2014*+](?=\s)")
 BULLET = "\u2022"
 _CHAR_MAP = {
     "\u201c": '"',

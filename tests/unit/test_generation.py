@@ -843,7 +843,7 @@ def test_filter_unsupported_numbers_distinguishes_decimals_and_scales() -> None:
 
     assert kept("Destinar 1,5% do PIB ao saneamento.")
     assert kept("Criar 10.000 vagas.")
-    assert kept("Combate à COVID-19 com 10 mil vagas.")
+    assert kept("Criar 10 mil vagas.")
     assert not kept("Criar 10 vagas.")
     assert kept("Criar dez mil vagas.")
     assert kept("Construir 20 estações.")
@@ -869,3 +869,21 @@ def test_verify_answer_rejects_hyphen_prefix_cut_pipe_and_headerless_mixing() ->
     assert not accepted("chunk_tbl_03", "Rejeitamos| |Reduzir gastos públicos")
     assert not accepted("chunk_tbl_03", "Aumentar impostos: Reduzir gastos públicos")
     assert accepted("chunk_tbl_03", "Reduzir gastos públicos; Apoiamos")
+
+
+def test_filter_unsupported_numbers_checks_numbered_identifiers() -> None:
+    from democracia.generation.verify import filter_unsupported_numbers
+
+    chunk_text = "Duplicar a BR-163, acabar com a escala 6x1 e reforçar a vigilância da Covid."
+    retrieved = [_make_retrieved_chunk("chunk_inf_01", chunk_text, theme="infraestrutura")]
+    citation = Citation(chunk_id="chunk_inf_01", literal_excerpt="Duplicar a BR-163")
+
+    def kept(text: str) -> bool:
+        statement = Statement(text=text, citations=[citation])
+        return bool(filter_unsupported_numbers([statement], retrieved)[0])
+
+    assert kept("Duplicação da BR-163.")
+    assert kept("Fim da escala 6x1.")
+    assert kept("Vigilância da COVID-19.")
+    assert not kept("Duplicação da BR-364.")
+    assert not kept("Fim da escala 6x2.")

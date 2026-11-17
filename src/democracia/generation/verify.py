@@ -21,6 +21,7 @@ MIN_EXCERPT_LENGTH = 20
 EDGE_PUNCTUATION = " .,;:!?\"'-\u2022"
 
 _CHUNK_ID_RE = re.compile(r"\b[0-9a-f]{16}(?:_\d+)?\b")
+_IDENTIFIER_RE = re.compile(r"(?<![a-z0-9])(?:[a-z]+-?\d+[a-z0-9]*|\d+x\d+)(?![a-z0-9])")
 _SCALES = {
     "mil": Decimal(1_000),
     "milhao": Decimal(1_000_000),
@@ -212,19 +213,59 @@ def _numbers(text: str) -> set[Decimal]:
     return found
 
 
+def _identifiers(text: str) -> set[str]:
+    normalized = normalize_with_offsets(_CHUNK_ID_RE.sub(" ", text))[0]
+    return set(_IDENTIFIER_RE.findall(normalized))
+
+
+def _identifier_prefix(identifier: str) -> str:
+    return re.match(r"[a-z]*", identifier).group()  # type: ignore[union-attr]
+
+
+def _identifier_supported(identifier: str, chunk_ids: set[str], chunk_words: set[str]) -> bool:
+    """An identifier ("BR-163", "6x1") must appear as is; a source naming only the bare word
+    ("Covid") supports a qualified form ("COVID-19") unless it uses another qualifier."""
+    if identifier in chunk_ids:
+        return True
+    prefix = _identifier_prefix(identifier)
+    return (
+        bool(prefix)
+        and prefix in chunk_words
+        and all(_identifier_prefix(other) != prefix for other in chunk_ids)
+    )
+
+
 def filter_unsupported_numbers(
     statements: list[Statement],
     retrieved: list[RetrievedChunk],
 ) -> tuple[list[Statement], int]:
-    """Drop statements stating quantities that appear in none of the chunks they cite."""
-    chunk_numbers = {item.chunk.chunk_id: _numbers(item.chunk.text) for item in retrieved}
+    """Drop statements stating quantities or numbered identifiers absent from the cited chunks."""
+    evidence = {
+        item.chunk.chunk_id: (
+            _numbers(item.chunk.text),
+            _identifiers(item.chunk.text),
+            set(re.findall(r"[a-z]+", normalize_with_offsets(item.chunk.text)[0])),
+        )
+        for item in retrieved
+    }
     kept: list[Statement] = []
     discarded = 0
     for statement in statements:
-        available: set[Decimal] = set()
+        numbers: set[Decimal] = set()
+        identifiers: set[str] = set()
+        words: set[str] = set()
         for citation in statement.citations:
-            available |= chunk_numbers.get(citation.chunk_id, set())
-        if _numbers(statement.text) <= available:
+            chunk_numbers, chunk_ids, chunk_words = evidence.get(
+                citation.chunk_id, (set(), set(), set())
+            )
+            numbers |= chunk_numbers
+            identifiers |= chunk_ids
+            words |= chunk_words
+        supported = _numbers(statement.text) <= numbers and all(
+            _identifier_supported(identifier, identifiers, words)
+            for identifier in _identifiers(statement.text)
+        )
+        if supported:
             kept.append(statement)
         else:
             discarded += 1
