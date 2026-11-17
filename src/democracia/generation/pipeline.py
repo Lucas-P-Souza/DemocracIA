@@ -4,6 +4,7 @@ import json
 import logging
 import re
 import unicodedata
+from collections import Counter
 from collections.abc import Sequence
 from functools import lru_cache
 from typing import Any
@@ -16,7 +17,7 @@ from democracia.generation.prompts import build_generation_messages
 from democracia.generation.verify import filter_topic_drift, verify_answer
 from democracia.retrieval.gate import passes_gate
 from democracia.retrieval.search import search
-from democracia.schemas import Answer, GeneratedAnswer, RetrievedChunk, Statement
+from democracia.schemas import Answer, DiscardReason, GeneratedAnswer, RetrievedChunk, Statement
 from democracia.settings import settings
 
 logger = logging.getLogger(__name__)
@@ -190,7 +191,7 @@ def answer(
     cand_metadata_list = _load_candidates_metadata()
     cand_meta = {c.get("slug"): c for c in cand_metadata_list if "slug" in c}
     all_verified: list[Statement] = []
-    total_discarded = 0
+    discard_reasons: Counter[DiscardReason] = Counter()
     all_sources: list[RetrievedChunk] = []
 
     for cand, _score, chunks in scored_eligible:
@@ -223,10 +224,11 @@ def answer(
         if not parsed or parsed.no_base or not parsed.statements:
             continue
 
-        verified, discarded = verify_answer(parsed, chunks)
+        verified, unverified_count = verify_answer(parsed, chunks)
+        discard_reasons["unverified_citation"] += unverified_count
         if embedder is not None and verified:
-            verified, drift_discarded = filter_topic_drift(verified, question, embedder)
-            discarded += drift_discarded
+            verified, drift_count = filter_topic_drift(verified, question, embedder)
+            discard_reasons["topic_drift"] += drift_count
 
         unique_verified: list[Statement] = []
         seen_cand_keys: set[str] = set()
@@ -236,12 +238,12 @@ def answer(
             if cand_metadata_list and _is_cross_candidate_attribution(
                 v.text, cand, cand_metadata_list
             ):
-                discarded += 1
+                discard_reasons["cross_attribution"] += 1
                 continue
             v.text = _clean_statement_text(v.text)
             key = _statement_dedup_key(v.text)
             if key in seen_cand_keys:
-                discarded += 1
+                discard_reasons["duplicate"] += 1
                 continue
             seen_cand_keys.add(key)
             unique_verified.append(v)
@@ -253,7 +255,6 @@ def answer(
             }
             used_chunks = [c for c in chunks if c.chunk.chunk_id in cited_chunk_ids]
             all_sources.extend(used_chunks if used_chunks else chunks)
-        total_discarded += discarded
 
     if not all_verified:
         return Answer(
@@ -264,7 +265,8 @@ def answer(
                 "para sustentar afirmações verificáveis com citações literais."
             ),
             verified_statements=[],
-            discarded_statements_count=total_discarded,
+            discarded_statements_count=discard_reasons.total(),
+            discard_reasons=dict(discard_reasons),
             sources=all_sources,
         )
 
@@ -273,6 +275,7 @@ def answer(
         abstain=False,
         abstain_reason=None,
         verified_statements=all_verified,
-        discarded_statements_count=total_discarded,
+        discarded_statements_count=discard_reasons.total(),
+        discard_reasons=dict(discard_reasons),
         sources=all_sources,
     )
