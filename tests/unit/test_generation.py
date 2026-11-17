@@ -460,6 +460,29 @@ def test_detect_mentioned_candidates() -> None:
         assert detected_none == []
 
 
+def test_resolve_candidates_orders_by_ballot_name() -> None:
+    from unittest.mock import patch
+
+    from democracia.generation.pipeline import _resolve_candidates
+
+    fake_metadata = [
+        {"slug": "lula", "ballot_name": "Lula"},
+        {"slug": "flavio-bolsonaro", "ballot_name": "Flávio Bolsonaro"},
+        {"slug": "zema", "ballot_name": "Romeu Zema"},
+        {"slug": "augusto-cury", "ballot_name": "Escritor Augusto Cury"},
+    ]
+
+    with patch(
+        "democracia.generation.pipeline._load_candidates_metadata", return_value=fake_metadata
+    ):
+        assert _resolve_candidates(None) == ["augusto-cury", "flavio-bolsonaro", "lula", "zema"]
+        assert _resolve_candidates(["zema", "lula", "flavio-bolsonaro"]) == [
+            "flavio-bolsonaro",
+            "lula",
+            "zema",
+        ]
+
+
 def test_answer_processes_all_eligible_candidates() -> None:
     from unittest.mock import patch
 

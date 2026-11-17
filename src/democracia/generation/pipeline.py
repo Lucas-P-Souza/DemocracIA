@@ -96,12 +96,15 @@ def _load_candidates_metadata() -> list[dict[str, Any]]:
 
 
 def _resolve_candidates(candidates: Sequence[str] | None) -> list[str]:
-    if candidates:
-        return list(candidates)
+    # Ballot-name order keeps any single candidate from always leading multi-candidate answers.
     metadata = _load_candidates_metadata()
-    if metadata:
-        return [c["slug"] for c in metadata if "slug" in c]
-    return []
+    display_names: dict[str, str] = {
+        c["slug"]: str(c.get("ballot_name") or c.get("name") or c["slug"])
+        for c in metadata
+        if "slug" in c
+    }
+    slugs: list[str] = list(dict.fromkeys(candidates)) if candidates else list(display_names)
+    return sorted(slugs, key=lambda slug: (_normalize_token(display_names.get(slug) or slug), slug))
 
 
 def _detect_mentioned_candidates(
@@ -143,7 +146,8 @@ def _detect_mentioned_candidates(
                 matched.append(slug)
                 break
 
-    return matched
+    matched_set = set(matched)
+    return [slug for slug in available_candidates if slug in matched_set]
 
 
 def _abstain_code(model_outcomes: Counter[str]) -> AbstainCode:
