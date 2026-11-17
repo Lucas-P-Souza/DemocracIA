@@ -17,6 +17,10 @@ logger = logging.getLogger(__name__)
 T = TypeVar("T", bound=BaseModel)
 
 
+class LLMUnavailableError(RuntimeError):
+    """The LLM backend could not be reached or failed to produce a response."""
+
+
 class LLMClient(Protocol):
     def generate(
         self,
@@ -68,7 +72,7 @@ class OllamaClient:
                 logger.warning("Ollama request attempt %d failed: %s", attempt + 1, e)
                 time.sleep(1.0)
 
-        raise RuntimeError(
+        raise LLMUnavailableError(
             f"Ollama generation failed for model '{self.model}'. Verify that the server is running."
         ) from last_error
 
@@ -87,7 +91,7 @@ class GeminiClient:
 
                 self._client = genai.Client()
             except Exception as e:
-                raise RuntimeError(
+                raise LLMUnavailableError(
                     "Google GenAI client could not be initialized. "
                     "Ensure GEMINI_API_KEY is configured."
                 ) from e
@@ -142,7 +146,7 @@ class GeminiClient:
                 return text
             except Exception as e:
                 if attempt == 3:
-                    raise RuntimeError(f"Gemini API call failed after retries: {e}") from e
+                    raise LLMUnavailableError(f"Gemini API call failed after retries: {e}") from e
                 time.sleep(backoff)
                 backoff *= 2.0
 

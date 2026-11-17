@@ -8,12 +8,17 @@ from democracia.app.helpers import (
     format_answer_markdown,
     load_candidates,
 )
-from democracia.generation.llm_client import get_llm_client
+from democracia.generation.llm_client import LLMUnavailableError, get_llm_client
 from democracia.generation.pipeline import answer
 from democracia.generation.query_rewrite import rewrite_query
 from democracia.indexing.embed import Embedder
 from democracia.retrieval.rerank import Reranker
 from democracia.settings import settings
+
+LLM_UNAVAILABLE_MESSAGE = (
+    "O modelo de linguagem está indisponível no momento. "
+    "Verifique se o Ollama está em execução e tente novamente."
+)
 
 
 @st.cache_resource
@@ -64,7 +69,7 @@ def main() -> None:
         with st.chat_message(msg["role"]):
             st.markdown(msg["content"])
             if msg.get("sources"):
-                with st.expander("Fontes documentais comprovadas"):
+                with st.expander("Trechos citados dos planos"):
                     for src in msg["sources"]:
                         st.markdown(
                             f"**{src['label']}** — Página {src['page']} "
@@ -88,7 +93,11 @@ def main() -> None:
         ]
 
         llm_client = get_llm_client(component="chatbot")
-        rewritten_query = rewrite_query(user_query, chat_history, client=llm_client)
+        try:
+            rewritten_query = rewrite_query(user_query, chat_history, client=llm_client)
+        except LLMUnavailableError:
+            st.error(LLM_UNAVAILABLE_MESSAGE)
+            return
 
         if rewritten_query != user_query:
             with st.expander("Detalhes Técnicos: Consulta Reescrita"):
@@ -96,24 +105,28 @@ def main() -> None:
                 st.write(f"**Consulta contextualizada:** {rewritten_query}")
 
         with st.chat_message("assistant"):
-            with st.spinner("Buscando trechos oficiais e verificando guardrails..."):
+            with st.spinner("Buscando trechos nos planos e conferindo as citações..."):
                 embedder = get_embedder()
                 reranker = get_reranker()
 
-                result = answer(
-                    question=rewritten_query,
-                    candidates=selected_candidates,
-                    client=llm_client,
-                    embedder=embedder,
-                    reranker=reranker,
-                )
+                try:
+                    result = answer(
+                        question=rewritten_query,
+                        candidates=selected_candidates,
+                        client=llm_client,
+                        embedder=embedder,
+                        reranker=reranker,
+                    )
+                except LLMUnavailableError:
+                    st.error(LLM_UNAVAILABLE_MESSAGE)
+                    return
 
                 formatted_text = format_answer_markdown(result, candidates_by_slug)
                 st.markdown(formatted_text)
 
                 sources_payload: list[dict[str, object]] = []
                 if result.sources and not result.abstain:
-                    with st.expander("Fontes documentais comprovadas"):
+                    with st.expander("Trechos citados dos planos"):
                         seen_chunks: set[str] = set()
                         for s in result.sources:
                             cid = s.chunk.chunk_id

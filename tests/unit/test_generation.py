@@ -969,16 +969,19 @@ def test_rewrite_query_uses_history() -> None:
     assert "Criação do Ministério da Segurança Pública" in client.calls[0][0]["content"]
 
 
-def test_rewrite_query_falls_back_on_client_error() -> None:
+def test_rewrite_query_propagates_unavailable_llm() -> None:
+    import pytest
+
+    from democracia.generation.llm_client import LLMUnavailableError
     from democracia.generation.query_rewrite import rewrite_query
 
     class FailingClient:
         def generate(self, *args: object, **kwargs: object) -> str:
-            raise RuntimeError("Ollama generation failed")
+            raise LLMUnavailableError("Ollama generation failed")
 
     history = [{"role": "user", "content": "O que os planos dizem sobre o SUS?"}]
-    result = rewrite_query("E sobre vacinação?", history=history, client=FailingClient())
-    assert result == "E sobre vacinação?"
+    with pytest.raises(LLMUnavailableError):
+        rewrite_query("E sobre vacinação?", history=history, client=FailingClient())
 
 
 def test_rewrite_query_rejects_invalid_outputs() -> None:

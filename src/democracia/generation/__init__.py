@@ -2,6 +2,7 @@ from democracia.generation.llm_client import (
     FakeLLMClient,
     GeminiClient,
     LLMClient,
+    LLMUnavailableError,
     OllamaClient,
     get_llm_client,
 )
@@ -18,6 +19,7 @@ __all__ = [
     "filter_unsupported_numbers",
     "verify_answer",
     "LLMClient",
+    "LLMUnavailableError",
     "OllamaClient",
     "GeminiClient",
     "FakeLLMClient",

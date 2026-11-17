@@ -70,19 +70,18 @@ def rewrite_query(
     history: Sequence[Mapping[str, str]],
     client: LLMClient | None = None,
 ) -> str:
-    """Rewrite a follow-up into a standalone question; falls back to the original question."""
+    """Rewrite a follow-up into a standalone question.
+
+    Falls back to the original question when the model output is not a usable query.
+    LLM backend failures propagate: the answer step would fail on the same backend.
+    """
     original = question.strip()
     history_str = _format_history(history)
     if not history_str or client is None:
         return original
 
     prompt = REWRITE_PROMPT.format(history_str=history_str, question=original)
-    try:
-        response = client.generate([{"role": "user", "content": prompt}], temperature=0.0)
-    except RuntimeError as exc:
-        logger.warning("Query rewrite failed, using the original question: %s", exc)
-        return original
-
+    response = client.generate([{"role": "user", "content": prompt}], temperature=0.0)
     rewritten = response.strip().strip(_QUOTE_CHARS).strip()
     if not is_valid_rewrite(rewritten):
         logger.info("Discarding query rewrite output: %r", response[:MAX_REWRITE_CHARS])
