@@ -1,7 +1,11 @@
+import logging
+
 from democracia.indexing.bm25 import query_bm25
 from democracia.indexing.store import get_chunks_by_ids, query_dense
 from democracia.schemas import Chunk, RetrievedChunk
 from democracia.settings import settings
+
+logger = logging.getLogger(__name__)
 
 
 def retrieve(
@@ -50,7 +54,16 @@ def retrieve(
         chunks_dict = {c["id"]: c for c in chunks_data}
 
         retrieved_chunks: list[RetrievedChunk] = []
+        missing = [chunk_id for chunk_id in sorted_ids if chunk_id not in chunks_dict]
+        if missing:
+            logger.warning(
+                "Skipping %d chunk IDs for '%s' absent from the vector store; reindex needed.",
+                len(missing),
+                candidate,
+            )
         for chunk_id in sorted_ids:
+            if chunk_id not in chunks_dict:
+                continue
             c_data = chunks_dict[chunk_id]
             meta = c_data["metadata"]
 

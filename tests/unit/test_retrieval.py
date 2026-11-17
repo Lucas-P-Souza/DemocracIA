@@ -269,3 +269,78 @@ def test_calibrate_gate_ties_prefer_lowest_threshold() -> None:
 def test_calibrate_gate_rejects_empty_scores() -> None:
     with pytest.raises(ValueError):
         calibrate_gate([], [])
+
+
+def test_table_of_contents_filter_only_matches_top_level_toc() -> None:
+    from democracia.retrieval.search import _is_table_of_contents
+    from democracia.schemas import Chunk
+
+    def chunk(path: str) -> Chunk:
+        return Chunk(
+            chunk_id="c1",
+            candidate="ronaldo-caiado",
+            party="UNIÃO",
+            start_page=75,
+            end_page=75,
+            section_path=path,
+            chunk_type="text",
+            text="Fortalecer o SUS e reduzir as filas.",
+            token_count=10,
+        )
+
+    assert _is_table_of_contents(chunk("**SUMÁRIO**"))
+    assert _is_table_of_contents(chunk("Índice > Capítulo 1"))
+    assert not _is_table_of_contents(chunk("TEMA 25 SAÚDE > Sumário executivo"))
+
+
+def test_table_of_contents_filter_matches_thematic_index() -> None:
+    from democracia.ingestion.structure import is_toc_title
+
+    assert is_toc_title("**ÍNDICE TEMÁTICO**")
+    assert is_toc_title("ÍNDICE Sumário")
+    assert not is_toc_title("Sumário executivo")
+
+
+def test_table_of_contents_filter_detects_page_entries_by_content() -> None:
+    from democracia.retrieval.search import _is_table_of_contents
+    from democracia.schemas import Chunk
+
+    def chunk(text: str) -> Chunk:
+        return Chunk(
+            chunk_id="c2",
+            candidate="flavio-bolsonaro",
+            party="PL",
+            start_page=5,
+            end_page=5,
+            section_path="**SAÚDE**",
+            chunk_type="text",
+            text=text,
+            token_count=10,
+        )
+
+    assert _is_table_of_contents(chunk("INSS sem fila ........ 26\nMais médicos ........ 31"))
+    assert _is_table_of_contents(chunk("|SEGURANÇA PÚBLICA|05|\n|EDUCAÇÃO|12|"))
+    assert not _is_table_of_contents(chunk("Zerar a fila do INSS em 12 meses.\nAmpliar o SUS."))
+
+
+def test_table_of_contents_filter_detects_entries_inside_table_rows() -> None:
+    from democracia.retrieval.search import _is_table_of_contents
+    from democracia.schemas import Chunk
+
+    text = (
+        "|Armazenamento de safras .......................... 31, 53|\n|---|\n"
+        "|INSS gestão profissional ........................ 26|"
+    )
+    chunk = Chunk(
+        chunk_id="c3",
+        candidate="flavio-bolsonaro",
+        party="PL",
+        start_page=5,
+        end_page=5,
+        section_path="**AGRO**",
+        chunk_type="table",
+        text=text,
+        token_count=10,
+    )
+
+    assert _is_table_of_contents(chunk)

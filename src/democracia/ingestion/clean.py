@@ -4,28 +4,67 @@ from collections import Counter
 
 from democracia.schemas import PageText
 
+_LETTERS = "a-zA-ZáéíóúâêôãõçàÁÉÍÓÚÂÊÔÃÕÇÀ"
+_PICTURE_TEXT_RE = re.compile(
+    r"<!--\s*Start of picture text\s*-->(.*?)<!--\s*End of picture text\s*-->",
+    re.DOTALL | re.IGNORECASE,
+)
+_PAGE_NUMBER_RE = re.compile(r"(?:p[áa]g(?:ina)?\.?\s*)?\d{1,4}(?:\s*/\s*\d{1,4})?", re.IGNORECASE)
+_WORD_RE = re.compile(rf"[{_LETTERS}]+")
+_SCALE_ABBREVIATIONS = frozenset({"mil", "tri"})
+_VOWELS = frozenset("aeiouáéíóúâêôãõàAEIOUÁÉÍÓÚÂÊÔÃÕÀ")
+
 
 def normalize_unicode(text: str) -> str:
     text = unicodedata.normalize("NFKC", text)
     return re.sub(r"[\xa0\u2002-\u200a\u202f\u205f\u3000]", " ", text)
 
 
-def dehyphenate(text: str) -> str:
+def inline_hyphenated_words(texts: list[str]) -> frozenset[str]:
+    """Collect lowercase hyphenated words that appear within a line somewhere in the document."""
+    pattern = re.compile(rf"(?<![{_LETTERS}-])[{_LETTERS}]+(?:-[{_LETTERS}]+)+(?![{_LETTERS}-])")
+    return frozenset(m.group().lower() for text in texts for m in pattern.finditer(text))
+
+
+def dehyphenate(text: str, keep: frozenset[str] = frozenset()) -> str:
+    """Join words split across lines unless the hyphenated form is used inline elsewhere.
+
+    Line-end hyphens are ambiguous between syllable breaks ("educa-ção") and real compounds
+    or enclitics ("salário-mínimo", "tornou-se"); the document's own inline usage decides.
+    """
+
+    def _join(match: re.Match[str]) -> str:
+        head, tail = match.group(1), match.group(2)
+        if f"{head}-{tail}".lower() in keep:
+            return f"{head}-{tail}"
+        return f"{head}{tail}"
+
     return re.sub(
-        r"([a-zA-ZáéíóúâêôãõçÁÉÍÓÚÂÊÔÃÕÇ])-\s*\n\s*([a-záéíóúâêôãõç])",
-        r"\1\2",
+        rf"([{_LETTERS}]+)-[ \t]*\n\s*([a-záéíóúâêôãõç][{_LETTERS}]*)",
+        _join,
         text,
     )
 
 
+_SHORT_WORDS = frozenset("e o a é à ou em de da do no na os as ao se um me te lo la já só".split())
+
+
 def repair_ligatures(text: str) -> str:
-    """Repair words fractured by intra-word bold or italic formatting or font ligatures."""
-    pattern = (
-        r"([a-zA-ZáéíóúâêôãõçÁÉÍÓÚÂÊÔÃÕÇ])\*{1,2}\s*"
-        r"([a-zA-ZáéíóúâêôãõçÁÉÍÓÚÂÊÔÃÕÇ]+?)\s*\*{1,2}"
-        r"([a-zA-ZáéíóúâêôãõçÁÉÍÓÚÂÊÔÃÕÇ])"
-    )
-    return re.sub(pattern, r"\1\2\3", text)
+    """Rejoin words split by emphasis markers around a one- or two-letter fragment.
+
+    PDF fonts often render ligatures ("fi", "ff") as separately styled glyphs, which the
+    extractor emits as "f** i **nanciamentos". A spaced fragment that is a word on its own
+    ("**Saúde** e **Educação**") is real formatting and stays untouched.
+    """
+    pattern = rf"([{_LETTERS}])\*{{1,2}}( ?)([{_LETTERS}]{{1,2}})( ?)\*{{1,2}}([{_LETTERS}])"
+
+    def _join(match: re.Match[str]) -> str:
+        spaced = bool(match.group(2) or match.group(4))
+        if spaced and match.group(3).lower() in _SHORT_WORDS:
+            return match.group(0)
+        return f"{match.group(1)}{match.group(3)}{match.group(5)}"
+
+    return re.sub(pattern, _join, text)
 
 
 def collapse_whitespace(text: str) -> str:
@@ -34,8 +73,52 @@ def collapse_whitespace(text: str) -> str:
     return text.strip()
 
 
+def is_readable_text(text: str, min_words: int = 4, min_ratio: float = 0.6) -> bool:
+    """Heuristic check that OCR or picture text is language rather than recognition noise.
+
+    Numeric and currency tokens are neutral, so figure-heavy tables ("R$ 973 bi") are kept
+    as long as their labels are real words.
+    """
+    tokens = [t.strip(".,;:!?()\"'*_~") for t in re.split(r"\s+", text)]
+    textual = [
+        t
+        for t in tokens
+        if len(t) >= 3 and not re.search(r"\d|R\$|%", t) and t.lower() not in _SCALE_ABBREVIATIONS
+    ]
+    if not textual:
+        return False
+    wordlike = [
+        t
+        for t in textual
+        if (match := _WORD_RE.fullmatch(t))
+        and len(match.group()) >= 3
+        and any(c in _VOWELS for c in match.group())
+    ]
+    return len(wordlike) >= min_words and len(wordlike) / len(textual) >= min_ratio
+
+
+def unwrap_picture_text(text: str) -> str:
+    """Keep readable text found inside pictures and drop extractor markers and noise.
+
+    Picture text is flattened to plain lines: cell pipes from detected pseudo-tables and
+    hard breaks inside a line are turned into spaces.
+    """
+
+    def _replace(match: re.Match[str]) -> str:
+        inner = re.sub(r"<br\s*/?>", " ", match.group(1))
+        inner = inner.replace("|", " ")
+        return f"\n{inner.strip()}\n" if is_readable_text(inner) else "\n"
+
+    return _PICTURE_TEXT_RE.sub(_replace, text)
+
+
 def _normalize_for_header_detection(line: str) -> str:
     return re.sub(r"[\d\W_]+", "", line).lower()
+
+
+def _is_page_number_line(line: str) -> bool:
+    core = re.sub(r"[*_\s\-–—|.]+", " ", line).strip()
+    return bool(core) and _PAGE_NUMBER_RE.fullmatch(core) is not None
 
 
 def remove_repeated_lines(pages: list[PageText]) -> list[PageText]:
@@ -61,8 +144,7 @@ def remove_repeated_lines(pages: list[PageText]) -> list[PageText]:
     for page in pages:
         cleaned_lines: list[str] = []
         for line in page.markdown.split("\n"):
-            stripped = line.strip()
-            if re.fullmatch(r"[\d\s\.\-\/]+", stripped) and len(stripped) < 10:
+            if _is_page_number_line(line):
                 continue
 
             norm_line = _normalize_for_header_detection(line)
@@ -79,8 +161,10 @@ def remove_repeated_lines(pages: list[PageText]) -> list[PageText]:
 
 def clean_pages(pages: list[PageText]) -> list[PageText]:
     for page in pages:
-        page.markdown = normalize_unicode(page.markdown)
-        page.markdown = dehyphenate(page.markdown)
+        page.markdown = unwrap_picture_text(normalize_unicode(page.markdown))
+    keep = inline_hyphenated_words([page.markdown for page in pages])
+    for page in pages:
+        page.markdown = dehyphenate(page.markdown, keep)
         page.markdown = repair_ligatures(page.markdown)
         page.markdown = collapse_whitespace(page.markdown)
 

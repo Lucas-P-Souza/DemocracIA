@@ -6,6 +6,8 @@ from sentence_transformers import CrossEncoder
 from democracia.schemas import RetrievedChunk
 from democracia.settings import settings
 
+RERANK_MAX_LENGTH = 1024
+
 
 def _resolve_device(device: str | None) -> str:
     if device is not None:
@@ -34,7 +36,7 @@ class Reranker:
                 self._model = CrossEncoder(
                     self.model_name,
                     device=self.device,
-                    max_length=512,
+                    max_length=RERANK_MAX_LENGTH,
                     model_kwargs=model_kwargs,
                 )
             except torch.cuda.OutOfMemoryError:
@@ -45,7 +47,7 @@ class Reranker:
                 self._model = CrossEncoder(
                     self.model_name,
                     device="cpu",
-                    max_length=512,
+                    max_length=RERANK_MAX_LENGTH,
                 )
 
     def unload(self) -> None:

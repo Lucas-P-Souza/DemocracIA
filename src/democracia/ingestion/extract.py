@@ -5,16 +5,22 @@ from typing import Literal
 import fitz
 import pymupdf4llm
 
+from democracia.ingestion.clean import is_readable_text
 from democracia.schemas import PageText
 
 logger = logging.getLogger(__name__)
+
+OCR_LANGUAGE = "por"
+OCR_DPI = 300
 
 
 def extract_pdf(path: Path, slug: str, min_chars_for_ocr: int = 200) -> list[PageText]:
     """Extract per-page Markdown from a PDF, falling back to Tesseract OCR on sparse pages."""
     logger.info("Extracting PDF: %s", path)
 
-    md_pages = pymupdf4llm.to_markdown(str(path), page_chunks=True)
+    md_pages = pymupdf4llm.to_markdown(
+        str(path), page_chunks=True, ocr_language=OCR_LANGUAGE, ocr_dpi=OCR_DPI
+    )
     pages: list[PageText] = []
     doc = None
 
@@ -32,10 +38,13 @@ def extract_pdf(path: Path, slug: str, min_chars_for_ocr: int = 200) -> list[Pag
                 try:
                     fitz_page = doc[idx]
                     ocr_text = fitz_page.get_textpage_ocr(
-                        flags=fitz.TEXT_PRESERVE_WHITESPACE, language="por", full=True
+                        flags=fitz.TEXT_PRESERVE_WHITESPACE,
+                        language=OCR_LANGUAGE,
+                        dpi=OCR_DPI,
+                        full=True,
                     ).extractText()
 
-                    if len(ocr_text.strip()) > char_count:
+                    if len(ocr_text.strip()) > char_count and is_readable_text(ocr_text):
                         text = ocr_text
                         char_count = len(text.strip())
                         extraction_method = "ocr"

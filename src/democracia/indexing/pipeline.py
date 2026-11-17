@@ -6,7 +6,7 @@ import yaml
 from democracia.indexing.bm25 import build_bm25_index
 from democracia.indexing.chunking import chunk_blocks
 from democracia.indexing.embed import Embedder
-from democracia.indexing.store import delete_candidate, upsert_chunks
+from democracia.indexing.store import delete_candidate, delete_chunks, upsert_chunks
 from democracia.schemas import Block, Candidate
 from democracia.settings import settings
 
@@ -76,28 +76,34 @@ def run_indexing(slug: str, rebuild: bool = False, embedder: Embedder | None = N
             del all_chunks_dict[key]
 
     new_chunks = [c for c in chunks if c.chunk_id not in all_chunks_dict]
-
     if not new_chunks:
         logger.info("All %d chunks for '%s' are already indexed.", len(chunks), slug)
     else:
         logger.info("Encoding %d chunks for '%s'", len(new_chunks), slug)
-        own_embedder = False
-        if embedder is None:
-            embedder = Embedder(model_name=settings.embed_model, fp16=True)
-            own_embedder = True
-
-        texts_to_embed = [c.embedding_text for c in new_chunks]
-        embeddings = embedder.encode_documents(texts_to_embed)
-
+        own_embedder = embedder is None
+        active_embedder = embedder or Embedder(model_name=settings.embed_model, fp16=True)
+        try:
+            embeddings = active_embedder.encode_documents([c.embedding_text for c in new_chunks])
+        finally:
+            if own_embedder:
+                active_embedder.unload()
         upsert_chunks(new_chunks, embeddings.tolist())
-
         for chunk in new_chunks:
             all_chunks_dict[chunk.chunk_id] = chunk.model_dump()
 
-        save_all_chunks_to_disk(all_chunks_dict)
+    produced_ids = {c.chunk_id for c in chunks}
+    stale_ids = [
+        chunk_id
+        for chunk_id, data in all_chunks_dict.items()
+        if data["candidate"] == slug and chunk_id not in produced_ids
+    ]
+    if stale_ids:
+        logger.info("Removing %d stale chunks for '%s'", len(stale_ids), slug)
+        delete_chunks(stale_ids)
+        for chunk_id in stale_ids:
+            del all_chunks_dict[chunk_id]
 
-        if own_embedder:
-            embedder.unload()
+    save_all_chunks_to_disk(all_chunks_dict)
 
     candidate_chunks_dicts = [{"id": c.chunk_id, "text": c.text} for c in chunks]
     build_bm25_index(candidate_chunks_dicts, slug)

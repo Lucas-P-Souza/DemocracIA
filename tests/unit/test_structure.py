@@ -118,3 +118,102 @@ Texto de diretrizes fundamentais.
     assert len(blocks) == 2
     assert blocks[0].section_path == "Índice"
     assert blocks[1].section_path == "**COMPROMISSO COM O PROJETO DE NAÇÃO**"
+
+
+def test_sentence_headings_stay_in_body_and_headings_prefix_first_block() -> None:
+    page = PageText(
+        candidate="zema",
+        page_number=5,
+        markdown=(
+            "## Segurança Pública\n\n"
+            "###### **Classificar as facções criminosas como organizações terroristas:**\n"
+            "Medida para endurecer o combate ao crime organizado.\n\n"
+            "- Item com detalhe\n\n"
+            "Texto em prosa depois da lista."
+        ),
+        extraction_method="layout",
+        char_count=200,
+    )
+
+    blocks = structure_pages([page])
+
+    assert all(b.section_path == "Segurança Pública" for b in blocks)
+    assert blocks[0].text.startswith("Segurança Pública\n")
+    assert "Classificar as facções criminosas" in blocks[0].text
+    assert blocks[-1].block_type == "paragraph"
+    assert blocks[-1].text == "Texto em prosa depois da lista."
+
+
+def _page(markdown: str, page_number: int = 1) -> PageText:
+    return PageText(
+        candidate="c",
+        page_number=page_number,
+        markdown=markdown,
+        extraction_method="layout",
+        char_count=len(markdown),
+    )
+
+
+def test_consecutive_same_level_headings_are_combined() -> None:
+    blocks = structure_pages(
+        [_page("## PESSOAS COM DEFICIÊNCIA OU\n## DOENÇAS RARAS\nAmpliar o diagnóstico precoce.")]
+    )
+
+    assert blocks[0].section_path == "PESSOAS COM DEFICIÊNCIA OU DOENÇAS RARAS"
+    assert blocks[0].text.startswith("PESSOAS COM DEFICIÊNCIA OU DOENÇAS RARAS\n")
+
+
+def test_heading_is_not_prefixed_to_tables_and_waits_for_text() -> None:
+    blocks = structure_pages(
+        [
+            _page(
+                "## Metas Fiscais\n| Ano | Meta |\n|---|---|\n| 2027 | 0,5% |\n\nTexto explicativo."
+            )
+        ]
+    )
+
+    assert blocks[0].block_type == "table"
+    assert blocks[0].text.startswith("| Ano")
+    assert blocks[1].text == "Metas Fiscais\nTexto explicativo."
+
+
+def test_heading_after_table_is_not_merged_with_previous_heading() -> None:
+    blocks = structure_pages(
+        [_page("## Saúde\n| A | B |\n|---|---|\n| 1 | 2 |\n\n## Educação\nCreches.")]
+    )
+
+    assert blocks[-1].section_path == "Educação"
+
+
+def test_inferred_headings_do_not_become_parents_of_markdown_headings() -> None:
+    blocks = structure_pages(
+        [_page("## Saúde\nNa saúde, a prioridade será:\nFilas menores.\n\n## Educação\nCreches.")]
+    )
+
+    assert blocks[-1].section_path == "Educação"
+    assert all("prioridade será" not in b.section_path for b in blocks)
+
+
+def test_heading_joins_are_limited_and_not_duplicated() -> None:
+    blocks = structure_pages(
+        [
+            _page(
+                "# CAPÍTULO I\n## UM REMÉDIO AMARGO\n## AJUSTE FISCAL\nTexto do capítulo.\n\n"
+                "## Saúde Pública e Valorização\n## Educação Básica\nCreches."
+            ),
+            _page("## TÍTULO QUE TERMINA EM DE\nMais texto.", page_number=2),
+        ]
+    )
+
+    first = blocks[0].text.split("\n")
+    assert first[0] == "CAPÍTULO I"
+    assert first.count("UM REMÉDIO AMARGO") + first.count("UM REMÉDIO AMARGO AJUSTE FISCAL") == 1
+    assert blocks[1].section_path == "CAPÍTULO I > Educação Básica"
+    assert blocks[2].section_path == "CAPÍTULO I > TÍTULO QUE TERMINA EM DE"
+
+
+def test_table_rows_are_never_inferred_headings() -> None:
+    blocks = structure_pages([_page("|SEGURANÇA PÚBLICA|05|\n|EDUCAÇÃO|12|")])
+
+    assert blocks[0].block_type == "table"
+    assert blocks[0].section_path == ""

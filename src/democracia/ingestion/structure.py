@@ -10,7 +10,7 @@ _TOP_LEVEL_PATTERN = re.compile(
 )
 
 
-def _is_toc_title(title: str) -> bool:
+def is_toc_title(title: str) -> bool:
     decomposed = unicodedata.normalize("NFKD", title)
     stripped = "".join(c for c in decomposed if not unicodedata.combining(c)).lower()
     norm = re.sub(r"[\d\W_]+", "", stripped)
@@ -19,9 +19,27 @@ def _is_toc_title(title: str) -> bool:
         "indice",
         "sumariogeral",
         "indicegeral",
+        "indicetematico",
+        "indicesumario",
+        "sumarioindice",
         "tabeladeconteudo",
         "sumariodeconteudo",
     )
+
+
+CONTENT_HEADING_MIN_LEVEL = 4
+CONTENT_HEADING_MIN_WORDS = 7
+CONTENT_COLON_LINE_MIN_WORDS = 8
+INFERRED_HEADING_LEVEL = 7
+MAX_COMBINED_TITLE_LENGTH = 120
+_TITLE_CONNECTORS = frozenset(
+    "e ou de do da dos das para com em no na nos nas a o os as por pelo pela".split()
+)
+
+
+def _is_unfinished_title(title: str) -> bool:
+    words = re.sub(r"[*_#]", " ", title).split()
+    return len(words) <= 3 or words[-1].lower() in _TITLE_CONNECTORS
 
 
 def _is_heuristic_heading(line: str) -> bool:
@@ -34,160 +52,146 @@ def _is_heuristic_heading(line: str) -> bool:
         return True
 
     is_upper = stripped.isupper() and any(c.isalpha() for c in stripped) and len(clean) >= 4
-    ends_with_colon = stripped.endswith(":") and len(clean) >= 4
+    ends_with_colon = (
+        stripped.endswith(":")
+        and len(clean) >= 4
+        and "," not in clean
+        and len(clean.split()) < CONTENT_COLON_LINE_MIN_WORDS
+    )
     return is_upper or ends_with_colon
 
 
-def _flush_block(
-    blocks: list[Block],
-    candidate: str,
-    page_number: int,
-    section_stack: list[tuple[int, str]],
-    block_type: Literal["paragraph", "list", "table"],
-    lines: list[str],
-) -> None:
-    if not lines:
-        return
+def _is_sentence_heading(level: int, title: str) -> bool:
+    """Deep headings written as full sentences carry proposals, not section names."""
+    return level >= CONTENT_HEADING_MIN_LEVEL and len(title.split()) >= CONTENT_HEADING_MIN_WORDS
 
-    text = "\n".join(lines).strip()
-    lines.clear()
-    if not text:
-        return
 
-    path = " > ".join(title for _, title in section_stack) if section_stack else ""
-    blocks.append(
-        Block(
-            candidate=candidate,
-            page_number=page_number,
-            section_path=path,
-            block_type=block_type,
-            text=text,
+class _BlockBuilder:
+    def __init__(self, candidate: str) -> None:
+        self.candidate = candidate
+        self.blocks: list[Block] = []
+        self.section_stack: list[tuple[int, str]] = []
+        self.lines: list[str] = []
+        self.block_type: Literal["paragraph", "list", "table"] = "paragraph"
+        self.pending_heading: str | None = None
+        self.heading_without_content = False
+        self.heading_page = 0
+
+    def flush(self, page_number: int) -> None:
+        text = "\n".join(self.lines).strip()
+        self.lines.clear()
+        if not text:
+            return
+        if self.pending_heading and self.block_type != "table":
+            text = f"{self.pending_heading}\n{text}"
+            self.pending_heading = None
+        path = " > ".join(title for _, title in self.section_stack)
+        self.blocks.append(
+            Block(
+                candidate=self.candidate,
+                page_number=page_number,
+                section_path=path,
+                block_type=self.block_type,
+                text=text,
+            )
         )
-    )
+        self.heading_without_content = False
+
+    def open_section(self, page_number: int, level: int, title: str) -> None:
+        """Push a heading, joining it to the previous one when that title was cut short.
+
+        Titles broken over several same-level heading lines ("PESSOAS COM DEFICIÊNCIA OU" +
+        "DOENÇAS RARAS") are joined only on the same page, when nothing was emitted between
+        them and the earlier part looks unfinished. A deeper heading right after its parent
+        keeps both lines in the text of the first block.
+        """
+        self.flush(page_number)
+        follows_heading = self.heading_without_content and bool(self.section_stack)
+        if (
+            follows_heading
+            and self.heading_page == page_number
+            and self.section_stack[-1][0] == level
+            and _is_unfinished_title(self.section_stack[-1][1])
+            and len(self.section_stack[-1][1]) + len(title) < MAX_COMBINED_TITLE_LENGTH
+        ):
+            _, previous = self.section_stack.pop()
+            title = f"{previous} {title}"
+            pending_lines = (self.pending_heading or "").split("\n")
+            pending_lines[-1] = title
+            self.pending_heading = "\n".join(pending_lines)
+        elif follows_heading and self.pending_heading:
+            self.pending_heading = f"{self.pending_heading}\n{title}"
+        else:
+            self.pending_heading = title
+        if self.section_stack and is_toc_title(self.section_stack[0][1]):
+            self.section_stack.clear()
+        while self.section_stack and self.section_stack[-1][0] >= level:
+            self.section_stack.pop()
+        self.section_stack.append((level, title))
+        if is_toc_title(title):
+            self.pending_heading = None
+        self.heading_without_content = True
+        self.heading_page = page_number
+
+    def add_line(
+        self, page_number: int, line: str, block_type: Literal["paragraph", "list", "table"]
+    ) -> None:
+        if self.lines and block_type != self.block_type:
+            self.flush(page_number)
+        self.block_type = block_type
+        self.lines.append(line)
 
 
 def structure_pages(pages: list[PageText]) -> list[Block]:
     """Segment page Markdown into typed blocks while tracking hierarchical section paths."""
-    blocks: list[Block] = []
-    section_stack: list[tuple[int, str]] = []
+    builder: _BlockBuilder | None = None
 
     for page in pages:
-        current_lines: list[str] = []
-        current_type: Literal["paragraph", "list", "table"] = "paragraph"
-        in_table = False
+        if builder is None:
+            builder = _BlockBuilder(page.candidate)
+        page_number = page.page_number
 
         for line in page.markdown.split("\n"):
             stripped = line.strip()
             if not stripped:
-                _flush_block(
-                    blocks,
-                    page.candidate,
-                    page.page_number,
-                    section_stack,
-                    current_type,
-                    current_lines,
-                )
-                in_table = False
+                builder.flush(page_number)
+                builder.block_type = "paragraph"
                 continue
 
             header_match = re.match(r"^(#{1,6})\s+(.+)$", stripped)
             if header_match:
-                _flush_block(
-                    blocks,
-                    page.candidate,
-                    page.page_number,
-                    section_stack,
-                    current_type,
-                    current_lines,
-                )
                 level = len(header_match.group(1))
                 title = header_match.group(2).strip()
                 clean_title = title.replace("*", "").strip()
                 if _TOP_LEVEL_PATTERN.match(clean_title):
                     level = 1
-                if section_stack and _is_toc_title(section_stack[0][1]):
-                    section_stack.clear()
-                while section_stack and section_stack[-1][0] >= level:
-                    section_stack.pop()
-                section_stack.append((level, title))
+                if _is_sentence_heading(level, clean_title):
+                    builder.add_line(page_number, title, "paragraph")
+                else:
+                    builder.open_section(page_number, level, title)
                 continue
 
-            if _is_heuristic_heading(stripped):
-                _flush_block(
-                    blocks,
-                    page.candidate,
-                    page.page_number,
-                    section_stack,
-                    current_type,
-                    current_lines,
-                )
+            if not stripped.startswith("|") and _is_heuristic_heading(stripped):
                 title = stripped.rstrip(":").strip()
                 clean_title = title.replace("*", "").strip()
-                level = 1 if _TOP_LEVEL_PATTERN.match(clean_title) else 2
-                if section_stack and _is_toc_title(section_stack[0][1]):
-                    section_stack.clear()
-                while section_stack and section_stack[-1][0] >= level:
-                    section_stack.pop()
-                section_stack.append((level, title))
+                level = 1 if _TOP_LEVEL_PATTERN.match(clean_title) else INFERRED_HEADING_LEVEL
+                builder.open_section(page_number, level, title)
                 continue
 
             if stripped.startswith("|"):
-                if current_type != "table":
-                    _flush_block(
-                        blocks,
-                        page.candidate,
-                        page.page_number,
-                        section_stack,
-                        current_type,
-                        current_lines,
-                    )
-                    current_type = "table"
-                in_table = True
-                current_lines.append(line)
+                builder.add_line(page_number, line, "table")
                 continue
-
-            if in_table:
-                _flush_block(
-                    blocks,
-                    page.candidate,
-                    page.page_number,
-                    section_stack,
-                    current_type,
-                    current_lines,
-                )
-                in_table = False
-                current_type = "paragraph"
 
             is_list_item = bool(
-                re.match(r"^[\*\-\+]\s", stripped) or re.match(r"^\d+[\.\)]\s", stripped)
+                re.match(r"^[\*\-\+•]\s", stripped) or re.match(r"^\d+[\.\)]\s", stripped)
             )
             if is_list_item:
-                if current_type != "list":
-                    _flush_block(
-                        blocks,
-                        page.candidate,
-                        page.page_number,
-                        section_stack,
-                        current_type,
-                        current_lines,
-                    )
-                    current_type = "list"
-                current_lines.append(line)
-                continue
-
-            if current_type in ("list", "table"):
-                current_lines.append(line)
+                builder.add_line(page_number, line, "list")
+            elif builder.block_type == "list" and builder.lines:
+                builder.add_line(page_number, line, "list")
             else:
-                current_type = "paragraph"
-                current_lines.append(line)
+                builder.add_line(page_number, line, "paragraph")
 
-        _flush_block(
-            blocks,
-            page.candidate,
-            page.page_number,
-            section_stack,
-            current_type,
-            current_lines,
-        )
+        builder.flush(page_number)
 
-    return blocks
+    return builder.blocks if builder else []
