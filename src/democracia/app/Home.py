@@ -68,7 +68,7 @@ def main() -> None:
         st.markdown("#### 3. Jogo 'De quem é essa proposta?'")
         st.markdown(
             "Teste seu conhecimento adivinhando qual candidato propôs cada medida "
-            "com textos mascarados e fontes oficiais reveladas."
+            "com textos mascarados e a página do plano revelada ao final."
         )
         st.markdown("Acesse através do menu lateral: **3_Jogo**.")
 
