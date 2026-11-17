@@ -887,3 +887,23 @@ def test_filter_unsupported_numbers_checks_numbered_identifiers() -> None:
     assert kept("Vigilância da COVID-19.")
     assert not kept("Duplicação da BR-364.")
     assert not kept("Fim da escala 6x2.")
+
+
+def test_answer_reports_abstain_codes() -> None:
+    from unittest.mock import patch
+
+    from democracia.generation.pipeline import answer
+
+    relevant = [_make_retrieved_chunk("chunk_x", "Ampliar o programa de saneamento básico.", "c1")]
+    weak = [_make_retrieved_chunk("chunk_y", "Texto institucional sem proposta.", "c1")]
+    weak[0].rerank_score = 0.001
+
+    def run(chunks: list[RetrievedChunk], responses: list[str]) -> str | None:
+        with patch("democracia.generation.pipeline.search", return_value={"c1": chunks}):
+            result = answer("Saneamento?", candidates=["c1"], client=FakeLLMClient(responses))
+        return result.abstain_code
+
+    no_base = json.dumps({"no_base": True, "statements": []})
+    assert run(weak, []) == "below_relevance_gate"
+    assert run(relevant, [no_base]) == "model_found_no_basis"
+    assert run(relevant, ["not json", "still not json"]) == "invalid_model_output"

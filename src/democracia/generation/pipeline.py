@@ -21,7 +21,14 @@ from democracia.generation.verify import (
 )
 from democracia.retrieval.gate import passes_gate
 from democracia.retrieval.search import search
-from democracia.schemas import Answer, DiscardReason, GeneratedAnswer, RetrievedChunk, Statement
+from democracia.schemas import (
+    AbstainCode,
+    Answer,
+    DiscardReason,
+    GeneratedAnswer,
+    RetrievedChunk,
+    Statement,
+)
 from democracia.settings import settings
 
 logger = logging.getLogger(__name__)
@@ -139,6 +146,14 @@ def _detect_mentioned_candidates(
     return matched
 
 
+def _abstain_code(model_outcomes: Counter[str]) -> AbstainCode:
+    if model_outcomes["statements"]:
+        return "no_verified_statements"
+    if model_outcomes["invalid"]:
+        return "invalid_model_output"
+    return "model_found_no_basis"
+
+
 def answer(
     question: str,
     candidates: Sequence[str] | None = None,
@@ -187,6 +202,7 @@ def answer(
             question=question,
             abstain=True,
             abstain_reason="O plano de governo não aborda o tema com relevância suficiente.",
+            abstain_code="below_relevance_gate",
             verified_statements=[],
             discarded_statements_count=0,
             sources=[],
@@ -196,6 +212,7 @@ def answer(
     cand_meta = {c.get("slug"): c for c in cand_metadata_list if "slug" in c}
     all_verified: list[Statement] = []
     discard_reasons: Counter[DiscardReason] = Counter()
+    model_outcomes: Counter[str] = Counter()
     all_sources: list[RetrievedChunk] = []
 
     for cand, _score, chunks in scored_eligible:
@@ -225,8 +242,13 @@ def answer(
                     e,
                 )
 
-        if not parsed or parsed.no_base or not parsed.statements:
+        if parsed is None:
+            model_outcomes["invalid"] += 1
             continue
+        if parsed.no_base or not parsed.statements:
+            model_outcomes["no_base"] += 1
+            continue
+        model_outcomes["statements"] += 1
 
         verified, unverified_count = verify_answer(parsed, chunks)
         discard_reasons["unverified_citation"] += unverified_count
@@ -270,6 +292,7 @@ def answer(
                 "As informações encontradas nos planos não foram suficientes "
                 "para sustentar afirmações verificáveis com citações literais."
             ),
+            abstain_code=_abstain_code(model_outcomes),
             verified_statements=[],
             discarded_statements_count=discard_reasons.total(),
             discard_reasons=dict(discard_reasons),
