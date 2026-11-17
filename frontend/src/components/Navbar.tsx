@@ -10,14 +10,14 @@ interface NavbarProps {
 
 export const Navbar: React.FC<NavbarProps> = ({ activeTab, onSelectTab }) => {
   const navItems = [
-    { id: "chat" as ActiveTab, label: "Chatbot Factual", icon: MessageSquare },
+    { id: "chat" as ActiveTab, label: "Chatbot", icon: MessageSquare },
     { id: "compare" as ActiveTab, label: "Comparador Temático", icon: GitCompare },
     { id: "game" as ActiveTab, label: "Jogo de Propostas", icon: Trophy },
     { id: "about" as ActiveTab, label: "Sobre o Projeto", icon: Info },
   ];
 
   return (
-    <header className="sticky top-0 z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 transition-colors">
+    <header className="bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 transition-colors">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           <div className="flex items-center gap-3 cursor-pointer" onClick={() => onSelectTab("chat")}>
@@ -25,13 +25,8 @@ export const Navbar: React.FC<NavbarProps> = ({ activeTab, onSelectTab }) => {
               <ShieldCheck className="w-6 h-6" />
             </div>
             <div>
-              <div className="flex items-center gap-2">
-                <span className="font-bold text-xl tracking-tight text-slate-900 dark:text-white">DemocracIA</span>
-                <span className="text-[10px] uppercase font-semibold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-800">
-                  2026 Oficial
-                </span>
-              </div>
-              <p className="text-xs text-slate-500 dark:text-slate-400">Planos de Governo Auditáveis do TSE</p>
+              <span className="font-bold text-xl tracking-tight text-slate-900 dark:text-white">DemocracIA</span>
+              <p className="text-xs text-slate-500 dark:text-slate-400">Planos de governo 2026 com citações verificáveis</p>
             </div>
           </div>
 
