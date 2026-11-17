@@ -1,7 +1,9 @@
 import React, { useState, useRef, useEffect } from "react";
 import { Send, Bot, User, BookOpen, AlertCircle, Sparkles, Filter, Check, X, ChevronDown, ChevronUp } from "lucide-react";
-import { Candidate, ChatMessage } from "../types";
+import { Candidate, ChatHistoryEntry, ChatMessage, Statement } from "../types";
 import { sendChatMessage } from "../api";
+import { displayName } from "../candidates";
+import { StatusTag } from "../components/StatusTag";
 
 interface ChatViewProps {
   candidates: Candidate[];
@@ -14,8 +16,22 @@ const SAMPLE_PROMPTS = [
   "O que os planos dizem sobre reforma tributária e equilíbrio fiscal?",
 ];
 
+const MAX_HISTORY_ENTRIES = 10;
+const MAX_HISTORY_ENTRY_CHARS = 2000;
+
+function summarizeStatements(statements: Statement[]): string {
+  return statements.map((stmt) => `${stmt.candidate_name}: ${stmt.text}`).join("\n");
+}
+
+function buildHistory(messages: ChatMessage[]): ChatHistoryEntry[] {
+  return messages
+    .filter((m) => !m.isError && m.content.trim().length > 0)
+    .slice(-MAX_HISTORY_ENTRIES)
+    .map((m) => ({ role: m.role, content: m.content.slice(0, MAX_HISTORY_ENTRY_CHARS) }));
+}
+
 export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
-  const [selectedSlugs, setSelectedSlugs] = useState<string[]>(candidates.map((c) => c.slug));
+  const [selectedSlugs, setSelectedSlugs] = useState<string[]>(() => candidates.map((c) => c.slug));
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [inputQuery, setInputQuery] = useState("");
   const [loading, setLoading] = useState(false);
@@ -23,11 +39,11 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
   const [expandedSources, setExpandedSources] = useState<Record<string, boolean>>({});
 
   const messagesEndRef = useRef<HTMLDivElement>(null);
+  const candidatesBySlug = new Map(candidates.map((c) => [c.slug, c]));
+  const noneSelected = selectedSlugs.length === 0;
 
   useEffect(() => {
-    if (selectedSlugs.length === 0 && candidates.length > 0) {
-      setSelectedSlugs(candidates.map((c) => c.slug));
-    }
+    setSelectedSlugs(candidates.map((c) => c.slug));
   }, [candidates]);
 
   useEffect(() => {
@@ -35,11 +51,9 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
   }, [messages, loading]);
 
   const toggleCandidate = (slug: string) => {
-    if (selectedSlugs.includes(slug)) {
-      setSelectedSlugs(selectedSlugs.filter((s) => s !== slug));
-    } else {
-      setSelectedSlugs([...selectedSlugs, slug]);
-    }
+    setSelectedSlugs((prev) =>
+      prev.includes(slug) ? prev.filter((s) => s !== slug) : [...prev, slug]
+    );
   };
 
   const selectAll = () => setSelectedSlugs(candidates.map((c) => c.slug));
@@ -47,31 +61,27 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
 
   const handleSend = async (textToSend?: string) => {
     const query = (textToSend || inputQuery).trim();
-    if (!query || loading) return;
+    if (!query || loading || noneSelected) return;
 
     const userMsg: ChatMessage = {
-      id: Date.now().toString(),
+      id: `${Date.now()}-user`,
       role: "user",
       content: query,
     };
 
+    const history = buildHistory(messages);
     setMessages((prev) => [...prev, userMsg]);
     setInputQuery("");
     setLoading(true);
 
+    const orderedSelection = candidates.map((c) => c.slug).filter((slug) => selectedSlugs.includes(slug));
+
     try {
-      const historyPayload = messages.map((m) => ({
-        role: m.role,
-        content: m.content,
-      }));
-
-      const activeCandidates = selectedSlugs.length > 0 ? selectedSlugs : null;
-      const res = await sendChatMessage(query, activeCandidates, historyPayload);
-
+      const res = await sendChatMessage(query, orderedSelection, history);
       const assistantMsg: ChatMessage = {
-        id: (Date.now() + 1).toString(),
+        id: `${Date.now()}-assistant`,
         role: "assistant",
-        content: "",
+        content: res.abstain ? "" : summarizeStatements(res.verified_statements),
         rewritten_question: res.rewritten_question !== res.original_question ? res.rewritten_question : undefined,
         abstain: res.abstain,
         abstain_reason: res.abstain_reason,
@@ -79,13 +89,14 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
         discarded_statements_count: res.discarded_statements_count,
         sources: res.sources,
       };
-
       setMessages((prev) => [...prev, assistantMsg]);
-    } catch (err: any) {
+    } catch (err: unknown) {
+      const detail = err instanceof Error ? err.message : "Falha na conexão com o servidor.";
       const errorMsg: ChatMessage = {
-        id: (Date.now() + 1).toString(),
+        id: `${Date.now()}-error`,
         role: "assistant",
-        content: `Ocorreu um erro ao processar sua pergunta: ${err.message || "Falha na conexão com o servidor."}`,
+        content: detail,
+        isError: true,
       };
       setMessages((prev) => [...prev, errorMsg]);
     } finally {
@@ -98,8 +109,7 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
   };
 
   return (
-    <div className="max-w-4xl mx-auto px-4 py-6 flex flex-col h-[calc(100vh-5rem)]">
-      {/* Top Filter Bar */}
+    <div className="max-w-4xl mx-auto px-4 py-6 flex flex-col h-[calc(100vh-8rem)]">
       <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-3 mb-4 shadow-sm">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-2">
@@ -123,6 +133,7 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
             </button>
             <button
               onClick={() => setShowFilter(!showFilter)}
+              aria-label={showFilter ? "Ocultar filtro de candidatos" : "Mostrar filtro de candidatos"}
               className="text-xs p-1 text-slate-500 hover:text-slate-700 dark:hover:text-slate-300"
             >
               {showFilter ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
@@ -130,7 +141,7 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
           </div>
         </div>
 
-        {showFilter && (
+        {(showFilter || noneSelected) && (
           <div className="mt-3 pt-3 border-t border-slate-100 dark:border-slate-800 flex flex-wrap gap-1.5 max-h-48 overflow-y-auto">
             {candidates.map((c) => {
               const isSelected = selectedSlugs.includes(c.slug);
@@ -138,6 +149,7 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
                 <button
                   key={c.slug}
                   onClick={() => toggleCandidate(c.slug)}
+                  title={c.status_note || undefined}
                   className={`text-xs px-2.5 py-1 rounded-full flex items-center gap-1.5 transition-all ${
                     isSelected
                       ? "bg-emerald-600 text-white font-medium shadow-xs"
@@ -145,8 +157,9 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
                   }`}
                 >
                   {isSelected ? <Check className="w-3 h-3" /> : <X className="w-3 h-3 opacity-40" />}
-                  <span>{c.ballot_name || c.name}</span>
+                  <span>{displayName(c)}</span>
                   <span className="opacity-80 text-[10px]">({c.party_acronym})</span>
+                  <StatusTag note={c.status_note} />
                 </button>
               );
             })}
@@ -154,7 +167,6 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
         )}
       </div>
 
-      {/* Messages Scroll Area */}
       <div className="flex-1 overflow-y-auto space-y-4 pr-1">
         {messages.length === 0 ? (
           <div className="text-center py-12 px-4">
@@ -165,19 +177,20 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
               Consulte os Planos de Governo de 2026
             </h2>
             <p className="text-sm text-slate-600 dark:text-slate-400 max-w-md mx-auto mb-6">
-              Pergunte qualquer tema de política pública. O sistema responde exclusivamente com citações literais comprovadas nos documentos oficiais protocolados no TSE.
+              Pergunte sobre qualquer tema de política pública. Cada afirmação exibida cita um trecho conferido literalmente no plano de governo; quando nada verificável é encontrado, o assistente se abstém.
             </p>
 
             <div className="text-left max-w-xl mx-auto">
               <p className="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-3 flex items-center gap-1.5">
-                <Sparkles className="w-3.5 h-3.5 text-amber-500" /> Perguntas frequentes para testar:
+                <Sparkles className="w-3.5 h-3.5 text-amber-500" /> Exemplos de perguntas:
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                {SAMPLE_PROMPTS.map((prompt, idx) => (
+                {SAMPLE_PROMPTS.map((prompt) => (
                   <button
-                    key={idx}
+                    key={prompt}
                     onClick={() => handleSend(prompt)}
-                    className="p-3 text-left text-xs bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-emerald-500 dark:hover:border-emerald-500 rounded-xl transition-all hover:shadow-xs group"
+                    disabled={loading || noneSelected}
+                    className="p-3 text-left text-xs bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-emerald-500 dark:hover:border-emerald-500 rounded-xl transition-all hover:shadow-xs group disabled:opacity-50 disabled:cursor-not-allowed"
                   >
                     <span className="text-slate-700 dark:text-slate-200 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 font-medium">
                       {prompt}
@@ -208,11 +221,19 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
               >
                 {msg.role === "user" ? (
                   <p className="whitespace-pre-wrap">{msg.content}</p>
+                ) : msg.isError ? (
+                  <div className="p-3 bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-900/50 rounded-xl text-rose-900 dark:text-rose-200 flex items-start gap-2.5">
+                    <AlertCircle className="w-5 h-5 text-rose-600 shrink-0 mt-0.5" />
+                    <div>
+                      <p className="font-semibold text-xs">Não foi possível responder</p>
+                      <p className="text-xs mt-0.5">{msg.content}</p>
+                    </div>
+                  </div>
                 ) : (
                   <div>
                     {msg.rewritten_question && (
                       <div className="mb-3 p-2.5 bg-slate-50 dark:bg-slate-800/60 rounded-lg border border-slate-100 dark:border-slate-800 text-xs text-slate-500 dark:text-slate-400">
-                        <span className="font-semibold text-slate-700 dark:text-slate-300">Consulta Contextualizada: </span>
+                        <span className="font-semibold text-slate-700 dark:text-slate-300">Consulta contextualizada: </span>
                         {msg.rewritten_question}
                       </div>
                     )}
@@ -221,17 +242,23 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
                       <div className="p-3 bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-900/50 rounded-xl text-amber-900 dark:text-amber-200 flex items-start gap-2.5">
                         <AlertCircle className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
                         <div>
-                          <p className="font-semibold text-xs">Abstenção Factual</p>
+                          <p className="font-semibold text-xs">Sem resposta verificável</p>
                           <p className="text-xs mt-0.5">{msg.abstain_reason || "O tema não foi abordado nos planos de governo dos candidatos selecionados."}</p>
                         </div>
                       </div>
                     ) : (
-                      <div className="space-y-4">
-                        {renderStatementsByCandidate(msg.verified_statements || [], candidates)}
-                      </div>
+                      <StatementsByCandidate
+                        statements={msg.verified_statements || []}
+                        candidatesBySlug={candidatesBySlug}
+                      />
                     )}
 
-                    {/* Sources Expander */}
+                    {!!msg.discarded_statements_count && (
+                      <p className="mt-3 text-[11px] text-slate-500 dark:text-slate-400">
+                        {msg.discarded_statements_count} afirmação(ões) gerada(s) pelo modelo foram descartadas na verificação automática (citação não encontrada no texto, número sem respaldo, fuga do tema, atribuição a outro candidato ou repetição).
+                      </p>
+                    )}
+
                     {msg.sources && msg.sources.length > 0 && !msg.abstain && (
                       <div className="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800">
                         <button
@@ -240,7 +267,7 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
                         >
                           <span className="flex items-center gap-1.5">
                             <BookOpen className="w-3.5 h-3.5" />
-                            Fontes Documentais Comprovadas ({msg.sources.length} trechos)
+                            Trechos citados ({msg.sources.length})
                           </span>
                           {expandedSources[msg.id] ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
                         </button>
@@ -248,18 +275,21 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
                         {expandedSources[msg.id] && (
                           <div className="mt-2 space-y-2">
                             {msg.sources.map((src, sIdx) => {
-                              const candObj = candidates.find((c) => c.slug === src.candidate);
-                              const displayName = candObj?.ballot_name || src.candidate.toUpperCase();
+                              const candObj = candidatesBySlug.get(src.candidate);
                               return (
                                 <div
-                                  key={sIdx}
+                                  key={src.chunk_id}
                                   className="p-3 bg-slate-50 dark:bg-slate-800/80 rounded-lg border border-slate-200/70 dark:border-slate-700/60 text-xs"
                                 >
-                                  <div className="flex items-center justify-between font-semibold text-slate-800 dark:text-slate-200 mb-1">
-                                    <span>
-                                      [{sIdx + 1}] {displayName} ({candObj?.party_acronym || ""})
+                                  <div className="flex items-center justify-between gap-2 font-semibold text-slate-800 dark:text-slate-200 mb-1">
+                                    <span className="flex flex-wrap items-center gap-1.5">
+                                      <span>
+                                        [{sIdx + 1}] {candObj ? displayName(candObj) : src.candidate}
+                                        {candObj ? ` (${candObj.party_acronym})` : ""}
+                                      </span>
+                                      <StatusTag note={candObj?.status_note} />
                                     </span>
-                                    <span className="text-[11px] text-slate-500">Pág. {src.page}</span>
+                                    <span className="text-[11px] text-slate-500 shrink-0">Pág. {src.page}</span>
                                   </div>
                                   <p className="text-[11px] text-slate-500 dark:text-slate-400 mb-1.5 italic">
                                     Seção: {src.section || "Diretrizes Gerais"}
@@ -296,18 +326,24 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
               <div className="w-2 h-2 rounded-full bg-emerald-500 animate-bounce" />
               <div className="w-2 h-2 rounded-full bg-emerald-500 animate-bounce [animation-delay:0.2s]" />
               <div className="w-2 h-2 rounded-full bg-emerald-500 animate-bounce [animation-delay:0.4s]" />
-              <span className="font-medium text-slate-600 dark:text-slate-400">Consultando e verificando citações nos planos oficiais...</span>
+              <span className="font-medium text-slate-600 dark:text-slate-400">Buscando trechos nos planos e conferindo as citações...</span>
             </div>
           </div>
         )}
         <div ref={messagesEndRef} />
       </div>
 
-      {/* Input Bar */}
+      {noneSelected && (
+        <p className="mt-3 text-xs font-medium text-amber-700 dark:text-amber-300">
+          Selecione ao menos um candidato para enviar perguntas.
+        </p>
+      )}
+
       <div className="mt-3 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-2 shadow-sm flex items-center gap-2">
         <input
           type="text"
           value={inputQuery}
+          maxLength={1000}
           onChange={(e) => setInputQuery(e.target.value)}
           onKeyDown={(e) => e.key === "Enter" && !e.shiftKey && handleSend()}
           placeholder="Digite sua dúvida sobre os planos de governo (ex: propostas de saúde)..."
@@ -316,7 +352,7 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
         />
         <button
           onClick={() => handleSend()}
-          disabled={loading || !inputQuery.trim()}
+          disabled={loading || noneSelected || !inputQuery.trim()}
           className="px-4 py-2 bg-emerald-600 hover:bg-emerald-700 disabled:opacity-40 text-white text-sm font-medium rounded-xl transition-all flex items-center gap-1.5 shadow-sm"
         >
           <span>Enviar</span>
@@ -327,40 +363,46 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
   );
 };
 
-function renderStatementsByCandidate(statements: any[], candidates: Candidate[]) {
-  if (!statements || statements.length === 0) return null;
+interface StatementsByCandidateProps {
+  statements: Statement[];
+  candidatesBySlug: Map<string, Candidate>;
+}
 
-  const grouped: Record<string, any[]> = {};
+const StatementsByCandidate: React.FC<StatementsByCandidateProps> = ({ statements, candidatesBySlug }) => {
+  if (statements.length === 0) return null;
+
+  const grouped = new Map<string, Statement[]>();
   for (const stmt of statements) {
-    const slug = stmt.candidate || "geral";
-    if (!grouped[slug]) grouped[slug] = [];
-    grouped[slug].push(stmt);
+    const group = grouped.get(stmt.candidate);
+    if (group) {
+      group.push(stmt);
+    } else {
+      grouped.set(stmt.candidate, [stmt]);
+    }
   }
 
   return (
     <div className="space-y-3.5">
-      {Object.entries(grouped).map(([slug, stmts]) => {
-        const cand = candidates.find((c) => c.slug === slug);
-        const displayName =
-          stmts[0]?.candidate_name ||
-          cand?.ballot_name ||
-          cand?.name ||
-          slug.replace(/-/g, " ").toUpperCase();
-        const party = stmts[0]?.party || cand?.party_acronym || "";
+      {Array.from(grouped.entries()).map(([slug, stmts]) => {
+        const cand = candidatesBySlug.get(slug);
+        const name = stmts[0].candidate_name || (cand ? displayName(cand) : slug);
+        const party = stmts[0].party || cand?.party_acronym || "";
+        const statusNote = stmts[0].status_note ?? cand?.status_note;
 
         return (
           <div
             key={slug}
             className="p-3.5 bg-slate-50 dark:bg-slate-800/70 rounded-xl border border-slate-200/80 dark:border-slate-700/60"
           >
-            <div className="flex items-center gap-2 mb-2 font-bold text-xs text-slate-800 dark:text-slate-100">
+            <div className="flex flex-wrap items-center gap-2 mb-2 font-bold text-xs text-slate-800 dark:text-slate-100">
               <span className="w-2 h-2 rounded-full bg-emerald-500" />
-              <span>{displayName}</span>
+              <span>{name}</span>
               {party && (
                 <span className="text-[10px] px-1.5 py-0.5 rounded bg-emerald-100 dark:bg-emerald-950/80 text-emerald-800 dark:text-emerald-300 font-semibold border border-emerald-200 dark:border-emerald-800">
                   {party}
                 </span>
               )}
+              <StatusTag note={statusNote} />
             </div>
 
             <ul className="space-y-2">
@@ -369,9 +411,9 @@ function renderStatementsByCandidate(statements: any[], candidates: Candidate[])
                   <span className="text-emerald-600 font-bold">•</span>
                   <div>
                     <span>{stmt.text}</span>
-                    {stmt.citations && stmt.citations.length > 0 && (
+                    {stmt.citations.length > 0 && (
                       <span className="ml-1.5 text-[10px] text-emerald-600 dark:text-emerald-400 font-semibold bg-emerald-50 dark:bg-emerald-950/50 px-1.5 py-0.5 rounded border border-emerald-200 dark:border-emerald-800">
-                        {stmt.citations.map((c: any) => `[${c.source_index || 1}]`).join("")}
+                        {stmt.citations.map((c) => `[${c.source_index}]`).join("")}
                       </span>
                     )}
                   </div>
@@ -383,4 +425,4 @@ function renderStatementsByCandidate(statements: any[], candidates: Candidate[])
       })}
     </div>
   );
-}
+};
