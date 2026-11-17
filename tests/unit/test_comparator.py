@@ -188,3 +188,47 @@ def test_build_comparisons_skips_current_files_and_rebuilds_stale_ones(
     reindexed = FakeLLMClient(responses=[_lula_answer()])
     _build(reindexed)
     assert len(reindexed.calls) == 1
+
+
+def test_build_comparisons_caps_statements_and_lists_only_cited_sources(
+    comparator_env: Path,
+) -> None:
+    proposals = [
+        ("Construiremos vinte novas Unidades Básicas de Saúde", "20 novas UBS"),
+        ("integradas na região", "integração regional das UBS"),
+        ("Unidades Básicas de Saúde integradas", "UBS integradas"),
+        ("vinte novas Unidades Básicas", "vinte unidades novas"),
+    ]
+    many = GeneratedAnswer(
+        no_base=False,
+        statements=[
+            Statement(
+                text=f"Lula propõe {label}.",
+                citations=[Citation(chunk_id="chunk_lula_saude", literal_excerpt=excerpt)],
+            )
+            for excerpt, label in proposals
+        ],
+    ).model_dump_json()
+
+    files = _build(FakeLLMClient(responses=[many]))
+    lula = json.loads(files["health"].read_text(encoding="utf-8"))["candidates"]["lula"]
+
+    assert len(lula["statements"]) == 3
+    assert [s["chunk_id"] for s in lula["sources"]] == ["chunk_lula_saude"]
+    assert "discard_reasons" in lula
+
+
+def test_build_comparisons_rebuilds_when_theme_question_changes(comparator_env: Path) -> None:
+    _build(FakeLLMClient(responses=[_lula_answer()]))
+
+    edited = [{**THEMES[0], "description": "Atenção primária e saúde mental"}, THEMES[1]]
+    with patch("democracia.comparator.build.load_themes", return_value=edited):
+        client = FakeLLMClient(responses=[_lula_answer()])
+        _build(client)
+
+    assert len(client.calls) == 1
+
+
+def test_build_comparisons_rejects_unknown_or_excluded_theme(comparator_env: Path) -> None:
+    with pytest.raises(ValueError):
+        build_comparisons(theme_id="others", client=FakeLLMClient())

@@ -7,6 +7,11 @@ from democracia.comparator import load_comparator_themes, load_comparison
 from democracia.settings import PROJECT_ROOT
 
 
+def _page_label(source: dict) -> str:
+    start, end = source.get("page", "-"), source.get("end_page")
+    return f"Páginas {start}–{end}" if end and end != start else f"Página {start}"
+
+
 def load_candidate_options() -> dict[str, str]:
     config_file = PROJECT_ROOT / "config" / "candidates.yaml"
     if not config_file.exists():
@@ -114,7 +119,7 @@ def main() -> None:
                 with st.expander(f"Fontes ({len(sources)} trechos do PDF)"):
                     for src in sources:
                         st.markdown(
-                            f"**Página {src.get('page', '-')}** — *{src.get('section', '')}*\n\n"
+                            f"**{_page_label(src)}** — *{src.get('section', '')}*\n\n"
                             f"> {src.get('text', '')}"
                         )
 

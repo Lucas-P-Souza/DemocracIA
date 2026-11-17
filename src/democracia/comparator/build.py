@@ -3,6 +3,7 @@ from __future__ import annotations
 import hashlib
 import json
 import logging
+import os
 from datetime import datetime
 from pathlib import Path
 from typing import Any
@@ -77,16 +78,38 @@ def index_fingerprint() -> str:
     return hashlib.sha1("\n".join(ids).encode("utf-8")).hexdigest()[:12]
 
 
-def _is_current(path: Path, fingerprint: str) -> bool:
+def _build_key(question: str, model: str, candidates: list[dict[str, Any]]) -> str:
+    """Hash of every input that changes a cell besides the index itself."""
+    inputs = {
+        "question": question,
+        "model": model,
+        "prompt_version": PROMPT_VERSION,
+        "gate_threshold": settings.gate_threshold,
+        "topic_drift_threshold": settings.topic_drift_threshold,
+        "rerank_top_k_per_candidate": settings.rerank_top_k_per_candidate,
+        "retrieve_k_per_candidate": settings.retrieve_k_per_candidate,
+        "embed_model": settings.embed_model,
+        "rerank_model": settings.rerank_model,
+        "max_statements": MAX_STATEMENTS_PER_CELL,
+        "candidates": candidates,
+    }
+    encoded = json.dumps(inputs, ensure_ascii=False, sort_keys=True).encode("utf-8")
+    return hashlib.sha1(encoded).hexdigest()[:12]
+
+
+def _is_current(path: Path, fingerprint: str, build_key: str) -> bool:
     if not path.exists():
         return False
     data = load_comparison(path.stem)
     return bool(
-        data
-        and data.get("index_fingerprint") == fingerprint
-        and data.get("prompt_version") == PROMPT_VERSION
-        and data.get("gate_threshold") == settings.gate_threshold
+        data and data.get("index_fingerprint") == fingerprint and data.get("build_key") == build_key
     )
+
+
+def _write_atomically(path: Path, payload: dict[str, Any]) -> None:
+    tmp_path = path.with_suffix(".json.tmp")
+    tmp_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    os.replace(tmp_path, path)
 
 
 def _theme_question(theme: dict[str, Any]) -> str:
@@ -117,6 +140,7 @@ def _build_cell(candidate: dict[str, Any], result: Answer) -> dict[str, Any]:
         "status_message": None if statements else UNCOVERED_MESSAGES.get(result.abstain_code or ""),
         "statements": [s.model_dump() for s in statements],
         "sources": sources,
+        "discard_reasons": result.discard_reasons,
     }
 
 
@@ -140,10 +164,13 @@ def build_comparisons(
     themes = load_comparator_themes()
     if theme_id:
         themes = [t for t in themes if t.get("id") == theme_id]
+        if not themes:
+            raise ValueError(f"Unknown or excluded comparator theme: '{theme_id}'")
     candidates = load_candidates()
     fingerprint = index_fingerprint()
 
     llm = client or get_llm_client(component="comparator")
+    model_name = getattr(llm, "model", settings.llm_model)
     own_embedder = embedder is None
     own_reranker = reranker is None
     shared_embedder = embedder or Embedder(settings.embed_model, device="cpu", fp16=False)
@@ -154,12 +181,13 @@ def build_comparisons(
         for theme in themes:
             tid = theme["id"]
             target_path = output_dir / f"{tid}.json"
-            if not force and _is_current(target_path, fingerprint):
+            question = _theme_question(theme)
+            build_key = _build_key(question, model_name, candidates)
+            if not force and _is_current(target_path, fingerprint, build_key):
                 logger.info("Comparison for '%s' is up to date; skipping.", tid)
                 generated_files[tid] = target_path
                 continue
 
-            question = _theme_question(theme)
             cells = {
                 cand["slug"]: _build_cell(
                     cand,
@@ -178,15 +206,14 @@ def build_comparisons(
                 "theme_name": theme.get("name", tid),
                 "description": theme.get("description", ""),
                 "generated_at": datetime.now().isoformat(timespec="seconds"),
-                "model": getattr(llm, "model", settings.llm_model),
+                "model": model_name,
                 "prompt_version": PROMPT_VERSION,
                 "gate_threshold": settings.gate_threshold,
                 "index_fingerprint": fingerprint,
+                "build_key": build_key,
                 "candidates": cells,
             }
-            target_path.write_text(
-                json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
-            )
+            _write_atomically(target_path, payload)
             covered = sum(cell["covered"] for cell in cells.values())
             logger.info("Comparison '%s': %d/%d candidates covered.", tid, covered, len(cells))
             generated_files[tid] = target_path
