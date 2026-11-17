@@ -52,9 +52,12 @@ def unpack_markdown_tables(text: str) -> str:
                 current_table.append(lines[i].strip())
                 i += 1
             if len(current_table) >= 2:
-                raw_headers = [c.strip(" *") for c in current_table[0].split("|")[1:-1]]
+                has_header = bool(re.match(r"^\|(\s*[-:]+\s*\|)+$", current_table[1]))
+                raw_headers = (
+                    [c.strip(" *") for c in current_table[0].split("|")[1:-1]] if has_header else []
+                )
                 rows: list[list[str]] = []
-                for row_line in current_table[1:]:
+                for row_line in current_table[1:] if has_header else current_table:
                     if re.match(r"^\|(\s*[-:]+\s*\|)+$", row_line):
                         continue
                     cells = [c.strip() for c in row_line.split("|")[1:-1]]

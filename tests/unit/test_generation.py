@@ -811,15 +811,20 @@ def test_verify_answer_rejects_excerpt_joining_table_rows() -> None:
 
 def test_verify_answer_accepts_superscript_ordinals_and_list_items() -> None:
     chunk_text = (
-        "O Brasil ocupa a 3<sup>a</sup> posição no ranking.\n- Ampliar creches\n- Reformar escolas"
+        "O Brasil ocupa a 3<sup>a</sup> posição no ranking.\n"
+        "- Ampliar creches\n- Reformar escolas\n"
+        "- Combater o desmatamento\n- Ilegal ocupação de terras será punida"
     )
     retrieved = [_make_retrieved_chunk("chunk_edu_03", chunk_text, theme="educacao")]
 
-    ordinal = _single_citation_answer("chunk_edu_03", "O Brasil ocupa a 3ª posição no ranking")
-    across_items = _single_citation_answer("chunk_edu_03", "Ampliar creches Reformar escolas")
+    def accepted(excerpt: str) -> bool:
+        return bool(verify_answer(_single_citation_answer("chunk_edu_03", excerpt), retrieved)[0])
 
-    assert len(verify_answer(ordinal, retrieved)[0]) == 1
-    assert len(verify_answer(across_items, retrieved)[0]) == 1
+    assert accepted("O Brasil ocupa a 3ª posição no ranking")
+    assert accepted("Ampliar creches - Reformar escolas")
+    assert accepted("- Ampliar creches • Reformar escolas")
+    assert not accepted("Ampliar creches Reformar escolas")
+    assert not accepted("Combater o desmatamento ilegal ocupação de terras")
 
 
 def test_filter_unsupported_numbers_distinguishes_decimals_and_scales() -> None:
@@ -838,9 +843,29 @@ def test_filter_unsupported_numbers_distinguishes_decimals_and_scales() -> None:
 
     assert kept("Destinar 1,5% do PIB ao saneamento.")
     assert kept("Criar 10.000 vagas.")
+    assert kept("Combate à COVID-19 com 10 mil vagas.")
+    assert not kept("Criar 10 vagas.")
     assert kept("Criar dez mil vagas.")
     assert kept("Construir 20 estações.")
     assert not kept("Destinar 15% do PIB ao saneamento.")
     assert not kept("Criar 1000 vagas.")
     assert not kept("Construir trinta estações.")
     assert not kept("Pagar R$ 150 por litro.")
+
+
+def test_verify_answer_rejects_hyphen_prefix_cut_pipe_and_headerless_mixing() -> None:
+    prose = "Defendemos a não-intervenção militar em países vizinhos da América do Sul."
+    headerless = "|Aumentar impostos|Rejeitamos|\n|Reduzir gastos públicos|Apoiamos|"
+    retrieved = [
+        _make_retrieved_chunk("chunk_ext_01", prose, theme="externa"),
+        _make_retrieved_chunk("chunk_tbl_03", headerless, theme="tributos"),
+    ]
+
+    def accepted(chunk_id: str, excerpt: str) -> bool:
+        return bool(verify_answer(_single_citation_answer(chunk_id, excerpt), retrieved)[0])
+
+    assert not accepted("chunk_ext_01", "intervenção militar em países vizinhos")
+    assert accepted("chunk_ext_01", "não-intervenção militar em países vizinhos")
+    assert not accepted("chunk_tbl_03", "Rejeitamos| |Reduzir gastos públicos")
+    assert not accepted("chunk_tbl_03", "Aumentar impostos: Reduzir gastos públicos")
+    assert accepted("chunk_tbl_03", "Reduzir gastos públicos; Apoiamos")

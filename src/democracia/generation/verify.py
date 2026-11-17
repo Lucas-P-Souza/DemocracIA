@@ -10,14 +10,17 @@ import numpy as np
 from democracia.generation.prompts import unpack_markdown_tables
 from democracia.schemas import Chunk, Citation, GeneratedAnswer, RetrievedChunk, Statement
 from democracia.settings import settings
-from democracia.textutils import normalize_with_offsets
+from democracia.textutils import (
+    BLOCK_TAG_RE,
+    FOOTNOTE_TAG_RE,
+    INLINE_TAG_RE,
+    normalize_with_offsets,
+)
 
 MIN_EXCERPT_LENGTH = 20
-EDGE_PUNCTUATION = " .,;:!?\"'-"
+EDGE_PUNCTUATION = " .,;:!?\"'-\u2022"
 
-_NUMBER_RE = re.compile(r"\d+(?:[.,]\d+)*")
 _CHUNK_ID_RE = re.compile(r"\b[0-9a-f]{16}(?:_\d+)?\b")
-_DISPLAY_TAG_RE = re.compile(r"<!--.*?-->|<[^<>]{1,80}>", re.DOTALL)
 _SCALES = {
     "mil": Decimal(1_000),
     "milhao": Decimal(1_000_000),
@@ -26,7 +29,11 @@ _SCALES = {
     "bilhoes": Decimal(1_000_000_000),
     "trilhao": Decimal(1_000_000_000_000),
     "trilhoes": Decimal(1_000_000_000_000),
+    "mi": Decimal(1_000_000),
+    "bi": Decimal(1_000_000_000),
+    "tri": Decimal(1_000_000_000_000),
 }
+_UNITS = {"um": 1, "uma": 1, "dois": 2, "duas": 2, "tres": 3, "quatro": 4, "cinco": 5}
 _NUMBER_WORDS = {
     "dois": 2,
     "duas": 2,
@@ -63,8 +70,14 @@ _NUMBER_WORDS = {
 }
 
 
-def _is_word_char(char: str) -> bool:
-    return char.isalnum()
+def _extends_word(text: str, idx: int, step: int) -> bool:
+    """True if the character at idx continues a word, including hyphenated prefixes ("não-")."""
+    if not 0 <= idx < len(text):
+        return False
+    if text[idx].isalnum():
+        return True
+    beyond = idx + step
+    return text[idx] == "-" and 0 <= beyond < len(text) and text[beyond].isalnum()
 
 
 class _LiteralIndex:
@@ -85,22 +98,14 @@ class _LiteralIndex:
     def locate(self, excerpt: str) -> str | None:
         """Return the source span matching the excerpt on word boundaries, or None."""
         needle = normalize_with_offsets(excerpt)[0].strip(EDGE_PUNCTUATION)
-        if len(needle) < MIN_EXCERPT_LENGTH:
+        if len(needle) < MIN_EXCERPT_LENGTH or "|" in needle:
             return None
         for source, normalized, offsets in self.views:
             pos = normalized.find(needle)
             while pos != -1:
                 end = pos + len(needle)
-                starts_clean = (
-                    pos == 0
-                    or not _is_word_char(needle[0])
-                    or not _is_word_char(normalized[pos - 1])
-                )
-                ends_clean = (
-                    end == len(normalized)
-                    or not _is_word_char(needle[-1])
-                    or not _is_word_char(normalized[end])
-                )
+                starts_clean = not needle[0].isalnum() or not _extends_word(normalized, pos - 1, -1)
+                ends_clean = not needle[-1].isalnum() or not _extends_word(normalized, end, 1)
                 if starts_clean and ends_clean:
                     return _display_span(source, offsets[pos], offsets[end - 1] + 1)
                 pos = normalized.find(needle, pos + 1)
@@ -110,7 +115,9 @@ class _LiteralIndex:
 def _display_span(source: str, start: int, end: int) -> str:
     while end < len(source) and unicodedata.combining(source[end]):
         end += 1
-    span = _DISPLAY_TAG_RE.sub(" ", source[start:end])
+    span = FOOTNOTE_TAG_RE.sub("", source[start:end])
+    span = INLINE_TAG_RE.sub("", span)
+    span = BLOCK_TAG_RE.sub(" ", span)
     span = re.sub(r"[*_`|]", " ", span)
     return " ".join(span.split())
 
@@ -172,40 +179,37 @@ def _parse_number(token: str) -> Decimal | None:
         return None
 
 
-def _numbers(text: str, lenient: bool) -> set[Decimal]:
+def _numbers(text: str) -> set[Decimal]:
     """Extract the quantities stated in a text.
 
-    A numeral followed by a scale word ("10 mil", "1,5 bilhão") yields the scaled value. In
-    lenient mode, used for source chunks, the bare numeral is also kept so either phrasing
-    in the statement is supported.
+    A numeral followed by a scale word ("10 mil", "1,5 bi") yields the scaled value only, so a
+    statement cannot drop the scale. Digits glued to letters ("COVID-19", "G20") are
+    identifiers, not quantities, and spelled-out compounds ("vinte e cinco") are combined.
     """
     normalized = normalize_with_offsets(_CHUNK_ID_RE.sub(" ", text))[0]
-    tokens = re.findall(r"\d+(?:[.,]\d+)*|[a-z]+", normalized)
+    tokens = re.findall(r"(?<![a-z0-9])(?<![a-z]-)(?<!\d[.,])\d+(?:[.,]\d+)*|[a-z]+", normalized)
     found: set[Decimal] = set()
-    for idx, token in enumerate(tokens):
+    idx = 0
+    while idx < len(tokens):
+        token = tokens[idx]
         if token[0].isdigit():
             value = _parse_number(token)
         elif token in _NUMBER_WORDS:
             value = Decimal(_NUMBER_WORDS[token])
-        elif token in _SCALES and (idx == 0 or not _is_quantity(tokens[idx - 1])):
-            found.add(_SCALES[token].normalize())
-            continue
+            has_unit = idx + 2 < len(tokens) and tokens[idx + 1] == "e"
+            if has_unit and tokens[idx + 2] in _UNITS | _NUMBER_WORDS:
+                unit = _UNITS.get(tokens[idx + 2]) or _NUMBER_WORDS[tokens[idx + 2]]
+                if unit < value:
+                    value += unit
+                    idx += 2
         else:
+            idx += 1
             continue
-        if value is None:
-            continue
-        scale = _SCALES.get(tokens[idx + 1]) if idx + 1 < len(tokens) else None
-        if scale is None:
-            found.add(value)
-            continue
-        found.add((value * scale).normalize())
-        if lenient:
-            found.add(value)
+        if value is not None:
+            scale = _SCALES.get(tokens[idx + 1]) if idx + 1 < len(tokens) else None
+            found.add((value * scale).normalize() if scale is not None else value)
+        idx += 1
     return found
-
-
-def _is_quantity(token: str) -> bool:
-    return token[0].isdigit() or token in _NUMBER_WORDS
 
 
 def filter_unsupported_numbers(
@@ -213,16 +217,14 @@ def filter_unsupported_numbers(
     retrieved: list[RetrievedChunk],
 ) -> tuple[list[Statement], int]:
     """Drop statements stating quantities that appear in none of the chunks they cite."""
-    chunk_numbers = {
-        item.chunk.chunk_id: _numbers(item.chunk.text, lenient=True) for item in retrieved
-    }
+    chunk_numbers = {item.chunk.chunk_id: _numbers(item.chunk.text) for item in retrieved}
     kept: list[Statement] = []
     discarded = 0
     for statement in statements:
         available: set[Decimal] = set()
         for citation in statement.citations:
             available |= chunk_numbers.get(citation.chunk_id, set())
-        if _numbers(statement.text, lenient=False) <= available:
+        if _numbers(statement.text) <= available:
             kept.append(statement)
         else:
             discarded += 1
