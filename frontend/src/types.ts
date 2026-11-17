@@ -63,10 +63,13 @@ export interface CandidateComparison {
   candidate_name: string;
   party: string;
   covered: boolean;
+  status?: string;
+  status_message?: string | null;
   statements: Statement[];
   sources: {
     chunk_id: string;
     page: number;
+    end_page?: number;
     section: string;
     text: string;
   }[];

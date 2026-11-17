@@ -27,7 +27,9 @@ def test_list_themes() -> None:
     assert response.status_code == 200
     data = response.json()
     assert isinstance(data, list)
-    assert len(data) >= 16
+    theme_ids = {theme["id"] for theme in data}
+    assert "health" in theme_ids
+    assert "others" not in theme_ids
 
 
 def test_get_comparison_existing_and_missing() -> None:
