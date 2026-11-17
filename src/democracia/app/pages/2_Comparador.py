@@ -3,17 +3,13 @@ from __future__ import annotations
 import streamlit as st
 import yaml
 
-from democracia.comparator import load_comparison
+from democracia.comparator import load_comparator_themes, load_comparison
 from democracia.settings import PROJECT_ROOT
 
 
-def load_themes() -> list[dict[str, str]]:
-    config_file = PROJECT_ROOT / "config" / "themes.yaml"
-    if not config_file.exists():
-        return []
-    with open(config_file, encoding="utf-8") as f:
-        data = yaml.safe_load(f) or {}
-    return data.get("themes", [])
+def _page_label(source: dict) -> str:
+    start, end = source.get("page", "-"), source.get("end_page")
+    return f"Páginas {start}–{end}" if end and end != start else f"Página {start}"
 
 
 def load_candidate_options() -> dict[str, str]:
@@ -39,7 +35,7 @@ def main() -> None:
         "guardrails de verificação de citações."
     )
 
-    themes = load_themes()
+    themes = load_comparator_themes()
     candidate_options = load_candidate_options()
 
     if not themes:
@@ -103,8 +99,9 @@ def main() -> None:
             st.markdown(f"**Partido:** `{cand_data.get('party', '-')}`")
 
             if not cand_data.get("covered", False):
-                st.warning(
-                    "O plano oficial do candidato não aborda este tema com relevância suficiente."
+                st.info(
+                    cand_data.get("status_message")
+                    or "Nenhuma proposta sobre este eixo foi encontrada no plano."
                 )
                 continue
 
@@ -122,7 +119,7 @@ def main() -> None:
                 with st.expander(f"Fontes ({len(sources)} trechos do PDF)"):
                     for src in sources:
                         st.markdown(
-                            f"**Página {src.get('page', '-')}** — *{src.get('section', '')}*\n\n"
+                            f"**{_page_label(src)}** — *{src.get('section', '')}*\n\n"
                             f"> {src.get('text', '')}"
                         )
 

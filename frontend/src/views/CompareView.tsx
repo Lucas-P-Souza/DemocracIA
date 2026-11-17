@@ -169,14 +169,19 @@ export const CompareView: React.FC<CompareViewProps> = ({ candidates }) => {
                         </span>
                       ) : (
                         <span className="flex items-center gap-1 text-[11px] font-semibold text-slate-400 bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-md">
-                          <AlertCircle className="w-3.5 h-3.5" /> Não aborda
+                          <AlertCircle className="w-3.5 h-3.5" />{" "}
+                          {candData.status === "invalid_model_output" ||
+                          candData.status === "no_verified_statements"
+                            ? "Não verificado"
+                            : "Sem proposta encontrada"}
                         </span>
                       )}
                     </div>
 
                     {!candData.covered ? (
                       <p className="text-xs text-slate-500 italic py-6 text-center">
-                        O plano oficial do candidato não traz propostas substantivas para este eixo.
+                        {candData.status_message ||
+                          "Nenhuma proposta sobre este eixo foi encontrada no plano."}
                       </p>
                     ) : (
                       <ul className="space-y-3 mb-4">
@@ -208,7 +213,10 @@ export const CompareView: React.FC<CompareViewProps> = ({ candidates }) => {
                           {candData.sources.map((src, idx) => (
                             <div key={idx} className="p-2.5 bg-slate-50 dark:bg-slate-800/60 rounded-lg text-[11px]">
                               <p className="font-semibold text-slate-800 dark:text-slate-200 mb-0.5">
-                                Página {src.page} ({src.section || "Diretrizes"})
+                                {src.end_page && src.end_page > src.page
+                                  ? `Páginas ${src.page}–${src.end_page}`
+                                  : `Página ${src.page}`}{" "}
+                                ({src.section || "Diretrizes"})
                               </p>
                               <p className="text-slate-600 dark:text-slate-400 italic">"{src.text}"</p>
                             </div>

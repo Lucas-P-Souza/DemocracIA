@@ -6,6 +6,8 @@ from sentence_transformers import SentenceTransformer
 
 from democracia.settings import settings
 
+PROGRESS_BAR_MIN_TEXTS = 64
+
 
 def _resolve_device(device: str | None) -> str:
     if device is not None:
@@ -69,7 +71,7 @@ class Embedder:
             embeddings = self._model.encode(
                 sorted_texts,
                 batch_size=batch_size,
-                show_progress_bar=True,
+                show_progress_bar=len(texts) > PROGRESS_BAR_MIN_TEXTS,
                 normalize_embeddings=True,
                 convert_to_numpy=True,
             )
@@ -82,7 +84,7 @@ class Embedder:
             embeddings = self._model.encode(
                 sorted_texts,
                 batch_size=batch_size,
-                show_progress_bar=True,
+                show_progress_bar=len(texts) > PROGRESS_BAR_MIN_TEXTS,
                 normalize_embeddings=True,
                 convert_to_numpy=True,
             )

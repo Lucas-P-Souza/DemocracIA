@@ -9,7 +9,7 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 from democracia.app.helpers import rewrite_query
-from democracia.comparator.build import load_comparison, load_themes
+from democracia.comparator.build import load_comparator_themes, load_comparison
 from democracia.game.build_questions import load_game_questions
 from democracia.generation.llm_client import get_llm_client
 from democracia.generation.pipeline import answer
@@ -173,7 +173,7 @@ def handle_chat(payload: ChatRequest) -> ChatResponse:
 
 @app.get("/api/comparisons/themes")
 def list_themes() -> list[dict[str, Any]]:
-    return load_themes()
+    return load_comparator_themes()
 
 
 @app.get("/api/comparisons/{theme_id}")
