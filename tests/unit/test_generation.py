@@ -290,7 +290,7 @@ def test_answer_pipeline_abstains_when_gate_fails() -> None:
     from democracia.generation.pipeline import answer
 
     fake_retrieved = [_make_retrieved_chunk("chunk_1", "Algum texto sobre saneamento")]
-    fake_retrieved[0].rerank_score = -0.10  # Below gate_threshold of 0.05
+    fake_retrieved[0].rerank_score = 0.01
 
     with patch("democracia.generation.pipeline.search", return_value={"lula": fake_retrieved}):
         result = answer("Qual a proposta sobre saneamento?", candidates=["lula"])
