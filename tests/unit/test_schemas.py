@@ -15,6 +15,20 @@ def test_valid_candidate() -> None:
     assert candidate.slug == "silva-2026"
     assert candidate.number is None
     assert candidate.aliases == []
+    assert candidate.status == "registered"
+    assert candidate.status_note is None
+
+
+def test_candidate_rejects_unknown_status() -> None:
+    with pytest.raises(ValidationError):
+        Candidate(
+            slug="silva-2026",
+            name="João Silva",
+            party="Partido Teste",
+            party_acronym="PTST",
+            pdf_filename="silva.pdf",
+            status="suspended",  # type: ignore[arg-type]
+        )
 
 
 def test_invalid_candidate_missing_required_fields() -> None:

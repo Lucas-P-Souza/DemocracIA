@@ -8,6 +8,7 @@ AbstainCode = Literal[
 DiscardReason = Literal[
     "unverified_citation", "unsupported_number", "topic_drift", "cross_attribution", "duplicate"
 ]
+CandidateStatus = Literal["registered", "rejected", "withdrawn"]
 
 
 class Candidate(BaseModel):
@@ -19,6 +20,8 @@ class Candidate(BaseModel):
     number: int | None = None
     pdf_filename: str
     source_url: str | None = None
+    status: CandidateStatus = "registered"
+    status_note: str | None = None
     aliases: list[str] = []
 
 

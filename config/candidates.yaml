@@ -7,6 +7,8 @@ candidates:
     number: 13
     pdf_filename: "lula.pdf"
     source_url: "https://divulgacandcontas.tse.jus.br"
+    status: "registered"
+    status_note: null
     aliases:
       - "Lula"
       - "Luiz Inácio"
@@ -21,6 +23,8 @@ candidates:
     number: 22
     pdf_filename: "flavio-bolsonaro.pdf"
     source_url: "https://divulgacandcontas.tse.jus.br"
+    status: "registered"
+    status_note: null
     aliases:
       - "Flávio Bolsonaro"
       - "Flávio"
@@ -35,6 +39,8 @@ candidates:
     number: 30
     pdf_filename: "zema.pdf"
     source_url: "https://divulgacandcontas.tse.jus.br"
+    status: "registered"
+    status_note: null
     aliases:
       - "Zema"
       - "Romeu Zema"
@@ -48,6 +54,8 @@ candidates:
     number: 55
     pdf_filename: "ronaldo-caiado.pdf"
     source_url: "https://divulgacandcontas.tse.jus.br"
+    status: "registered"
+    status_note: null
     aliases:
       - "Ronaldo Caiado"
       - "Caiado"
@@ -61,6 +69,8 @@ candidates:
     number: 99
     pdf_filename: "renan-santos.pdf"
     source_url: "https://divulgacandcontas.tse.jus.br"
+    status: "registered"
+    status_note: null
     aliases:
       - "Renan Santos"
       - "Renan"
@@ -74,6 +84,8 @@ candidates:
     number: 28
     pdf_filename: "pablo-marcal.pdf"
     source_url: "https://divulgacandcontas.tse.jus.br"
+    status: "rejected"
+    status_note: "Registro de candidatura indeferido pelo TSE em 11/09/2026"
     aliases:
       - "Pablo Marçal"
       - "Marçal"
@@ -87,6 +99,8 @@ candidates:
     number: 28
     pdf_filename: "leonardo-avalanche.pdf"
     source_url: "https://divulgacandcontas.tse.jus.br"
+    status: "withdrawn"
+    status_note: "Renunciou à candidatura em 30/09/2026, antes do 1º turno"
     aliases:
       - "Leonardo Avalanche"
       - "Avalanche"
@@ -99,6 +113,8 @@ candidates:
     number: 23
     pdf_filename: "clariana-barao.pdf"
     source_url: "https://divulgacandcontas.tse.jus.br"
+    status: "registered"
+    status_note: null
     aliases:
       - "Clariana Barão"
       - "Clariana"
@@ -111,6 +127,8 @@ candidates:
     number: 21
     pdf_filename: "edmilson-costa.pdf"
     source_url: "https://divulgacandcontas.tse.jus.br"
+    status: "registered"
+    status_note: null
     aliases:
       - "Edmilson Costa"
       - "Edmilson"
@@ -123,6 +141,8 @@ candidates:
     number: 16
     pdf_filename: "hertz-dias.pdf"
     source_url: "https://divulgacandcontas.tse.jus.br"
+    status: "registered"
+    status_note: null
     aliases:
       - "Hertz Dias"
       - "Hertz"
@@ -135,6 +155,8 @@ candidates:
     number: 29
     pdf_filename: "rui-costa-pimenta.pdf"
     source_url: "https://divulgacandcontas.tse.jus.br"
+    status: "registered"
+    status_note: null
     aliases:
       - "Rui Costa Pimenta"
       - "Rui Pimenta"
@@ -147,6 +169,8 @@ candidates:
     number: 80
     pdf_filename: "samara-martins.pdf"
     source_url: "https://divulgacandcontas.tse.jus.br"
+    status: "registered"
+    status_note: null
     aliases:
       - "Samara Martins"
       - "Samara"
@@ -159,6 +183,8 @@ candidates:
     number: 35
     pdf_filename: "wilson-grassi.pdf"
     source_url: "https://divulgacandcontas.tse.jus.br"
+    status: "registered"
+    status_note: null
     aliases:
       - "Wilson Grassi"
       - "Veterinário Wilson Grassi"
@@ -172,6 +198,8 @@ candidates:
     number: 77
     pdf_filename: "augusto-cury.pdf"
     source_url: "https://divulgacandcontas.tse.jus.br"
+    status: "registered"
+    status_note: null
     aliases:
       - "Augusto Cury"
       - "Escritor Augusto Cury"
