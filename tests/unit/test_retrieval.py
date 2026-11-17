@@ -269,3 +269,25 @@ def test_calibrate_gate_ties_prefer_lowest_threshold() -> None:
 def test_calibrate_gate_rejects_empty_scores() -> None:
     with pytest.raises(ValueError):
         calibrate_gate([], [])
+
+
+def test_table_of_contents_filter_only_matches_top_level_toc() -> None:
+    from democracia.retrieval.search import _is_table_of_contents
+    from democracia.schemas import Chunk
+
+    def chunk(path: str) -> Chunk:
+        return Chunk(
+            chunk_id="c1",
+            candidate="ronaldo-caiado",
+            party="UNIÃO",
+            start_page=75,
+            end_page=75,
+            section_path=path,
+            chunk_type="text",
+            text="Fortalecer o SUS e reduzir as filas.",
+            token_count=10,
+        )
+
+    assert _is_table_of_contents(chunk("**SUMÁRIO**"))
+    assert _is_table_of_contents(chunk("Índice > Capítulo 1"))
+    assert not _is_table_of_contents(chunk("TEMA 25 SAÚDE > Sumário executivo"))

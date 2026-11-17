@@ -1,4 +1,5 @@
 from democracia.indexing.embed import Embedder
+from democracia.ingestion.structure import is_toc_title
 from democracia.retrieval.hybrid import retrieve
 from democracia.retrieval.rerank import Reranker
 from democracia.schemas import Chunk, RetrievedChunk
@@ -6,8 +7,8 @@ from democracia.settings import settings
 
 
 def _is_table_of_contents(chunk: Chunk) -> bool:
-    path = chunk.section_path.lower()
-    return any(marker in path for marker in ("índice", "indice", "sumário", "sumario"))
+    top_level = chunk.section_path.split(" > ", 1)[0]
+    return bool(top_level) and is_toc_title(top_level)
 
 
 def search(
