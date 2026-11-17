@@ -1,12 +1,17 @@
 from __future__ import annotations
 
-import unicodedata
 from collections.abc import Mapping
 
-import yaml
-
+from democracia.candidates import load_candidates
 from democracia.schemas import Answer, Candidate, DiscardReason
-from democracia.settings import PROJECT_ROOT
+
+__all__ = [
+    "answer_history_summary",
+    "candidate_label",
+    "describe_discards",
+    "format_answer_markdown",
+    "load_candidates",
+]
 
 DISCARD_REASON_LABELS: dict[DiscardReason, str] = {
     "unverified_citation": "citação não encontrada literalmente no plano",
@@ -15,22 +20,6 @@ DISCARD_REASON_LABELS: dict[DiscardReason, str] = {
     "cross_attribution": "atribuída a outro candidato",
     "duplicate": "repetida",
 }
-
-
-def _sort_key(text: str) -> str:
-    decomposed = unicodedata.normalize("NFKD", text)
-    return "".join(c for c in decomposed if not unicodedata.combining(c)).casefold()
-
-
-def load_candidates() -> list[Candidate]:
-    """Candidates from config/candidates.yaml, sorted alphabetically by ballot name."""
-    config_file = PROJECT_ROOT / "config" / "candidates.yaml"
-    if not config_file.exists():
-        return []
-    with open(config_file, encoding="utf-8") as f:
-        data = yaml.safe_load(f) or {}
-    candidates = [Candidate(**c) for c in data.get("candidates", [])]
-    return sorted(candidates, key=lambda c: _sort_key(c.ballot_name or c.name))
 
 
 def candidate_label(candidate: Candidate) -> str:
