@@ -144,3 +144,11 @@ def delete_candidate(candidate: str) -> None:
     client = get_client()
     collection = get_collection(client)
     collection.delete(where={"candidate": candidate})
+
+
+def delete_chunks(chunk_ids: Sequence[str]) -> None:
+    if not chunk_ids:
+        return
+    client = get_client()
+    collection = get_collection(client)
+    collection.delete(ids=list(chunk_ids))

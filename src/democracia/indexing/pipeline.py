@@ -6,7 +6,7 @@ import yaml
 from democracia.indexing.bm25 import build_bm25_index
 from democracia.indexing.chunking import chunk_blocks
 from democracia.indexing.embed import Embedder
-from democracia.indexing.store import delete_candidate, upsert_chunks
+from democracia.indexing.store import delete_candidate, delete_chunks, upsert_chunks
 from democracia.schemas import Block, Candidate
 from democracia.settings import settings
 
@@ -74,6 +74,19 @@ def run_indexing(slug: str, rebuild: bool = False, embedder: Embedder | None = N
         keys_to_delete = [k for k, v in all_chunks_dict.items() if v["candidate"] == slug]
         for key in keys_to_delete:
             del all_chunks_dict[key]
+
+    produced_ids = {c.chunk_id for c in chunks}
+    stale_ids = [
+        chunk_id
+        for chunk_id, data in all_chunks_dict.items()
+        if data["candidate"] == slug and chunk_id not in produced_ids
+    ]
+    if stale_ids:
+        logger.info("Removing %d stale chunks for '%s'", len(stale_ids), slug)
+        delete_chunks(stale_ids)
+        for chunk_id in stale_ids:
+            del all_chunks_dict[chunk_id]
+        save_all_chunks_to_disk(all_chunks_dict)
 
     new_chunks = [c for c in chunks if c.chunk_id not in all_chunks_dict]
 
