@@ -13,8 +13,11 @@ def _get_tokenizer():
     return AutoTokenizer.from_pretrained(settings.embed_model)
 
 
-def _generate_chunk_id(slug: str, start_page: int, text: str) -> str:
-    payload = f"{slug}|{start_page}|{text}"
+MIN_CHUNK_TEXT_TOKENS = 35
+
+
+def _generate_chunk_id(slug: str, start_page: int, section_path: str, text: str) -> str:
+    payload = f"{slug}|{start_page}|{section_path}|{text}"
     return hashlib.sha1(payload.encode("utf-8")).hexdigest()[:16]
 
 
@@ -37,7 +40,7 @@ def _build_chunk(
 ) -> Chunk:
     emb_text = _format_embedding_text(candidate, section_path, text)
     return Chunk(
-        chunk_id=_generate_chunk_id(candidate.slug, start_page, text),
+        chunk_id=_generate_chunk_id(candidate.slug, start_page, section_path, text),
         candidate=candidate.slug,
         party=candidate.party_acronym,
         start_page=start_page,
@@ -203,8 +206,33 @@ def _split_paragraph(
     return chunks
 
 
+def _chunk_single_block(
+    block: Block, candidate: Candidate, overlap_ratio: float, max_tokens: int
+) -> list[Chunk]:
+    chunk_type = "list" if block.block_type == "list" else "text"
+    if _count_tokens(block.text) <= max_tokens:
+        return [
+            _build_chunk(
+                candidate,
+                block.page_number,
+                block.page_number,
+                block.section_path,
+                chunk_type,
+                block.text,
+            )
+        ]
+    if block.block_type == "list":
+        return _split_list(block, candidate, max_tokens)
+    return _split_paragraph(block.text, candidate, block, overlap_ratio, max_tokens)
+
+
 def chunk_blocks(blocks: list[Block], candidate: Candidate) -> list[Chunk]:
-    """Group and split structural blocks into token-bounded chunks with contextual prefixes."""
+    """Group and split structural blocks into token-bounded chunks with contextual prefixes.
+
+    Paragraph and list blocks of the same section are grouped up to the target size, so
+    bullet lists stay together with their introduction instead of becoming one chunk per item.
+    Tables are chunked on their own and split by rows with the header repeated.
+    """
     chunks: list[Chunk] = []
     current_blocks: list[Block] = []
     current_tokens = 0
@@ -213,7 +241,7 @@ def chunk_blocks(blocks: list[Block], candidate: Candidate) -> list[Chunk]:
     max_tokens = settings.chunk_max_tokens
     overlap_ratio = settings.chunk_overlap_ratio
 
-    def flush_paragraph_group() -> None:
+    def flush_group() -> None:
         nonlocal current_blocks, current_tokens
         if not current_blocks:
             return
@@ -222,14 +250,15 @@ def chunk_blocks(blocks: list[Block], candidate: Candidate) -> list[Chunk]:
         start_page = current_blocks[0].page_number
         end_page = current_blocks[-1].page_number
         section_path = current_blocks[0].section_path
-        total_tokens = _count_tokens(text)
-
-        if total_tokens > max_tokens:
-            chunks.extend(
-                _split_paragraph(text, candidate, current_blocks[0], overlap_ratio, max_tokens)
+        if _count_tokens(text) <= max_tokens:
+            is_list = all(b.block_type == "list" for b in current_blocks)
+            chunk_type = "list" if is_list else "text"
+            chunks.append(
+                _build_chunk(candidate, start_page, end_page, section_path, chunk_type, text)
             )
         else:
-            chunks.append(_build_chunk(candidate, start_page, end_page, section_path, "text", text))
+            for block in current_blocks:
+                chunks.extend(_chunk_single_block(block, candidate, overlap_ratio, max_tokens))
 
         current_blocks = []
         current_tokens = 0
@@ -238,7 +267,7 @@ def chunk_blocks(blocks: list[Block], candidate: Candidate) -> list[Chunk]:
         block_tokens = _count_tokens(block.text)
 
         if block.block_type == "table":
-            flush_paragraph_group()
+            flush_group()
             if block_tokens > max_tokens:
                 chunks.extend(_split_table(block, candidate, max_tokens))
             else:
@@ -254,99 +283,69 @@ def chunk_blocks(blocks: list[Block], candidate: Candidate) -> list[Chunk]:
                 )
             continue
 
-        if block.block_type == "list":
-            flush_paragraph_group()
-            if block_tokens > max_tokens:
-                chunks.extend(_split_list(block, candidate, max_tokens))
-            else:
-                chunks.append(
-                    _build_chunk(
-                        candidate,
-                        block.page_number,
-                        block.page_number,
-                        block.section_path,
-                        "list",
-                        block.text,
-                    )
-                )
-            continue
-
-        if not current_blocks:
-            current_blocks.append(block)
-            current_tokens = block_tokens
-        elif (
-            block.section_path == current_blocks[0].section_path
-            and current_tokens + block_tokens <= target_tokens
+        if current_blocks and (
+            block.section_path != current_blocks[0].section_path
+            or current_tokens + block_tokens > target_tokens
         ):
-            current_blocks.append(block)
-            current_tokens += block_tokens
-        else:
-            flush_paragraph_group()
-            current_blocks = [block]
-            current_tokens = block_tokens
+            flush_group()
+        current_blocks.append(block)
+        current_tokens += block_tokens
 
-    flush_paragraph_group()
+    flush_group()
 
+    final_chunks = _merge_small_chunks(chunks, candidate)
+    return _deduplicate_ids(final_chunks)
+
+
+def _merge_small_chunks(chunks: list[Chunk], candidate: Candidate) -> list[Chunk]:
     final_chunks: list[Chunk] = []
     i = 0
     while i < len(chunks):
         chunk = chunks[i]
-        if chunk.token_count < 35 and chunk.chunk_type in ("text", "list"):
-            if re.fullmatch(r"[\d\W_]+", chunk.text.strip()):
-                i += 1
-                continue
+        is_small = (
+            chunk.chunk_type in ("text", "list")
+            and _count_tokens(chunk.text) < MIN_CHUNK_TEXT_TOKENS
+        )
+        if not is_small:
+            final_chunks.append(chunk)
+            i += 1
+            continue
 
-            if (
-                final_chunks
-                and final_chunks[-1].section_path == chunk.section_path
-                and final_chunks[-1].chunk_type in ("text", "list")
-            ):
-                prev = final_chunks.pop()
-                merged_type = (
-                    "list" if (prev.chunk_type == "list" and chunk.chunk_type == "list") else "text"
-                )
-                delimiter = (
-                    "\n" if (prev.chunk_type == "list" and chunk.chunk_type == "list") else "\n\n"
-                )
-                merged_text = f"{prev.text}{delimiter}{chunk.text}"
-                final_chunks.append(
-                    _build_chunk(
-                        candidate,
-                        prev.start_page,
-                        chunk.end_page,
-                        chunk.section_path,
-                        merged_type,
-                        merged_text,
-                    )
-                )
-            elif (
-                i + 1 < len(chunks)
-                and chunks[i + 1].section_path == chunk.section_path
-                and chunks[i + 1].chunk_type in ("text", "list")
-            ):
-                nxt = chunks[i + 1]
-                merged_type = (
-                    "list" if (chunk.chunk_type == "list" and nxt.chunk_type == "list") else "text"
-                )
-                delimiter = (
-                    "\n" if (chunk.chunk_type == "list" and nxt.chunk_type == "list") else "\n\n"
-                )
-                merged_text = f"{chunk.text}{delimiter}{nxt.text}"
-                chunks[i + 1] = _build_chunk(
-                    candidate,
-                    chunk.start_page,
-                    nxt.end_page,
-                    chunk.section_path,
-                    merged_type,
-                    merged_text,
-                )
-            else:
-                final_chunks.append(chunk)
+        if re.fullmatch(r"[\d\W_]+", chunk.text.strip()):
+            i += 1
+            continue
+
+        prev = final_chunks[-1] if final_chunks else None
+        nxt = chunks[i + 1] if i + 1 < len(chunks) else None
+        if prev and prev.section_path == chunk.section_path and prev.chunk_type in ("text", "list"):
+            final_chunks[-1] = _merge_pair(prev, chunk, candidate)
+        elif nxt and nxt.section_path == chunk.section_path and nxt.chunk_type in ("text", "list"):
+            chunks[i + 1] = _merge_pair(chunk, nxt, candidate)
         else:
             final_chunks.append(chunk)
         i += 1
-
-    for idx, chunk in enumerate(final_chunks):
-        chunk.chunk_id = f"{chunk.chunk_id}_{idx}"
-
     return final_chunks
+
+
+def _merge_pair(first: Chunk, second: Chunk, candidate: Candidate) -> Chunk:
+    both_lists = first.chunk_type == "list" and second.chunk_type == "list"
+    delimiter = "\n" if both_lists else "\n\n"
+    return _build_chunk(
+        candidate,
+        first.start_page,
+        second.end_page,
+        first.section_path,
+        "list" if both_lists else "text",
+        f"{first.text}{delimiter}{second.text}",
+    )
+
+
+def _deduplicate_ids(chunks: list[Chunk]) -> list[Chunk]:
+    """Keep content-derived IDs stable; only identical repeated chunks get an occurrence suffix."""
+    seen: dict[str, int] = {}
+    for chunk in chunks:
+        count = seen.get(chunk.chunk_id, 0)
+        seen[chunk.chunk_id] = count + 1
+        if count:
+            chunk.chunk_id = f"{chunk.chunk_id}_{count}"
+    return chunks
