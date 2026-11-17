@@ -2,7 +2,7 @@ from unittest.mock import patch
 
 import pytest
 
-from democracia.retrieval.gate import passes_gate
+from democracia.retrieval.gate import calibrate_gate, evaluate_gate, passes_gate
 from democracia.retrieval.hybrid import retrieve
 from democracia.settings import settings
 
@@ -244,3 +244,28 @@ def test_passes_gate_zero_threshold() -> None:
     assert passes_gate(best_rerank_score=0.0, threshold=0.0) is True
     assert passes_gate(best_rerank_score=0.001, threshold=0.0) is True
     assert passes_gate(best_rerank_score=-0.001, threshold=0.0) is False
+
+
+def test_evaluate_gate_rates() -> None:
+    point = evaluate_gate([0.9, 0.4, 0.02], [0.3, 0.001], threshold=0.1)
+    assert point.answerable_pass_rate == 2 / 3
+    assert point.trap_block_rate == 0.5
+    assert point.balanced_accuracy == (2 / 3 + 0.5) / 2
+
+
+def test_calibrate_gate_separable_scores_picks_midpoint() -> None:
+    point = calibrate_gate([0.6, 0.8, 0.95], [0.01, 0.2])
+    assert point.threshold == (0.2 + 0.6) / 2
+    assert point.answerable_pass_rate == 1.0
+    assert point.trap_block_rate == 1.0
+
+
+def test_calibrate_gate_ties_prefer_lowest_threshold() -> None:
+    point = calibrate_gate([0.2, 0.8], [0.5, 0.9])
+    assert point.threshold == 0.2
+    assert point.balanced_accuracy == 0.5
+
+
+def test_calibrate_gate_rejects_empty_scores() -> None:
+    with pytest.raises(ValueError):
+        calibrate_gate([], [])

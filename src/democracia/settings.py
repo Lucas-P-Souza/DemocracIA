@@ -18,7 +18,7 @@ class Settings(BaseSettings):
     retrieve_k_per_candidate: int = 15
     rerank_top_k_per_candidate: int = 4
     rrf_k: int = 60
-    gate_threshold: float = 0.002
+    gate_threshold: float = 0.077
     topic_drift_threshold: float = 0.42
     seed: int = 42
 

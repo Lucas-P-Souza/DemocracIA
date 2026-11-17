@@ -290,7 +290,7 @@ def test_answer_pipeline_abstains_when_gate_fails() -> None:
     from democracia.generation.pipeline import answer
 
     fake_retrieved = [_make_retrieved_chunk("chunk_1", "Algum texto sobre saneamento")]
-    fake_retrieved[0].rerank_score = -0.10  # Below gate_threshold of 0.05
+    fake_retrieved[0].rerank_score = 0.01
 
     with patch("democracia.generation.pipeline.search", return_value={"lula": fake_retrieved}):
         result = answer("Qual a proposta sobre saneamento?", candidates=["lula"])
@@ -629,3 +629,42 @@ def test_answer_only_retains_cited_sources() -> None:
 
     assert len(res.sources) == 1
     assert res.sources[0].chunk.chunk_id == "chunk_cited"
+
+
+def test_answer_reports_discard_reasons() -> None:
+    from unittest.mock import patch
+
+    from democracia.generation.pipeline import answer
+
+    chunk_text = "Ampliaremos o atendimento das Unidades Básicas de Saúde para o período noturno."
+    retrieved = [_make_retrieved_chunk("chunk_ubs", chunk_text, candidate="c1")]
+    retrieved[0].rerank_score = 0.80
+    valid_citation = Citation(
+        chunk_id="chunk_ubs",
+        literal_excerpt="atendimento das Unidades Básicas de Saúde para o período noturno",
+    )
+    generated = GeneratedAnswer(
+        no_base=False,
+        statements=[
+            Statement(text="Atendimento noturno nas UBS.", citations=[valid_citation]),
+            Statement(text="Atendimento noturno nas UBS.", citations=[valid_citation]),
+            Statement(
+                text="Contratação de dez mil médicos.",
+                citations=[
+                    Citation(
+                        chunk_id="chunk_ubs",
+                        literal_excerpt="contratação imediata de dez mil novos médicos",
+                    )
+                ],
+            ),
+        ],
+    )
+    fake_client = FakeLLMClient(responses=[generated.model_dump_json()])
+
+    with patch("democracia.generation.pipeline.search", return_value={"c1": retrieved}):
+        res = answer("Propostas para as UBS?", candidates=["c1"], client=fake_client)
+
+    assert len(res.verified_statements) == 1
+    assert res.discard_reasons["unverified_citation"] == 1
+    assert res.discard_reasons["duplicate"] == 1
+    assert res.discarded_statements_count == 2

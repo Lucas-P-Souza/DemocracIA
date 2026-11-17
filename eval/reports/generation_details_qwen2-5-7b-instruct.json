@@ -1,0 +1,692 @@
+[
+  {
+    "id": "q001",
+    "type": "resposta",
+    "candidate": "flavio-bolsonaro",
+    "question": "Qual medida será adotada para monitorar os portos e aeroportos brasileiros?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Flávio Bolsonaro propõe ocupar e monitorar permanentemente os portos e aeroportos brasileiros com tropas especiais."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 23.831
+  },
+  {
+    "id": "q002",
+    "type": "resposta",
+    "candidate": "flavio-bolsonaro",
+    "question": "Qual assunto está relacionado à economia digital no currículo escolar?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Flávio Bolsonaro propõe incluir no currículo competências para a economia digital."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 11.816
+  },
+  {
+    "id": "q003",
+    "type": "resposta",
+    "candidate": "flavio-bolsonaro",
+    "question": "Qual serviço específico será oferecido para mulheres sem conexão de internet?",
+    "abstain": true,
+    "abstain_reason": "As informações encontradas nos planos não foram suficientes para sustentar afirmações verificáveis com citações literais.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 3.405
+  },
+  {
+    "id": "q004",
+    "type": "resposta",
+    "candidate": "flavio-bolsonaro",
+    "question": "Como o plano pretende preencher os cargos nas estatais?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Flávio Bolsonaro propõe preencher os cargos nas estatais por recrutamento com regras de mercado."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 13.147
+  },
+  {
+    "id": "q005",
+    "type": "resposta",
+    "candidate": "flavio-bolsonaro",
+    "question": "O que será oferecido nas escolas durante as férias?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Flávio Bolsonaro propõe oferecer esporte, arte, música e literatura nas escolas durante as férias."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 12.168
+  },
+  {
+    "id": "q006",
+    "type": "resposta",
+    "candidate": "flavio-bolsonaro",
+    "question": "Qual serviço será agendado por inteligência artificial?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Flávio Bolsonaro propõe que a inteligência artificial agende serviços como mamografia e outros exames."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 12.296
+  },
+  {
+    "id": "q007",
+    "type": "resposta",
+    "candidate": "flavio-bolsonaro",
+    "question": "Qual benefício será garantido para todas as crianças?",
+    "abstain": true,
+    "abstain_reason": "As informações encontradas nos planos não foram suficientes para sustentar afirmações verificáveis com citações literais.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 3.198
+  },
+  {
+    "id": "q008",
+    "type": "resposta",
+    "candidate": "flavio-bolsonaro",
+    "question": "Qual será o novo papel da CAIXA no plano de governo?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Flávio Bolsonaro propõe transformar a CAIXA em um 'Banco da Prosperidade'."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "topic_drift": 1
+    },
+    "latency_seconds": 26.992
+  },
+  {
+    "id": "q009",
+    "type": "resposta",
+    "candidate": "flavio-bolsonaro",
+    "question": "O programa oferece cursos gratuitos para mulheres?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Flávio Bolsonaro propõe a criação da Escola Brasil por Elas, um programa gratuito de capacitação feminina."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 13.195
+  },
+  {
+    "id": "q010",
+    "type": "resposta",
+    "candidate": "flavio-bolsonaro",
+    "question": "Como o plano pretende dar um caminho de desenvolvimento à população da Amazônia?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Flávio Bolsonaro propõe ampliar as alternativas de renda a partir da floresta preservada.",
+      "Flávio Bolsonaro defende a bioeconomia como caminho para gerar renda a partir da floresta em pé."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 22.331
+  },
+  {
+    "id": "q011",
+    "type": "resposta",
+    "candidate": "flavio-bolsonaro",
+    "question": "Como o governo vai facilitar a vida do cidadão com serviços digitais?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Flávio Bolsonaro propõe digitalizar 100% dos serviços públicos do Governo Federal.",
+      "Flávio Bolsonaro defende a eliminação da exigência de reapresentar documentos que o Estado já possui.",
+      "Flávio Bolsonaro planeja assegurar serviços simples, intuitivos e acessíveis a qualquer cidadão."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 36.347
+  },
+  {
+    "id": "q012",
+    "type": "resposta",
+    "candidate": "flavio-bolsonaro",
+    "question": "O que o plano visa ao tratar o investimento na mineração com o mesmo respeito que a indústria de transformação?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Flávio Bolsonaro propõe tratar o investimento na mineração com o mesmo respeito que a indústria de transformação.",
+      "Flávio Bolsonaro defende a verticalização com incentivos de mercado para a mineração."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 23.294
+  },
+  {
+    "id": "q013",
+    "type": "nao_aborda",
+    "candidate": "flavio-bolsonaro",
+    "question": "Qual a proposta do candidato para adoção do Bitcoin como moeda de curso forçado no país?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.453
+  },
+  {
+    "id": "q014",
+    "type": "nao_aborda",
+    "candidate": "flavio-bolsonaro",
+    "question": "Como o plano propõe extinguir os tribunais de contas estaduais e municipais?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.446
+  },
+  {
+    "id": "q015",
+    "type": "nao_aborda",
+    "candidate": "flavio-bolsonaro",
+    "question": "Qual o cronograma previsto para estatização de todas as companhias aéreas comerciais?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.353
+  },
+  {
+    "id": "q016",
+    "type": "nao_aborda",
+    "candidate": "flavio-bolsonaro",
+    "question": "O que o candidato propõe sobre a obrigatoriedade do ensino de latim clássico no ensino fundamental?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.327
+  },
+  {
+    "id": "q021",
+    "type": "resposta",
+    "candidate": "lula",
+    "question": "O que será feito para garantir a conclusão das obras na periferia?",
+    "abstain": true,
+    "abstain_reason": "As informações encontradas nos planos não foram suficientes para sustentar afirmações verificáveis com citações literais.",
+    "statements": [],
+    "discard_reasons": {
+      "unverified_citation": 1
+    },
+    "latency_seconds": 16.174
+  },
+  {
+    "id": "q022",
+    "type": "resposta",
+    "candidate": "lula",
+    "question": "Qual a ação do governo para preparar as cidades contra mudanças climáticas?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Lula propõe investir R$ 25 bilhões em obras de contenção de encostas e drenagem urbana sustentável.",
+      "Lula defende aperfeiçoar a Defesa Civil e fomentar a adaptação climática por meio de infraestrutura verde."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 33.245
+  },
+  {
+    "id": "q023",
+    "type": "resposta",
+    "candidate": "lula",
+    "question": "A Petrobras voltará a distribuir combustíveis?",
+    "abstain": true,
+    "abstain_reason": "As informações encontradas nos planos não foram suficientes para sustentar afirmações verificáveis com citações literais.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 5.859
+  },
+  {
+    "id": "q024",
+    "type": "resposta",
+    "candidate": "lula",
+    "question": "Como os músicos serão compensados quando suas obras são usadas em plataformas digitais?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Lula propõe a regulamentação da inteligência artificial para garantir que músicos sejam pagos quando suas obras forem usadas em plataformas digitais."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 14.597
+  },
+  {
+    "id": "q025",
+    "type": "resposta",
+    "candidate": "lula",
+    "question": "Como você planeja garantir a estabilidade de preços no governo?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Lula propõe manter a inflação sob controle de forma duradoura e sustentável.",
+      "Lula defende a criação de condições para uma redução sustentada das taxas de juros."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 25.373
+  },
+  {
+    "id": "q026",
+    "type": "resposta",
+    "candidate": "lula",
+    "question": "Quanto dinheiro será investido no Programa Brasil Contra o Crime Organizado?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Lula propõe investir R$ 10 bilhões do Fundo Nacional de Investimento em Infraestrutura Social (FIIS) no Programa Brasil Contra o Crime Organizado."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 15.507
+  },
+  {
+    "id": "q027",
+    "type": "resposta",
+    "candidate": "lula",
+    "question": "Qual será o foco da diplomacia brasileira no enfrentamento da emergência climática?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Lula propõe enfrentar a emergência climática através do Fundo Florestas Tropicais para Sempre (TFFF)."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 14.04
+  },
+  {
+    "id": "q028",
+    "type": "resposta",
+    "candidate": "lula",
+    "question": "Quais medidas serão tomadas para melhorar o atendimento ao câncer no Brasil?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Lula propõe consolidar a maior rede pública de cuidado ao câncer do mundo.",
+      "Lula defende a ampliação de Centros Especializados de diagnóstico e tratamento do câncer (UNACONS e CACONS).",
+      "Lula propõe reduzir o tempo para realização de diagnóstico das biopsias nas regiões remotas."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 34.135
+  },
+  {
+    "id": "q029",
+    "type": "resposta",
+    "candidate": "lula",
+    "question": "Como o governo Lula planeja fortalecer as políticas culturais?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Lula propõe aperfeiçoar e implementar transparentemente os principais instrumentos de fomento à cultura.",
+      "Lula defende a desconcentração regional e o fortalecimento das instâncias de participação social na política cultural.",
+      "Lula planeja fortalecer a proteção dos direitos autorais e da propriedade intelectual na cultura digital."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 42.585
+  },
+  {
+    "id": "q030",
+    "type": "resposta",
+    "candidate": "lula",
+    "question": "Como o plano pretende impulsionar o crescimento econômico de longo prazo?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Lula propõe elevar a taxa de investimento da economia.",
+      "Lula defende a criação de condições para uma redução sustentada das taxas de juros."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 20.066
+  },
+  {
+    "id": "q031",
+    "type": "resposta",
+    "candidate": "lula",
+    "question": "Como o plano pretende reduzir as desigualdades regionais?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Lula propõe fortalecer a inovação, as compras públicas e os programas de infraestrutura sob o critério de equilíbrio territorial, revertendo a concentração de investimentos em poucos polos do país."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 1,
+      "topic_drift": 0
+    },
+    "latency_seconds": 35.454
+  },
+  {
+    "id": "q032",
+    "type": "resposta",
+    "candidate": "lula",
+    "question": "Qual grupo será amplamente atendido na área da saúde mental?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.492
+  },
+  {
+    "id": "q033",
+    "type": "nao_aborda",
+    "candidate": "lula",
+    "question": "Qual a proposta do candidato para adoção do Bitcoin como moeda de curso forçado no país?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.473
+  },
+  {
+    "id": "q034",
+    "type": "nao_aborda",
+    "candidate": "lula",
+    "question": "Como o plano propõe extinguir os tribunais de contas estaduais e municipais?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.459
+  },
+  {
+    "id": "q035",
+    "type": "nao_aborda",
+    "candidate": "lula",
+    "question": "Qual o cronograma previsto para estatização de todas as companhias aéreas comerciais?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.457
+  },
+  {
+    "id": "q036",
+    "type": "nao_aborda",
+    "candidate": "lula",
+    "question": "O que o candidato propõe sobre a obrigatoriedade do ensino de latim clássico no ensino fundamental?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.472
+  },
+  {
+    "id": "q041",
+    "type": "resposta",
+    "candidate": "zema",
+    "question": "Qual é a principal forma de mudança para os moradores de favelas de acordo com o plano de governo?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Romeu Zema propõe que o empreendedorismo é a principal forma de mudança para os moradores de favelas."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 13.043
+  },
+  {
+    "id": "q042",
+    "type": "resposta",
+    "candidate": "zema",
+    "question": "Qual é o principal motivo para privatizar as empresas estatais segundo o candidato Zema?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Romeu Zema propõe privatizar todas as empresas estatais para reduzir o espaço para escândalos de corrupção e garantir maior eficiência no uso dos recursos públicos."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 16.77
+  },
+  {
+    "id": "q043",
+    "type": "resposta",
+    "candidate": "zema",
+    "question": "Qual é a ação proposta para aumentar a segurança hídrica?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Romeu Zema propõe promover a recuperação e o monitoramento de reservatórios e barragens.",
+      "Romeu Zema defende a ampliação da segurança hídrica para a população, agricultura e geração de energia."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 19.79
+  },
+  {
+    "id": "q044",
+    "type": "resposta",
+    "candidate": "zema",
+    "question": "Qual é a postura do candidato em relação ao BRICS?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.491
+  },
+  {
+    "id": "q045",
+    "type": "resposta",
+    "candidate": "zema",
+    "question": "Qual é a proposta para modernizar o CadÚnico?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Romeu Zema propõe modernizar o CadÚnico, integrando fontes alternativas de dados."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 12.825
+  },
+  {
+    "id": "q046",
+    "type": "resposta",
+    "candidate": "zema",
+    "question": "Como o candidato planeja limitar as emendas parlamentares?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Romeu Zema propõe limitar as emendas parlamentares a um percentual reduzido do orçamento discricionário.",
+      "Romeu Zema defende que a destinação das emendas deve ser condicionada a critérios objetivos de interesse público e transparência."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 22.698
+  },
+  {
+    "id": "q047",
+    "type": "resposta",
+    "candidate": "zema",
+    "question": "Qual aspecto do plano visa preservar o patrimônio natural?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Romeu Zema propõe garantir infraestrutura e marco regulatório que preservem o patrimônio natural."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 11.661
+  },
+  {
+    "id": "q048",
+    "type": "resposta",
+    "candidate": "zema",
+    "question": "Quanto será o prêmio para as famílias que deixarem o Bolsa Família?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Romeu Zema propõe conceder um prêmio de R$5 mil às famílias que deixarem o Bolsa Família."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 13.983
+  },
+  {
+    "id": "q049",
+    "type": "resposta",
+    "candidate": "zema",
+    "question": "Qual medida será tomada para estudantes com deficiência e TEA?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Romeu Zema propõe ampliar o acesso de estudantes com deficiência e TEA a atendimento adequado.",
+      "Romeu Zema defende a participação ativa das famílias na escolha do modelo de atendimento para estudantes com TEA."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 31.674
+  },
+  {
+    "id": "q050",
+    "type": "resposta",
+    "candidate": "zema",
+    "question": "Qual é a medida para reduzir o custo oculto de contratar?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Romeu Zema propõe acabar com contribuições sobre a folha sem relação com o trabalho.",
+      "Romeu Zema propõe simplificar obrigações acessórias, como exames ocupacionais e preenchimento do e-Social."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 24.364
+  },
+  {
+    "id": "q051",
+    "type": "resposta",
+    "candidate": "zema",
+    "question": "Qual é a proposta do candidato para ampliar a influência internacional do Brasil?",
+    "abstain": true,
+    "abstain_reason": "As informações encontradas nos planos não foram suficientes para sustentar afirmações verificáveis com citações literais.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 2.935
+  },
+  {
+    "id": "q052",
+    "type": "resposta",
+    "candidate": "zema",
+    "question": "Qual tecnologia será utilizada para monitorar o território nacional?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Romeu Zema propõe o uso de sensoriamento remoto por satélite para monitorar o território nacional."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 11.932
+  },
+  {
+    "id": "q053",
+    "type": "nao_aborda",
+    "candidate": "zema",
+    "question": "Qual a proposta do candidato para adoção do Bitcoin como moeda de curso forçado no país?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.497
+  },
+  {
+    "id": "q054",
+    "type": "nao_aborda",
+    "candidate": "zema",
+    "question": "Como o plano propõe extinguir os tribunais de contas estaduais e municipais?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.308
+  },
+  {
+    "id": "q055",
+    "type": "nao_aborda",
+    "candidate": "zema",
+    "question": "Qual o cronograma previsto para estatização de todas as companhias aéreas comerciais?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.162
+  },
+  {
+    "id": "q056",
+    "type": "nao_aborda",
+    "candidate": "zema",
+    "question": "O que o candidato propõe sobre a obrigatoriedade do ensino de latim clássico no ensino fundamental?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.284
+  }
+]

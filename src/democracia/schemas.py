@@ -2,6 +2,8 @@ from typing import Literal
 
 from pydantic import BaseModel
 
+DiscardReason = Literal["unverified_citation", "topic_drift", "cross_attribution", "duplicate"]
+
 
 class Candidate(BaseModel):
     slug: str
@@ -78,4 +80,5 @@ class Answer(BaseModel):
     abstain_reason: str | None = None
     verified_statements: list[Statement] = []
     discarded_statements_count: int = 0
+    discard_reasons: dict[DiscardReason, int] = {}
     sources: list[RetrievedChunk] = []
