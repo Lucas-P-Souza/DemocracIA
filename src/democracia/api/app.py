@@ -8,11 +8,11 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from democracia.app.helpers import rewrite_query
 from democracia.comparator.build import load_comparator_themes, load_comparison
 from democracia.game.build_questions import load_game_questions
 from democracia.generation.llm_client import get_llm_client
 from democracia.generation.pipeline import answer
+from democracia.generation.query_rewrite import rewrite_query
 from democracia.indexing.embed import Embedder
 from democracia.retrieval.rerank import Reranker
 from democracia.schemas import Candidate

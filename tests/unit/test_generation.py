@@ -930,3 +930,71 @@ def test_answer_reports_abstain_codes() -> None:
     assert run(weak, []) == "below_relevance_gate"
     assert run(relevant, [no_base]) == "model_found_no_basis"
     assert run(relevant, ["not json", "still not json"]) == "invalid_model_output"
+
+
+def test_rewrite_query_without_history_returns_question() -> None:
+    from democracia.generation.query_rewrite import rewrite_query
+
+    client = FakeLLMClient(responses=["Quais as propostas para segurança pública?"])
+    query = "Quais as propostas para segurança pública?"
+    assert rewrite_query(query, history=[], client=client) == query
+    assert client.calls == []
+
+
+def test_rewrite_query_uses_history() -> None:
+    from democracia.generation.query_rewrite import rewrite_query
+
+    client = FakeLLMClient(
+        responses=['"Quais as propostas de Romeu Zema para a segurança pública?"']
+    )
+    history = [
+        {"role": "user", "content": "O que Lula propõe para a segurança pública?"},
+        {"role": "assistant", "content": "Lula: Criação do Ministério da Segurança Pública."},
+    ]
+    result = rewrite_query("E o Zema?", history=history, client=client)
+
+    assert result == "Quais as propostas de Romeu Zema para a segurança pública?"
+    assert len(client.calls) == 1
+    assert "Criação do Ministério da Segurança Pública" in client.calls[0][0]["content"]
+
+
+def test_rewrite_query_falls_back_on_client_error() -> None:
+    from democracia.generation.query_rewrite import rewrite_query
+
+    class FailingClient:
+        def generate(self, *args: object, **kwargs: object) -> str:
+            raise RuntimeError("Ollama generation failed")
+
+    history = [{"role": "user", "content": "O que os planos dizem sobre o SUS?"}]
+    result = rewrite_query("E sobre vacinação?", history=history, client=FailingClient())
+    assert result == "E sobre vacinação?"
+
+
+def test_rewrite_query_rejects_invalid_outputs() -> None:
+    from democracia.generation.query_rewrite import rewrite_query
+
+    history = [
+        {"role": "user", "content": "Quais as propostas para o ensino fundamental?"},
+        {"role": "assistant", "content": "Lula: Ampliação da educação em tempo integral."},
+    ]
+    invalid_outputs = [
+        "",
+        "   ",
+        '{"question": "Quais as propostas de Lula para o ensino médio?"}',
+        "Quais as propostas de Lula para o ensino médio? " * 10,
+        "Claro! Aqui está a pergunta reescrita para a busca",
+        "Quais as propostas?\nObservação: considerei o histórico.",
+    ]
+    for output in invalid_outputs:
+        client = FakeLLMClient(responses=[output])
+        result = rewrite_query("E para o ensino médio?", history=history, client=client)
+        assert result == "E para o ensino médio?", output
+
+
+def test_rewrite_query_ignores_empty_history_entries() -> None:
+    from democracia.generation.query_rewrite import rewrite_query
+
+    client = FakeLLMClient(responses=["Quais as propostas para o saneamento básico?"])
+    history = [{"role": "assistant", "content": ""}]
+    assert rewrite_query("E o saneamento?", history=history, client=client) == "E o saneamento?"
+    assert client.calls == []
