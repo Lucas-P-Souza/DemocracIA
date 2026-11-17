@@ -7,7 +7,8 @@ from democracia.retrieval.rerank import Reranker
 from democracia.schemas import Chunk, RetrievedChunk
 from democracia.settings import settings
 
-_TOC_LINE_RE = re.compile(r"(?:\.{5,}|…{2,})\s*\**\s*\d{1,3}\**\s*$|\|\s*\d{1,3}\s*\|\s*$")
+_TOC_LINE_RE = re.compile(r"(?:\.{5,}|…{2,})\s*\**\s*\d{1,3}|\|\s*\d{1,3}\s*\|\s*$")
+_TABLE_RULE_RE = re.compile(r"^\|?[\s\-:|]+\|?$")
 
 
 def _is_table_of_contents(chunk: Chunk) -> bool:
@@ -15,7 +16,11 @@ def _is_table_of_contents(chunk: Chunk) -> bool:
     top_level = chunk.section_path.split(" > ", 1)[0]
     if top_level and is_toc_title(top_level):
         return True
-    lines = [line.strip() for line in chunk.text.split("\n") if line.strip()]
+    lines = [
+        line.strip()
+        for line in chunk.text.split("\n")
+        if line.strip() and not _TABLE_RULE_RE.match(line.strip())
+    ]
     entries = sum(bool(_TOC_LINE_RE.search(line)) for line in lines)
     return len(lines) >= 2 and entries / len(lines) >= 0.5
 
