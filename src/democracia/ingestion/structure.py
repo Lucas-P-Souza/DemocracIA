@@ -31,6 +31,15 @@ CONTENT_HEADING_MIN_LEVEL = 4
 CONTENT_HEADING_MIN_WORDS = 7
 CONTENT_COLON_LINE_MIN_WORDS = 8
 INFERRED_HEADING_LEVEL = 7
+MAX_COMBINED_TITLE_LENGTH = 120
+_TITLE_CONNECTORS = frozenset(
+    "e ou de do da dos das para com em no na nos nas a o os as por pelo pela".split()
+)
+
+
+def _is_unfinished_title(title: str) -> bool:
+    words = re.sub(r"[*_#]", " ", title).split()
+    return len(words) <= 3 or words[-1].lower() in _TITLE_CONNECTORS
 
 
 def _is_heuristic_heading(line: str) -> bool:
@@ -66,6 +75,7 @@ class _BlockBuilder:
         self.block_type: Literal["paragraph", "list", "table"] = "paragraph"
         self.pending_heading: str | None = None
         self.heading_without_content = False
+        self.heading_page = 0
 
     def flush(self, page_number: int) -> None:
         text = "\n".join(self.lines).strip()
@@ -88,17 +98,31 @@ class _BlockBuilder:
         self.heading_without_content = False
 
     def open_section(self, page_number: int, level: int, title: str) -> None:
-        """Push a heading; consecutive headings with no text between them are combined.
+        """Push a heading, joining it to the previous one when that title was cut short.
 
-        A title broken over several same-level heading lines ("PESSOAS COM DEFICIÊNCIA OU" +
-        "DOENÇAS RARAS") becomes one title; a deeper heading right after its parent keeps both
-        in the text of the first block.
+        Titles broken over several same-level heading lines ("PESSOAS COM DEFICIÊNCIA OU" +
+        "DOENÇAS RARAS") are joined only on the same page, when nothing was emitted between
+        them and the earlier part looks unfinished. A deeper heading right after its parent
+        keeps both lines in the text of the first block.
         """
         self.flush(page_number)
         follows_heading = self.heading_without_content and bool(self.section_stack)
-        if follows_heading and self.section_stack[-1][0] == level:
+        if (
+            follows_heading
+            and self.heading_page == page_number
+            and self.section_stack[-1][0] == level
+            and _is_unfinished_title(self.section_stack[-1][1])
+            and len(self.section_stack[-1][1]) + len(title) < MAX_COMBINED_TITLE_LENGTH
+        ):
             _, previous = self.section_stack.pop()
             title = f"{previous} {title}"
+            pending_lines = (self.pending_heading or "").split("\n")
+            pending_lines[-1] = title
+            self.pending_heading = "\n".join(pending_lines)
+        elif follows_heading and self.pending_heading:
+            self.pending_heading = f"{self.pending_heading}\n{title}"
+        else:
+            self.pending_heading = title
         if self.section_stack and is_toc_title(self.section_stack[0][1]):
             self.section_stack.clear()
         while self.section_stack and self.section_stack[-1][0] >= level:
@@ -106,13 +130,8 @@ class _BlockBuilder:
         self.section_stack.append((level, title))
         if is_toc_title(title):
             self.pending_heading = None
-        elif (
-            follows_heading and self.pending_heading and not title.startswith(self.pending_heading)
-        ):
-            self.pending_heading = f"{self.pending_heading}\n{title}"
-        else:
-            self.pending_heading = title
         self.heading_without_content = True
+        self.heading_page = page_number
 
     def add_line(
         self, page_number: int, line: str, block_type: Literal["paragraph", "list", "table"]
@@ -152,7 +171,7 @@ def structure_pages(pages: list[PageText]) -> list[Block]:
                     builder.open_section(page_number, level, title)
                 continue
 
-            if _is_heuristic_heading(stripped):
+            if not stripped.startswith("|") and _is_heuristic_heading(stripped):
                 title = stripped.rstrip(":").strip()
                 clean_title = title.replace("*", "").strip()
                 level = 1 if _TOP_LEVEL_PATTERN.match(clean_title) else INFERRED_HEADING_LEVEL

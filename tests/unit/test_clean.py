@@ -101,3 +101,11 @@ def test_is_readable_text_keeps_figure_tables_and_rejects_noise() -> None:
 
     assert is_readable_text("Desindexação previdenciária e BPC R$ 455 bi Total da PEC R$ 973 bi")
     assert not is_readable_text("é RD A ad 4 p sare")
+
+
+def test_is_readable_text_ignores_markdown_markers() -> None:
+    from democracia.ingestion.clean import is_readable_text
+
+    assert is_readable_text(
+        "**MISSÃO RONDON**\n_Recuperação e modernização da infraestrutura brasileira_"
+    )

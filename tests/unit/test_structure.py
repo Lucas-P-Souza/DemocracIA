@@ -192,3 +192,28 @@ def test_inferred_headings_do_not_become_parents_of_markdown_headings() -> None:
 
     assert blocks[-1].section_path == "Educação"
     assert all("prioridade será" not in b.section_path for b in blocks)
+
+
+def test_heading_joins_are_limited_and_not_duplicated() -> None:
+    blocks = structure_pages(
+        [
+            _page(
+                "# CAPÍTULO I\n## UM REMÉDIO AMARGO\n## AJUSTE FISCAL\nTexto do capítulo.\n\n"
+                "## Saúde Pública e Valorização\n## Educação Básica\nCreches."
+            ),
+            _page("## TÍTULO QUE TERMINA EM DE\nMais texto.", page_number=2),
+        ]
+    )
+
+    first = blocks[0].text.split("\n")
+    assert first[0] == "CAPÍTULO I"
+    assert first.count("UM REMÉDIO AMARGO") + first.count("UM REMÉDIO AMARGO AJUSTE FISCAL") == 1
+    assert blocks[1].section_path == "CAPÍTULO I > Educação Básica"
+    assert blocks[2].section_path == "CAPÍTULO I > TÍTULO QUE TERMINA EM DE"
+
+
+def test_table_rows_are_never_inferred_headings() -> None:
+    blocks = structure_pages([_page("|SEGURANÇA PÚBLICA|05|\n|EDUCAÇÃO|12|")])
+
+    assert blocks[0].block_type == "table"
+    assert blocks[0].section_path == ""

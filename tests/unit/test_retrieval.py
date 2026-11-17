@@ -299,3 +299,25 @@ def test_table_of_contents_filter_matches_thematic_index() -> None:
     assert is_toc_title("**ÍNDICE TEMÁTICO**")
     assert is_toc_title("ÍNDICE Sumário")
     assert not is_toc_title("Sumário executivo")
+
+
+def test_table_of_contents_filter_detects_page_entries_by_content() -> None:
+    from democracia.retrieval.search import _is_table_of_contents
+    from democracia.schemas import Chunk
+
+    def chunk(text: str) -> Chunk:
+        return Chunk(
+            chunk_id="c2",
+            candidate="flavio-bolsonaro",
+            party="PL",
+            start_page=5,
+            end_page=5,
+            section_path="**SAÚDE**",
+            chunk_type="text",
+            text=text,
+            token_count=10,
+        )
+
+    assert _is_table_of_contents(chunk("INSS sem fila ........ 26\nMais médicos ........ 31"))
+    assert _is_table_of_contents(chunk("|SEGURANÇA PÚBLICA|05|\n|EDUCAÇÃO|12|"))
+    assert not _is_table_of_contents(chunk("Zerar a fila do INSS em 12 meses.\nAmpliar o SUS."))

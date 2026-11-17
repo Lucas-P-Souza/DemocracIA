@@ -79,7 +79,7 @@ def is_readable_text(text: str, min_words: int = 4, min_ratio: float = 0.6) -> b
     Numeric and currency tokens are neutral, so figure-heavy tables ("R$ 973 bi") are kept
     as long as their labels are real words.
     """
-    tokens = [t.strip(".,;:!?()\"'") for t in re.split(r"\s+", text)]
+    tokens = [t.strip(".,;:!?()\"'*_~") for t in re.split(r"\s+", text)]
     textual = [
         t
         for t in tokens
