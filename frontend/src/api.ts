@@ -3,7 +3,8 @@ import {
   ChatHistoryEntry,
   ChatResponse,
   ComparisonData,
-  GameQuestion,
+  GameAnswer,
+  GameRoundQuestion,
   Stats,
   Theme,
 } from "./types";
@@ -77,8 +78,19 @@ export function fetchComparison(themeId: string): Promise<ComparisonData> {
   );
 }
 
-export function fetchGameQuestions(): Promise<GameQuestion[]> {
-  return requestJson<GameQuestion[]>("/game/questions", "Falha ao carregar questões do jogo");
+export function fetchGameRound(size: number): Promise<GameRoundQuestion[]> {
+  return requestJson<GameRoundQuestion[]>(
+    `/game/round?n=${encodeURIComponent(size)}`,
+    "Falha ao carregar questões do jogo"
+  );
+}
+
+export function submitGameAnswer(questionId: string, guessedCandidate: string): Promise<GameAnswer> {
+  return requestJson<GameAnswer>("/game/answer", "Falha ao conferir a resposta", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ question_id: questionId, guessed_candidate: guessedCandidate }),
+  });
 }
 
 export function fetchStats(): Promise<Stats> {

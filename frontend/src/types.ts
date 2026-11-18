@@ -115,17 +115,24 @@ export interface ComparisonData {
   candidates: Record<string, CandidateComparison>;
 }
 
-export interface GameQuestion {
+export interface GameRoundQuestion {
   id: string;
   masked_text: string;
-  correct_candidate: string;
   theme: string;
-  source: {
-    page: number;
-    chunk_id: string;
-    url: string | null;
+  options: string[];
+}
+
+export interface GameAnswer {
+  correct: boolean;
+  correct_candidate: {
+    slug: string;
+    name: string;
+    party: string;
+    status_note: string | null;
   };
-  approved: boolean;
+  original_text: string;
+  page: number | null;
+  section: string;
 }
 
 export interface Stats {

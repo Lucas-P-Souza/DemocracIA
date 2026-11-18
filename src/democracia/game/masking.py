@@ -114,13 +114,24 @@ def matching_form(text: str) -> str:
     return re.sub(r"[\W_]+", " ", normalize(text)).strip()
 
 
+def _is_acronym(term: str) -> bool:
+    letters = [c for c in term if c.isalpha()]
+    return bool(letters) and all(c.isupper() for c in letters) and " " not in term.strip()
+
+
 def find_identity_leak(text: str, terms: Iterable[str]) -> str | None:
     """Return the first denylisted term found in `text` as a whole-word phrase, or None.
 
     Both sides go through `matching_form`, so "Pé-de-Meia" also catches "pé de meia".
+    A single all-caps term ("FATO", "PIG") is an acronym and matches case-sensitively,
+    so the ordinary words "fato" and "pig" do not trigger it.
     """
     haystack = f" {matching_form(text)} "
     for term in terms:
+        if _is_acronym(term):
+            if re.search(rf"(?<!\w){re.escape(term.strip())}(?!\w)", text):
+                return term
+            continue
         needle = matching_form(term)
         if needle and f" {needle} " in haystack:
             return term
@@ -131,11 +142,22 @@ def find_identity_leak(text: str, terms: Iterable[str]) -> str | None:
 class GameDenylist:
     global_terms: tuple[str, ...] = ()
     candidate_terms: Mapping[str, tuple[str, ...]] = field(default_factory=dict)
+    global_patterns: tuple[str, ...] = ()
     mask_exempt_terms: tuple[str, ...] = ()
     template_labels: tuple[str, ...] = ()
 
     def terms_for(self, candidate_slug: str) -> tuple[str, ...]:
         return self.global_terms + self.candidate_terms.get(candidate_slug, ())
+
+    def find_leak(self, text: str, candidate_slug: str) -> str | None:
+        """Return the denylisted term or pattern that `text` contains for this candidate."""
+        term = find_identity_leak(text, self.terms_for(candidate_slug))
+        if term is not None:
+            return term
+        for pattern in self.global_patterns:
+            if re.search(pattern, text, re.IGNORECASE):
+                return pattern
+        return None
 
     @classmethod
     def from_mapping(cls, data: Mapping[str, Any]) -> GameDenylist:
@@ -144,6 +166,7 @@ class GameDenylist:
             candidate_terms={
                 slug: tuple(terms or ()) for slug, terms in (data.get("candidates") or {}).items()
             },
+            global_patterns=tuple(data.get("global_patterns") or ()),
             mask_exempt_terms=tuple(data.get("mask_exempt_terms") or ()),
             template_labels=tuple(data.get("template_labels") or ()),
         )

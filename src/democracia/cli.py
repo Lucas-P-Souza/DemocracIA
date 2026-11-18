@@ -184,13 +184,13 @@ def build_comparisons(
 
 @app.command()
 def build_game(
-    target_per_candidate: int = typer.Option(16, help="Meta de questões aprovadas por candidato"),
+    max_per_candidate: int = typer.Option(12, help="Máximo de questões por candidato"),
 ) -> None:
     """Seleciona trechos e gera o banco de perguntas mascaradas para o Jogo."""
     from democracia.game.build_questions import build_game_questions
 
     console.print("[bold blue]Gerando banco de perguntas mascaradas para o Jogo...[/bold blue]")
-    questions = build_game_questions(target_per_candidate=target_per_candidate)
+    questions = build_game_questions(max_per_candidate=max_per_candidate)
     console.print(
         f"[green]Banco do Jogo gerado com sucesso: {len(questions)} questões aprovadas.[/green]"
     )

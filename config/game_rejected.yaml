@@ -1,0 +1,33 @@
+# Game questions rejected by manual review. The builder skips these question ids.
+# Each entry needs the question id and a short reason.
+rejected:
+  - id: q_0c32d4ee99f046bf
+    reason: opens mid-sentence with an elided subject ("Sustentam grande parte...")
+  - id: q_9113566b37525d30
+    reason: statement about funding needs, not a proposal
+  - id: q_62822620e572ce3f
+    reason: first-person caveat about a proposal, not the proposal itself
+  - id: q_e822afc4995336ca
+    reason: fragment of an argument that depends on the previous paragraph
+  - id: q_02b022be435b2911
+    reason: opens by resuming a path described earlier ("esse caminho")
+  - id: q_3f9a7c36079eb1db
+    reason: splices two unrelated paragraphs (heritage and polarization)
+  - id: q_03dc3b2b21e49f9c
+    reason: list of goals whose subject is only in the dropped heading
+  - id: q_63e5fcc6231d6b0f
+    reason: argument about political consequences, not a proposal
+  - id: q_8a54885f5c2836df
+    reason: opens by qualifying measures from the previous paragraph ("contudo")
+  - id: q_54a5f212c4b56480
+    reason: procedure for a plebiscite described earlier; unclear without context
+  - id: q_4ce996261f0357bc
+    reason: list of consequences of unemployment, a diagnosis rather than a proposal
+  - id: q_56310ffffc47c428
+    reason: describes how the plan document was written
+  - id: q_5c0f705645ee7113
+    reason: explains an existing law instead of proposing a measure
+  - id: q_49a16d5897c84386
+    reason: opens by contrasting with a policy described earlier ("Vamos fazer o oposto")
+  - id: q_160b0a93369244ac
+    reason: section introduction whose leading infinitive is a subject, not a proposal

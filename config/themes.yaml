@@ -2,7 +2,7 @@ themes:
   - id: health
     name: Saúde
     description: Políticas públicas de saúde, Sistema Único de Saúde (SUS), hospitais, atenção primária, vacinação e profissionais de saúde.
-    keywords: [sus, hospital, médico, saúde, vacina, ubs, atendimento, medicamento]
+    keywords: [sus, hospital, médico, saúde, vacina, ubs, atendimento, medicamento, prevenção, preventivo, autocuidado]
 
   - id: education
     name: Educação
@@ -17,7 +17,7 @@ themes:
   - id: economy_employment
     name: Economia e Emprego
     description: Geração de empregos, crescimento econômico, controle da inflação, indústria, comércio, empreendedorismo e crédito.
-    keywords: [economia, emprego, inflação, indústria, comércio, crédito, juros, salário]
+    keywords: [economia, emprego, inflação, indústria, comércio, crédito, juros, salário, mineração, minerais, terras raras]
 
   - id: taxes_fiscal
     name: Tributos e Política Fiscal
@@ -27,12 +27,12 @@ themes:
   - id: environment_climate
     name: Meio Ambiente e Clima
     description: Mudanças climáticas, combate ao desmatamento, preservação da Amazônia, transição energética e desenvolvimento sustentável.
-    keywords: [meio ambiente, clima, desmatamento, amazônia, sustentável, energia limpa, carbono, floresta]
+    keywords: [meio ambiente, clima, desmatamento, amazônia, amazônica, sustentável, energia limpa, carbono, floresta]
 
   - id: infrastructure_transport
     name: Infraestrutura e Transporte
     description: Rodovias, ferrovias, portos, aeroportos, mobilidade urbana, logística e obras de infraestrutura energética e de comunicações.
-    keywords: [infraestrutura, rodovia, ferrovia, porto, aeroporto, transporte, logística, obras]
+    keywords: [infraestrutura, rodovia, ferrovia, porto, aeroporto, transporte, logística, obras, energia, energética, setor elétrico]
 
   - id: housing_sanitation
     name: Habitação e Saneamento
@@ -57,7 +57,7 @@ themes:
   - id: foreign_policy_defense
     name: Política Externa e Defesa
     description: Relações internacionais, diplomacia, comércio exterior, soberania nacional e modernização das Forças Armadas.
-    keywords: [política externa, diplomacia, defesa, forças armadas, soberania, comércio exterior]
+    keywords: [política externa, diplomacia, defesa nacional, forças armadas, soberania, comércio exterior, otan, imperialismo, imperialista]
 
   - id: human_rights_minorities
     name: Direitos Humanos e Minorias
