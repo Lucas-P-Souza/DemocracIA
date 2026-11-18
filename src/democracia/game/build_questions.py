@@ -3,6 +3,11 @@ from __future__ import annotations
 import json
 import logging
 import random
+import re
+from collections import Counter
+from collections.abc import Iterable
+from dataclasses import dataclass, field
+from functools import lru_cache
 from pathlib import Path
 from typing import Any
 
@@ -10,57 +15,214 @@ import yaml
 
 from democracia.classify.dataset import load_indexed_chunks
 from democracia.game.engine import GameQuestion
-from democracia.game.masking import has_identity_leak, mask_entities
+from democracia.game.excerpts import (
+    extract_excerpt,
+    is_non_proposal_section,
+    render_full_text,
+    section_headings,
+)
+from democracia.game.masking import EntityMasker, GameDenylist, matching_form
+from democracia.schemas import Chunk
 from democracia.settings import PROJECT_ROOT
 
 logger = logging.getLogger(__name__)
 
+DEFAULT_QUESTIONS_PATH = PROJECT_ROOT / "data" / "game" / "questions.json"
+OTHERS_THEME = "others"
+# Ranking caps the marker count so long bulleted lists do not crowd out prose proposals.
+_RANKING_SCORE_CAP = 3
+_DEEPEST_HEADING_WEIGHT = 3
 
-def load_candidate_configs() -> list[dict[str, Any]]:
-    path = PROJECT_ROOT / "config" / "candidates.yaml"
-    if not path.exists():
-        return []
+
+@dataclass(frozen=True)
+class Excerpt:
+    chunk: Chunk
+    text: str
+    proposal_score: int
+    theme: str
+
+
+@dataclass
+class GameBuildResult:
+    questions: list[GameQuestion]
+    target_per_candidate: int
+    eligible_per_candidate: dict[str, int]
+    rejections: Counter[str] = field(default_factory=Counter)
+
+
+def _read_yaml(path: Path) -> dict[str, Any]:
     with open(path, encoding="utf-8") as f:
-        data = yaml.safe_load(f) or {}
-    return data.get("candidates", [])
+        return yaml.safe_load(f) or {}
 
 
-def load_theme_configs() -> list[dict[str, Any]]:
-    path = PROJECT_ROOT / "config" / "themes.yaml"
-    if not path.exists():
-        return []
-    with open(path, encoding="utf-8") as f:
-        data = yaml.safe_load(f) or {}
-    return data.get("themes", [])
+def load_candidate_configs(path: Path | None = None) -> list[dict[str, Any]]:
+    data = _read_yaml(path or PROJECT_ROOT / "config" / "candidates.yaml")
+    return list(data.get("candidates", []))
 
 
-def resolve_theme_from_text(
-    text: str, section: str, themes: list[dict[str, Any]], fallback: str | None = None
-) -> str:
-    combined = f"{section} {text}".lower()
-    best_theme = fallback or "others"
-    max_matches = 0
-
-    for item in themes:
-        theme_id = item.get("id", "others")
-        keywords = item.get("keywords", [])
-        matches = sum(1 for kw in keywords if kw.lower() in combined)
-        if matches > max_matches:
-            max_matches = matches
-            best_theme = theme_id
-
-    return best_theme
+def load_theme_configs(path: Path | None = None) -> list[dict[str, Any]]:
+    data = _read_yaml(path or PROJECT_ROOT / "config" / "themes.yaml")
+    return list(data.get("themes", []))
 
 
-def clean_proposal_text(text: str) -> str:
-    lines = [line.strip() for line in text.split("\n") if line.strip()]
-    cleaned_lines = []
-    for line in lines:
-        if line.startswith("#"):
-            line = line.lstrip("#").strip()
-        if line:
-            cleaned_lines.append(line)
-    return "\n\n".join(cleaned_lines)
+def load_game_denylist(path: Path | None = None) -> GameDenylist:
+    return GameDenylist.from_mapping(
+        _read_yaml(path or PROJECT_ROOT / "config" / "game_denylist.yaml")
+    )
+
+
+@lru_cache(maxsize=1024)
+def _keyword_pattern(keyword: str) -> re.Pattern[str]:
+    form = matching_form(keyword)
+    variants = {form, form + "s", form + "es"}
+    if form.endswith("l"):
+        variants.add(form[:-1] + "is")
+    if form.endswith("ao"):
+        variants.update({form[:-2] + "oes", form[:-2] + "aes"})
+    alternatives = "|".join(re.escape(v) for v in sorted(variants, key=len, reverse=True))
+    return re.compile(rf"(?<!\w)(?:{alternatives})(?!\w)")
+
+
+def _keyword_hits(text: str, keywords: Iterable[str]) -> list[int]:
+    form = matching_form(text)
+    return [m.start() for kw in keywords for m in _keyword_pattern(kw).finditer(form)]
+
+
+def resolve_theme(text: str, section_path: str, themes: list[dict[str, Any]]) -> str:
+    """Pick a theme by whole-word keyword matching on normalized text.
+
+    A keyword in the deepest section heading weighs `_DEEPEST_HEADING_WEIGHT` times a
+    keyword in a parent heading or in the excerpt. Ties go to the theme with more heading
+    hits, then to the one mentioned first in the excerpt; an excerpt that matches no
+    keyword is labelled "others".
+    """
+    headings = section_headings(section_path)
+    deepest = headings[-1] if headings else ""
+    parents = " ".join(headings[:-1])
+    scores: dict[str, tuple[int, int, int]] = {}
+    for theme in themes:
+        theme_id = theme.get("id", OTHERS_THEME)
+        if theme_id == OTHERS_THEME:
+            continue
+        keywords = theme.get("keywords", [])
+        body_hits = _keyword_hits(text, keywords)
+        heading_weight = _DEEPEST_HEADING_WEIGHT * len(_keyword_hits(deepest, keywords)) + len(
+            _keyword_hits(parents, keywords)
+        )
+        if heading_weight or body_hits:
+            first_mention = min(body_hits, default=len(text))
+            scores[theme_id] = (heading_weight + len(body_hits), heading_weight, -first_mention)
+    if not scores:
+        return OTHERS_THEME
+    return max(scores, key=lambda tid: scores[tid])
+
+
+def _to_question(excerpt: Excerpt, candidate_meta: dict[str, Any]) -> GameQuestion:
+    chunk = excerpt.chunk
+    return GameQuestion(
+        id=f"q_{chunk.chunk_id}",
+        masked_text=excerpt.text,
+        original_text=render_full_text(chunk.text),
+        correct_candidate=chunk.candidate,
+        theme=excerpt.theme,
+        source={
+            "chunk_id": chunk.chunk_id,
+            "page": chunk.start_page,
+            "end_page": chunk.end_page,
+            "section": " > ".join(section_headings(chunk.section_path)),
+            "candidate_name": candidate_meta.get("ballot_name", candidate_meta.get("name")),
+            "party": candidate_meta.get("party_acronym", ""),
+            "url": candidate_meta.get("source_url", ""),
+        },
+        approved=True,
+    )
+
+
+def _pick_diverse(pool: list[Excerpt], count: int, rng: random.Random) -> list[Excerpt]:
+    ranked = sorted(pool, key=lambda e: (-min(e.proposal_score, _RANKING_SCORE_CAP), rng.random()))
+    by_theme: dict[str, list[Excerpt]] = {}
+    for excerpt in ranked:
+        by_theme.setdefault(excerpt.theme, []).append(excerpt)
+
+    chosen: list[Excerpt] = []
+    while len(chosen) < count and any(by_theme.values()):
+        for theme_pool in by_theme.values():
+            if theme_pool and len(chosen) < count:
+                chosen.append(theme_pool.pop(0))
+    return chosen
+
+
+def collect_excerpts(
+    chunks: Iterable[Chunk],
+    candidates: list[dict[str, Any]],
+    themes: list[dict[str, Any]],
+    denylist: GameDenylist,
+    rejections: Counter[str],
+) -> dict[str, list[Excerpt]]:
+    pools: dict[str, list[Excerpt]] = {c["slug"]: [] for c in candidates}
+    masker = EntityMasker(candidates, denylist.mask_exempt_terms)
+    seen: set[str] = set()
+    for chunk in chunks:
+        if chunk.candidate not in pools:
+            continue
+        if chunk.chunk_type == "table":
+            rejections["table"] += 1
+            continue
+        if is_non_proposal_section(chunk.section_path):
+            rejections["non_proposal_section"] += 1
+            continue
+        passage = extract_excerpt(chunk.text, chunk.candidate, masker, denylist, rejections)
+        if passage is None:
+            continue
+        key = matching_form(passage.text)
+        if key in seen:
+            rejections["duplicate"] += 1
+            continue
+        seen.add(key)
+        theme = resolve_theme(passage.text, chunk.section_path, themes)
+        pools[chunk.candidate].append(Excerpt(chunk, passage.text, passage.score, theme))
+    return pools
+
+
+def assemble_game_questions(
+    chunks: Iterable[Chunk],
+    candidates: list[dict[str, Any]],
+    themes: list[dict[str, Any]],
+    denylist: GameDenylist,
+    target_per_candidate: int,
+    seed: int = 42,
+) -> GameBuildResult:
+    """Extract, filter and balance game questions.
+
+    Every candidate gets exactly the same number of questions: the target is lowered to the
+    smallest eligible pool rather than letting any candidate be over-represented.
+    """
+    rejections: Counter[str] = Counter()
+    pools = collect_excerpts(chunks, candidates, themes, denylist, rejections)
+
+    eligible = {slug: len(pool) for slug, pool in pools.items()}
+    empty = sorted(slug for slug, count in eligible.items() if count == 0)
+    if empty:
+        raise ValueError(f"No eligible game excerpts for candidates: {', '.join(empty)}")
+
+    target = min(target_per_candidate, *eligible.values())
+    if target < target_per_candidate:
+        logger.warning(
+            "Lowering questions per candidate from %d to %d (smallest pool: %s)",
+            target_per_candidate,
+            target,
+            min(eligible, key=lambda slug: eligible[slug]),
+        )
+
+    rng = random.Random(seed)
+    meta = {c["slug"]: c for c in candidates}
+    questions = [
+        _to_question(excerpt, meta[slug])
+        for slug, pool in pools.items()
+        for excerpt in _pick_diverse(pool, target, rng)
+    ]
+    rng.shuffle(questions)
+    return GameBuildResult(questions, target, eligible, rejections)
 
 
 def build_game_questions(
@@ -68,106 +230,32 @@ def build_game_questions(
     target_per_candidate: int = 16,
     seed: int = 42,
 ) -> list[GameQuestion]:
-    if output_path is None:
-        output_path = PROJECT_ROOT / "data" / "game" / "questions.json"
-    output_path.parent.mkdir(parents=True, exist_ok=True)
-
-    candidates = load_candidate_configs()
-    themes = load_theme_configs()
     chunks = load_indexed_chunks()
-
     if not chunks:
-        logger.warning("No chunks available to build game questions.")
-        return []
+        raise FileNotFoundError("No indexed chunks found; run the indexing step first.")
 
-    candidate_meta_map = {c["slug"]: c for c in candidates}
-    candidate_pools: dict[str, list[GameQuestion]] = {c["slug"]: [] for c in candidates}
-
-    for c in chunks:
-        cand_slug = c.candidate
-        if cand_slug not in candidate_pools:
-            continue
-        if c.chunk_type == "table":
-            continue
-        if not (30 <= c.token_count <= 330):
-            continue
-
-        raw_text = clean_proposal_text(c.text)
-        if len(raw_text) < 40:
-            continue
-
-        masked_text = mask_entities(raw_text, candidates)
-        if has_identity_leak(masked_text):
-            continue
-
-        theme_id = resolve_theme_from_text(
-            raw_text, c.section_path, themes, fallback=c.theme or "others"
-        )
-        cand_meta = candidate_meta_map.get(cand_slug, {})
-        source_info = {
-            "chunk_id": c.chunk_id,
-            "page": c.start_page,
-            "section": c.section_path,
-            "candidate_name": cand_meta.get("ballot_name", cand_meta.get("name", cand_slug)),
-            "party": cand_meta.get("party_acronym", c.party),
-            "url": cand_meta.get("source_url", ""),
-        }
-
-        question = GameQuestion(
-            id=f"q_{c.chunk_id}",
-            masked_text=masked_text,
-            original_text=raw_text,
-            correct_candidate=cand_slug,
-            theme=theme_id,
-            source=source_info,
-            approved=True,
-        )
-        candidate_pools[cand_slug].append(question)
-
-    rng = random.Random(seed)
-    selected_questions: list[GameQuestion] = []
-
-    for _cand_slug, pool in candidate_pools.items():
-        rng.shuffle(pool)
-        by_theme: dict[str, list[GameQuestion]] = {}
-        for q in pool:
-            by_theme.setdefault(q.theme, []).append(q)
-
-        chosen: list[GameQuestion] = []
-        theme_keys = list(by_theme.keys())
-        rng.shuffle(theme_keys)
-
-        while len(chosen) < target_per_candidate:
-            added = False
-            for tid in theme_keys:
-                if by_theme[tid] and len(chosen) < target_per_candidate:
-                    chosen.append(by_theme[tid].pop())
-                    added = True
-            if not added:
-                break
-
-        selected_questions.extend(chosen)
-
-    rng.shuffle(selected_questions)
-
-    payload = [q.model_dump() for q in selected_questions]
+    result = assemble_game_questions(
+        chunks,
+        load_candidate_configs(),
+        load_theme_configs(),
+        load_game_denylist(),
+        target_per_candidate,
+        seed,
+    )
+    output_path = output_path or DEFAULT_QUESTIONS_PATH
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    payload = [q.model_dump() for q in result.questions]
     output_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    logger.info("Generated %d approved game questions at %s", len(selected_questions), output_path)
-
-    return selected_questions
+    logger.info(
+        "Generated %d game questions (%d per candidate) at %s; rejections: %s",
+        len(result.questions),
+        result.target_per_candidate,
+        output_path,
+        dict(result.rejections),
+    )
+    return result.questions
 
 
 def load_game_questions(file_path: Path | None = None) -> list[GameQuestion]:
-    if file_path is None:
-        file_path = PROJECT_ROOT / "data" / "game" / "questions.json"
-    if not file_path.exists():
-        return []
-
-    try:
-        data = json.loads(file_path.read_text(encoding="utf-8"))
-        if isinstance(data, list):
-            return [GameQuestion.model_validate(item) for item in data]
-    except Exception as exc:
-        logger.warning("Failed to load questions from %s: %s", file_path, exc)
-
-    return []
+    data = json.loads((file_path or DEFAULT_QUESTIONS_PATH).read_text(encoding="utf-8"))
+    return [GameQuestion.model_validate(item) for item in data]
