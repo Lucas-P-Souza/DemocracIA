@@ -4,6 +4,7 @@ import hashlib
 import json
 import logging
 import os
+from collections.abc import Collection, Mapping
 from datetime import datetime
 from pathlib import Path
 from typing import Any
@@ -11,18 +12,29 @@ from typing import Any
 import yaml
 
 from democracia.candidates import load_candidates as load_candidate_models
+from democracia.comparator.extraction import (
+    KEYWORD_GROUP_SIZE,
+    MAX_ATTEMPTS,
+    MAX_KEYWORD_BOOST,
+    CellExtraction,
+    extract_cell,
+    retrieval_queries,
+    theme_question,
+    topic_anchor,
+)
 from democracia.generation.llm_client import LLMClient, get_llm_client
-from democracia.generation.pipeline import answer
-from democracia.generation.prompts import PROMPT_VERSION
+from democracia.generation.prompts import COMPARATOR_PROMPT_VERSION, STATEMENT_VERBS
 from democracia.indexing.embed import Embedder
 from democracia.retrieval.rerank import Reranker
-from democracia.schemas import Answer
+from democracia.retrieval.search import multi_query_search
+from democracia.schemas import RetrievedChunk
 from democracia.settings import PROJECT_ROOT, settings
 
 logger = logging.getLogger(__name__)
 
 EXCLUDED_THEMES = frozenset({"others"})
 MAX_STATEMENTS_PER_CELL = 3
+DIAGNOSTIC_POOL_SIZE = 16
 UNCOVERED_MESSAGES = {
     "below_relevance_gate": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
     "model_found_no_basis": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
@@ -83,16 +95,25 @@ def index_fingerprint() -> str:
     return hashlib.sha1("\n".join(ids).encode("utf-8")).hexdigest()[:12]
 
 
-def _build_key(question: str, model: str, candidates: list[dict[str, Any]]) -> str:
+def _build_key(theme: dict[str, Any], model: str, candidates: list[dict[str, Any]]) -> str:
     """Hash of every input that changes a cell besides the index itself."""
     inputs = {
-        "question": question,
+        "question_template": theme_question(theme, "{candidate}"),
+        "theme_scope": theme.get("description", ""),
+        "retrieval_queries": retrieval_queries(theme),
+        "topic_anchor": topic_anchor(theme),
         "model": model,
-        "prompt_version": PROMPT_VERSION,
-        "gate_threshold": settings.gate_threshold,
-        "topic_drift_threshold": settings.topic_drift_threshold,
-        "rerank_top_k_per_candidate": settings.rerank_top_k_per_candidate,
+        "prompt_version": COMPARATOR_PROMPT_VERSION,
+        "statement_verbs": list(STATEMENT_VERBS),
+        "gate_threshold": settings.comparator_gate_threshold,
+        "topic_drift_threshold": settings.comparator_topic_drift_threshold,
+        "context_k": settings.comparator_context_k,
+        "retry_context_k": settings.comparator_retry_context_k,
+        "max_attempts": MAX_ATTEMPTS,
+        "keyword_group_size": KEYWORD_GROUP_SIZE,
+        "max_keyword_boost": MAX_KEYWORD_BOOST,
         "retrieve_k_per_candidate": settings.retrieve_k_per_candidate,
+        "rrf_k": settings.rrf_k,
         "embed_model": settings.embed_model,
         "rerank_model": settings.rerank_model,
         "max_statements": MAX_STATEMENTS_PER_CELL,
@@ -117,36 +138,60 @@ def _write_atomically(path: Path, payload: dict[str, Any]) -> None:
     os.replace(tmp_path, path)
 
 
-def _theme_question(theme: dict[str, Any]) -> str:
-    name = theme.get("name", theme["id"])
-    description = theme.get("description", "")
-    return f"Quais as propostas do plano de governo para {name}? Escopo: {description}"
-
-
-def _build_cell(candidate: dict[str, Any], result: Answer) -> dict[str, Any]:
-    statements = result.verified_statements[:MAX_STATEMENTS_PER_CELL]
-    cited_ids = {c.chunk_id for s in statements for c in s.citations}
-    sources = [
-        {
-            "chunk_id": item.chunk.chunk_id,
-            "page": item.chunk.start_page,
-            "end_page": item.chunk.end_page,
-            "section": item.chunk.section_path,
-            "text": item.chunk.text,
-        }
-        for item in result.sources
-        if item.chunk.chunk_id in cited_ids
-    ]
+def _diagnostics(pool: list[RetrievedChunk], extraction: CellExtraction) -> dict[str, Any]:
     return {
+        "pool_size": len(pool),
+        "retrieved": [
+            {
+                "chunk_id": item.chunk.chunk_id,
+                "page": item.chunk.start_page,
+                "rerank_score": _round_score(item.rerank_score),
+            }
+            for item in pool[:DIAGNOSTIC_POOL_SIZE]
+        ],
+        "attempts": [
+            {
+                "chunk_ids": attempt.chunk_ids,
+                "outcome": attempt.outcome,
+                "discard_reasons": attempt.discard_reasons,
+            }
+            for attempt in extraction.attempts
+        ],
+    }
+
+
+def _round_score(score: float | None) -> float | None:
+    return round(score, 4) if score is not None else None
+
+
+def _build_cell(
+    candidate: dict[str, Any], pool: list[RetrievedChunk], extraction: CellExtraction
+) -> dict[str, Any]:
+    covered = extraction.covered
+    cell: dict[str, Any] = {
         "candidate_name": candidate.get("ballot_name") or candidate.get("name"),
         "party": candidate.get("party_acronym"),
-        "covered": bool(statements),
-        "status": "covered" if statements else result.abstain_code,
-        "status_message": None if statements else UNCOVERED_MESSAGES.get(result.abstain_code or ""),
-        "statements": [s.model_dump() for s in statements],
-        "sources": sources,
-        "discard_reasons": result.discard_reasons,
+        "covered": covered,
+        "status": extraction.status,
+        "status_message": None if covered else UNCOVERED_MESSAGES.get(extraction.status),
+        "statements": [s.model_dump() for s in extraction.statements],
+        "sources": [
+            {
+                "chunk_id": item.chunk.chunk_id,
+                "page": item.chunk.start_page,
+                "end_page": item.chunk.end_page,
+                "section": item.chunk.section_path,
+                "text": item.chunk.text,
+            }
+            for item in extraction.sources
+        ],
+        "discard_reasons": extraction.discard_reasons,
+        "attempts": len(extraction.attempts),
+        "best_rerank_score": _round_score(pool[0].rerank_score) if pool else None,
     }
+    if not covered:
+        cell["diagnostics"] = _diagnostics(pool, extraction)
+    return cell
 
 
 def build_comparisons(
@@ -155,23 +200,32 @@ def build_comparisons(
     client: LLMClient | None = None,
     embedder: Embedder | None = None,
     reranker: Reranker | None = None,
+    output_dir: Path | None = None,
+    cells: Mapping[str, Collection[str]] | None = None,
 ) -> dict[str, Path]:
-    """Precompute theme x candidate cells through the chatbot answer pipeline.
+    """Precompute theme x candidate cells of verified proposals.
 
-    Each cell goes through the same relevance gate, literal citation verification and
-    post-generation filters as the chatbot. Uncovered cells record why (`status`), so the
-    UI can tell "no proposal found" apart from "could not verify". Files built on another
-    index, prompt version or gate threshold are rebuilt.
+    Each cell retrieves with the theme name, description and keyword groups, reranks the
+    union against a short per-candidate question and asks the comparator model to extract
+    proposals, retrying once on the next chunks when nothing verifiable comes back. Uncovered
+    cells record why (`status`) and what was tried (`diagnostics`). `cells` restricts the
+    build to some candidates per theme; files built on another index or with other settings
+    are rebuilt.
     """
-    output_dir = comparisons_dir()
-    output_dir.mkdir(parents=True, exist_ok=True)
+    target_dir = output_dir or comparisons_dir()
+    target_dir.mkdir(parents=True, exist_ok=True)
 
     themes = load_comparator_themes()
     if theme_id:
         themes = [t for t in themes if t.get("id") == theme_id]
         if not themes:
             raise ValueError(f"Unknown or excluded comparator theme: '{theme_id}'")
-    candidates = load_candidates()
+    if cells is not None:
+        unknown = set(cells) - {t["id"] for t in themes}
+        if unknown:
+            raise ValueError(f"Unknown or excluded comparator themes: {sorted(unknown)}")
+        themes = [t for t in themes if t["id"] in cells]
+    all_candidates = load_candidates()
     fingerprint = index_fingerprint()
 
     llm = client or get_llm_client(component="comparator", model=settings.comparator_model)
@@ -185,42 +239,57 @@ def build_comparisons(
     try:
         for theme in themes:
             tid = theme["id"]
-            target_path = output_dir / f"{tid}.json"
-            question = _theme_question(theme)
-            build_key = _build_key(question, model_name, candidates)
+            target_path = target_dir / f"{tid}.json"
+            candidates = (
+                [c for c in all_candidates if c["slug"] in cells[tid]]
+                if cells is not None
+                else all_candidates
+            )
+            build_key = _build_key(theme, model_name, candidates)
             if not force and _is_current(target_path, fingerprint, build_key):
                 logger.info("Comparison for '%s' is up to date; skipping.", tid)
                 generated_files[tid] = target_path
                 continue
 
-            cells = {
-                cand["slug"]: _build_cell(
-                    cand,
-                    answer(
-                        question=question,
-                        candidates=[cand["slug"]],
-                        client=llm,
-                        embedder=shared_embedder,
-                        reranker=shared_reranker,
-                    ),
+            queries = retrieval_queries(theme)
+            query_embeddings = [shared_embedder.encode_query(q).tolist() for q in queries]
+            theme_cells: dict[str, dict[str, Any]] = {}
+            for cand in candidates:
+                ballot_name = cand.get("ballot_name") or cand.get("name") or cand["slug"]
+                pool = multi_query_search(
+                    queries,
+                    query_embeddings,
+                    rerank_query=theme_question(theme, ballot_name),
+                    candidate=cand["slug"],
+                    reranker=shared_reranker,
                 )
-                for cand in candidates
-            }
+                extraction = extract_cell(
+                    theme,
+                    cand,
+                    pool,
+                    llm,
+                    shared_embedder,
+                    all_candidates,
+                    MAX_STATEMENTS_PER_CELL,
+                )
+                theme_cells[cand["slug"]] = _build_cell(cand, pool, extraction)
             payload = {
                 "theme": tid,
                 "theme_name": theme.get("name", tid),
                 "description": theme.get("description", ""),
                 "generated_at": datetime.now().isoformat(timespec="seconds"),
                 "model": model_name,
-                "prompt_version": PROMPT_VERSION,
-                "gate_threshold": settings.gate_threshold,
+                "prompt_version": COMPARATOR_PROMPT_VERSION,
+                "gate_threshold": settings.comparator_gate_threshold,
                 "index_fingerprint": fingerprint,
                 "build_key": build_key,
-                "candidates": cells,
+                "candidates": theme_cells,
             }
             _write_atomically(target_path, payload)
-            covered = sum(cell["covered"] for cell in cells.values())
-            logger.info("Comparison '%s': %d/%d candidates covered.", tid, covered, len(cells))
+            covered = sum(cell["covered"] for cell in theme_cells.values())
+            logger.info(
+                "Comparison '%s': %d/%d candidates covered.", tid, covered, len(theme_cells)
+            )
             generated_files[tid] = target_path
     finally:
         if own_embedder:
