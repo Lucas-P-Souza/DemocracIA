@@ -17,7 +17,6 @@ from democracia.game.masking import (
     EntityMasker,
     GameDenylist,
     contains_mask_token,
-    find_identity_leak,
     matching_form,
 )
 from democracia.ingestion.clean import is_readable_text
@@ -25,6 +24,7 @@ from democracia.ingestion.clean import is_readable_text
 MAX_EXCERPT_CHARS = 700
 MIN_EXCERPT_WORDS = 18
 MIN_TITLED_LIST_ITEMS = 3
+MIN_LIST_ITEMS = 3
 
 RejectionReason = Literal[
     "table",
@@ -38,7 +38,10 @@ RejectionReason = Literal[
     "denylist",
     "no_proposal_signal",
     "too_short",
+    "short_list",
+    "connector_start",
     "duplicate",
+    "reviewed_reject",
 ]
 
 PROPOSAL_VERBS = (
@@ -192,7 +195,7 @@ NON_PROPOSAL_SECTIONS = (
     "índice",
     "apresentação",
     "introdução",
-    "diagnóstico",
+    "roteiro",
     "carta",
     "mensagem",
     "biografia",
@@ -207,6 +210,48 @@ NON_PROPOSAL_SECTIONS = (
     "contexto",
     "contextualização",
     "panorama",
+    "meta",
+    "metas",
+    "principais atribuições",
+    "atribuições",
+)
+
+OPENING_CONNECTORS = (
+    "além",
+    "ao mesmo tempo",
+    "assim",
+    "cada um desses",
+    "cada uma dessas",
+    "com isso",
+    "dessa forma",
+    "desta forma",
+    "diante disso",
+    "e",
+    "essa",
+    "essas",
+    "esse",
+    "esses",
+    "isso",
+    "mas",
+    "nesse",
+    "nessa",
+    "neste",
+    "nesta",
+    "os instrumentos",
+    "para isso",
+    "para que essa",
+    "para que esse",
+    "por fim",
+    "por isso",
+    "portanto",
+    "também",
+)
+
+# Words that open a sentence but never a proper noun: after an unpunctuated word they mark
+# two sentences spliced by the extractor ("trabalhadores A destruição").
+_SENTENCE_STARTERS = (
+    "A|O|As|Os|Um|Uma|Em|No|Na|Nos|Nas|Para|Com|Por|Se|É|Esse|Essa|Este|Esta|Isso|Não|"
+    "Quando|Como|Mas|Hoje|Ao|Aos"
 )
 
 _VERBS = "|".join(PROPOSAL_VERBS)
@@ -241,7 +286,15 @@ _HTML_RE = re.compile(r"<!--.*?-->|<[^<>]{1,80}>", re.DOTALL)
 _LIST_MARKER_RE = re.compile(r"^(?:[-*+•▪●◦➢►]|\d{1,2}[.)])\s+")
 _MAX_TITLE_CASE_RATIO = 0.3
 _MAX_HEADING_WORDS = 15
+# Five capitalized words in a row are a heading or banner glued into running text.
+_MAX_CAPS_RUN = 5
 # A sentence that resumes in lowercase after a full stop marks two fragments spliced together.
+_SPLICED_SENTENCE_RE = re.compile(rf"\b[a-zà-ÿ]{{2,}} (?:{_SENTENCE_STARTERS}) [a-zà-ÿ]")
+_OPENING_CONNECTOR_RE = re.compile(rf"^(?:- )?(?:{'|'.join(OPENING_CONNECTORS)})\b", re.IGNORECASE)
+_DIAGNOSIS_SECTION_RE = re.compile(r"^diagn[óo]stico\s*(?:$|:|d[oae]s?\b|geral\b)", re.IGNORECASE)
+_SECTION_PREFIX_RE = re.compile(
+    r"^(?:tema\s+\d+\s*·\s*|[a-z]\)\s*|\d{1,2}(?:\.\d{1,2})*\.?\s+)", re.IGNORECASE
+)
 _LOWERCASE_AFTER_STOP_RE = re.compile(r"(?<!\betc)(?<!\bex)[.!?] [a-zà-ÿ]{3,}")
 _CAPITALIZED_JOINT_RE = re.compile(r"\b([a-zà-ÿ]+) [A-ZÀ-Ý][a-zà-ÿ]+")
 _FUNCTION_WORDS = frozenset(
@@ -272,6 +325,11 @@ class Block:
 class Passage:
     text: str
     score: int
+    is_list: bool = False
+
+    @property
+    def is_single_sentence(self) -> bool:
+        return len(_SENTENCE_SPLIT_RE.split(self.text)) == 1
 
 
 def _clean_inline(line: str) -> str:
@@ -405,6 +463,17 @@ def _is_glued_labels(line: str) -> bool:
     return len(joints) >= 2
 
 
+def _is_shouting(line: str) -> bool:
+    run = 0
+    for word in re.findall(r"[^\W\d_]+", line):
+        if len(word) == 1:
+            continue
+        run = run + 1 if word.isupper() else 0
+        if run >= _MAX_CAPS_RUN:
+            return True
+    return False
+
+
 def _list_title(heading: str) -> str | None:
     title = _HEADING_NUMBER_RE.sub("", heading)
     # All-caps or title-cased run-ons ("Estatais Compras Públicas") are glued slide labels.
@@ -419,12 +488,41 @@ def section_headings(section_path: str) -> list[str]:
     return [part for part in parts if part]
 
 
+def _section_label(heading: str) -> str:
+    return _SECTION_PREFIX_RE.sub("", heading).strip()
+
+
+def _opens_with_section_word(heading: str) -> bool:
+    label = _section_label(heading)
+    if _DIAGNOSIS_SECTION_RE.match(label):
+        return True
+    form = f"{matching_form(label)} "
+    return any(form.startswith(f"{matching_form(word)} ") for word in NON_PROPOSAL_SECTIONS)
+
+
+def _is_section_word(heading: str) -> bool:
+    label = _section_label(heading)
+    form = matching_form(label)
+    return bool(_DIAGNOSIS_SECTION_RE.match(label)) or any(
+        form == matching_form(word) for word in NON_PROPOSAL_SECTIONS
+    )
+
+
 def is_non_proposal_section(section_path: str) -> bool:
-    for heading in section_headings(section_path):
-        heading_form = f" {matching_form(heading)} "
-        if any(f" {matching_form(label)} " in heading_form for label in NON_PROPOSAL_SECTIONS):
-            return True
-    return False
+    """Tell whether a chunk sits in a section that holds no proposals.
+
+    The deepest heading decides when it opens with a section word ("Diagnóstico do
+    Brasil", "Metas nacionais"); an intermediate heading decides only when it is nothing
+    but such a word ("Roteiro"). The root heading is ignored unless it is the only one,
+    since stale document-level roots ("INTRODUÇÃO") often cover whole plans. Medical
+    diagnosis ("Diagnóstico precoce") is not a diagnosis section.
+    """
+    headings = section_headings(section_path)
+    if not headings:
+        return False
+    if _opens_with_section_word(headings[-1]):
+        return True
+    return any(_is_section_word(heading) for heading in headings[1:-1])
 
 
 def proposal_score(text: str) -> int:
@@ -468,7 +566,9 @@ def _has_garbage(text: str) -> bool:
         return True
     if _MERGED_COLUMNS_RE.search(text) or _LOWERCASE_AFTER_STOP_RE.search(text):
         return True
-    if any(_is_glued_labels(line) for line in text.splitlines()):
+    if any(_is_glued_labels(line) or _is_shouting(line) for line in text.splitlines()):
+        return True
+    if _SPLICED_SENTENCE_RE.search(text):
         return True
     words = re.findall(r"[^\W\d_]{3,}", text)
     shouting = [w for w in words if w.isupper()]
@@ -514,6 +614,9 @@ def evaluate_block(
         return None, "style_template"
     if _starts_mid_sentence(block.lines[0]):
         return None, "truncated"
+    if block.title is not None and _starts_mid_sentence(block.title):
+        # A list introduced by a cut sentence ("serão espaços de") is its continuation.
+        return None, "truncated"
 
     if block.kind == "paragraph":
         trimmed = _trim_to_sentences(block.lines[0], MAX_EXCERPT_CHARS)
@@ -529,6 +632,8 @@ def evaluate_block(
         ]
         if not items:
             return None, "markup_or_garbage"
+        if len(items) < MIN_LIST_ITEMS:
+            return None, "short_list"
         while len(items) > 1 and len(Block("list", tuple(items), block.title).render()) > (
             MAX_EXCERPT_CHARS
         ):
@@ -542,9 +647,9 @@ def evaluate_block(
         return None, "markup_or_garbage"
     if contains_mask_token(masker.mask(text)):
         return None, "mask_token"
-    if find_identity_leak(text, denylist.terms_for(candidate_slug)):
+    if denylist.find_leak(text, candidate_slug):
         return None, "denylist"
-    return Passage(text, _block_score(block, text)), None
+    return Passage(text, _block_score(block, text), is_list=block.kind == "list"), None
 
 
 def _join(passages: Sequence[Passage]) -> str:
@@ -555,16 +660,31 @@ def _word_count(passages: Sequence[Passage]) -> int:
     return len(_join(passages).split())
 
 
-def best_window(passages: Sequence[Passage]) -> Passage | None:
+def _can_open_window(passages: Sequence[Passage], start: int) -> bool:
+    passage = passages[start]
+    if _OPENING_CONNECTOR_RE.match(passage.text):
+        return False
+    if passage.score > 0:
+        return True
+    # A lead-in without markers must be short context for the passage that follows.
+    lead_in = not passage.is_list and passage.is_single_sentence
+    return lead_in and start + 1 < len(passages) and passages[start + 1].score > 0
+
+
+def best_window(passages: Sequence[Passage]) -> tuple[Passage | None, RejectionReason | None]:
     """Pick the contiguous passages with the most proposal markers.
 
-    A window starts at a scoring passage or right before one (its lead-in), grows up to
-    `MAX_EXCERPT_CHARS`, and drops trailing passages without markers once it is long enough.
+    A window opens at a scoring passage, or at a one-sentence lead-in right before one,
+    never at a connector that leans on omitted context ("Por isso", "Além disso"). It grows
+    up to `MAX_EXCERPT_CHARS` and drops trailing passages without markers once it is long
+    enough.
     """
+    if all(p.score == 0 for p in passages):
+        return None, "no_proposal_signal"
     best: Passage | None = None
+    reason: RejectionReason = "connector_start"
     for start in range(len(passages)):
-        lead_in = start + 1 < len(passages) and passages[start + 1].score > 0
-        if passages[start].score == 0 and not lead_in:
+        if not _can_open_window(passages, start):
             continue
         window: list[Passage] = []
         for passage in passages[start:]:
@@ -579,10 +699,11 @@ def best_window(passages: Sequence[Passage]) -> Passage | None:
             window.pop()
         score = sum(p.score for p in window)
         if score == 0 or _word_count(window) < MIN_EXCERPT_WORDS:
+            reason = "too_short"
             continue
         if best is None or score > best.score:
             best = Passage(_join(window), score)
-    return best
+    return best, None if best else reason
 
 
 def extract_excerpt(
@@ -594,8 +715,9 @@ def extract_excerpt(
 ) -> Passage | None:
     """Return the best excerpt in a chunk, recording every rule that rejects a block.
 
-    Headings never end a run of eligible blocks; any other rejected block does, so an
-    excerpt never stitches text across a dropped leak or broken passage.
+    Unnumbered headings never end a run of eligible blocks; numbered sub-headings and any
+    other rejected block do, so an excerpt never stitches two numbered sub-proposals or
+    text across a dropped leak or broken passage.
     """
     runs: list[list[Passage]] = [[]]
     for block in split_blocks(text):
@@ -603,7 +725,10 @@ def extract_excerpt(
         if passage is None:
             if reason is not None:
                 rejections[reason] += 1
-            if reason != "heading_only" and runs[-1]:
+            numbered_heading = reason == "heading_only" and bool(
+                _HEADING_NUMBER_RE.match(block.lines[0])
+            )
+            if (reason != "heading_only" or numbered_heading) and runs[-1]:
                 runs.append([])
             continue
         runs[-1].append(passage)
@@ -612,10 +737,10 @@ def extract_excerpt(
     for run in runs:
         if not run:
             continue
-        window = best_window(run)
+        window, window_reason = best_window(run)
         if window is None:
-            reason = "no_proposal_signal" if all(p.score == 0 for p in run) else "too_short"
-            rejections[reason] += 1
+            if window_reason is not None:
+                rejections[window_reason] += 1
             continue
         if best is None or window.score > best.score:
             best = window
