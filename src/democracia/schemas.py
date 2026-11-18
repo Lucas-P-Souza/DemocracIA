@@ -91,6 +91,13 @@ class GeneratedAnswer(BaseModel):
     statements: list[Statement]
 
 
+class ExtractedProposals(BaseModel):
+    # Schema-constrained decoding emits keys in this order; asking for statements before
+    # no_base keeps the model from committing to an abstention before it reads the context.
+    statements: list[Statement]
+    no_base: bool
+
+
 class Answer(BaseModel):
     question: str
     abstain: bool

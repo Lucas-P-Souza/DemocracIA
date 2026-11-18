@@ -4,6 +4,7 @@ import json
 
 import numpy as np
 import pytest
+from pydantic import BaseModel
 
 from democracia.comparator.extraction import (
     keyword_hits,
@@ -25,7 +26,14 @@ from democracia.generation.verify import (
     filter_topic_drift,
     normalize_statement_form,
 )
-from democracia.schemas import Chunk, Citation, GeneratedAnswer, RetrievedChunk, Statement
+from democracia.schemas import (
+    Chunk,
+    Citation,
+    ExtractedProposals,
+    GeneratedAnswer,
+    RetrievedChunk,
+    Statement,
+)
 
 HOUSING = {
     "id": "housing_sanitation",
@@ -232,6 +240,48 @@ def test_generate_structured_answer_reports_each_outcome() -> None:
     invalid = FakeLLMClient(["{sem json", "nem aqui"])
     assert generate_structured_answer(invalid, messages, "c") == ("invalid", None)
     assert len(invalid.calls) == 2
+
+
+class _SchemaRecordingClient(FakeLLMClient):
+    def __init__(self, responses: list[str]) -> None:
+        super().__init__(responses)
+        self.schemas: list[object] = []
+
+    def generate(
+        self,
+        messages: list[dict[str, str]],
+        schema: type[BaseModel] | None = None,
+        temperature: float = 0.0,
+    ) -> str:
+        self.schemas.append(schema)
+        return super().generate(messages, schema, temperature)
+
+
+def test_comparator_schema_asks_for_statements_before_no_base() -> None:
+    assert list(ExtractedProposals.model_json_schema()["properties"]) == ["statements", "no_base"]
+    raw = json.dumps(
+        {
+            "statements": [
+                {
+                    "text": "Ronaldo Caiado propõe universalizar o saneamento.",
+                    "citations": [
+                        {"chunk_id": "c1", "literal_excerpt": "Universalização do saneamento"}
+                    ],
+                }
+            ],
+            "no_base": False,
+        }
+    )
+    client = _SchemaRecordingClient([raw])
+
+    outcome, parsed = generate_structured_answer(
+        client, [{"role": "user", "content": "contexto"}], "c", schema=ExtractedProposals
+    )
+
+    assert client.schemas == [ExtractedProposals]
+    assert outcome == "statements"
+    assert isinstance(parsed, GeneratedAnswer)
+    assert parsed.statements[0].citations[0].chunk_id == "c1"
 
 
 def test_apply_guardrails_uses_the_given_anchor_and_threshold() -> None:

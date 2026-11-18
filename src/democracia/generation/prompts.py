@@ -172,7 +172,7 @@ def build_generation_messages(
     return messages
 
 
-COMPARATOR_PROMPT_VERSION = "2.0.0"
+COMPARATOR_PROMPT_VERSION = "2.1.0"
 
 STATEMENT_VERBS = ("propõe", "defende", "pretende", "prevê", "se compromete a")
 
@@ -222,7 +222,6 @@ def build_comparator_messages(
     json_skeleton = (
         "FORMATO DE SAÍDA OBRIGATÓRIO (JSON estrito):\n"
         "{\n"
-        '  "no_base": false,\n'
         '  "statements": [\n'
         "    {\n"
         f'      "text": "{candidate_name} propõe <proposta concreta descrita no trecho>",\n'
@@ -233,9 +232,10 @@ def build_comparator_messages(
         "        }\n"
         "      ]\n"
         "    }\n"
-        "  ]\n"
+        "  ],\n"
+        '  "no_base": false\n'
         "}\n"
-        'Se nenhum trecho tratar do tema, retorne: {"no_base": true, "statements": []}'
+        'Se nenhum trecho tratar do tema, retorne: {"statements": [], "no_base": true}'
     )
     user_content = (
         f"CANDIDATO EM ANÁLISE: {candidate_name}{party_suffix}\n\n"

@@ -26,6 +26,7 @@ from democracia.schemas import (
     AbstainCode,
     Answer,
     DiscardReason,
+    ExtractedProposals,
     GeneratedAnswer,
     RetrievedChunk,
     Statement,
@@ -165,25 +166,28 @@ def generate_structured_answer(
     messages: list[dict[str, str]],
     candidate: str,
     deadline: float | None = None,
+    schema: type[GeneratedAnswer] | type[ExtractedProposals] = GeneratedAnswer,
 ) -> tuple[GenerationOutcome, GeneratedAnswer | None]:
-    """Ask the model for a `GeneratedAnswer`, re-asking once when the JSON does not parse.
+    """Ask the model for an answer in `schema`, re-asking once when the JSON does not parse.
 
     The second request is skipped once `deadline` (a `time.monotonic()` value) has passed.
     """
     for attempt in range(2):
         if attempt > 0 and _budget_spent(deadline):
             return "timed_out", None
-        raw = llm.generate(messages, schema=GeneratedAnswer)
+        raw = llm.generate(messages, schema=schema)
         try:
-            parsed = GeneratedAnswer.model_validate_json(raw)
+            output = schema.model_validate_json(raw)
         except (ValidationError, json.JSONDecodeError) as e:
             logger.warning(
-                "Failed to parse GeneratedAnswer JSON on attempt %d for candidate '%s': %s",
+                "Failed to parse %s JSON on attempt %d for candidate '%s': %s",
+                schema.__name__,
                 attempt + 1,
                 candidate,
                 e,
             )
             continue
+        parsed = GeneratedAnswer(no_base=output.no_base, statements=output.statements)
         if parsed.no_base or not parsed.statements:
             return "no_base", parsed
         return "statements", parsed

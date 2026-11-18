@@ -15,7 +15,13 @@ from democracia.generation.pipeline import (
 from democracia.generation.prompts import build_comparator_messages
 from democracia.generation.verify import enforce_statement_form
 from democracia.retrieval.gate import passes_gate
-from democracia.schemas import AbstainCode, DiscardReason, RetrievedChunk, Statement
+from democracia.schemas import (
+    AbstainCode,
+    DiscardReason,
+    ExtractedProposals,
+    RetrievedChunk,
+    Statement,
+)
 from democracia.settings import settings
 from democracia.textutils import normalize
 
@@ -142,7 +148,7 @@ def extract_cell(
             candidate_name=ballot_name,
             candidate_party=candidate.get("party_acronym"),
         )
-        outcome, parsed = generate_structured_answer(llm, messages, slug)
+        outcome, parsed = generate_structured_answer(llm, messages, slug, schema=ExtractedProposals)
         outcomes[outcome] += 1
         kept: list[Statement] = []
         attempt_discards: Counter[DiscardReason] = Counter()
