@@ -38,24 +38,29 @@ def main() -> None:
     st.title("Jogo: De quem é essa proposta?")
     st.caption(
         "Teste sua percepção sobre os planos de governo oficiais de 2026. "
-        "As propostas foram extraídas dos documentos protocolados no TSE e "
-        "tiveram nomes e partidos mascarados. Zero alucinação: todos os textos são literais."
+        "As propostas foram extraídas dos documentos protocolados no TSE; trechos que citam "
+        "nomes, partidos ou marcas de campanha foram descartados. Zero alucinação: todos os "
+        "textos são literais."
     )
 
-    all_questions = load_game_questions()
-    candidate_options = load_candidate_options()
-    themes = load_themes()
-    theme_name_map = {t["id"]: t.get("name", t["id"]) for t in themes}
-
-    if not all_questions:
+    try:
+        all_questions = load_game_questions()
+    except FileNotFoundError:
         st.warning(
             "O banco de perguntas do jogo ainda não foi gerado em disco. "
             "Execute `uv run python -m democracia.cli build-game` para gerar as questões."
         )
         return
+    candidate_options = load_candidate_options()
+    themes = load_themes()
+    theme_name_map = {t["id"]: t.get("name", t["id"]) for t in themes}
 
     if "game_state" not in st.session_state or not st.session_state.get("game_questions"):
-        init_game_state(all_questions)
+        try:
+            init_game_state(all_questions)
+        except ValueError as exc:
+            st.error(f"Não foi possível iniciar a partida: {exc}")
+            return
 
     game_state: GameState = st.session_state["game_state"]
     game_questions: list[GameQuestion] = st.session_state["game_questions"]
