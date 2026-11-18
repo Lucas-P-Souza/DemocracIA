@@ -32,8 +32,9 @@ ADVISORY_CHECKS = frozenset({"possible_past_action"})
 # Preterite and past-participle markers that usually introduce a record of past actions
 # ("Adotamos", "foram entregues") rather than a commitment; flagged for manual review only.
 PAST_ACTION_RE = re.compile(
-    r"\b(foi|foram|fizemos|tivemos|criamos|retomamos|implantamos|implementamos|aprovamos|"
-    r"lancamos|reduzimos|ampliamos|investimos|entregamos|adotamos|garantimos|voltamos)\b"
+    r"\b(foi|foram|fizemos|tivemos|criamos|recriamos|retomamos|implantamos|implementamos|"
+    r"aprovamos|lancamos|reduzimos|ampliamos|expandimos|investimos|entregamos|adotamos|"
+    r"garantimos|voltamos|construimos|conquistamos|aumentamos)\b"
 )
 
 
