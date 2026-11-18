@@ -13,7 +13,10 @@ class Settings(BaseSettings):
     llm_model: str = "qwen2.5:3b-instruct"
     comparator_model: str = "qwen2.5:7b-instruct"
     ollama_num_ctx: int = 8192
-    ollama_timeout_seconds: float = 180.0
+    ollama_timeout_seconds: float = 60.0
+    # Kept well below the web client's 300 s abort: one in-flight Ollama call (two attempts
+    # of ollama_timeout_seconds) may still finish after the budget runs out.
+    chat_request_budget_seconds: float = 150.0
     chunk_target_tokens: int = 500
     chunk_max_tokens: int = 600
     chunk_overlap_ratio: float = 0.12

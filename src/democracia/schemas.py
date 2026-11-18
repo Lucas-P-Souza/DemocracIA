@@ -3,7 +3,11 @@ from typing import Literal
 from pydantic import BaseModel
 
 AbstainCode = Literal[
-    "below_relevance_gate", "model_found_no_basis", "invalid_model_output", "no_verified_statements"
+    "below_relevance_gate",
+    "model_found_no_basis",
+    "invalid_model_output",
+    "no_verified_statements",
+    "time_budget_exceeded",
 ]
 DiscardReason = Literal[
     "unverified_citation", "unsupported_number", "topic_drift", "cross_attribution", "duplicate"
@@ -90,4 +94,5 @@ class Answer(BaseModel):
     verified_statements: list[Statement] = []
     discarded_statements_count: int = 0
     discard_reasons: dict[DiscardReason, int] = {}
+    skipped_candidates: list[str] = []
     sources: list[RetrievedChunk] = []

@@ -21,6 +21,14 @@ class LLMUnavailableError(RuntimeError):
     """The LLM backend could not be reached or failed to produce a response."""
 
 
+class LLMModelNotFoundError(LLMUnavailableError):
+    """The LLM backend is running but does not have the requested model."""
+
+    def __init__(self, model: str) -> None:
+        super().__init__(f"Model '{model}' is not available on the LLM server.")
+        self.model = model
+
+
 class LLMClient(Protocol):
     def generate(
         self,
@@ -67,6 +75,12 @@ class OllamaClient:
                 if content:
                     return content
                 return '{"no_base": true, "statements": []}'
+            except ollama.ResponseError as e:
+                if e.status_code == 404:
+                    raise LLMModelNotFoundError(self.model) from e
+                last_error = e
+                logger.warning("Ollama request attempt %d failed: %s", attempt + 1, e)
+                time.sleep(1.0)
             except Exception as e:
                 last_error = e
                 logger.warning("Ollama request attempt %d failed: %s", attempt + 1, e)

@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import logging
 import threading
+import time
 from pathlib import Path
 from typing import Annotated, Any, Literal
 
@@ -13,11 +14,12 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field, StringConstraints
 
 from democracia.candidates import load_candidates
-from democracia.comparator.build import load_comparator_themes, load_comparison
+from democracia.comparator.build import comparisons_dir, load_comparator_themes, load_comparison
 from democracia.game.build_questions import load_game_questions
 from democracia.generation.llm_client import LLMUnavailableError, get_llm_client
 from democracia.generation.pipeline import answer
 from democracia.generation.query_rewrite import rewrite_query
+from democracia.generation.reporting import describe_llm_error, describe_skipped_candidates
 from democracia.indexing.embed import Embedder
 from democracia.retrieval.rerank import Reranker
 from democracia.schemas import Candidate, DiscardReason
@@ -29,10 +31,6 @@ MAX_QUESTION_CHARS = 1000
 MAX_HISTORY_ENTRIES = 10
 MAX_HISTORY_ENTRY_CHARS = 2000
 
-LLM_UNAVAILABLE_DETAIL = (
-    "O modelo de linguagem está indisponível no momento. "
-    "Verifique se o Ollama está em execução e tente novamente."
-)
 INDEX_MISSING_DETAIL = (
     "O índice de busca ainda não foi construído. Execute `make ingest` e `make index` "
     "antes de usar o chat."
@@ -137,6 +135,8 @@ class ChatResponse(BaseModel):
     verified_statements: list[StatementPayload] = Field(default_factory=list)
     discarded_statements_count: int = 0
     discard_reasons: dict[DiscardReason, int] = Field(default_factory=dict)
+    skipped_candidates: list[str] = Field(default_factory=list)
+    notice: str | None = None
     sources: list[SourcePayload] = Field(default_factory=list)
 
 
@@ -191,9 +191,9 @@ def list_candidates() -> list[Candidate]:
 
 @app.get("/api/stats", response_model=StatsResponse)
 def get_stats() -> StatsResponse:
-    comparisons_dir = settings.data_dir / "comparisons"
+    output_dir = comparisons_dir()
     themes_with_data = [
-        t for t in load_comparator_themes() if (comparisons_dir / f"{t['id']}.json").exists()
+        t for t in load_comparator_themes() if (output_dir / f"{t['id']}.json").exists()
     ]
     return StatsResponse(
         candidates=len(load_candidates()),
@@ -209,6 +209,7 @@ def get_stats() -> StatsResponse:
 
 @app.post("/api/chat", response_model=ChatResponse)
 def handle_chat(payload: ChatRequest) -> ChatResponse:
+    deadline = time.monotonic() + settings.chat_request_budget_seconds
     candidates_meta = {c.slug: c for c in load_candidates()}
 
     target_candidates: list[str] | None = None
@@ -237,10 +238,11 @@ def handle_chat(payload: ChatRequest) -> ChatResponse:
             client=llm_client,
             embedder=get_shared_embedder(),
             reranker=get_shared_reranker(),
+            deadline=deadline,
         )
     except LLMUnavailableError as exc:
         logger.error("Chat request failed because the LLM is unavailable: %s", exc)
-        raise HTTPException(status_code=503, detail=LLM_UNAVAILABLE_DETAIL) from exc
+        raise HTTPException(status_code=503, detail=describe_llm_error(exc)) from exc
 
     sources_out: list[SourcePayload] = []
     chunk_to_source_index: dict[str, int] = {}
@@ -283,6 +285,10 @@ def handle_chat(payload: ChatRequest) -> ChatResponse:
             )
         )
 
+    skipped_names = [
+        (meta.ballot_name or meta.name) if (meta := candidates_meta.get(slug)) else slug
+        for slug in result.skipped_candidates
+    ]
     return ChatResponse(
         original_question=payload.question,
         rewritten_question=rewritten,
@@ -291,6 +297,8 @@ def handle_chat(payload: ChatRequest) -> ChatResponse:
         verified_statements=verified_out,
         discarded_statements_count=result.discarded_statements_count,
         discard_reasons=result.discard_reasons,
+        skipped_candidates=result.skipped_candidates,
+        notice=None if result.abstain else describe_skipped_candidates(skipped_names) or None,
         sources=sources_out,
     )
 

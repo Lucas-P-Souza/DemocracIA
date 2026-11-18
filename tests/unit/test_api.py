@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import importlib
+import time
 from collections.abc import Iterator
 from pathlib import Path
 from typing import Any
@@ -9,7 +10,11 @@ from unittest.mock import MagicMock, patch
 import pytest
 from fastapi.testclient import TestClient
 
-from democracia.generation.llm_client import FakeLLMClient, LLMUnavailableError
+from democracia.generation.llm_client import (
+    FakeLLMClient,
+    LLMModelNotFoundError,
+    LLMUnavailableError,
+)
 from democracia.schemas import Answer, Chunk, Citation, RetrievedChunk, Statement
 
 api_module = importlib.import_module("democracia.api.app")
@@ -183,7 +188,65 @@ def test_chat_returns_503_when_llm_is_unavailable(client: TestClient, ready_pipe
         response = _post_chat(client, {"question": "Quais as propostas para a reforma tributária?"})
 
     assert response.status_code == 503
-    assert "indisponível" in response.json()["detail"]
+    assert "Ollama está em execução" in response.json()["detail"]
+
+
+def test_chat_returns_503_when_llm_model_is_missing(
+    client: TestClient, ready_pipeline: None
+) -> None:
+    with patch(
+        "democracia.api.app.answer",
+        side_effect=LLMModelNotFoundError("qwen2.5:3b-instruct"),
+    ):
+        response = _post_chat(client, {"question": "Quais as propostas para a reforma tributária?"})
+
+    assert response.status_code == 503
+    assert "ollama pull qwen2.5:3b-instruct" in response.json()["detail"]
+
+
+def test_chat_passes_deadline_and_reports_skipped_candidates(
+    client: TestClient, ready_pipeline: None, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.setattr(api_module.settings, "chat_request_budget_seconds", 90.0)
+    chunk = Chunk(
+        chunk_id="chk_lula_saude",
+        candidate="lula",
+        party="PT",
+        start_page=30,
+        end_page=30,
+        section_path="Saúde",
+        chunk_type="text",
+        text="Ampliar o programa Mais Médicos nas regiões de difícil provimento.",
+        token_count=12,
+    )
+    fake_ans = Answer(
+        question="Quais as propostas para saúde?",
+        abstain=False,
+        verified_statements=[
+            Statement(
+                candidate="lula",
+                text="Ampliação do programa Mais Médicos.",
+                citations=[
+                    Citation(chunk_id="chk_lula_saude", literal_excerpt="programa Mais Médicos")
+                ],
+            )
+        ],
+        skipped_candidates=["zema"],
+        sources=[RetrievedChunk(chunk=chunk)],
+    )
+
+    with patch("democracia.api.app.answer", return_value=fake_ans) as answer_mock:
+        before = time.monotonic()
+        response = _post_chat(
+            client,
+            {"question": "Quais as propostas para saúde?", "candidates": ["lula", "zema"]},
+        )
+
+    deadline = answer_mock.call_args.kwargs["deadline"]
+    assert before + 85.0 < deadline <= time.monotonic() + 90.0
+    data = response.json()
+    assert data["skipped_candidates"] == ["zema"]
+    assert "Romeu Zema" in data["notice"]
 
 
 def test_chat_endpoint_abstention(client: TestClient, ready_pipeline: None) -> None:
