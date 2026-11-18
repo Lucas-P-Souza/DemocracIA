@@ -1,12 +1,13 @@
 from __future__ import annotations
 
 import logging
+import random
 import threading
 import time
 from pathlib import Path
 from typing import Annotated, Any, Literal
 
-from fastapi import FastAPI, HTTPException, Request
+from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
@@ -16,6 +17,7 @@ from pydantic import BaseModel, Field, StringConstraints
 from democracia.candidates import load_candidates
 from democracia.comparator.build import comparisons_dir, load_comparator_themes, load_comparison
 from democracia.game.build_questions import load_game_questions
+from democracia.game.engine import GameQuestion, select_game_questions
 from democracia.generation.llm_client import LLMUnavailableError, get_llm_client
 from democracia.generation.pipeline import answer
 from democracia.generation.query_rewrite import rewrite_query
@@ -30,6 +32,8 @@ logger = logging.getLogger(__name__)
 MAX_QUESTION_CHARS = 1000
 MAX_HISTORY_ENTRIES = 10
 MAX_HISTORY_ENTRY_CHARS = 2000
+MAX_GAME_ROUND_QUESTIONS = 20
+GAME_OPTIONS_PER_QUESTION = 4
 
 INDEX_MISSING_DETAIL = (
     "O índice de busca ainda não foi construído. Execute `make ingest` e `make index` "
@@ -147,6 +151,33 @@ class ThemePayload(BaseModel):
     keywords: list[str] = Field(default_factory=list)
 
 
+class GameRoundQuestion(BaseModel):
+    id: str
+    masked_text: str
+    theme: str
+    options: list[str]
+
+
+class GameAnswerRequest(BaseModel):
+    question_id: str
+    guessed_candidate: str
+
+
+class GameCandidatePayload(BaseModel):
+    slug: str
+    name: str
+    party: str
+    status_note: str | None = None
+
+
+class GameAnswerResponse(BaseModel):
+    correct: bool
+    correct_candidate: GameCandidatePayload
+    original_text: str
+    page: int | None = None
+    section: str = ""
+
+
 class StatsResponse(BaseModel):
     candidates: int
     indexed_chunks: int
@@ -189,6 +220,13 @@ def list_candidates() -> list[Candidate]:
     return load_candidates()
 
 
+def _count_game_questions() -> int:
+    try:
+        return len(load_game_questions())
+    except FileNotFoundError:
+        return 0
+
+
 @app.get("/api/stats", response_model=StatsResponse)
 def get_stats() -> StatsResponse:
     output_dir = comparisons_dir()
@@ -199,7 +237,7 @@ def get_stats() -> StatsResponse:
         candidates=len(load_candidates()),
         indexed_chunks=count_indexed_chunks(index_chunks_file()),
         comparison_themes=len(themes_with_data),
-        game_questions=len(load_game_questions()),
+        game_questions=_count_game_questions(),
         chat_model=settings.llm_model,
         comparator_model=settings.comparator_model,
         embed_model=settings.embed_model,
@@ -319,10 +357,71 @@ def get_comparison(theme_id: str) -> dict[str, Any]:
     return data
 
 
-@app.get("/api/game/questions")
-def get_game_questions() -> list[dict[str, Any]]:
-    questions = load_game_questions()
-    return [q.model_dump() for q in questions]
+def _load_game_bank() -> list[GameQuestion]:
+    try:
+        return load_game_questions()
+    except FileNotFoundError as exc:
+        raise HTTPException(
+            status_code=503, detail="O banco de perguntas do jogo ainda não foi gerado."
+        ) from exc
+
+
+def _round_options(correct: str, slugs: list[str], rng: random.Random) -> list[str]:
+    distractors = rng.sample(
+        [slug for slug in slugs if slug != correct],
+        min(GAME_OPTIONS_PER_QUESTION - 1, len(slugs) - 1),
+    )
+    options = [correct, *distractors]
+    rng.shuffle(options)
+    return options
+
+
+@app.get("/api/game/round", response_model=list[GameRoundQuestion])
+def get_game_round(
+    n: Annotated[int, Query(ge=1, le=MAX_GAME_ROUND_QUESTIONS)] = 10,
+) -> list[GameRoundQuestion]:
+    """Draw a round without exposing answers: each question carries only its masked text,
+    theme and answer options, with the author among uniformly drawn distractors."""
+    try:
+        selected = select_game_questions(_load_game_bank(), num_questions=n)
+    except ValueError as exc:
+        raise HTTPException(status_code=503, detail=str(exc)) from exc
+    slugs = [c.slug for c in load_candidates()]
+    rng = random.Random()
+    return [
+        GameRoundQuestion(
+            id=q.id,
+            masked_text=q.masked_text,
+            theme=q.theme,
+            options=_round_options(q.correct_candidate, slugs, rng),
+        )
+        for q in selected
+    ]
+
+
+@app.post("/api/game/answer", response_model=GameAnswerResponse)
+def answer_game_question(payload: GameAnswerRequest) -> GameAnswerResponse:
+    question = next((q for q in _load_game_bank() if q.id == payload.question_id), None)
+    if question is None:
+        raise HTTPException(status_code=404, detail="Pergunta do jogo não encontrada.")
+    candidates = {c.slug: c for c in load_candidates()}
+    if payload.guessed_candidate not in candidates:
+        raise HTTPException(status_code=400, detail="Candidato desconhecido.")
+    author = candidates.get(question.correct_candidate)
+    if author is None:
+        raise HTTPException(status_code=500, detail="Autor da pergunta não está configurado.")
+    return GameAnswerResponse(
+        correct=payload.guessed_candidate == question.correct_candidate,
+        correct_candidate=GameCandidatePayload(
+            slug=author.slug,
+            name=author.ballot_name or author.name,
+            party=author.party_acronym,
+            status_note=author.status_note,
+        ),
+        original_text=question.original_text,
+        page=question.source.get("page"),
+        section=str(question.source.get("section", "")),
+    )
 
 
 frontend_dist = PROJECT_ROOT / "frontend" / "dist"
