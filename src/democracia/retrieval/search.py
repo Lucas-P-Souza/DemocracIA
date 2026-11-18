@@ -1,4 +1,5 @@
 import re
+from collections.abc import Sequence
 
 from democracia.indexing.embed import Embedder
 from democracia.ingestion.structure import is_toc_title
@@ -82,3 +83,52 @@ def search(
         reranker.unload()
 
     return final_results
+
+
+def fuse_query_results(results: Sequence[Sequence[RetrievedChunk]]) -> list[RetrievedChunk]:
+    """Union of the hits of several queries, ordered by RRF score summed across queries."""
+    fused: dict[str, RetrievedChunk] = {}
+    for hits in results:
+        for item in hits:
+            chunk_id = item.chunk.chunk_id
+            current = fused.get(chunk_id)
+            if current is None:
+                fused[chunk_id] = item.model_copy()
+                continue
+            current.rrf_score = (current.rrf_score or 0.0) + (item.rrf_score or 0.0)
+            current.dense_score = max(
+                (s for s in (current.dense_score, item.dense_score) if s is not None), default=None
+            )
+            current.bm25_score = max(
+                (s for s in (current.bm25_score, item.bm25_score) if s is not None), default=None
+            )
+    return sorted(fused.values(), key=lambda item: item.rrf_score or 0.0, reverse=True)
+
+
+def multi_query_search(
+    queries: Sequence[str],
+    query_embeddings: Sequence[Sequence[float]],
+    rerank_query: str,
+    candidate: str,
+    reranker: Reranker,
+    k: int | None = None,
+) -> list[RetrievedChunk]:
+    """Hybrid retrieval with several queries for one candidate, reranked as a single pool.
+
+    Each query contributes its own top `k` hybrid hits; the union, without tables of
+    contents, is reranked against `rerank_query` and returned whole, best first.
+    """
+    if len(queries) != len(query_embeddings):
+        raise ValueError("Each retrieval query needs exactly one embedding.")
+    per_query = [
+        retrieve(
+            query_text=query,
+            query_embedding=list(embedding),
+            candidates=[candidate],
+            k=k or settings.retrieve_k_per_candidate,
+        ).get(candidate, [])
+        for query, embedding in zip(queries, query_embeddings, strict=True)
+    ]
+    pool = fuse_query_results(per_query)
+    substantive = [item for item in pool if not _is_table_of_contents(item.chunk)] or pool
+    return reranker.rerank(rerank_query, substantive, top_k=len(substantive))

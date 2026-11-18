@@ -10,7 +10,13 @@ AbstainCode = Literal[
     "time_budget_exceeded",
 ]
 DiscardReason = Literal[
-    "unverified_citation", "unsupported_number", "topic_drift", "cross_attribution", "duplicate"
+    "unverified_citation",
+    "unsupported_number",
+    "topic_drift",
+    "cross_attribution",
+    "duplicate",
+    "statement_form",
+    "past_action",
 ]
 CandidateStatus = Literal["registered", "rejected", "withdrawn"]
 
@@ -84,6 +90,13 @@ class Statement(BaseModel):
 class GeneratedAnswer(BaseModel):
     no_base: bool
     statements: list[Statement]
+
+
+class ExtractedProposals(BaseModel):
+    # Schema-constrained decoding emits keys in this order; asking for statements before
+    # no_base keeps the model from committing to an abstention before it reads the context.
+    statements: list[Statement]
+    no_base: bool
 
 
 class Answer(BaseModel):

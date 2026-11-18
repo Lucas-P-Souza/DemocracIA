@@ -118,7 +118,7 @@ described in more detail in [`methodology.md`](methodology.md).
 
 ## ADR-008: Comparator through the chat answer pipeline with a dedicated model
 
-- **Status:** Accepted
+- **Status:** Superseded by ADR-011 for retrieval, prompt and filters; the dedicated model remains
 - **Context:** Comparing 15 themes across 14 candidates live would take minutes per page.
   A separate summarization path would also need its own guardrails and could drift from the
   chat's behavior.
@@ -164,3 +164,10 @@ described in more detail in [`methodology.md`](methodology.md).
   sometimes paraphrase excerpts instead of copying them, which shows up as discarded citations
   and false abstentions; `eval/run_generation_eval.py --model` compares models on the same
   golden set.
+
+## ADR-011: Theme extraction path for the comparator
+
+- **Status:** Accepted, supersedes ADR-008
+- **Context:** Running comparator cells through the chatbot `answer()` path with a long "theme + scope" question left 78 of 210 cells uncovered, 55 of them false negatives: the model abstained on partial matches under differently titled sections, the relevance gate (calibrated on short chat questions) blocked terse bulleted plans, and topic drift was measured against the long question.
+- **Decision:** Comparator cells use their own path built from the chatbot guardrails (`generate_structured_answer`, `apply_guardrails`). Retrieval unions per-candidate hybrid hits for the theme name, description and keyword groups and reranks the pool against "theme name: keywords"; the model gets a short question, the theme scope and four chunks, and a second attempt reads the next four chunks, keyword-matching ones first. The JSON schema asks for statements before `no_base`, since constrained decoding otherwise commits to abstaining before extraction. There is no relevance gate (`comparator_gate_threshold = None`): `no_base` plus literal verification decide. Statements must open with the ballot name and one of five neutral verbs (`statement_form`) and may not rest only on accounts of past actions (`past_action`); topic drift is anchored on the theme keywords and description (0.40, without the excerpt margin). Uncovered cells store the reranked pool and each attempt's outcome.
+- **Consequences:** On `eval/comparator_regression.jsonl` (55 must-cover, 11 must-abstain cells) must-cover recall went from 0.00 to 0.91 with must-abstain precision 1.00 and no literal-citation, number or statement-form failures; rebuilding four full themes kept all 50 previously covered cells. A gate calibrated on that set (0.052) would have dropped must-cover recall to 0.76 without blocking any additional absent cell. A build takes about 10 to 15 s per cell on the local GPU.
