@@ -30,7 +30,7 @@ class Settings(BaseSettings):
     # None sends every cell to the model: the chat gate was calibrated on short questions and
     # blocks short bulleted plans; no_base plus literal verification decide instead.
     comparator_gate_threshold: float | None = None
-    comparator_topic_drift_threshold: float = 0.42
+    comparator_topic_drift_threshold: float = 0.40
     seed: int = 42
 
     device_policy: Literal["sequential", "cpu_retrieval"] = "sequential"

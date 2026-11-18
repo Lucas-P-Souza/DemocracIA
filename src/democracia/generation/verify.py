@@ -278,10 +278,12 @@ def filter_topic_drift(
     question: str | Sequence[str],
     embedder: Any,
     min_similarity: float | None = None,
+    excerpt_support: bool = True,
 ) -> tuple[list[Statement], int]:
     """Filter out statements that drift away from the question's semantic topic.
 
-    With several anchor texts, a statement is compared against the closest one.
+    With several anchor texts, a statement is compared against the closest one. With
+    `excerpt_support`, a statement faithful to its excerpt gets a small similarity margin.
     """
     threshold = min_similarity if min_similarity is not None else settings.topic_drift_threshold
     if not statements or embedder is None:
@@ -298,7 +300,7 @@ def filter_topic_drift(
         q_sim = max(float(np.dot(anchor_emb, s_emb)) for anchor_emb in anchor_embs)
         best_sim = q_sim
 
-        if s.citations:
+        if excerpt_support and s.citations:
             excerpts = [c.literal_excerpt for c in s.citations if c.literal_excerpt]
             if excerpts:
                 e_embs = embedder.encode_documents(excerpts)

@@ -202,6 +202,7 @@ def apply_guardrails(
     embedder: Any,
     candidates_metadata: list[dict[str, Any]],
     topic_drift_threshold: float | None = None,
+    excerpt_support: bool = True,
 ) -> tuple[list[Statement], Counter[DiscardReason]]:
     """Keep generated statements that survive every post-generation check.
 
@@ -216,7 +217,11 @@ def apply_guardrails(
     discard_reasons["unsupported_number"] += unsupported_count
     if embedder is not None and verified:
         verified, drift_count = filter_topic_drift(
-            verified, topic_anchor, embedder, min_similarity=topic_drift_threshold
+            verified,
+            topic_anchor,
+            embedder,
+            min_similarity=topic_drift_threshold,
+            excerpt_support=excerpt_support,
         )
         discard_reasons["topic_drift"] += drift_count
 

@@ -12,6 +12,7 @@ from democracia.comparator.extraction import (
     retry_context,
     theme_question,
     topic_anchor,
+    topic_anchors,
 )
 from democracia.generation.llm_client import FakeLLMClient
 from democracia.generation.pipeline import apply_guardrails, generate_structured_answer
@@ -88,6 +89,8 @@ def test_theme_question_and_topic_anchor_stay_short() -> None:
         "Habitação e Saneamento: habitação, moradia, saneamento, água, esgoto, "
         "minha casa minha vida"
     )
+    assert topic_anchors(HOUSING) == [topic_anchor(HOUSING), HOUSING["description"]]
+    assert topic_anchors({**HOUSING, "description": ""}) == [topic_anchor(HOUSING)]
 
 
 def test_keyword_hits_ignore_accents_and_partial_words() -> None:
@@ -245,6 +248,36 @@ def test_filter_topic_drift_keeps_statements_close_to_any_anchor() -> None:
         statements, ["Habitação", "Moradia popular"], _AxisEmbedder(), min_similarity=0.5
     )
     assert (len(kept), discarded) == (0, 1)
+
+
+class _ExcerptFaithfulEmbedder:
+    def encode_query(self, text: str) -> np.ndarray:
+        return np.array([1.0, 0.0])
+
+    def encode_documents(self, texts: list[str]) -> np.ndarray:
+        return np.array([[0.35, float(np.sqrt(1 - 0.35**2))]] * len(texts))
+
+
+@pytest.mark.parametrize(("excerpt_support", "kept_count"), [(True, 1), (False, 0)])
+def test_filter_topic_drift_excerpt_margin_can_be_disabled(
+    excerpt_support: bool, kept_count: int
+) -> None:
+    statement = Statement(
+        text="Pablo Marçal defende regularização fundiária de territórios reconhecidos.",
+        citations=[
+            Citation(chunk_id="c1", literal_excerpt="Regularização fundiária de territórios")
+        ],
+    )
+
+    kept, _ = filter_topic_drift(
+        [statement],
+        "Cultura e Esporte: cultura, arte, esporte",
+        _ExcerptFaithfulEmbedder(),
+        min_similarity=0.40,
+        excerpt_support=excerpt_support,
+    )
+
+    assert len(kept) == kept_count
 
 
 def test_generate_structured_answer_reports_each_outcome() -> None:

@@ -21,6 +21,7 @@ from democracia.comparator.extraction import (
     retrieval_queries,
     theme_question,
     topic_anchor,
+    topic_anchors,
 )
 from democracia.generation.llm_client import LLMClient, get_llm_client
 from democracia.generation.prompts import COMPARATOR_PROMPT_VERSION, STATEMENT_VERBS
@@ -102,7 +103,7 @@ def _build_key(theme: dict[str, Any], model: str, candidates: list[dict[str, Any
         "question_template": theme_question(theme, "{candidate}"),
         "theme_scope": theme.get("description", ""),
         "retrieval_queries": retrieval_queries(theme),
-        "topic_anchor": topic_anchor(theme),
+        "topic_anchors": topic_anchors(theme),
         "model": model,
         "prompt_version": COMPARATOR_PROMPT_VERSION,
         "statement_verbs": list(STATEMENT_VERBS),

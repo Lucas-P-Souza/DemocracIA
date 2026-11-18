@@ -75,6 +75,12 @@ def topic_anchor(theme: dict[str, Any]) -> str:
     return f"{name}: {', '.join(keywords)}" if keywords else name
 
 
+def topic_anchors(theme: dict[str, Any]) -> list[str]:
+    """Texts a comparator statement must be close to: name with keywords, or the description."""
+    description = str(theme.get("description", "")).strip()
+    return [topic_anchor(theme), description] if description else [topic_anchor(theme)]
+
+
 def keyword_hits(text: str, keywords: list[str]) -> int:
     normalized = normalize(text)
     return sum(
@@ -157,10 +163,13 @@ def extract_cell(
                 parsed,
                 context,
                 slug,
-                topic_anchor(theme),
+                topic_anchors(theme),
                 embedder,
                 candidates_metadata,
                 topic_drift_threshold=settings.comparator_topic_drift_threshold,
+                # The margin for statements close to their excerpt lets list items from
+                # unrelated sections through when the excerpt itself is off-theme.
+                excerpt_support=False,
             )
             kept, malformed = enforce_statement_form(kept, ballot_name, _name_variants(candidate))
             attempt_discards["statement_form"] += malformed
