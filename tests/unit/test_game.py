@@ -12,6 +12,8 @@ from democracia.game.build_questions import (
     build_game_questions,
     load_game_denylist,
     load_game_questions,
+    load_reviewed_rejections,
+    load_theme_configs,
     resolve_theme,
 )
 from democracia.game.engine import GameQuestion, GameState, select_game_questions
@@ -232,6 +234,17 @@ def test_find_identity_leak_is_whole_word_and_hyphen_insensitive() -> None:
     assert find_identity_leak("Desenrolar a burocracia das licenças ambientais.", terms) is None
 
 
+def test_find_identity_leak_matches_acronyms_case_sensitively() -> None:
+    assert find_identity_leak("O FATO integrará as polícias.", ("FATO",)) == "FATO"
+    assert find_identity_leak("Isso de fato reduz a fila do SUS.", ("FATO",)) is None
+
+
+def test_denylist_patterns_catch_cross_references() -> None:
+    denylist = GameDenylist(global_patterns=(r"\b(?:eixo|projeto|missão|tema)\s+\d+",))
+    assert denylist.find_leak("Integrar ao programa de qualificação do Eixo 2.", "lula")
+    assert denylist.find_leak("Ampliar a qualificação profissional nos estados.", "lula") is None
+
+
 def test_denylist_candidate_terms_apply_only_to_their_candidate() -> None:
     assert "Minas Gerais" in DENYLIST.terms_for("zema")
     assert "Minas Gerais" not in DENYLIST.terms_for("lula")
@@ -338,17 +351,44 @@ def test_evaluate_block_rejection_rules(block: Block, reason: str) -> None:
 
 
 def test_evaluate_block_drops_glued_slide_items_but_keeps_the_list() -> None:
-    block = Block(
-        "list",
-        (
-            "Implantar programa nacional de recuperação de nascentes",
-            "Combater o desmatamento ilegal Criar política de pagamento por serviços ambientais",
-        ),
+    kept = (
+        "Implantar programa nacional de recuperação de nascentes",
+        "Regulamentar o mercado brasileiro de carbono",
+        "Ampliar a fiscalização do comércio ilegal de animais silvestres",
     )
+    glued = "Combater o desmatamento ilegal Criar política de pagamento por serviços ambientais"
+    block = Block("list", (kept[0], glued, *kept[1:]))
     passage, rejection = evaluate_block(block, "pablo-marcal", MASKER, DENYLIST)
     assert rejection is None
     assert passage is not None
-    assert passage.text == "- Implantar programa nacional de recuperação de nascentes"
+    assert passage.text == "\n".join(f"- {item}" for item in kept)
+
+
+def test_evaluate_block_rejects_lists_shorter_than_three_items() -> None:
+    block = Block("list", ("Ampliar a rede de creches", "Construir escolas em tempo integral"))
+    assert evaluate_block(block, "lula", MASKER, DENYLIST) == (None, "short_list")
+
+
+def test_evaluate_block_rejects_a_list_continuing_a_cut_sentence() -> None:
+    block = Block(
+        "list",
+        ("Formação prática;", "Mentoria com empresários locais;", "Criação de negócios reais."),
+        title="serão espaços de",
+    )
+    assert evaluate_block(block, "augusto-cury", MASKER, DENYLIST) == (None, "truncated")
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "Garantir o direito dos trabalhadores A destruição do SUS precisa ser revertida.",
+        "Ampliar o atendimento do idoso A fila de cirurgias será reduzida pela metade.",
+        "PROGRAMA NACIONAL DE SAÚDE DA FAMÍLIA Ampliar equipes completas nas periferias.",
+    ],
+)
+def test_evaluate_block_rejects_spliced_sentences_and_banners(text: str) -> None:
+    block = Block("paragraph", (text,))
+    assert evaluate_block(block, "lula", MASKER, DENYLIST) == (None, "markup_or_garbage")
 
 
 def test_candidate_denylist_applies_only_to_own_excerpts() -> None:
@@ -400,6 +440,32 @@ def test_extract_excerpt_rejects_short_runs() -> None:
     assert rejections["too_short"] == 1
 
 
+def test_extract_excerpt_rejects_runs_opening_with_a_connector() -> None:
+    rejections: Counter[str] = Counter()
+    text = f"Por isso, vamos {HEALTH_PROPOSAL[0].lower()}{HEALTH_PROPOSAL[1:]}"
+    assert extract_excerpt(text, "lula", MASKER, DENYLIST, rejections) is None
+    assert rejections["connector_start"] == 1
+
+
+def test_extract_excerpt_accepts_only_one_sentence_of_lead_in() -> None:
+    one_sentence = f"{FISCAL_DIAGNOSIS}\n\n{HEALTH_PROPOSAL}"
+    passage = extract_excerpt(one_sentence, "lula", MASKER, DENYLIST, Counter())
+    assert passage is not None
+    assert passage.text.startswith("A dívida pública")
+
+    two_sentences = f"{FISCAL_DIAGNOSIS} A arrecadação caiu em 2025.\n\n{HEALTH_PROPOSAL}"
+    passage = extract_excerpt(two_sentences, "lula", MASKER, DENYLIST, Counter())
+    assert passage is not None
+    assert passage.text == HEALTH_PROPOSAL
+
+
+def test_extract_excerpt_ends_runs_at_numbered_sub_headings() -> None:
+    text = f"**1. Saúde da família**\n{HEALTH_PROPOSAL}\n**2. Creches**\n{EDUCATION_PROPOSAL}"
+    passage = extract_excerpt(text, "lula", MASKER, DENYLIST, Counter())
+    assert passage is not None
+    assert not (HEALTH_PROPOSAL in passage.text and EDUCATION_PROPOSAL in passage.text)
+
+
 def test_extract_excerpt_never_stitches_across_a_rejected_block() -> None:
     text = f"{HEALTH_PROPOSAL}\n\nNo nosso governo a fila caiu pela metade.\n\n{EDUCATION_PROPOSAL}"
     passage = extract_excerpt(text, "lula", MASKER, DENYLIST, Counter())
@@ -412,7 +478,16 @@ def test_extract_excerpt_never_stitches_across_a_rejected_block() -> None:
     ("section", "expected"),
     [
         ("Plano de Governo > Diagnóstico", True),
+        ("PLANO > DIAGNÓSTICO DO BRASIL", True),
+        ("TEMA 7 · AGRONEGÓCIO > Diagnóstico", True),
         ("SUMÁRIO > Indicadores de acompanhamento", True),
+        ("Eixo 1 — Reforma tributária > 1.10 Metas", True),
+        ("PROJETO 11 > Principais atribuições", True),
+        ("MARÇAL PRESIDENTE > ROTEIRO > RESPONSABILIDADE FISCAL", True),
+        ("INTRODUÇÃO", True),
+        ("INTRODUÇÃO > h) Sistema penitenciário e ressocialização", False),
+        ("PLANO > 5. Saúde > 5.2 Prevenção e diagnóstico precoce", False),
+        ("TEMA 25 · SAÚDE > Diagnóstico precoce da doença coronariana", False),
         ("Saúde > Propostas para 2027–2030", False),
     ],
 )
@@ -435,11 +510,24 @@ def test_resolve_theme_counts_plural_keywords() -> None:
     assert resolve_theme("Construir hospitais regionais.", "Plano", THEMES) == "health"
 
 
+def test_project_themes_map_foreign_policy_and_prevention() -> None:
+    themes = load_theme_configs()
+    assert resolve_theme("Combater as investidas imperialistas da OTAN.", "Plano", themes) == (
+        "foreign_policy_defense"
+    )
+    assert resolve_theme("Promover a cultura do autocuidado e da prevenção.", "Plano", themes) == (
+        "health"
+    )
+    assert resolve_theme("Garantir o direito de defesa do acusado.", "Plano", themes) != (
+        "foreign_policy_defense"
+    )
+
+
 def test_resolve_theme_falls_back_to_others() -> None:
     assert resolve_theme("Fortalecer a diplomacia regional.", "Plano", THEMES) == "others"
 
 
-def test_assemble_balances_candidates_to_the_smallest_pool() -> None:
+def test_assemble_caps_each_candidate_without_levelling_pools() -> None:
     chunks = [
         _chunk("l1", "lula", HEALTH_PROPOSAL, "Saúde"),
         _chunk("l2", "lula", EDUCATION_PROPOSAL, "Educação"),
@@ -453,14 +541,49 @@ def test_assemble_balances_candidates_to_the_smallest_pool() -> None:
         _chunk("z1", "zema", EDUCATION_PROPOSAL.replace("zero", "0"), "Educação"),
         _chunk("z2", "zema", HEALTH_PROPOSAL.replace("periferias", "regiões"), "Saúde"),
     ]
+    candidates = [CANDIDATES[0], CANDIDATES[2]]
+    uncapped = assemble_game_questions(chunks, candidates, THEMES, DENYLIST, max_per_candidate=12)
+    assert uncapped.eligible_per_candidate == {"lula": 3, "zema": 2}
+    assert uncapped.selected_per_candidate == {"lula": 3, "zema": 2}
+
+    capped = assemble_game_questions(chunks, candidates, THEMES, DENYLIST, max_per_candidate=2)
+    assert Counter(q.correct_candidate for q in capped.questions) == {"lula": 2, "zema": 2}
+    assert all(q.approved for q in capped.questions)
+    assert all(not contains_mask_token(q.masked_text) for q in capped.questions)
+
+
+def test_assemble_skips_reviewed_rejections() -> None:
+    chunks = [
+        _chunk("l1", "lula", HEALTH_PROPOSAL, "Saúde"),
+        _chunk("l2", "lula", EDUCATION_PROPOSAL, "Educação"),
+    ]
     result = assemble_game_questions(
-        chunks, [CANDIDATES[0], CANDIDATES[2]], THEMES, DENYLIST, target_per_candidate=8
+        chunks,
+        [CANDIDATES[0]],
+        THEMES,
+        DENYLIST,
+        reviewed_rejections={"q_l1": "depends on the previous paragraph"},
     )
-    assert result.target_per_candidate == 2
-    assert result.eligible_per_candidate == {"lula": 3, "zema": 2}
-    assert Counter(q.correct_candidate for q in result.questions) == {"lula": 2, "zema": 2}
-    assert all(q.approved for q in result.questions)
-    assert all(not contains_mask_token(q.masked_text) for q in result.questions)
+    assert [q.id for q in result.questions] == ["q_l2"]
+    assert result.rejections["reviewed_reject"] == 1
+
+
+def test_load_reviewed_rejections_requires_a_reason(tmp_path: Path) -> None:
+    valid = tmp_path / "valid.yaml"
+    valid.write_text(
+        "rejected:\n  - id: q_l1\n    reason: diagnosis, not a proposal\n", encoding="utf-8"
+    )
+    assert load_reviewed_rejections(valid) == {"q_l1": "diagnosis, not a proposal"}
+
+    missing_reason = tmp_path / "missing.yaml"
+    missing_reason.write_text("rejected:\n  - id: q_l1\n", encoding="utf-8")
+    with pytest.raises(ValueError, match="reason"):
+        load_reviewed_rejections(missing_reason)
+
+
+def test_project_reviewed_rejections_load() -> None:
+    rejected = load_reviewed_rejections()
+    assert all(qid.startswith("q_") and reason for qid, reason in rejected.items())
 
 
 def test_assemble_raises_when_a_candidate_has_no_eligible_excerpt() -> None:
@@ -528,6 +651,24 @@ def test_select_game_questions_is_deterministic_and_allows_repeated_candidates()
     assert max(Counter(q.correct_candidate for q in first).values()) > 1
 
 
+def test_select_game_questions_draws_candidates_uniformly() -> None:
+    questions = [_question(f"l{i}", "lula") for i in range(30)] + [
+        _question(f"z{i}", "zema") for i in range(3)
+    ]
+    first_picks = Counter(
+        select_game_questions(questions, num_questions=1, seed=seed)[0].correct_candidate
+        for seed in range(2000)
+    )
+    assert 900 <= first_picks["zema"] <= 1100
+
+
+def test_select_game_questions_never_repeats_a_question() -> None:
+    questions = [_question("l0", "lula")] + [_question(f"z{i}", "zema") for i in range(9)]
+    for seed in range(50):
+        selected = select_game_questions(questions, num_questions=6, seed=seed)
+        assert len({q.id for q in selected}) == 6
+
+
 def test_select_game_questions_never_uses_unapproved_questions() -> None:
     questions = [_question(f"a{i}", "lula") for i in range(3)] + [
         _question(f"u{i}", "zema", approved=False) for i in range(10)
@@ -561,8 +702,9 @@ def test_build_game_questions_writes_and_reloads(tmp_path: Path) -> None:
         ),
         patch("democracia.game.build_questions.load_theme_configs", return_value=THEMES),
         patch("democracia.game.build_questions.load_game_denylist", return_value=DENYLIST),
+        patch("democracia.game.build_questions.load_reviewed_rejections", return_value={}),
     ):
-        questions = build_game_questions(output_path=out_file, target_per_candidate=2)
+        questions = build_game_questions(output_path=out_file, max_per_candidate=2)
 
     assert len(questions) == 2
     loaded = load_game_questions(out_file)
