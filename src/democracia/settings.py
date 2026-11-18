@@ -30,9 +30,10 @@ class Settings(BaseSettings):
     device_policy: Literal["sequential", "cpu_retrieval"] = "sequential"
     llm_provider_by_component: dict[str, str] = {}
     gemini_model: str = "gemini-1.5-flash"
-    gemini_daily_budget: int = 1500
 
-    model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8")
+    model_config = SettingsConfigDict(
+        env_file=PROJECT_ROOT / ".env", env_file_encoding="utf-8", extra="ignore"
+    )
 
     @property
     def data_dir(self) -> Path:

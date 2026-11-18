@@ -5,6 +5,8 @@ import torch
 from rich.console import Console
 from sentence_transformers import SentenceTransformer
 
+from democracia.settings import settings
+
 console = Console()
 
 
@@ -61,11 +63,11 @@ def run_smoke_test() -> None:
     except Exception as exc:
         console.print(f"[bold red]Erro no Embedding:[/bold red] {exc}\n")
 
-    console.print("[bold blue]Testando Geração LLM (Ollama - qwen2.5:7b-instruct)...[/bold blue]")
+    console.print(f"[bold blue]Testando Geração LLM (Ollama - {settings.llm_model})...[/bold blue]")
     try:
         start_time = time.time()
         response = ollama.chat(
-            model="qwen2.5:7b-instruct",
+            model=settings.llm_model,
             messages=[
                 {
                     "role": "user",
