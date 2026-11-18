@@ -15,6 +15,8 @@ from rich.console import Console
 from rich.table import Table
 from run_metadata import format_run_metadata
 
+from democracia.evaluation.golden_set import GoldenItem, load_golden_set
+from democracia.evaluation.metrics import coverage_summary, covered_candidates
 from democracia.generation.llm_client import FakeLLMClient, LLMClient, get_llm_client
 from democracia.generation.pipeline import answer
 from democracia.indexing.embed import Embedder
@@ -27,6 +29,7 @@ console = Console()
 
 T = TypeVar("T", bound=BaseModel)
 
+DEFAULT_GOLDEN_SET = PROJECT_ROOT / "eval" / "golden_set_v2.jsonl"
 TARGETS = {
     "valid_citation_rate": (">=", 0.85),
     "correct_abstention_rate": (">=", 0.80),
@@ -57,54 +60,138 @@ class ParseTrackingClient:
         return raw
 
 
-def load_eval_questions(golden_set_path: Path) -> list[dict[str, Any]]:
-    with open(golden_set_path, encoding="utf-8") as f:
-        rows = [json.loads(line) for line in f if line.strip()]
-    return [q for q in rows if q.get("tipo") in ("resposta", "nao_aborda")]
+def load_eval_questions(golden_set_path: Path) -> tuple[list[GoldenItem], list[GoldenItem]]:
+    """Split the golden set into single-candidate questions and comparative questions."""
+    items = load_golden_set(golden_set_path)
+    single = [item for item in items if item.type in ("answerable", "not_addressed")]
+    comparative = [item for item in items if item.type == "comparative"]
+    return single, comparative
 
 
-def run_evaluation(questions: list[dict[str, Any]], client: ParseTrackingClient) -> dict[str, Any]:
+def summarize_single(details: list[dict[str, Any]]) -> dict[str, Any]:
+    answerable = [d for d in details if d["type"] == "answerable"]
+    traps = [d for d in details if d["type"] == "not_addressed"]
+    kept_statements = sum(len(d["statements"]) for d in answerable)
+    generated_statements = kept_statements + sum(
+        sum(d["discard_reasons"].values()) for d in answerable
+    )
+    unverified = sum(d["discard_reasons"].get("unverified_citation", 0) for d in answerable)
+    answerable_abstained = sum(d["abstain"] for d in answerable)
+    trap_abstained = sum(d["abstain"] for d in traps)
+    return {
+        "answerable_total": len(answerable),
+        "trap_total": len(traps),
+        "generated_statements": generated_statements,
+        "kept_statements": kept_statements,
+        "valid_citation_rate": (
+            (generated_statements - unverified) / generated_statements
+            if generated_statements
+            else 0.0
+        ),
+        "correct_abstention_rate": trap_abstained / len(traps) if traps else 0.0,
+        "false_abstention_rate": answerable_abstained / len(answerable) if answerable else 0.0,
+    }
+
+
+def per_candidate_rows(details: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    rows = []
+    for candidate in sorted({d["candidate"] for d in details}):
+        own = [d for d in details if d["candidate"] == candidate]
+        answerable = [d for d in own if d["type"] == "answerable"]
+        traps = [d for d in own if d["type"] == "not_addressed"]
+        rows.append(
+            {
+                "candidate": candidate,
+                "answerable": len(answerable),
+                "false_abstentions": sum(d["abstain"] for d in answerable),
+                "kept_statements": sum(len(d["statements"]) for d in answerable),
+                "unverified_citations": sum(
+                    d["discard_reasons"].get("unverified_citation", 0) for d in answerable
+                ),
+                "traps": len(traps),
+                "correct_abstentions": sum(d["abstain"] for d in traps),
+            }
+        )
+    return rows
+
+
+def summarize_comparative(details: list[dict[str, Any]]) -> dict[str, Any]:
+    total = len(details)
+    answered = [d for d in details if not d["abstain"]]
+    return {
+        "comparative_total": total,
+        "comparative_abstention_rate": (total - len(answered)) / total if total else 0.0,
+        "mean_coverage": (statistics.mean(d["coverage"] for d in details) if details else 0.0),
+        "mean_coverage_when_answered": (
+            statistics.mean(d["coverage"] for d in answered) if answered else 0.0
+        ),
+    }
+
+
+def run_evaluation(
+    questions: list[GoldenItem],
+    comparative: list[GoldenItem],
+    client: ParseTrackingClient,
+) -> dict[str, Any]:
     embedder = Embedder(settings.embed_model, device="cpu", fp16=False)
     reranker = Reranker(settings.rerank_model, device="cuda", fp16=True)
 
     latencies: list[float] = []
     discard_totals: Counter[str] = Counter()
-    kept_statements = 0
-    answerable_total = answerable_abstained = 0
-    trap_total = trap_abstained = 0
     details: list[dict[str, Any]] = []
+    comparative_details: list[dict[str, Any]] = []
 
     try:
         for item in questions:
             t0 = time.perf_counter()
             ans = answer(
-                question=item["pergunta"],
-                candidates=[item["candidato"]],
+                question=item.question,
+                candidates=[item.candidate] if item.candidate else None,
                 client=client,
                 embedder=embedder,
                 reranker=reranker,
             )
             elapsed = time.perf_counter() - t0
             latencies.append(elapsed)
-
             discard_totals.update(ans.discard_reasons)
-            if item["tipo"] == "resposta":
-                answerable_total += 1
-                answerable_abstained += ans.abstain
-                kept_statements += len(ans.verified_statements)
-            else:
-                trap_total += 1
-                trap_abstained += ans.abstain
-
             details.append(
                 {
-                    "id": item["id"],
-                    "type": item["tipo"],
-                    "candidate": item["candidato"],
-                    "question": item["pergunta"],
+                    "id": item.id,
+                    "type": item.type,
+                    "candidate": item.candidate,
+                    "question": item.question,
                     "abstain": ans.abstain,
                     "abstain_reason": ans.abstain_reason,
                     "statements": [s.text for s in ans.verified_statements],
+                    "discard_reasons": ans.discard_reasons,
+                    "latency_seconds": round(elapsed, 3),
+                }
+            )
+
+        for item in comparative:
+            t0 = time.perf_counter()
+            ans = answer(
+                question=item.question,
+                candidates=None,
+                client=client,
+                embedder=embedder,
+                reranker=reranker,
+            )
+            elapsed = time.perf_counter() - t0
+            discard_totals.update(ans.discard_reasons)
+            coverage = coverage_summary(covered_candidates(ans), item.addressed_by)
+            comparative_details.append(
+                {
+                    "id": item.id,
+                    "type": item.type,
+                    "theme": item.theme,
+                    "question": item.question,
+                    "abstain": ans.abstain,
+                    "abstain_reason": ans.abstain_reason,
+                    **coverage,
+                    "statements": [
+                        {"candidate": s.candidate, "text": s.text} for s in ans.verified_statements
+                    ],
                     "discard_reasons": ans.discard_reasons,
                     "latency_seconds": round(elapsed, 3),
                 }
@@ -113,24 +200,9 @@ def run_evaluation(questions: list[dict[str, Any]], client: ParseTrackingClient)
         embedder.unload()
         reranker.unload()
 
-    answerable_discards = [d["discard_reasons"] for d in details if d["type"] == "resposta"]
-    generated_statements = kept_statements + sum(sum(r.values()) for r in answerable_discards)
-    unverified = sum(r.get("unverified_citation", 0) for r in answerable_discards)
-
     return {
-        "answerable_total": answerable_total,
-        "trap_total": trap_total,
-        "generated_statements": generated_statements,
-        "kept_statements": kept_statements,
-        "valid_citation_rate": (
-            (generated_statements - unverified) / generated_statements
-            if generated_statements
-            else 0.0
-        ),
-        "correct_abstention_rate": trap_abstained / trap_total if trap_total else 0.0,
-        "false_abstention_rate": (
-            answerable_abstained / answerable_total if answerable_total else 0.0
-        ),
+        **summarize_single(details),
+        **summarize_comparative(comparative_details),
         "discard_reasons": dict(discard_totals),
         "llm_calls": client.calls,
         "invalid_json_responses": client.invalid_json,
@@ -138,7 +210,9 @@ def run_evaluation(questions: list[dict[str, Any]], client: ParseTrackingClient)
         "p90_latency_seconds": (
             statistics.quantiles(latencies, n=10)[-1] if len(latencies) > 1 else 0.0
         ),
+        "candidate_rows": per_candidate_rows(details),
         "details": details,
+        "comparative_details": comparative_details,
     }
 
 
@@ -148,22 +222,54 @@ def _status(metric: str, value: float) -> str:
     return "PASS" if ok else "FAIL"
 
 
-def write_reports(metrics: dict[str, Any], model: str, report_dir: Path) -> Path:
-    report_dir.mkdir(parents=True, exist_ok=True)
-    slug = re.sub(r"[^a-z0-9]+", "-", model.lower()).strip("-")
-    md_path = report_dir / f"generation_evaluation_{slug}.md"
-    json_path = report_dir / f"generation_details_{slug}.json"
+def _percent(numerator: int, denominator: int) -> str:
+    return f"{numerator / denominator * 100:.1f}%" if denominator else "n/a"
 
+
+def render_candidate_table(rows: list[dict[str, Any]]) -> str:
+    lines = [
+        "| Candidate | Answerable | False abstention | Kept statements | Unverified citations "
+        "| Traps | Correct abstention |",
+        "|---|---|---|---|---|---|---|",
+    ]
+    lines.extend(
+        f"| {r['candidate']} | {r['answerable']} "
+        f"| {_percent(r['false_abstentions'], r['answerable'])} "
+        f"| {r['kept_statements']} | {r['unverified_citations']} | {r['traps']} "
+        f"| {_percent(r['correct_abstentions'], r['traps'])} |"
+        for r in rows
+    )
+    return "\n".join(lines)
+
+
+def render_comparative_table(details: list[dict[str, Any]]) -> str:
+    lines = [
+        "| Id | Theme | Abstained | Covered / expected | Missing | Unexpected |",
+        "|---|---|---|---|---|---|",
+    ]
+    for d in details:
+        hits = len(set(d["covered"]) & set(d["expected"]))
+        lines.append(
+            f"| {d['id']} | {d['theme']} | {'yes' if d['abstain'] else 'no'} "
+            f"| {hits} / {len(d['expected'])} | {', '.join(d['missing']) or '-'} "
+            f"| {', '.join(d['unexpected']) or '-'} |"
+        )
+    return "\n".join(lines)
+
+
+def render_report(metrics: dict[str, Any], model: str, golden_set_name: str) -> str:
     metadata = format_run_metadata(
         {
             "Model": model,
             "Provider": settings.llm_provider,
+            "Golden set": golden_set_name,
             "Gate threshold": settings.gate_threshold,
             "Topic drift threshold": settings.topic_drift_threshold,
             "Rerank top k per candidate": settings.rerank_top_k_per_candidate,
             "Ollama context window": settings.ollama_num_ctx,
             "Questions": (
-                f"{metrics['answerable_total']} answerable, {metrics['trap_total']} traps"
+                f"{metrics['answerable_total']} answerable, {metrics['trap_total']} traps, "
+                f"{metrics['comparative_total']} comparative"
             ),
         }
     )
@@ -181,7 +287,7 @@ def write_reports(metrics: dict[str, Any], model: str, report_dir: Path) -> Path
         f"| {reason} | {count} |" for reason, count in sorted(metrics["discard_reasons"].items())
     )
 
-    md = (
+    return (
         "# Generation Evaluation Report\n\n"
         f"{metadata}\n"
         "## Guardrail Metrics\n\n"
@@ -189,6 +295,15 @@ def write_reports(metrics: dict[str, Any], model: str, report_dir: Path) -> Path
         f"{table}\n\n"
         "Valid citation rate is computed over statements generated for answerable questions, "
         "before topic drift, attribution and deduplication filters.\n\n"
+        "## Per-Candidate Breakdown\n\n"
+        f"{render_candidate_table(metrics['candidate_rows'])}\n\n"
+        "## Comparative Questions (all candidates)\n\n"
+        f"- Abstention rate: {metrics['comparative_abstention_rate'] * 100:.1f}%\n"
+        f"- Mean coverage of expected candidates: {metrics['mean_coverage'] * 100:.1f}% "
+        f"({metrics['mean_coverage_when_answered'] * 100:.1f}% on answered questions)\n\n"
+        "Coverage counts candidates whose chunks back at least one verified statement, "
+        "against the plans listed in the golden set note.\n\n"
+        f"{render_comparative_table(metrics['comparative_details'])}\n\n"
         "## Statement Discards (all questions)\n\n"
         f"| Reason | Count |\n|---|---|\n{discards}\n\n"
         "## Runtime\n\n"
@@ -196,12 +311,27 @@ def write_reports(metrics: dict[str, Any], model: str, report_dir: Path) -> Path
         f"of {metrics['generated_statements']} generated\n"
         f"- LLM calls: {metrics['llm_calls']} "
         f"({metrics['invalid_json_responses']} invalid JSON responses)\n"
-        f"- Median latency: {metrics['median_latency_seconds']:.2f}s | "
+        f"- Median latency (single-candidate questions): "
+        f"{metrics['median_latency_seconds']:.2f}s | "
         f"p90: {metrics['p90_latency_seconds']:.2f}s\n"
     )
-    md_path.write_text(md, encoding="utf-8")
+
+
+def write_reports(
+    metrics: dict[str, Any], model: str, report_dir: Path, golden_set_name: str
+) -> Path:
+    report_dir.mkdir(parents=True, exist_ok=True)
+    slug = re.sub(r"[^a-z0-9]+", "-", model.lower()).strip("-")
+    md_path = report_dir / f"generation_evaluation_{slug}.md"
+    json_path = report_dir / f"generation_details_{slug}.json"
+
+    md_path.write_text(render_report(metrics, model, golden_set_name), encoding="utf-8")
     json_path.write_text(
-        json.dumps(metrics["details"], ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        json.dumps(
+            metrics["details"] + metrics["comparative_details"], ensure_ascii=False, indent=2
+        )
+        + "\n",
+        encoding="utf-8",
     )
     return md_path
 
@@ -210,6 +340,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Evaluate generation and citation guardrails.")
     parser.add_argument("--model", default=settings.llm_model, help="LLM model name.")
     parser.add_argument("--gate-threshold", type=float, help="Override the configured gate.")
+    parser.add_argument("--golden-set", type=Path, default=DEFAULT_GOLDEN_SET)
     parser.add_argument("--report-dir", type=Path, default=PROJECT_ROOT / "eval" / "reports")
     parser.add_argument("--mock", action="store_true", help="Use FakeLLMClient for a smoke run.")
     args = parser.parse_args()
@@ -225,22 +356,23 @@ def main() -> None:
     model_label = "mock" if args.mock else args.model
     client = ParseTrackingClient(inner)
 
-    questions = load_eval_questions(PROJECT_ROOT / "eval" / "golden_set.jsonl")
+    questions, comparative = load_eval_questions(args.golden_set)
     console.print(
-        f"Evaluating {len(questions)} questions with {model_label} (gate {settings.gate_threshold})"
+        f"Evaluating {len(questions)} questions and {len(comparative)} comparative questions "
+        f"with {model_label} (gate {settings.gate_threshold})"
     )
-    metrics = run_evaluation(questions, client)
+    metrics = run_evaluation(questions, comparative, client)
 
     table = Table(title=f"Generation guardrails - {model_label}")
     table.add_column("Metric")
     table.add_column("Result", justify="right")
-    for key in TARGETS:
+    for key in (*TARGETS, "comparative_abstention_rate", "mean_coverage"):
         table.add_row(key, f"{metrics[key] * 100:.1f}%")
     table.add_row("invalid_json_responses", str(metrics["invalid_json_responses"]))
     table.add_row("median_latency_seconds", f"{metrics['median_latency_seconds']:.2f}")
     console.print(table)
 
-    report_path = write_reports(metrics, model_label, args.report_dir)
+    report_path = write_reports(metrics, model_label, args.report_dir, args.golden_set.name)
     console.print(f"Report saved to {report_path}")
 
 
