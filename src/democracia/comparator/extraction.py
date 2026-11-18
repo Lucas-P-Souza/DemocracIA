@@ -13,7 +13,7 @@ from democracia.generation.pipeline import (
     generate_structured_answer,
 )
 from democracia.generation.prompts import build_comparator_messages
-from democracia.generation.verify import enforce_statement_form
+from democracia.generation.verify import enforce_statement_form, filter_past_actions
 from democracia.retrieval.gate import passes_gate
 from democracia.schemas import (
     AbstainCode,
@@ -164,6 +164,8 @@ def extract_cell(
             )
             kept, malformed = enforce_statement_form(kept, ballot_name, _name_variants(candidate))
             attempt_discards["statement_form"] += malformed
+            kept, past = filter_past_actions(kept)
+            attempt_discards["past_action"] += past
         discards.update(attempt_discards)
         attempts.append(Attempt(context_ids, outcome, dict(+attempt_discards)))
 

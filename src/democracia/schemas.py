@@ -16,6 +16,7 @@ DiscardReason = Literal[
     "cross_attribution",
     "duplicate",
     "statement_form",
+    "past_action",
 ]
 CandidateStatus = Literal["registered", "rejected", "withdrawn"]
 

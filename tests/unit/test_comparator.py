@@ -377,6 +377,7 @@ def test_build_skips_current_files_and_rebuilds_stale_ones(comparator_env: _Sear
         ("democracia.comparator.build.settings", "comparator_topic_drift_threshold", 0.35),
         ("democracia.comparator.build", "COMPARATOR_PROMPT_VERSION", "9.9.9"),
         ("democracia.comparator.build", "STATEMENT_VERBS", ("propõe",)),
+        ("democracia.comparator.build", "PAST_ACTION_OPENERS", frozenset({"criamos"})),
     ],
 )
 def test_build_key_covers_comparator_settings_and_prompt_version(

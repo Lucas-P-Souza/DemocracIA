@@ -23,6 +23,7 @@ from democracia.generation.prompts import (
 )
 from democracia.generation.verify import (
     enforce_statement_form,
+    filter_past_actions,
     filter_topic_drift,
     normalize_statement_form,
 )
@@ -185,6 +186,32 @@ def test_enforce_statement_form_counts_discards() -> None:
 
     assert [s.text for s in kept] == ["Ronaldo Caiado propõe universalizar o saneamento."]
     assert discarded == 1
+
+
+def _cited(*excerpts: str) -> Statement:
+    return Statement(
+        text="Lula se compromete a manter e expandir o Bolsa Família.",
+        citations=[Citation(chunk_id="c1", literal_excerpt=e) for e in excerpts],
+    )
+
+
+def test_filter_past_actions_drops_statements_backed_only_by_past_records() -> None:
+    statements = [
+        _cited("Recriamos e expandimos o Bolsa Família"),
+        _cited("Adotamos uma estratégia fiscal inovadora com o novo arcabouço fiscal"),
+        _cited("Recriamos e expandimos o Bolsa Família", "Vamos ampliar o Bolsa Família"),
+        _cited("Defendemos a ampliação do Bolsa Família para famílias com crianças"),
+        _cited("Manteremos o Bolsa Família e o que construímos até aqui"),
+    ]
+
+    kept, discarded = filter_past_actions(statements)
+
+    assert discarded == 2
+    assert [s.citations[-1].literal_excerpt for s in kept] == [
+        "Vamos ampliar o Bolsa Família",
+        "Defendemos a ampliação do Bolsa Família para famílias com crianças",
+        "Manteremos o Bolsa Família e o que construímos até aqui",
+    ]
 
 
 class _AxisEmbedder:

@@ -367,3 +367,46 @@ def enforce_statement_form(
         statement.text = normalized
         kept.append(statement)
     return kept, discarded
+
+
+# First-person plural verbs that open a record of government actions ("Recriamos e expandimos
+# o Bolsa Família"). Plans state commitments with the future or "vamos", and positions with
+# verbs such as "defendemos" or "apoiamos", which are deliberately absent.
+PAST_ACTION_OPENERS = frozenset(
+    {
+        "adotamos",
+        "aprovamos",
+        "construimos",
+        "conquistamos",
+        "criamos",
+        "entregamos",
+        "expandimos",
+        "fizemos",
+        "implantamos",
+        "implementamos",
+        "investimos",
+        "lancamos",
+        "recriamos",
+        "reduzimos",
+        "retomamos",
+        "tivemos",
+    }
+)
+
+
+def _opens_with_past_action(excerpt: str) -> bool:
+    words = re.findall(r"[a-z]+", normalize_with_offsets(excerpt)[0])
+    return bool(words) and words[0] in PAST_ACTION_OPENERS
+
+
+def filter_past_actions(statements: list[Statement]) -> tuple[list[Statement], int]:
+    """Drop statements whose every citation opens with an account of past government action."""
+    kept: list[Statement] = []
+    discarded = 0
+    for statement in statements:
+        excerpts = [c.literal_excerpt for c in statement.citations]
+        if excerpts and all(_opens_with_past_action(e) for e in excerpts):
+            discarded += 1
+        else:
+            kept.append(statement)
+    return kept, discarded

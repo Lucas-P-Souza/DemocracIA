@@ -26,6 +26,7 @@ const DISCARD_REASON_LABELS: Record<DiscardReason, string> = {
   cross_attribution: "atribuída a outro candidato",
   duplicate: "repetida",
   statement_form: "fora do formato neutro de proposta",
+  past_action: "ação já realizada, não proposta",
 };
 
 function describeDiscards(count: number, reasons: Partial<Record<DiscardReason, number>> = {}): string {

@@ -43,7 +43,8 @@ export type DiscardReason =
   | "topic_drift"
   | "cross_attribution"
   | "duplicate"
-  | "statement_form";
+  | "statement_form"
+  | "past_action";
 
 export interface ChatResponse {
   original_question: string;
