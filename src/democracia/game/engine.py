@@ -73,33 +73,16 @@ def select_game_questions(
     num_questions: int = 10,
     seed: int | None = None,
 ) -> list[GameQuestion]:
+    """Draw distinct approved questions uniformly at random.
+
+    Sampling questions rather than candidates lets a candidate appear in several rounds,
+    so later rounds cannot be solved by eliminating candidates already shown. The bank is
+    balanced per candidate, which keeps every candidate equally likely in each round.
+    """
     approved = [q for q in questions if q.approved]
-    if not approved:
-        approved = list(questions)
-
-    if not approved:
-        return []
-
-    rng = random.Random(seed)
-    by_candidate: dict[str, list[GameQuestion]] = {}
-    for q in approved:
-        by_candidate.setdefault(q.correct_candidate, []).append(q)
-
-    for cand in by_candidate:
-        rng.shuffle(by_candidate[cand])
-
-    selected: list[GameQuestion] = []
-    candidates = list(by_candidate.keys())
-    rng.shuffle(candidates)
-
-    while len(selected) < num_questions:
-        added_in_pass = False
-        for cand in candidates:
-            if by_candidate[cand] and len(selected) < num_questions:
-                selected.append(by_candidate[cand].pop())
-                added_in_pass = True
-        if not added_in_pass:
-            break
-
-    rng.shuffle(selected)
-    return selected
+    if len(approved) < num_questions:
+        raise ValueError(
+            f"Need {num_questions} approved game questions, found {len(approved)}; "
+            "rebuild the question bank."
+        )
+    return random.Random(seed).sample(approved, num_questions)

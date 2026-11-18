@@ -3,11 +3,11 @@ from democracia.game.build_questions import (
     load_game_questions,
 )
 from democracia.game.engine import GameQuestion, GameState, select_game_questions
-from democracia.game.masking import has_identity_leak, mask_entities
+from democracia.game.masking import find_identity_leak, mask_entities
 
 __all__ = [
     "mask_entities",
-    "has_identity_leak",
+    "find_identity_leak",
     "GameQuestion",
     "GameState",
     "select_game_questions",
