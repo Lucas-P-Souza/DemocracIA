@@ -206,11 +206,12 @@ def build_comparisons(
     """Precompute theme x candidate cells of verified proposals.
 
     Each cell retrieves with the theme name, description and keyword groups, reranks the
-    union against a short per-candidate question and asks the comparator model to extract
-    proposals, retrying once on the next chunks when nothing verifiable comes back. Uncovered
-    cells record why (`status`) and what was tried (`diagnostics`). `cells` restricts the
-    build to some candidates per theme; files built on another index or with other settings
-    are rebuilt.
+    union against the theme name and keywords (terse bulleted plans rank far better against
+    keywords than against a question naming the candidate) and asks the comparator model a
+    short question, retrying once on the next chunks when nothing verifiable comes back.
+    Uncovered cells record why (`status`) and what was tried (`diagnostics`). `cells`
+    restricts the build to some candidates per theme; files built on another index or with
+    other settings are rebuilt.
     """
     target_dir = output_dir or comparisons_dir()
     target_dir.mkdir(parents=True, exist_ok=True)
@@ -259,11 +260,10 @@ def build_comparisons(
             queries = retrieval_queries(theme)
             query_embeddings = [shared_embedder.encode_query(q).tolist() for q in queries]
             for cand in candidates:
-                ballot_name = cand.get("ballot_name") or cand.get("name") or cand["slug"]
                 pools[(theme["id"], cand["slug"])] = multi_query_search(
                     queries,
                     query_embeddings,
-                    rerank_query=theme_question(theme, ballot_name),
+                    rerank_query=topic_anchor(theme),
                     candidate=cand["slug"],
                     reranker=shared_reranker,
                 )

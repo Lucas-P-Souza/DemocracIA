@@ -180,7 +180,7 @@ def test_cells_use_theme_queries_for_retrieval_and_a_short_question(
         "Acesso ao SUS, atenção primária e vacinação",
         "sus hospital vacina ubs",
     ]
-    assert lula_call["rerank_query"] == "Quais são as propostas de Lula para Saúde?"
+    assert lula_call["rerank_query"] == "Saúde: sus, hospital, vacina, ubs"
 
     prompt = client.calls[0][-1]["content"]
     assert "PERGUNTA: Quais são as propostas de Lula para Saúde?" in prompt
