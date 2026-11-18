@@ -1,5 +1,6 @@
 # Terms that reveal or strongly signal the author of a game excerpt.
-# Matching is whole-word, case- and accent-insensitive, with hyphens folded to spaces.
+# Matching is whole-word, case- and accent-insensitive, with hyphens folded to spaces;
+# a single all-caps term ("FATO", "PIG") is an acronym and matches case-sensitively.
 # `global` applies to every candidate; `candidates.<slug>` applies to that candidate's
 # own excerpts (running mates, home states, signature programs, slogans, self-references).
 
@@ -39,9 +40,18 @@ global:
   - continuaremos
   - vamos continuar
   - seguiremos
+  - vamos seguir
+  - fizemos
+  - neste governo
   - começamos a
   - capítulo
   - capítulos
+  - ponto anterior
+
+# Regular expressions (case-insensitive) for cross-references to a plan's own numbering,
+# which exposes its structure ("Eixo 2", "Projeto 11", "Missão 3", "Tema 23").
+global_patterns:
+  - '\b(?:eixo|projeto|missão|missao|tema)\s+\d+'
 
 candidates:
   lula:
@@ -63,6 +73,19 @@ candidates:
     - a partir de 2023
     - recebemos o Brasil
     - Mapa da Fome
+    - manteremos
+    - continuar enfrentando
+    - próximo período
+    - foi criado
+    - retomamos
+    - reafirmamos
+    - persistiremos
+    - daremos sequência
+    - próximo mandato
+    - criada em 2026
+    - criado em 2026
+    - continuará
+    - continuarão
   flavio-bolsonaro:
     - Auxílio Brasil
     - Jair
@@ -70,6 +93,10 @@ candidates:
     - senador
     - Casa Verde e Amarela
     - Brasil sem Medo
+    - Tesouraço
+    - reeditaremos
+    - Cívico-Militares
+    - cívico-militar
   zema:
     - Minas Gerais
     - Minas
@@ -96,8 +123,12 @@ candidates:
     - Prendeu, Matou
     - Guerra ao Crime
     - Missão Rondon
+    - DoctorSV
+    - escolher a música
   pablo-marcal:
     - Goiânia
+    - 7 missões
+    - sete missões
     - coach
   leonardo-avalanche:
     - avalanche de impostos
@@ -111,10 +142,14 @@ candidates:
     - Cleusa Santos
     - Plataforma Anticapitalista
     - Poder Popular
+    - governo popular
   hertz-dias:
     - Vanessa Portugal
   rui-costa-pimenta:
     - Causa Operária
+    - Imprensa Golpista
+    - PIG
+    - Lei Felca
   samara-martins: []
   wilson-grassi:
     - Suêd Haidar
@@ -122,6 +157,7 @@ candidates:
     - Brasil em Primeiro Lugar
     - veterinário
     - veterinária
+    - Brasil nos Trilhos
   augusto-cury:
     - Inteligência Multifocal
     - Teoria da Inteligência Multifocal
@@ -130,6 +166,14 @@ candidates:
     - Gestão da Emoção
     - Sociedade Está Abraçando
     - Embaixadas Empreendedoras
+    - FATO
+    - FOCO
+    - Força de Combate Municipal
+    - Força Alerta Total
+    - educação emocional
+    - BEE
+    - PEE
+    - SEA
 
 # Ordinary Portuguese words that are also party names or aliases. They are never masked
 # as aliases and are masked as party names only right after "partido" (corpus counts:
@@ -148,6 +192,7 @@ template_labels:
   - Por que
   - Na prática
   - Fique de olho
+  - Impacto
   - De onde sai o dinheiro
   - Efeito sobre
   - O que tem por trás
