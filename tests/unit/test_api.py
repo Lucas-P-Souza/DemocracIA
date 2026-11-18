@@ -10,6 +10,7 @@ from unittest.mock import MagicMock, patch
 import pytest
 from fastapi.testclient import TestClient
 
+from democracia.game.engine import GameQuestion
 from democracia.generation.llm_client import (
     FakeLLMClient,
     LLMModelNotFoundError,
@@ -78,10 +79,113 @@ def test_get_comparison_existing_and_missing(client: TestClient) -> None:
     assert client.get("/api/comparisons/non_existing_theme_123").status_code == 404
 
 
-def test_get_game_questions(client: TestClient) -> None:
-    response = client.get("/api/game/questions")
+def _game_bank() -> list[GameQuestion]:
+    texts = {
+        "lula": "Ampliar a rede de Unidades Básicas de Saúde com horário estendido nas periferias.",
+        "zema": "Reduzir o IOF nas operações de crédito para pequenas e médias empresas.",
+    }
+    return [
+        GameQuestion(
+            id=f"q_{slug}_{i}",
+            masked_text=text,
+            original_text=f"{text} Texto completo do trecho.",
+            correct_candidate=slug,
+            theme="health" if slug == "lula" else "taxes_fiscal",
+            source={"page": 12, "section": "Propostas", "party": "X"},
+            approved=True,
+        )
+        for slug, text in texts.items()
+        for i in range(6)
+    ]
+
+
+@pytest.fixture
+def game_bank(monkeypatch: pytest.MonkeyPatch) -> list[GameQuestion]:
+    bank = _game_bank()
+    monkeypatch.setattr(api_module, "load_game_questions", lambda: bank)
+    return bank
+
+
+def test_game_round_hides_answers(client: TestClient, game_bank: list[GameQuestion]) -> None:
+    response = client.get("/api/game/round", params={"n": 10})
     assert response.status_code == 200
-    assert len(response.json()) >= 40
+    questions = response.json()
+    assert len(questions) == 10
+    assert len({q["id"] for q in questions}) == 10
+    authors = {q.id: q.correct_candidate for q in game_bank}
+    for question in questions:
+        assert set(question) == {"id", "masked_text", "theme", "options"}
+        assert len(question["options"]) == 4
+        assert len(set(question["options"])) == 4
+        assert authors[question["id"]] in question["options"]
+
+
+def test_game_round_rejects_invalid_sizes(
+    client: TestClient, game_bank: list[GameQuestion]
+) -> None:
+    assert client.get("/api/game/round", params={"n": 0}).status_code == 400
+    assert client.get("/api/game/round", params={"n": 21}).status_code == 400
+
+
+def test_game_round_reports_a_small_bank(client: TestClient, game_bank: list[GameQuestion]) -> None:
+    response = client.get("/api/game/round", params={"n": 13})
+    assert response.status_code == 503
+
+
+def test_game_round_reports_a_missing_bank(
+    client: TestClient, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    def missing() -> list[GameQuestion]:
+        raise FileNotFoundError("questions.json")
+
+    monkeypatch.setattr(api_module, "load_game_questions", missing)
+    assert client.get("/api/game/round").status_code == 503
+    assert client.get("/api/stats").json()["game_questions"] == 0
+
+
+def test_game_answer_reveals_the_author(client: TestClient, game_bank: list[GameQuestion]) -> None:
+    wrong = client.post(
+        "/api/game/answer", json={"question_id": "q_lula_0", "guessed_candidate": "zema"}
+    )
+    assert wrong.status_code == 200
+    data = wrong.json()
+    assert data["correct"] is False
+    assert data["correct_candidate"]["slug"] == "lula"
+    assert data["correct_candidate"]["name"] == "Lula"
+    assert data["correct_candidate"]["party"] == "PT"
+    assert data["original_text"].endswith("Texto completo do trecho.")
+    assert data["page"] == 12
+    assert data["section"] == "Propostas"
+
+    right = client.post(
+        "/api/game/answer", json={"question_id": "q_zema_3", "guessed_candidate": "zema"}
+    )
+    assert right.json()["correct"] is True
+
+
+def test_game_answer_includes_the_status_note(
+    client: TestClient, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    question = _game_bank()[0].model_copy(
+        update={"id": "q_marcal", "correct_candidate": "pablo-marcal"}
+    )
+    monkeypatch.setattr(api_module, "load_game_questions", lambda: [question])
+    response = client.post(
+        "/api/game/answer", json={"question_id": "q_marcal", "guessed_candidate": "lula"}
+    )
+    candidate = next(c for c in api_module.load_candidates() if c.slug == "pablo-marcal")
+    assert response.json()["correct_candidate"]["status_note"] == candidate.status_note
+
+
+def test_game_answer_rejects_unknown_ids(client: TestClient, game_bank: list[GameQuestion]) -> None:
+    unknown_question = client.post(
+        "/api/game/answer", json={"question_id": "q_missing", "guessed_candidate": "lula"}
+    )
+    assert unknown_question.status_code == 404
+    unknown_candidate = client.post(
+        "/api/game/answer", json={"question_id": "q_lula_0", "guessed_candidate": "fulano"}
+    )
+    assert unknown_candidate.status_code == 400
 
 
 def test_stats_counts_data_on_disk(
@@ -100,7 +204,7 @@ def test_stats_counts_data_on_disk(
     assert data["candidates"] == 14
     assert data["indexed_chunks"] == 3
     assert data["comparison_themes"] == len(client.get("/api/comparisons/themes").json())
-    assert data["game_questions"] == len(client.get("/api/game/questions").json())
+    assert data["game_questions"] == len(api_module.load_game_questions())
     assert data["chat_model"] == api_module.settings.llm_model
     assert data["comparator_model"] == api_module.settings.comparator_model
     assert data["embed_model"] == api_module.settings.embed_model
