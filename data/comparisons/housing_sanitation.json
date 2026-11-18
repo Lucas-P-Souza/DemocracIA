@@ -2,12 +2,12 @@
   "theme": "housing_sanitation",
   "theme_name": "Habitação e Saneamento",
   "description": "Moradia popular, regularização fundiária urbana, planejamento urbano, abastecimento de água, coleta e tratamento de esgoto.",
-  "generated_at": "2026-11-18T00:24:18",
+  "generated_at": "2026-11-19T00:17:24",
   "model": "qwen2.5:7b-instruct",
-  "prompt_version": "1.4.0",
-  "gate_threshold": 0.077,
+  "prompt_version": "2.1.0",
+  "gate_threshold": null,
   "index_fingerprint": "ea37da457b96",
-  "build_key": "cdf2916f30fe",
+  "build_key": "e61016eed6e1",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -18,7 +18,7 @@
       "statements": [
         {
           "candidate": "lula",
-          "text": "Lula propõe manter e ampliar o Minha Casa Minha Vida.",
+          "text": "Lula se compromete a manter e ampliar o Minha Casa Minha Vida para todas as faixas de renda, com foco nas famílias de baixa renda.",
           "citations": [
             {
               "chunk_id": "afa857f2a8a2f840",
@@ -28,11 +28,11 @@
         },
         {
           "candidate": "lula",
-          "text": "Lula propõe utilizar áreas da União para construir moradias do MCMV.",
+          "text": "Lula propõe investir em saneamento, buscando universalizar o acesso à água tratada e ao esgotamento sanitário, priorizando periferias historicamente negligenciadas.",
           "citations": [
             {
-              "chunk_id": "afa857f2a8a2f840",
-              "literal_excerpt": "inclusive com novos instrumentos, como o Fundo Imobiliário da União. Aprimoraremos e ampliaremos o Reforma Casa Brasil"
+              "chunk_id": "b194ff10c0357bc1",
+              "literal_excerpt": "Continuaremos, no próximo mandato, a perseguir o objetivo de apoiar estados e municípios a universalizar acesso à água tratada e ao esgotamento sanitário, buscando priorizar periferias historicamente negligenciadas"
             }
           ]
         }
@@ -44,13 +44,18 @@
           "end_page": 46,
           "section": "**Esporte** > **7. Fortalecer o direito à cidade**",
           "text": "Os resultados foram extraordinários. O programa alcançou sua meta de contratar 2 milhões de moradias com um ano de antecedência, o que nos levou a elevar esta meta para 3 milhões até o final de 2026. Mais de 80% das obras que estavam paralisadas já foram retomadas. Um milhão de moradias foram quitadas para beneficiários do Bolsa Família e BPC. Mais importante, dinamizamos o mercado imobiliário, fazendo com que, pela primeira vez na história, o crédito imobiliário ultrapassasse a barreira dos 10% do PIB.\n\nEsta equação bem-sucedida continuará. O MCMV será mantido e ampliado no próximo mandato, para todas as faixas de renda e preservando seu foco nas famílias de mais baixa renda. Serão mobilizados novos instrumentos para ampliar o acesso à moradia, como o Compra Assistida, que, em situações excepcionais, permite a aquisição de imóveis já prontos. Continuaremos melhorando o padrão construtivo, simplificando processos, apoiando os movimentos sociais a participarem do programa. Daremos sequência também à iniciativa, que se mostrou bem-sucedida, de utilizar áreas da União, algumas em regiões centrais e valorizadas das cidades, para construir moradias do MCMV, inclusive com novos instrumentos, como o Fundo Imobiliário da União. Aprimoraremos e ampliaremos o Reforma Casa Brasil.\n\nCom o Periferia Viva, voltamos a investir em urbanização de favelas e em regularização fundiária, abandonados no governo anterior. Retomamos 85 obras que estavam paralisadas ou em ritmo muito lento e selecionamos outras 59\n\npropostas, que envolvem provimento de infraestrutura, moradia digna, equipamentos e serviços públicos. No próximo mandato, todas estas obras terão recursos assegurados para sua conclusão, para garantir melhores condições de vida às periferias por elas atendidas. Faremos novas rodadas de seleção, visando apoiar mais projetos e persistir em nosso compromisso de garantir que as periferias sejam parte do nosso projeto de desenvolvimento urbano sustentável."
+        },
+        {
+          "chunk_id": "b194ff10c0357bc1",
+          "page": 46,
+          "end_page": 46,
+          "section": "**Esporte** > **7. Fortalecer o direito à cidade**",
+          "text": "O governo Lula investiu de forma consistente em saneamento. A partir de 2023, foram R$ 23,3 bilhões para novas obras de abastecimento de água, esgotamento sanitário e gestão de resíduos sólidos, além de R$ 3,5 bilhões para retomada e conclusão de obras inacabadas de anos anteriores. Continuaremos, no próximo mandato, a perseguir o objetivo de apoiar estados e municípios a universalizar acesso à água tratada e ao esgotamento sanitário, buscando priorizar periferias historicamente negligenciadas.\n\nA mobilidade urbana é um dos maiores desafios para tornar as médias e grandes cidades espaços mais inclusivos. O tempo perdido em deslocamentos, a precariedade do transporte coletivo, o elevado custo das tarifas e a saturação dos sistemas de transporte reduzem a qualidade de vida da população e comprometem a produtividade da economia. Com o Novo PAC, o governo federal voltou a investir em infraestrutura de transporte e renovação de frota. A atual carteira, entre retomada de obras e novos investimentos, resultará em mais 233 km de metrôs, trens e VLTs e outros 296 km de corredores exclusivos de ônibus no padrão BRT. Permitirá também renovar a frota de ônibus de 144 municípios, com a aquisição de 3.942 ônibus Euro 6, 203 ônibus elétricos e 39 veículos sobre trilhos. Além disso, finalizamos estudos e focaremos em investimentos na integração das regiões metropolitanas e das médias cidades do país.\n\nNosso compromisso é continuar apoiando investimentos em transporte coletivo de alta capacidade e na modernização e eletrificação progressiva das frotas do transporte coletivo. Manteremos a diretriz de apoiar investimentos que gerem demanda para a indústria nacional de equipamentos de transporte, integrando política urbana e política industrial."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.8263
     },
     "flavio-bolsonaro": {
       "candidate_name": "Flávio Bolsonaro",
@@ -61,21 +66,11 @@
       "statements": [
         {
           "candidate": "flavio-bolsonaro",
-          "text": "Flávio Bolsonaro propõe a plena aplicação do Marco Legal do Saneamento.",
+          "text": "Flávio Bolsonaro se compromete a garantir a plena aplicação do Marco Legal do Saneamento e acelerar as concessões e parcerias para universalizar o acesso à água tratada e ao esgoto, com atenção especial ao saneamento rural.",
           "citations": [
             {
               "chunk_id": "2988309d1227de24",
-              "literal_excerpt": "vamos garantir sua plena aplicação"
-            }
-          ]
-        },
-        {
-          "candidate": "flavio-bolsonaro",
-          "text": "Flávio Bolsonaro defende a aceleração das concessões e parcerias para universalizar o acesso à água tratada e ao esgoto.",
-          "citations": [
-            {
-              "chunk_id": "2988309d1227de24",
-              "literal_excerpt": "acelerar as concessões e parcerias para universalizar o acesso à água tratada e ao esgoto"
+              "literal_excerpt": "vamos garantir sua plena aplicação e acelerar as concessões e parcerias para universalizar o acesso à água tratada e ao esgoto , com atenção especial ao saneamento rural"
             }
           ]
         }
@@ -90,10 +85,10 @@
         }
       ],
       "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+        "topic_drift": 1
+      },
+      "attempts": 1,
+      "best_rerank_score": 0.8347
     },
     "zema": {
       "candidate_name": "Romeu Zema",
@@ -104,17 +99,7 @@
       "statements": [
         {
           "candidate": "zema",
-          "text": "Romeu Zema propõe regularizar os títulos de propriedade em todas as regiões brasileiras.",
-          "citations": [
-            {
-              "chunk_id": "da94622fa4fc0787",
-              "literal_excerpt": "Regularizar os títulos de propriedade em todas as regiões brasileiras"
-            }
-          ]
-        },
-        {
-          "candidate": "zema",
-          "text": "Romeu Zema propõe melhorar a qualidade e localização das casas entregues no Minha Casa, Minha Vida.",
+          "text": "Romeu Zema propõe reformular o Minha Casa, Minha Vida para priorizar investimentos em áreas com infraestrutura e serviços públicos já instalados.",
           "citations": [
             {
               "chunk_id": "da94622fa4fc0787",
@@ -133,30 +118,72 @@
         }
       ],
       "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 1
-      }
+        "unverified_citation": 1
+      },
+      "attempts": 1,
+      "best_rerank_score": 0.1625
     },
     "ronaldo-caiado": {
       "candidate_name": "Ronaldo Caiado",
       "party": "PSD",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "ronaldo-caiado",
+          "text": "Ronaldo Caiado se compromete a integrar produção habitacional, urbanização, regularização fundiária, locação social e melhoria de moradias.",
+          "citations": [
+            {
+              "chunk_id": "ffe86fed1de25dcd",
+              "literal_excerpt": "Integrar produção habitacional, urbanização, regularização fundiária, locação social e melhoria de moradias"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "ffe86fed1de25dcd",
+          "page": 62,
+          "end_page": 62,
+          "section": "**TEMA 20 · POLÍTICA E PROTEÇÃO SOCIAL** > **Propostas para 2027–2030** > **9. Juventude, aprendizagem e primeiro trabalho**",
+          "text": "**9. Juventude, aprendizagem e primeiro trabalho**\nExpandir aprendizagem profissional no setor público e privado, formação digital, orientação e serviço civil voluntário em atividades comunitárias. Priorizar jovens fora da escola e do trabalho, egressos do acolhimento e do sistema socioeducativo e territórios de violência.\n\n**10. Sistema socioeducativo que interrompa carreiras criminais**\n\nGarantir escolarização, formação, saúde mental, esporte, cultura e acompanhamento familiar, com segurança e separação por perfil. Medir reincidência e inserção após a medida e impedir recrutamento de adolescentes por facções dentro das unidades.\n\n**11. Habitação e aluguel social orientados à vulnerabilidade**\n\nIntegrar produção habitacional, urbanização, regularização fundiária, locação social e melhoria de moradias. Priorizar famílias com crianças, mulheres vítimas de violência, pessoas com deficiência e idosos, com localização próxima a emprego, transporte e serviços.\n\n**12. Política nacional para população em situação de rua**\n\nAdotar estratégia de moradia primeiro quando adequada, combinada a saúde mental, tratamento de dependência, documentação, trabalho e proteção. Diferenciar perfis, fortalecer equipes de rua e pactuar responsabilidades municipais, evitando abandono e remoções sem solução."
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 2,
+      "best_rerank_score": 0.2632
     },
     "renan-santos": {
       "candidate_name": "Renan Santos",
       "party": "MISSÃO",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "renan-santos",
+          "text": "Renan Santos propõe o Marco Nacional da Desfavelização, que inclui a criação do título de desfavelização, o Cadastro Fundiário Unificado Nacional, a tipificação penal do ‘crime de favelização’, a Iniciativa Sentinela e a reforma do Minha Casa Minha Vida.",
+          "citations": [
+            {
+              "chunk_id": "907431e9dc210fee",
+              "literal_excerpt": "Marco Nacional da Desfavelização , lei federal que amplia e acelera a REURB (Lei 13.465/2017), articulando cinco instrumentos centrais"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "907431e9dc210fee",
+          "page": 49,
+          "end_page": 49,
+          "section": "**PARTE 2: MARCO BRASILEIRO DA INTELIGÊNCIA ARTIFICIAL** > **PROPOSTAS E SOLUÇÕES DA MISSÃO**",
+          "text": "**PROPOSTAS E SOLUÇÕES DA MISSÃO**\nNossa proposta é a **desfavelização integral do Brasil em dez anos** , transformando as 12.348 favelas em bairros formais, com títulos de propriedade, regras urbanísticas, presença do Estado e mistura de classes sociais. Essa não é uma agenda de “urbanização de favela”, como foi o Favela-Bairro: é o **fim da favela como modalidade de moradia popular no Brasil** .\n\nPara executar esse programa em escala nacional, propomos o **Marco Nacional da Desfavelização** , lei federal que amplia e acelera a REURB (Lei 13.465/2017), articulando cinco instrumentos centrais:\n\n- Título de desfavelização _, instrumento jurídico novo na forma de_ mortgage de 50 anos com juros subsidiados (parcelas de R$ 200 a R$ 500 mensais), securitizável para antecipar receita ao programa;\n\n- Cadastro Fundiário Unificado Nacional, integrando bases municipais, cartoriais e ambientais com uso de drones e georreferenciamento para emissão online de certificados de regularização;\n\n- _Tipificação penal do “crime de favelização”_ , dirigida a quem organiza a ocupação ilegal (loteadores, grileiros, milícias), com demolição administrativa em 48 horas das construções não habitadas, em área pública ou de risco, e remoção de moradia consolidada só por ordem judicial; o objetivo final, a demolição de toda construção ilegal, depende de nova ordem constitucional;\n\n- Iniciativa Sentinela, monitoramento mensal por satélite das áreas urbanas e periurbanas, adaptando para o problema urbano a mesma tecnologia que o INPE já utiliza para combater o desmatamento;\n\n- Reforma do Minha Casa Minha Vida, redirecionando recursos historicamente destinados à construção periférica para a aquisição de imóveis em áreas já estruturadas e para o financiamento da desfavelização propriamente dita."
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.2596
     },
     "pablo-marcal": {
       "candidate_name": "Pablo Marçal",
@@ -166,17 +193,157 @@
       "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
       "statements": [],
       "sources": [],
-      "discard_reasons": {}
+      "discard_reasons": {},
+      "attempts": 2,
+      "best_rerank_score": 0.0082,
+      "diagnostics": {
+        "pool_size": 29,
+        "retrieved": [
+          {
+            "chunk_id": "e5244198bbd4d72f",
+            "page": 24,
+            "rerank_score": 0.0082
+          },
+          {
+            "chunk_id": "b72f4d524dc8e631",
+            "page": 23,
+            "rerank_score": 0.0063
+          },
+          {
+            "chunk_id": "6e18479bfcd8bf7a",
+            "page": 12,
+            "rerank_score": 0.0043
+          },
+          {
+            "chunk_id": "10a113b8d5287544",
+            "page": 21,
+            "rerank_score": 0.0038
+          },
+          {
+            "chunk_id": "c50cb02578852124",
+            "page": 17,
+            "rerank_score": 0.0022
+          },
+          {
+            "chunk_id": "bd3f0caf1a60d8d1",
+            "page": 21,
+            "rerank_score": 0.0018
+          },
+          {
+            "chunk_id": "93255ecd922b9403",
+            "page": 10,
+            "rerank_score": 0.0017
+          },
+          {
+            "chunk_id": "ada6e95b8ea76532",
+            "page": 3,
+            "rerank_score": 0.0013
+          },
+          {
+            "chunk_id": "b4fdd85af39b81cf",
+            "page": 20,
+            "rerank_score": 0.0012
+          },
+          {
+            "chunk_id": "c2eef028f4e9d92d",
+            "page": 10,
+            "rerank_score": 0.0011
+          },
+          {
+            "chunk_id": "0241d0b0a9ee52ec",
+            "page": 17,
+            "rerank_score": 0.001
+          },
+          {
+            "chunk_id": "a926ef7fe7bff001",
+            "page": 5,
+            "rerank_score": 0.0008
+          },
+          {
+            "chunk_id": "8bd87c4cf5643df4",
+            "page": 6,
+            "rerank_score": 0.0008
+          },
+          {
+            "chunk_id": "eb4b9b577962431f",
+            "page": 26,
+            "rerank_score": 0.0006
+          },
+          {
+            "chunk_id": "9ceb935a72f6652e",
+            "page": 25,
+            "rerank_score": 0.0006
+          },
+          {
+            "chunk_id": "b4d47fd490a12408",
+            "page": 18,
+            "rerank_score": 0.0005
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "e5244198bbd4d72f",
+              "b72f4d524dc8e631",
+              "6e18479bfcd8bf7a",
+              "10a113b8d5287544"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          },
+          {
+            "chunk_ids": [
+              "c2eef028f4e9d92d",
+              "a926ef7fe7bff001",
+              "c50cb02578852124",
+              "bd3f0caf1a60d8d1"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "leonardo-avalanche": {
       "candidate_name": "Leonardo Avalanche",
       "party": "PRTB",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "leonardo-avalanche",
+          "text": "Leonardo Avalanche se compromete a analisar individualmente cada caso de família em situação de terreno irregular, com prazo definido para reassentamento em moradia digna e legalizada, com auxílio do Estado durante a transição.",
+          "citations": [
+            {
+              "chunk_id": "a9ac302cdb0fa5c3",
+              "literal_excerpt": "Cada caso vai ser analisado individualmente, com prazo definido pra reassentamento em moradia digna e legalizada, com auxílio do Estado durante a transição"
+            }
+          ]
+        },
+        {
+          "candidate": "leonardo-avalanche",
+          "text": "Leonardo Avalanche se compromete a buscar solução temporária que garanta água e esgoto mesmo antes da resolução final para famílias em situação de terreno irregular.",
+          "citations": [
+            {
+              "chunk_id": "a9ac302cdb0fa5c3",
+              "literal_excerpt": "nosso governo vai buscar solução temporária que garanta água e esgoto mesmo antes da resolução final"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "a9ac302cdb0fa5c3",
+          "page": 46,
+          "end_page": 46,
+          "section": "**IPVA de R$ 50 por Mês** > **Saneamento Básico e Coleta de Lixo**",
+          "text": "**Atendimento a áreas de ocupação irregular:** parte significativa das famílias sem acesso a saneamento vive em terreno irregular — ocupação em área ambiental protegida, margem de rio, encosta —, e a própria legislação hoje impede a prefeitura de levar rede de água e esgoto pra esses locais, porque instalar infraestrutura ali seria, tecnicamente, reconhecer uma ocupação irregular. O problema não é da família: ela ocupou aquele terreno porque não teve condição de comprar um lote regular — não é justo tratar como culpada quem só queria ter onde morar, e nosso governo também não vai aceitar manter família em área de risco ambiental ou pessoal indefinidamente. **Cada caso vai ser analisado individualmente, com prazo definido pra reassentamento em moradia digna e legalizada, com auxílio do Estado durante a transição** — nunca remoção sem alternativa, mas também nunca abandono indefinido numa área de risco. Sabemos que existe morosidade real na execução desse tipo de projeto, e por isso, enquanto o reassentamento definitivo de cada família não se concretiza dentro do prazo estabelecido, **nosso governo vai buscar solução temporária que garanta água e esgoto mesmo antes da resolução final** — já existem soluções jurídicas desse tipo testadas e funcionando no Brasil, que permitem levar infraestrutura básica sem esperar anos pela regularização completa do terreno. O que não vamos fazer é usar a irregularidade do terreno como desculpa pra manter uma família, por tempo indeterminado, sem água tratada nem esgoto."
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.6897
     },
     "clariana-barao": {
       "candidate_name": "Clariana Barão",
@@ -186,7 +353,116 @@
       "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
       "statements": [],
       "sources": [],
-      "discard_reasons": {}
+      "discard_reasons": {},
+      "attempts": 2,
+      "best_rerank_score": 0.0082,
+      "diagnostics": {
+        "pool_size": 27,
+        "retrieved": [
+          {
+            "chunk_id": "c2dc52a48e94b41c",
+            "page": 15,
+            "rerank_score": 0.0082
+          },
+          {
+            "chunk_id": "ab3d10e6df59806f",
+            "page": 2,
+            "rerank_score": 0.002
+          },
+          {
+            "chunk_id": "308e18d5a43fe89f",
+            "page": 13,
+            "rerank_score": 0.0018
+          },
+          {
+            "chunk_id": "703ae5df95628e15",
+            "page": 13,
+            "rerank_score": 0.0006
+          },
+          {
+            "chunk_id": "346026d1f9b185ef",
+            "page": 8,
+            "rerank_score": 0.0006
+          },
+          {
+            "chunk_id": "dc975d0329d89796",
+            "page": 6,
+            "rerank_score": 0.0005
+          },
+          {
+            "chunk_id": "33054ae444ae2d9a",
+            "page": 9,
+            "rerank_score": 0.0005
+          },
+          {
+            "chunk_id": "496d641011d1eb7f",
+            "page": 9,
+            "rerank_score": 0.0003
+          },
+          {
+            "chunk_id": "96f98d76cffd07f0",
+            "page": 5,
+            "rerank_score": 0.0003
+          },
+          {
+            "chunk_id": "cbdb9942eb1fa9dc",
+            "page": 5,
+            "rerank_score": 0.0003
+          },
+          {
+            "chunk_id": "28f81a42d6ddce3b",
+            "page": 3,
+            "rerank_score": 0.0002
+          },
+          {
+            "chunk_id": "b81d5e0a0b3ffdb3",
+            "page": 13,
+            "rerank_score": 0.0002
+          },
+          {
+            "chunk_id": "c91fa8ca038728aa",
+            "page": 15,
+            "rerank_score": 0.0002
+          },
+          {
+            "chunk_id": "976a65644cf54546",
+            "page": 9,
+            "rerank_score": 0.0002
+          },
+          {
+            "chunk_id": "bb99771e80d3d66b",
+            "page": 11,
+            "rerank_score": 0.0002
+          },
+          {
+            "chunk_id": "a81cd2f4855e79a6",
+            "page": 3,
+            "rerank_score": 0.0002
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "c2dc52a48e94b41c",
+              "ab3d10e6df59806f",
+              "308e18d5a43fe89f",
+              "703ae5df95628e15"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          },
+          {
+            "chunk_ids": [
+              "346026d1f9b185ef",
+              "dc975d0329d89796",
+              "33054ae444ae2d9a",
+              "496d641011d1eb7f"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "edmilson-costa": {
       "candidate_name": "Edmilson Costa",
@@ -197,11 +473,21 @@
       "statements": [
         {
           "candidate": "edmilson-costa",
-          "text": "Edmilson Costa propõe a utilização imediata dos imóveis e terrenos da União para a moradia digna.",
+          "text": "Edmilson Costa propõe moradia digna para toda a população, partindo da utilização imediata dos imóveis e terrenos da União.",
           "citations": [
             {
               "chunk_id": "9517f38d9bee9232",
-              "literal_excerpt": "Moradia digna para toda a população, partindo da utilização imediata dos imóveis e terrenos da União"
+              "literal_excerpt": "Moradia digna para toda a população, partindo da utilização imediata dos imóveis e terrenos da União para ajudar a suprir essa demanda"
+            }
+          ]
+        },
+        {
+          "candidate": "edmilson-costa",
+          "text": "Edmilson Costa se compromete a federalizar empresas de tratamento de água e esgoto e implantar o monopólio estatal nos setores de gás, energia e saneamento.",
+          "citations": [
+            {
+              "chunk_id": "9517f38d9bee9232",
+              "literal_excerpt": "Revogação do marco legal do saneamento básico (que facilitou as privatizações), federalizando empresas de tratamento de água e esgoto e implantando o monopólio estatal nos setores de gás, energia e saneamento"
             }
           ]
         }
@@ -215,11 +501,9 @@
           "text": "**4 – Moradia digna, saneamento e energia para todo o povo**\nMoradia digna para toda a população, partindo da utilização imediata dos imóveis e terrenos da União para ajudar a suprir essa demanda. Política de saneamento básico, tratamento de esgoto e energia para todos (com a reestatização da Eletrobras), visando acabar com o problema dos milhões de moradias sem banheiro, sem acesso a tratamento de esgoto e sem acesso à energia. Revogação do marco legal do saneamento básico (que facilitou as privatizações), federalizando empresas de tratamento de água e esgoto e implantando o monopólio estatal nos setores de gás, energia e saneamento."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 1,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.8864
     },
     "hertz-dias": {
       "candidate_name": "Hertz Dias",
@@ -230,7 +514,7 @@
       "statements": [
         {
           "candidate": "hertz-dias",
-          "text": "Hertz Dias propõe a construção massiva de moradias populares.",
+          "text": "Hertz Dias propõe construir massivamente moradias populares e infraestrutura por empresa pública de obras.",
           "citations": [
             {
               "chunk_id": "81223d66b02fec78",
@@ -240,11 +524,11 @@
         },
         {
           "candidate": "hertz-dias",
-          "text": "Hertz Dias defende a universalização do saneamento básico.",
+          "text": "Hertz Dias propõe expropriar imóveis urbanos abandonados, ociosos ou destinados exclusivamente à especulação imobiliária.",
           "citations": [
             {
               "chunk_id": "81223d66b02fec78",
-              "literal_excerpt": "Universalização do saneamento básico"
+              "literal_excerpt": "Expropriação dos imóveis urbanos abandonados, ociosos ou destinados exclusivamente à especulação imobiliária"
             }
           ]
         }
@@ -258,11 +542,9 @@
           "text": "MORADIA\nO Brasil precisa de uma revolução urbana. A questão da moradia revela de forma direta o conflito entre o direito à vida e a lógica da propriedade privada e da especulação.\n\nEnquanto milhões de trabalhadores vivem em moradias precárias ou comprometem grande parte da sua renda com aluguel, enormes áreas urbanas permanecem subutilizadas ou destinadas à especulação imobiliária.\n\nMilhares de imóveis permanecem vazios ou abandonados nas regiões centrais, ao mesmo tempo que a população trabalhadora é empurrada para as periferias, enquanto o capital se apropriou das melhores áreas e transformou o espaço urbano em ativo financeiro.\n\nOs bancos e as grandes construtoras tratam a terra e a moradia como mercadoria e fonte de lucro, quando a classe trabalhadora depende do território como condição de vida, de moradia e de reprodução social.\n\nO resultado são grandes cidades profundamente marcadas pela desigualdade, segregação e violência, onde a maioria da nossa classe, negra, periférica e migrante, não tem acesso a serviços básicos, como moradia, lazer, transporte, educação e saúde.\n\nO direito à cidade e à moradia digna para todos só pode ser plenamente garantido com a superação do capitalismo e a construção de uma sociedade na qual o território deixe de ser mercadoria e passe a servir à vida.\n\nCasa para morar, não para especular!\n\nEnquanto morar for um privilégio, ocupar é um direito!\n\nFim dos despejos de famílias sem alternativa habitacional\n\nConstrução massiva de moradias populares e infraestrutura por empresa pública de obras\n\nUrbanização das periferias e comunidades populares\n\nUniversalização do saneamento básico\n\nGarantia de infraestrutura, transporte, educação e saúde nos bairros populares\n\nExpropriação dos imóveis urbanos abandonados, ociosos ou destinados exclusivamente à especulação imobiliária.\n\nPlano diretor com garantia de acesso a serviços e direitos\n\nIPTU progressivo com isenção para baixa renda\n\nParticipação popular no planejamento urbano, que deve ser decidido pelo povo organizado."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.6652
     },
     "rui-costa-pimenta": {
       "candidate_name": "Rui Costa Pimenta",
@@ -273,7 +555,7 @@
       "statements": [
         {
           "candidate": "rui-costa-pimenta",
-          "text": "Rui Costa Pimenta propõe elaboração de um plano nacional de construção de milhões de moradias populares.",
+          "text": "Rui Costa Pimenta se compromete a elaborar um plano nacional de construção de milhões de moradias populares, para garantir habitação digna para a população e gerar milhões de empregos, sob o controle dos trabalhadores.",
           "citations": [
             {
               "chunk_id": "1b0936f33f8f465d",
@@ -291,11 +573,9 @@
           "text": "**07 Fim da especulação, moradia para todos**\nÉ preciso acabar com a especulação imobiliária, com os gigantescos lucros de um reduzido grupo de grandes proprietários, enquanto milhões não têm sequer onde morar.\n\n- Expropriação dos imóveis vagos dos especuladores do mercado imobiliário\n\n- Proibição de despejos e desocupações\n\n- Elaboração de um plano nacional de construção de milhões de moradias populares, para garantir habitação digna para a população e gerar milhões de empregos, sob o controle dos trabalhadores."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.0466
     },
     "samara-martins": {
       "candidate_name": "Samara Martins",
@@ -306,17 +586,7 @@
       "statements": [
         {
           "candidate": "samara-martins",
-          "text": "Samara Martins propõe fortalecer programas de urbanização de favelas e regularização fundiária de interesse social.",
-          "citations": [
-            {
-              "chunk_id": "320ac9819586353b",
-              "literal_excerpt": "Fortalecer programas de urbanização de favelas, regularização fundiária de interesse social, saneamento, drenagem, iluminação, equipamentos públicos e mobilidade"
-            }
-          ]
-        },
-        {
-          "candidate": "samara-martins",
-          "text": "Samara Martins defende a utilização de imóveis e terrenos da União ociosos ou subutilizados para habitação popular e equipamentos públicos.",
+          "text": "Samara Martins se compromete a utilizar imóveis e terrenos da União ociosos ou subutilizados para habitação popular e equipamentos públicos.",
           "citations": [
             {
               "chunk_id": "320ac9819586353b",
@@ -335,30 +605,89 @@
         }
       ],
       "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+        "unverified_citation": 1
+      },
+      "attempts": 1,
+      "best_rerank_score": 0.4641
     },
     "wilson-grassi": {
       "candidate_name": "Veterinário Wilson Grassi",
       "party": "DEMOCRATA",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "wilson-grassi",
+          "text": "Veterinário Wilson Grassi propõe inverter a lógica da política habitacional brasileira, dando poder de compra ao inquilino para que ele decida onde morar.",
+          "citations": [
+            {
+              "chunk_id": "29ca58c6494be964",
+              "literal_excerpt": "A proposta inverte a lógica. Em vez de o governo decidir onde a pessoa vai morar, o governo dá a ela poder de compra e ela decide"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "29ca58c6494be964",
+          "page": 41,
+          "end_page": 41,
+          "section": "**Eixo 10 — Habitação: casa própria onde a pessoa escolhe morar**",
+          "text": "**Eixo 10 — Habitação: casa própria onde a pessoa escolhe morar**\nQualquer inquilino brasileiro já fez esta conta de cabeça. Ele paga todo mês um valor que, se fosse parcela de financiamento, a esta altura já teria comprado o imóvel. Paga e não fica com nada.\n\nA política habitacional brasileira envelheceu presa a um formato: o Estado escolhe o terreno, contrata a construtora, ergue o conjunto e sorteia. Quem é contemplado recebe uma casa em um lugar que não escolheu, muitas vezes longe do trabalho, da escola dos filhos e da rede de gente que sustenta a vida dele. Parte relevante dessas unidades acaba vendida, alugada ou abandonada, o que era previsível.\n\nA proposta inverte a lógica. Em vez de o governo decidir onde a pessoa vai morar, o governo dá a ela poder de compra e ela decide."
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.0995
     },
     "augusto-cury": {
       "candidate_name": "Escritor Augusto Cury",
       "party": "SOLIDARIEDADE",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "augusto-cury",
+          "text": "Escritor Augusto Cury se compromete a fazer cumprir o Marco Legal do Saneamento Básico como prioridade nacional.",
+          "citations": [
+            {
+              "chunk_id": "0fcf0fe69c2e08da",
+              "literal_excerpt": "Fazer cumprir o Marco Legal do Saneamento Básico como prioridade nacional por representar uma das políticas públicas de maior impacto sobre a saúde, a qualidade de vida, a preservação ambiental e a redução dos gastos públicos com doenças evitáveis"
+            }
+          ]
+        },
+        {
+          "candidate": "augusto-cury",
+          "text": "Escritor Augusto Cury se compromete a garantir saneamento básico, água potável, drenagem, pavimentação, iluminação pública, conectividade digital e outras melhorias em cada território, adaptadas às necessidades locais.",
+          "citations": [
+            {
+              "chunk_id": "e86d4f2ab37e1a27",
+              "literal_excerpt": "Os projetos poderão envolver - Saneamento básico; - Água potável; - Drenagem; - Pavimentação; - Iluminação pública"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "0fcf0fe69c2e08da",
+          "page": 50,
+          "end_page": 50,
+          "section": "**INTRODUÇÃO** > **d) Saneamento básico para todos**",
+          "text": "**d) Saneamento básico para todos**\nMilhões de brasileiros ainda vivem sem acesso à água tratada e ao tratamento adequado de esgoto. Fazer cumprir o Marco Legal do Saneamento Básico como prioridade nacional por representar uma das políticas públicas de maior impacto sobre a saúde, a qualidade de vida, a preservação ambiental e a redução dos gastos públicos com doenças evitáveis."
+        },
+        {
+          "chunk_id": "e86d4f2ab37e1a27",
+          "page": 109,
+          "end_page": 109,
+          "section": "**INTRODUÇÃO** > **6. COMUNIDADE 4.0** > Os projetos poderão envolver",
+          "text": "Os projetos poderão envolver\n- Saneamento básico;\n\n- Água potável;\n\n- Drenagem;\n\n- Pavimentação;\n\n- Iluminação pública;\n\n- Contenção de encostas;\n\n- Prevenção de enchentes;\n\n- Conectividade digital;\n\n- Melhoria habitacional;\n\n- Recuperação ambiental;\n\n- Mobilidade e acessibilidade;\n\n- Espaços comunitários.\n\nCada território receberá um diagnóstico próprio. Uma pequena comunidade consolidada não pode receber o mesmo tratamento de um enorme complexo urbano."
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.3085
     }
   }
 }

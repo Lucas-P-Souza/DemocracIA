@@ -2,12 +2,12 @@
   "theme": "human_rights_minorities",
   "theme_name": "Direitos Humanos e Minorias",
   "description": "Promoção da igualdade, combate ao racismo e à violência contra a mulher, direitos de povos indígenas e pessoas com deficiência.",
-  "generated_at": "2026-11-18T00:42:18",
+  "generated_at": "2026-11-19T00:30:29",
   "model": "qwen2.5:7b-instruct",
-  "prompt_version": "1.4.0",
-  "gate_threshold": 0.077,
+  "prompt_version": "2.1.0",
+  "gate_threshold": null,
   "index_fingerprint": "ea37da457b96",
-  "build_key": "824e7959d041",
+  "build_key": "5011f4165d0d",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -18,31 +18,21 @@
       "statements": [
         {
           "candidate": "lula",
-          "text": "Lula propõe manter o combate ao racismo no centro da estratégia de desenvolvimento.",
+          "text": "Lula propõe assegurar a defesa da vida, garantindo segurança para a população brasileira.",
+          "citations": [
+            {
+              "chunk_id": "be5b7785c45fad28",
+              "literal_excerpt": "Precisa assegurar a defesa da vida, garantindo segurança para a população brasileira"
+            }
+          ]
+        },
+        {
+          "candidate": "lula",
+          "text": "Lula se compromete a manter e aperfeiçoar as políticas de proteção social para quem mais necessita.",
           "citations": [
             {
               "chunk_id": "76c64a95e852609d",
-              "literal_excerpt": "Manteremos o combate ao racismo no centro de nossa estratégia de desenvolvimento"
-            }
-          ]
-        },
-        {
-          "candidate": "lula",
-          "text": "Lula defende a proteção dos povos indígenas, assegurando a demarcação de territórios e a implementação da Universidade Indígena.",
-          "citations": [
-            {
-              "chunk_id": "0c1ccf461d17055a",
-              "literal_excerpt": "Persistiremos, garantindo proteção a seus territórios, com ações para demarcação e desintrusão de terras"
-            }
-          ]
-        },
-        {
-          "candidate": "lula",
-          "text": "Lula propõe ampliar as políticas de proteção às mulheres, combater o feminicídio e assegurar a autonomia econômica delas.",
-          "citations": [
-            {
-              "chunk_id": "fe2dd159c114a563",
-              "literal_excerpt": "Vamos ampliar o apoio aos municípios para expandir e qualificar a rede de atendimento dos Centros-Dia"
+              "literal_excerpt": "Reinstituímos a política de valorização do salário-mínimo, que assegurou ganhos reais para trabalhadores, aposentados e beneficiários do BPC. Reorganizamos o Estado para que segmentos historicamente excluídos voltassem a ter canais de interlocução"
             }
           ]
         }
@@ -56,45 +46,80 @@
           "text": "**2. Combater as desigualdades**\nO combate às desigualdades requer justiça tributária, fortalecimento do Estado de bem-estar social, valorização do salário-mínimo, inclusão produtiva, educação, saúde, programas eficientes de transferência de renda. Por isso, devemos manter, aperfeiçoar e ampliar as políticas de proteção social para quem mais necessita.\n\nEsse processo exige políticas públicas transversais e intersetoriais que enfrentem suas causas estruturais. Desde 2023, avançamos muito na reconstrução e criação de políticas para combater as desigualdades. Recriamos e expandimos o Bolsa Família. Reinstituímos a política de valorização do salário-mínimo, que assegurou ganhos reais para trabalhadores, aposentados e beneficiários do BPC. Reorganizamos o Estado para que segmentos historicamente excluídos voltassem a ter canais de interlocução. Voltamos a assegurar aos povos e comunidades tradicionais – indígenas, quilombolas e ribeirinhos – seus direitos, inclusive em relação a seus territórios. Reorganizamos as redes de proteção para enfrentar a violência contra as mulheres e de fomento à autonomia das mulheres. Aprovamos a reforma tributária do consumo e isentamos de imposto de renda todos os que ganham até R$ 5.000, compromisso assumido na campanha de 2022, marcos do início do processo de redução da regressividade do sistema tributário brasileiro.\n\nOs indicadores mostram que avançamos. O índice de Gini, que mede o grau de desigualdade de renda, chegou ao menor patamar histórico. O Brasil alcançou, pela primeira vez na história, o nível de muito alto desenvolvimento humano, segundo o PNUD, e saímos do Mapa da Fome, segundo a FAO. Fizemos muito, mas há muito ainda a fazer para alcançarmos um Brasil mais igualitário.\n\nManteremos o combate ao racismo no centro de nossa estratégia de desenvolvimento, pois não é possível compreender nem superar as desigualdades brasileiras sem enfrentar a questão racial como dimensão estruturante da sociedade."
         },
         {
-          "chunk_id": "0c1ccf461d17055a",
-          "page": 20,
-          "end_page": 21,
-          "section": "**Gestão e Modernização do Estado** > **2. Combater as desigualdades**",
-          "text": "Reafirmamos igualmente o compromisso com a proteção dos povos indígenas, de seus territórios, culturas e modos de vida. Persistiremos, garantindo proteção a seus territórios, com ações para demarcação e desintrusão de terras sempre que necessárias. Persistiremos, assegurando que as políticas de educação escolar indígena estejam fundamentadas no respeito à autonomia dos povos indígenas, na interculturalidade, no multilinguismo e nas formas próprias de produção e difusão de conhecimentos. Vamos implantar plenamente a Universidade Indígena, criada em 2026. Manteremos nossos esforços para a elevação da qualidade de vida e da preservação dos direitos de todos os povos, com atenção especial aos yanomamis, submetidos na gestão anterior a um verdadeiro genocídio, cuja\n\nreversão dos impactos ainda está em curso. A saúde indígena continuará merecendo atenção diferenciada, com os indígenas tendo participação efetiva em sua gestão.\n\nEnquanto as mulheres continuarem sendo discriminadas e vítimas de violência, o Brasil não será o país que queremos. É preciso ampliar as políticas de proteção às mulheres, combater o machismo, o sexismo e o feminicídio, promover a autonomia econômica, assegurar igualdade de oportunidades e garantir os direitos sexuais e reprodutivos.\n\nO Pacto de Enfrentamento ao Feminicídio permanecerá como guia central de nossa estratégia de enfrentamento à violência contra mulheres. Com a parceria dos três poderes da República, em menos de seis meses de vigência do pacto, já foram sancionadas dez leis e editados cinco decretos para ampliar a capacidade do Estado de enfrentar a violência contra a mulher. Criamos o Centro Integrado Mulher Segura e aceleramos o tempo para expedição de Medidas Protetivas de Urgência, que caiu de 16 para 3 dias. Em parceria com estados, executamos operações Mulher Segura, com resultados extraordinários."
-        },
-        {
-          "chunk_id": "fe2dd159c114a563",
-          "page": 22,
-          "end_page": 23,
-          "section": "**Gestão e Modernização do Estado** > **2. Combater as desigualdades**",
-          "text": "Vamos ampliar o apoio aos municípios para expandir e qualificar a rede de atendimento dos Centros-Dia e outros equipamentos para promoção do envelhecimento saudável e ativo, como academias públicas, praças, espaços de leitura, entre outros.\n\nSeguiremos apoiando a ampliação das vagas públicas em Instituições de Longa Permanência - ILPIS e aperfeiçoando os mecanismos de fiscalização desses estabelecimentos para garantir condições adequadas de funcionamento e identificar eventuais casos de violações de direitos humanos e maus tratos.\n\nO Programa de Atenção Domiciliar ao Idoso – PADI Brasil, voltado ao atendimento domiciliar multiprofissional às pessoas idosas com limitações funcionais, condições crônicas e fragilidades clínicas, já está implantado em 2.655 municípios. Vamos dar escala a esse programa do SUS para que idosos tenham acesso a esse direito em todo território nacional.\n\nVamos ampliar as parcerias com iniciativa privada para qualificação e contratação de pessoas com mais de 60 anos, assim como medidas de valorização dos saberes das pessoas idosas no mercado de trabalho.\n\nSeguiremos fortalecendo iniciativas de letramento digital buscando ampliar o acesso dos idosos aos serviços públicos digitais e reduzir sua vulnerabilidade a fraudes e crimes cibernéticos.\n\nLançamos a Política Nacional de Educação Bilingue de surdos estabelecendo a libras como primeira língua e o português escrito como segunda língua em todo o País. Retomamos e ampliamos o Viver sem Limites que reúne medidas e políticas para assegurar e promover os direitos das pessoas com deficiência. O Novo PAC apoiou 52 Centros Especializados em Reabilitação e 17 Oficinas Ortopédicas."
+          "chunk_id": "be5b7785c45fad28",
+          "page": 14,
+          "end_page": 14,
+          "section": "**COMPROMISSO COM O PROJETO DE NAÇÃO**",
+          "text": "Poucos países têm a riqueza cultural, a diversidade étnica, racial, as reservas hídricas, os biomas, os recursos minerais, a capacidade agroalimentar, a matriz energética limpa, o soft power e o potencial científico e tecnológico do Brasil. Hoje acumulamos capacidade de execução, implementação e entrega. E, como em pouco momentos de nossa história, reunimos as condições necessárias para dar um salto qualitativo de desenvolvimento, inclusão, sustentabilidade e soberania.\n\nPara produzir desenvolvimento, essas potencialidades precisam ser articuladas com planejamento democrático, inteligência estratégica e soberania nacional. Precisam estar integradas ao combate às discriminações, condição essencial para o desenvolvimento democrático do Brasil. Precisam caminhar junto com a reafirmação de nossa luta pela redução de todas as dimensões da desigualdade. Precisa assegurar a defesa da vida, garantindo segurança para a população brasileira.\n\nFizemos muito, e é preciso fazer ainda mais. E é por isso que queremos continuar governando o Brasil, porque a tarefa de realizar as reformas estruturais necessárias para o país atingir um novo patamar de civilidade e implementar um verdadeiro projeto nacional de desenvolvimento segue em curso."
         }
       ],
       "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+        "unverified_citation": 1
+      },
+      "attempts": 1,
+      "best_rerank_score": 0.7048
     },
     "flavio-bolsonaro": {
       "candidate_name": "Flávio Bolsonaro",
       "party": "PL",
-      "covered": false,
-      "status": "below_relevance_gate",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "flavio-bolsonaro",
+          "text": "Flávio Bolsonaro se compromete a promover a inclusão social de pessoas com deficiência e doenças raras.",
+          "citations": [
+            {
+              "chunk_id": "0b0f49f588e2ba4f",
+              "literal_excerpt": "Nossas políticas serão transversais, atravessando todas as áreas do governo, voltadas a ações concretas de garantia de direitos, inclusão e integração social, entre elas a implantação de Centros de Referência em Transtorno do Espectro Autista"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "0b0f49f588e2ba4f",
+          "page": 39,
+          "end_page": 39,
+          "section": "**BRASIL QUE PREPARA** > **Cuidar de quem a gente ama**",
+          "text": "O mesmo cuidado vale para as pessoas com deficiência e com doenças raras, que enfrentam barreiras todos os dias e muitas vezes contam apenas com a própria família para tudo. Nossas políticas serão transversais, atravessando todas as áreas do governo, voltadas a ações concretas de garantia de direitos, inclusão e integração social, entre elas a implantação de Centros de Referência em Transtorno do Espectro Autista. Promover inclusão não é custo: é investimento com alto retorno social e econômico, porque cada pessoa que ganha autonomia é uma família inteira que ganha qualidade de vida.\n\nA saúde mental é outra face do cuidado, e hoje pesa sobre milhões de famílias, quase sempre em silêncio. Vamos **fortalecer e ampliar a atenção à saúde mental** , chegando às famílias que muitas vezes enfrentam tudo sozinhas: o diagnóstico precoce e o apoio às crianças com TDAH; a atenção à depressão e à ansiedade; e o cuidado com os idosos que enfrentam o Alzheimer e outras doenças neurológicas, e com quem cuida deles. Não se trata de rótulos nem de burocracia, e sim de garantir que quem precisa de ajuda encontre diagnóstico, tratamento e amparo perto de casa.\n\nCuidar bem de uma criança, de um idoso ou de uma pessoa com deficiência não é favor: é o que permite que o resto da família trabalhe, estude e viva. Uma sociedade que divide o cuidado é uma sociedade em que ninguém precisa escolher entre a família e o próprio futuro."
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.0345
     },
     "zema": {
       "candidate_name": "Romeu Zema",
       "party": "NOVO",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "zema",
+          "text": "Romeu Zema se compromete a ampliar a educação inclusiva e de qualidade na rede pública.",
+          "citations": [
+            {
+              "chunk_id": "bef55d7137c02fdc",
+              "literal_excerpt": "Ampliar as opções de atendimento para estudantes com deficiências e transtorno do espectro autista"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "bef55d7137c02fdc",
+          "page": 53,
+          "end_page": 53,
+          "section": "**_ROMEU ZEMA_** > EDUCAÇÃO BÁSICA > **Aprimorar a focalização do Pé-de-Meia:** > AMPLIAR A EDUCAÇÃO INCLUSIVA E DE QUALIDADE NA REDE PÚBLICA",
+          "text": "AMPLIAR A EDUCAÇÃO INCLUSIVA E DE QUALIDADE NA REDE PÚBLICA\n**Ampliar as opções de atendimento para estudantes com deficiências e transtorno do espectro autista:**\n\nAmpliar o acesso de estudantes com deficiência e TEA a atendimento adequado às suas necessidades em ambientes inclusivos, com professores e profissionais especializados capacitados, plano educacional individualizado obrigatório, autorização de matrícula em escolas especializadas e instrumentos específicos de avaliação da aprendizagem, assegurando a participação ativa das famílias na escolha do modelo mais adequado para cada estudante."
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.0059
     },
     "ronaldo-caiado": {
       "candidate_name": "Ronaldo Caiado",
@@ -105,49 +130,148 @@
       "statements": [
         {
           "candidate": "ronaldo-caiado",
-          "text": "Ronaldo Caiado propõe exigir que programas relevantes publiquem resultados por raça, território e gênero.",
+          "text": "Ronaldo Caiado se compromete a combater o racismo.",
           "citations": [
             {
-              "chunk_id": "2ebd86ea69d2cc79",
-              "literal_excerpt": "Exigir que programas relevantes de educação, saúde, segurança, trabalho, habitação e crédito publiquem resultados por raça, território e gênero"
-            }
-          ]
-        },
-        {
-          "candidate": "ronaldo-caiado",
-          "text": "Ronaldo Caiado defende a proteção da juventude negra contra a violência, concentrando prevenção e investigação em territórios com alta mortalidade.",
-          "citations": [
-            {
-              "chunk_id": "2ebd86ea69d2cc79",
-              "literal_excerpt": "Concentrar prevenção e investigação em territórios com alta mortalidade, combinando policiamento orientado por inteligência, elucidação de homicídios, escola integral, esporte, cultura, aprendizagem e apoio familiar"
+              "chunk_id": "cf208ba2522fe731",
+              "literal_excerpt": "Combater o racismo é cumprir a Constituição, proteger a dignidade humana e remover barreiras que desperdiçam talentos"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "2ebd86ea69d2cc79",
+          "chunk_id": "cf208ba2522fe731",
           "page": 67,
           "end_page": 67,
-          "section": "**TEMA 22 · RACISMO** > **Propostas para 2027–2030**",
-          "text": "**Propostas para 2027–2030**\n**1. Metas de equidade em todas as políticas**\n\nExigir que programas relevantes de educação, saúde, segurança, trabalho, habitação e crédito publiquem resultados por raça, território e gênero, observada a proteção de dados. Diferenças persistentes gerarão planos de correção, recursos e assistência técnica.\n\n**2. Proteção da juventude negra contra a violência**\n\nConcentrar prevenção e investigação em territórios com alta mortalidade, combinando policiamento orientado por inteligência, elucidação de homicídios, escola integral, esporte, cultura, aprendizagem e apoio familiar. A meta será salvar vidas e impedir recrutamento por facções."
+          "section": "**TEMA 22 · RACISMO** > **Sumário executivo**",
+          "text": "**TEMA 22 · RACISMO**\n**Sumário executivo**\nCombater o racismo é cumprir a Constituição, proteger a dignidade humana e remover barreiras que desperdiçam talentos. A política será orientada por resultados concretos em segurança, educação, saúde, trabalho, crédito, cultura, justiça e serviço público. O objetivo não é dividir brasileiros por identidade, mas garantir que origem, cor ou território não determinem exposição à violência, qualidade da escola, renda, acesso a tratamento ou possibilidade de empreender.\n\nO governo reconhecerá a maioria negra da população brasileira, a diversidade dos povos indígenas e o papel das comunidades quilombolas. Programas universais terão metas de equidade; ações focalizadas serão usadas quando a desigualdade estiver comprovada, com transparência, avaliação e respeito à igualdade perante a lei."
         }
       ],
       "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+        "unverified_citation": 1
+      },
+      "attempts": 1,
+      "best_rerank_score": 0.6632
     },
     "renan-santos": {
       "candidate_name": "Renan Santos",
       "party": "MISSÃO",
       "covered": false,
-      "status": "below_relevance_gate",
+      "status": "model_found_no_basis",
       "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
       "statements": [],
       "sources": [],
-      "discard_reasons": {}
+      "discard_reasons": {},
+      "attempts": 2,
+      "best_rerank_score": 0.0021,
+      "diagnostics": {
+        "pool_size": 39,
+        "retrieved": [
+          {
+            "chunk_id": "f2778c679253e68a",
+            "page": 31,
+            "rerank_score": 0.0021
+          },
+          {
+            "chunk_id": "95e898e9b5f4621a",
+            "page": 11,
+            "rerank_score": 0.0017
+          },
+          {
+            "chunk_id": "ab0a614b53b6f337",
+            "page": 33,
+            "rerank_score": 0.0016
+          },
+          {
+            "chunk_id": "803adaa2943b8446",
+            "page": 19,
+            "rerank_score": 0.0014
+          },
+          {
+            "chunk_id": "57ef3c78185705a7",
+            "page": 45,
+            "rerank_score": 0.0013
+          },
+          {
+            "chunk_id": "529c68c9971ffd73",
+            "page": 51,
+            "rerank_score": 0.0012
+          },
+          {
+            "chunk_id": "e8900a409d669b20",
+            "page": 15,
+            "rerank_score": 0.001
+          },
+          {
+            "chunk_id": "9e3425f63347aa8d",
+            "page": 11,
+            "rerank_score": 0.0009
+          },
+          {
+            "chunk_id": "864a82277b80d4f0",
+            "page": 12,
+            "rerank_score": 0.0009
+          },
+          {
+            "chunk_id": "e6ba1a50144e98ce",
+            "page": 20,
+            "rerank_score": 0.0007
+          },
+          {
+            "chunk_id": "6c55e7326c63aca0",
+            "page": 38,
+            "rerank_score": 0.0007
+          },
+          {
+            "chunk_id": "ba444d0ee8ad849b",
+            "page": 9,
+            "rerank_score": 0.0006
+          },
+          {
+            "chunk_id": "68fc7e3b14939fd1",
+            "page": 26,
+            "rerank_score": 0.0006
+          },
+          {
+            "chunk_id": "7bd70aefbd8eef94",
+            "page": 28,
+            "rerank_score": 0.0006
+          },
+          {
+            "chunk_id": "e252c3eaf9f32935",
+            "page": 24,
+            "rerank_score": 0.0005
+          },
+          {
+            "chunk_id": "0020a620d899842c",
+            "page": 27,
+            "rerank_score": 0.0004
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "f2778c679253e68a",
+              "95e898e9b5f4621a",
+              "ab0a614b53b6f337",
+              "803adaa2943b8446"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          },
+          {
+            "chunk_ids": [
+              "864a82277b80d4f0",
+              "6c55e7326c63aca0",
+              "68fc7e3b14939fd1",
+              "57ef3c78185705a7"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "pablo-marcal": {
       "candidate_name": "Pablo Marçal",
@@ -158,7 +282,7 @@
       "statements": [
         {
           "candidate": "pablo-marcal",
-          "text": "Pablo Marçal propõe proteção integral à vida e à dignidade da pessoa humana, mantendo o Programa Bolsa Família.",
+          "text": "Pablo Marçal se compromete a proteger integralmente a vida e a dignidade da pessoa humana, mantendo o Programa Bolsa Família.",
           "citations": [
             {
               "chunk_id": "6e18479bfcd8bf7a",
@@ -168,21 +292,11 @@
         },
         {
           "candidate": "pablo-marcal",
-          "text": "Pablo Marçal defende o respeito aos direitos constitucionais dos povos indígenas, comunidades quilombolas e povos tradicionais.",
+          "text": "Pablo Marçal se compromete a combater a pobreza por meio da emancipação econômica e não da dependência permanente.",
           "citations": [
             {
               "chunk_id": "6e18479bfcd8bf7a",
-              "literal_excerpt": "Respeito aos direitos constitucionais dos povos indígenas, comunidades quilombolas e povos tradicionais"
-            }
-          ]
-        },
-        {
-          "candidate": "pablo-marcal",
-          "text": "Pablo Marçal promove a promoção da acessibilidade e inclusão das pessoas com deficiência.",
-          "citations": [
-            {
-              "chunk_id": "6e18479bfcd8bf7a",
-              "literal_excerpt": "Promoção da acessibilidade e inclusão das pessoas com deficiência"
+              "literal_excerpt": "Combate à pobreza por meio da emancipação econômica e não da dependência permanente"
             }
           ]
         }
@@ -196,31 +310,105 @@
           "text": "**DIREITOS E GARANTIAS. COMPROMISSO COM A VIDA**\n**COMPROMISSO COM A DIGNIDADE, A CIDADANIA E OS DIREITOS CONSTITUCIONAIS.**\n\nO desenvolvimento econômico somente é legítimo quando alcança todos os brasileiros.\n\nO Governo terá como princípio inegociável a proteção dos direitos e garantias fundamentais previstos na Constituição Federal, assegurando igualdade perante a lei, respeito à dignidade humana e ampliação das oportunidades para todos os cidadãos.\n\nO Brasil é uma nação diversa, formada por diferentes povos, culturas, tradições e realidades regionais. Essa diversidade constitui uma riqueza nacional e deve ser protegida e valorizada. Nosso compromisso é garantir:\n\n- Proteção integral à vida e à dignidade da pessoa humana, mantendo o Programa Bolsa Família;\n\n- Respeito aos direitos constitucionais dos povos indígenas, comunidades quilombolas e povos tradicionais;\n\n- Ampliação das oportunidades de educação, qualificação profissional e geração de renda para populações vulneráveis;\n\n- Promoção da acessibilidade e inclusão das pessoas com deficiência;\n\n- Combate à pobreza por meio da emancipação econômica e não da dependência permanente;\n\n- Presença efetiva do Estado onde ele é mais necessário, especialmente nas regiões historicamente menos assistidas.\n\nA verdadeira justiça social não consiste em criar dependência, mas em garantir que cada cidadão tenha condições reais de prosperar com liberdade, dignidade e autonomia."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.2039
     },
     "leonardo-avalanche": {
       "candidate_name": "Leonardo Avalanche",
       "party": "PRTB",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "leonardo-avalanche",
+          "text": "Leonardo Avalanche se compromete a fechar a brecha entre as leis Berenice Piana e Brasileira de Inclusão, garantindo profissionais com formação certificada para cuidar de crianças autistas.",
+          "citations": [
+            {
+              "chunk_id": "62cfffe4cedb5740",
+              "literal_excerpt": "Nosso governo vai fechar essa brecha : toda criança autista em escola vai ter direito a profissional com formação certificada, contratado de forma efetiva — não avulso, não terceirizado de passagem —, com número mínimo obrigatório desse profissional por escola"
+            }
+          ]
+        },
+        {
+          "candidate": "leonardo-avalanche",
+          "text": "Leonardo Avalanche se compromete a garantir segurança física, emocional e de saúde para as mulheres, com tolerância zero com violência doméstica e feminicídio.",
+          "citations": [
+            {
+              "chunk_id": "f59eb4752f15f28b",
+              "literal_excerpt": "Nosso governo terá tolerância zero com violência doméstica e feminicídio : fiscalização real de medida protetiva, resposta rápida da polícia em caso de descumprimento, e presença da rede de proteção à mulher também no interior do país, não só nas capitais"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "62cfffe4cedb5740",
+          "page": 34,
+          "end_page": 34,
+          "section": "**IPVA de R$ 50 por Mês** > **Abraço Azul: Apoio Real à Família Atípica**",
+          "text": "**Fechar a brecha da lei — chega de gente sem preparo cuidando de criança autista:** hoje, duas leis tratam desse tema, e a diferença entre elas é exatamente onde mora o problema: a Lei Berenice Piana (12.764/2012) garante à criança autista o direito a um \"acompanhante especializado\" em sala de aula, em caso de necessidade comprovada. Já a Lei Brasileira de Inclusão (13.146/2015), que também trata desse profissional de apoio escolar, **não exige formação específica** — ela define só a função (ajudar na alimentação, higiene, locomoção, atividades escolares), sem exigir diploma ou curso. É essa brecha entre as duas leis que muitas escolas usam hoje pra contratar estagiário, terceirizado ou adolescente sem nenhum preparo pra cuidar de uma criança que, muitas vezes, não tem como se defender ou contar o que aconteceu com ela — e essa brecha já é hoje uma das questões mais disputadas na Justiça brasileira, com família tendo que processar escola pra garantir um cuidado minimamente qualificado. **Nosso governo vai fechar essa brecha** : toda criança autista em escola vai ter direito a profissional com formação certificada, contratado de forma efetiva — não avulso, não terceirizado de passagem —, com número mínimo obrigatório desse profissional por escola. Segurança da criança não pode depender de brecha de interpretação jurídica entre duas leis diferentes."
+        },
+        {
+          "chunk_id": "f59eb4752f15f28b",
+          "page": 36,
+          "end_page": 36,
+          "section": "**IPVA de R$ 50 por Mês** > **Segurança da Mulher**",
+          "text": "**Segurança da Mulher**\n_Física, emocional e de saúde — proteção real, em todas as frentes_\n\n**A mulher brasileira sofre violência física, violência psicológica, e a violência da inércia do Estado nas pautas de segurança e de saúde. Um governo sério enfrenta tudo isso junto.**\n\nA mulher brasileira sofre violência física. Sofre violência psicológica. E sofre também a violência da inércia do Estado — na pauta de segurança pública que não protege ela no dia a dia, e na pauta de saúde que não olha pra ela com a atenção que merece. **Nosso governo entende que segurança física, emocional e de saúde caminham juntas** , e nenhuma dessas frentes pode ficar de fora de um plano de governo sério.\n\n**Violência doméstica e feminicídio: tolerância zero, sem exceção:** o Brasil bateu recorde histórico de feminicídio em 2025: **1.568 mulheres assassinadas por razão de gênero, um aumento de 4,7% em relação ao ano anterior** — em média, quase 6 mulheres mortas por dia no país, a maioria pelas mãos de parceiro ou ex-parceiro. Só em 2025, o Judiciário recebeu mais de 1 milhão de novos casos de violência doméstica. A Lei Maria da Penha, que completa 20 anos em 2026, foi um marco importante, mas os números mostram que a aplicação da lei ainda falha, principalmente no cumprimento efetivo de medida protetiva e na cobertura fora das grandes cidades. **Nosso governo terá tolerância zero com violência doméstica e feminicídio** : fiscalização real de medida protetiva, resposta rápida da polícia em caso de descumprimento, e presença da rede de proteção à mulher também no interior do país, não só nas capitais."
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.0108
     },
     "clariana-barao": {
       "candidate_name": "Clariana Barão",
       "party": "CIDADANIA",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "clariana-barao",
+          "text": "Clariana Barão se compromete a garantir a proteção de mulheres e crianças por meio de um orçamento orientado a resultados e painéis de indicadores.",
+          "citations": [
+            {
+              "chunk_id": "52b52c901a765d4f",
+              "literal_excerpt": "Orçamento orientado a resultados - Painel público de indicadores"
+            }
+          ]
+        },
+        {
+          "candidate": "clariana-barao",
+          "text": "Clariana Barão propõe a criação de uma rede nacional de proteção e resposta à violência, com atendimento integrado e humanizado.",
+          "citations": [
+            {
+              "chunk_id": "28f81a42d6ddce3b",
+              "literal_excerpt": "Atendimento integrado e humanizado"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "52b52c901a765d4f",
+          "page": 4,
+          "end_page": 4,
+          "section": "**PLANO DE GOVERNO** > **1. Mulheres e crianças em primeiro lugar** > **1.5 Governança transversal de proteção**",
+          "text": "**1.5 Governança transversal de proteção**\n- Orçamento orientado a resultados\n\n- Painel público de indicadores\n\n- Avaliação de impacto sobre mulheres e crianças\n\nIndicadores sugeridos: execução orçamentária; indicadores publicados no prazo; políticas avaliadas; metas interministeriais cumpridas."
+        },
+        {
+          "chunk_id": "28f81a42d6ddce3b",
+          "page": 3,
+          "end_page": 3,
+          "section": "**PLANO DE GOVERNO** > **1. Mulheres e crianças em primeiro lugar** > **1.1 Rede nacional de proteção e resposta à violência**",
+          "text": "**1. Mulheres e crianças em primeiro lugar**\n**1.1 Rede nacional de proteção e resposta à violência**\n- Atendimento integrado e humanizado\n\n- Integração entre saúde, assistência, segurança e justiça\n\n- Protocolos de risco e acompanhamento de reincidência\n\nIndicadores sugeridos: tempo médio de atendimento; cobertura territorial da rede; reincidência de violência; medidas protetivas acompanhadas."
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.0123
     },
     "edmilson-costa": {
       "candidate_name": "Edmilson Costa",
@@ -231,7 +419,7 @@
       "statements": [
         {
           "candidate": "edmilson-costa",
-          "text": "Edmilson Costa propõe a criminalização da misoginia.",
+          "text": "Edmilson Costa se compromete a criminalizar a misoginia.",
           "citations": [
             {
               "chunk_id": "e7cd6db014326114",
@@ -241,21 +429,21 @@
         },
         {
           "candidate": "edmilson-costa",
-          "text": "Edmilson Costa defende a legalização do aborto com atendimento na rede pública.",
+          "text": "Edmilson Costa defende a legalização do aborto com garantia de atendimento na rede pública de saúde.",
           "citations": [
             {
               "chunk_id": "e7cd6db014326114",
-              "literal_excerpt": "Legalização do aborto, com garantia de atendimento na rede pública de saúde"
+              "literal_excerpt": "Legalização do aborto, com garantia de atendimento na rede pública de saúde, bem como políticas públicas que possibilitem a emancipação da mulher dos trabalhos domésticos, zerando as filas de creches, ampliando a educação integral e efetuando a construção massiva de restaurantes e lavanderias populares"
             }
           ]
         },
         {
           "candidate": "edmilson-costa",
-          "text": "Edmilson Costa propõe a desmilitarização da segurança pública e a criação de um ministério voltado à aplicação de medidas de garantia dos direitos humanos.",
+          "text": "Edmilson Costa se compromete a revogar a lei antiterrorismo e implementar uma política de segurança dos direitos humanos.",
           "citations": [
             {
               "chunk_id": "2c94c4cb790b6385",
-              "literal_excerpt": "Será desenvolvida uma política de segurança dos direitos humanos , no lugar da segurança pública baseada na repressão à classe trabalhadora, à população pobre e aos moradores das periferias, com a criação de um ministério voltado à aplicação das medidas necessárias à garantia desses direitos"
+              "literal_excerpt": "Será desenvolvida uma política de segurança dos direitos humanos , no lugar da segurança pública baseada na repressão à classe trabalhadora, à população pobre e aos moradores das periferias, com a criação de um ministério voltado à aplicação das medidas necessárias à garantia desses direitos e a revogação completa da lei antiterrorismo (12.850/2013)"
             }
           ]
         }
@@ -276,11 +464,9 @@
           "text": "No campo, realizaremos a reforma agrária popular, e todos os latifúndios improdutivos, áreas de trabalho escravo ou as fazendas que não cumpram sua função social serão desapropriados sem indenização. Nossa proposta de reforma agrária também será para as periferias das cidades, com transferência de títulos da terra em pequenos lotes sem direito de revenda, fomento à organização de cooperativas com apoio de políticas públicas para a produção agroecológica, armazenamento e escoamento de gêneros para alimentação; implementação de políticas públicas de compras para fornecimento às redes escolares, hospitalares, restaurantes populares e outras redes semelhantes. Nas cidades, imóveis ociosos serão reformados e destinados à moradia popular, para ocupação imediata das famílias sem teto e vivendo de aluguel, processo que se complementará com a realização de um amplo programa de habitações populares até acabar com o déficit habitacional existente no Brasil.\n\nO governo do Poder Popular agirá com rigor no combate ao genocídio da população negra, pondo fim à política de “guerra às drogas”, para o que se faz necessária a completa desmilitarização da segurança pública, com unificação das polícias e instituição do ciclo completo junto com a desvinculação das forças de segurança do exército, sob bases curriculares e formativas completamente reestruturadas numa lógica democrática. Será desenvolvida uma **política de segurança dos direitos humanos** , no lugar da segurança pública baseada na repressão à classe trabalhadora, à população pobre e aos moradores das periferias, com a criação de um ministério voltado à aplicação das medidas necessárias à garantia desses direitos e a revogação completa da lei antiterrorismo (12.850/2013). Serão adotadas políticas públicas de combate radical ao machismo, à misoginia, ao racismo, à lgbtfobia, ao capacitismo, em defesa dos direitos das mulheres, da juventude, do povo negro, dos povos originários, quilombolas e das pessoas com deficiência."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.2404
     },
     "hertz-dias": {
       "candidate_name": "Hertz Dias",
@@ -291,43 +477,36 @@
       "statements": [
         {
           "candidate": "hertz-dias",
-          "text": "Hertz Dias propõe garantia de direitos às trabalhadoras domésticas.",
-          "citations": [
-            {
-              "chunk_id": "f4871ac8a4a8bde1",
-              "literal_excerpt": "Garantia de direitos às trabalhadoras domésticas"
-            }
-          ]
-        },
-        {
-          "candidate": "hertz-dias",
-          "text": "Hertz Dias propõe proteção real para as mulheres, incluindo delegacias especializadas abertas 24 horas.",
-          "citations": [
-            {
-              "chunk_id": "7262f3d5d31b8bbf",
-              "literal_excerpt": "delegacias especializadas abertas 24 horas, casas-abrigo e rede de atendimento"
-            }
-          ]
-        },
-        {
-          "candidate": "hertz-dias",
           "text": "Hertz Dias propõe garantia de intérprete de libras nas universidades e meios de comunicação.",
           "citations": [
             {
               "chunk_id": "7d8b5732cb872c8d",
-              "literal_excerpt": "intérprete de libras nas universidades e meios de comunicação"
+              "literal_excerpt": "Garantia de intérprete de libras nas universidades e meios de comunicação"
+            }
+          ]
+        },
+        {
+          "candidate": "hertz-dias",
+          "text": "Hertz Dias se compromete a garantir acesso a assistência médica gratuita e de qualidade no SUS.",
+          "citations": [
+            {
+              "chunk_id": "7d8b5732cb872c8d",
+              "literal_excerpt": "Assistência médica gratuita e de qualidade no sus"
+            }
+          ]
+        },
+        {
+          "candidate": "hertz-dias",
+          "text": "Hertz Dias defende a legalização dos papéis de imigrantes haitianos, bolivianos, venezuelanos, cubanos, angolanos e todos os africanos.",
+          "citations": [
+            {
+              "chunk_id": "0c2566f1e01eae6d",
+              "literal_excerpt": "legalização dos papéis de haitianos, bolivianos, venezuelanos, cubanos, angolanos e todos os africanos"
             }
           ]
         }
       ],
       "sources": [
-        {
-          "chunk_id": "f4871ac8a4a8bde1",
-          "page": 24,
-          "end_page": 24,
-          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Combate às opressões: abaixo o racismo, o machismo, a lgbtfobia, a xenofobia. Defesa dos povos indígenas! > MULHERES",
-          "text": "da violência estatal e do feminicídio. Essa realidade é produto direto da formação histórica do país e da permanência do racismo no capitalismo brasileiro.\n\nPrioridade de acesso ao emprego, renda e políticas públicas para mulheres negras\n\nCombate à superexploração das trabalhadoras negras\n\nGarantia de direitos às trabalhadoras domésticas\n\nEnfrentamento ao genocídio da população negra, que atinge diretamente as mulheres como vítimas e como mães."
-        },
         {
           "chunk_id": "7d8b5732cb872c8d",
           "page": 25,
@@ -336,28 +515,139 @@
           "text": "PESSOAS COM DEFICIÊNCIA\nNo Brasil, segundo o IBGE, são mais de 18 milhões de pessoas com deficiência, e elas terminam sendo discriminadas e oprimidas por uma forma de sociedade que se recusa a se adaptar às diferentes formas de existência humana, porque está voltada para a acumulação de capital.\n\nMais oportunidades de emprego e condições de trabalho e de estudo. Mais cotas\n\nGarantia de intérprete de libras nas universidades e meios de comunicação\n\nAcessibilidade: rampas e elevadores para cadeirantes nos serviços públicos, bancos, supermercados\n\nEspaços que abafem ruídos para autistas com sensibilidade auditiva, em especial nas escolas.\n\nAssistência médica gratuita e de qualidade no sus\n\nTodas essas lutas – por soberania, trabalho, terra, meio ambiente, serviços públicos, segurança, contra as opressões de negros e negras, mulheres, das LGBTQIAPN+, povos indígenas – partem das necessidades imediatas da população.\n\nMas, ao avançarem, entram em conflito com os interesses dos grandes grupos econômicos, do sistema financeiro e da forma como a economia está organizada.\n\nÉ esse processo que coloca a necessidade de ir além das reivindicações imediatas e enfrentar as engrenagens do sistema que bloqueiam sua realização."
         },
         {
-          "chunk_id": "7262f3d5d31b8bbf",
-          "page": 22,
-          "end_page": 22,
-          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Combate às opressões: abaixo o racismo, o machismo, a lgbtfobia, a xenofobia. Defesa dos povos indígenas! > MULHERES",
-          "text": "MULHERES\nAs mulheres compõem uma parte decisiva da classe trabalhadora brasileira e estão entre as mais atingidas pela decadência econômica e social do país. São maioria nos trabalhos mais precarizados, informais e mal remunerados, concentradas nos setores de serviços, cuidado e reprodução social, recebendo salários inferiores mesmo quando exercem as mesmas funções.\n\nA reestruturação produtiva, a terceirização, a plataformização e a destruição de direitos aprofundaram essa realidade. Essa situação atinge de forma ainda mais brutal as mulheres negras, que ocupam a base da pirâmide social, combinando superexploração com racismo.\n\nAo mesmo tempo, o capitalismo se sustenta na dupla jornada das mulheres trabalhadoras. Milhões garantem gratuitamente a reprodução da força de trabalho por meio do trabalho doméstico e de cuidado, enquanto o capital reduz custos e amplia seus lucros. Em um cenário de crise, desemprego e cortes sociais, essa sobrecarga aumenta, ampliando a dependência econômica e aprisionando muitas mulheres em relações de violência.\n\nA violência contra as mulheres, incluindo o feminicídio, não é um fenômeno isolado nem meramente cultural. Está diretamente ligada à desigualdade material, à dependência econômica e à estrutura de poder da sociedade de classes. No Brasil, essa violência tem cor: as mulheres negras são as principais vítimas.\n\nA opressão das mulheres cumpre um papel funcional no capitalismo: divide a classe trabalhadora, rebaixa salários e amplia a exploração. Por isso, não será superada por políticas pontuais ou dentro dos limites do sistema. Ao mesmo tempo, não desaparecerá de forma automática com a luta econômica: exige medidas concretas, mobilização e auto-organização das mulheres trabalhadoras, ligadas à luta de toda a classe trabalhadora.\n\nBASTA DE FEMINICÍDIO E VIOLÊNCIA CONTRA AS MULHERES!\n\nProteção real para as mulheres: delegacias especializadas abertas 24 horas, casas-abrigo e rede de atendimento conforme a demanda, com recursos garantidos pelo Estado e sob controle das trabalhadoras e da população.\n\nPunição efetiva aos agressores, com garantia de proteção às vítimas\n\nCampanhas massivas de combate à violência nas escolas, locais de trabalho e meios de comunicação"
+          "chunk_id": "0c2566f1e01eae6d",
+          "page": 25,
+          "end_page": 25,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Combate às opressões: abaixo o racismo, o machismo, a lgbtfobia, a xenofobia. Defesa dos povos indígenas! > IMIGRANTES",
+          "text": "IMIGRANTES\nBasta de xenofobia e superexploração!\n\nDireito imediato à nacionalidade: legalização dos papéis de haitianos, bolivianos, venezuelanos, cubanos, angolanos e todos os africanos\n\nDireitos civis, trabalhistas e sociais\n\nA classe trabalhadora é uma só, seja brasileira, seja estrangeira."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.1774
     },
     "rui-costa-pimenta": {
       "candidate_name": "Rui Costa Pimenta",
       "party": "PCO",
       "covered": false,
-      "status": "below_relevance_gate",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
+      "status": "no_verified_statements",
+      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
       "statements": [],
       "sources": [],
-      "discard_reasons": {}
+      "discard_reasons": {
+        "unverified_citation": 1
+      },
+      "attempts": 2,
+      "best_rerank_score": 0.0138,
+      "diagnostics": {
+        "pool_size": 17,
+        "retrieved": [
+          {
+            "chunk_id": "695c621047bee6e6",
+            "page": 5,
+            "rerank_score": 0.0138
+          },
+          {
+            "chunk_id": "423abca20860947d",
+            "page": 4,
+            "rerank_score": 0.0044
+          },
+          {
+            "chunk_id": "251d2bd2edd9f88c",
+            "page": 7,
+            "rerank_score": 0.0033
+          },
+          {
+            "chunk_id": "fd7d8b6b4c8c1d75",
+            "page": 7,
+            "rerank_score": 0.0023
+          },
+          {
+            "chunk_id": "e77084d5fcc12f42",
+            "page": 6,
+            "rerank_score": 0.0022
+          },
+          {
+            "chunk_id": "761dbb1c7d990cec",
+            "page": 2,
+            "rerank_score": 0.0012
+          },
+          {
+            "chunk_id": "5e6b7d305b7d0861",
+            "page": 4,
+            "rerank_score": 0.001
+          },
+          {
+            "chunk_id": "3b06757d55a6bc3e",
+            "page": 1,
+            "rerank_score": 0.0008
+          },
+          {
+            "chunk_id": "f62d1af39f4eaa0b",
+            "page": 3,
+            "rerank_score": 0.0008
+          },
+          {
+            "chunk_id": "f98c2e7f65503330",
+            "page": 5,
+            "rerank_score": 0.0007
+          },
+          {
+            "chunk_id": "6333db4cc848e22a",
+            "page": 1,
+            "rerank_score": 0.0006
+          },
+          {
+            "chunk_id": "04f4ff9a626cbef5",
+            "page": 3,
+            "rerank_score": 0.0004
+          },
+          {
+            "chunk_id": "85c85e63f8aceb8d",
+            "page": 7,
+            "rerank_score": 0.0004
+          },
+          {
+            "chunk_id": "c87e3b75d926cb4e",
+            "page": 5,
+            "rerank_score": 0.0002
+          },
+          {
+            "chunk_id": "f3225c92d3723dc8",
+            "page": 2,
+            "rerank_score": 0.0002
+          },
+          {
+            "chunk_id": "20b58f7975d9081e",
+            "page": 7,
+            "rerank_score": 0.0001
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "695c621047bee6e6",
+              "423abca20860947d",
+              "251d2bd2edd9f88c",
+              "fd7d8b6b4c8c1d75"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {
+              "unverified_citation": 1
+            }
+          },
+          {
+            "chunk_ids": [
+              "e77084d5fcc12f42",
+              "761dbb1c7d990cec",
+              "5e6b7d305b7d0861",
+              "3b06757d55a6bc3e"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "samara-martins": {
       "candidate_name": "Samara Martins",
@@ -368,63 +658,44 @@
       "statements": [
         {
           "candidate": "samara-martins",
-          "text": "Samara Martins propõe combater o racismo e a violência contra a população negra.",
-          "citations": [
-            {
-              "chunk_id": "1e3b6a90380c98f9",
-              "literal_excerpt": "A população negra no país é de 56%. No entanto, mesmo sendo a maioria da população brasileira, está entre as principais vítimas do capitalismo"
-            }
-          ]
-        },
-        {
-          "candidate": "samara-martins",
-          "text": "Samara Martins defende a ampliação do Benefício de Prestação Continuada (BPC) e a garantia de acesso à educação inclusiva.",
-          "citations": [
-            {
-              "chunk_id": "44806154797dd07f",
-              "literal_excerpt": "Fortalecer e ampliar o Benefício de Prestação Continuada (BPC). Ampliar critério de renda para acesso ao benefício, considerando efetivamente os gastos da família com medicamentos, alimentação especial, transporte, cuidadores e tecnologias assistivas"
-            }
-          ]
-        },
-        {
-          "candidate": "samara-martins",
-          "text": "Samara Martins propõe combater a LGBTfobia e garantir direitos para pessoas com deficiência.",
+          "text": "Samara Martins defende o combate a todas as manifestações LGBTfóbicas.",
           "citations": [
             {
               "chunk_id": "0d706f9e25a9b950",
-              "literal_excerpt": "Firme combate a todas as manifestações LGBTfóbicas. Fortalecer o enfrentamento institucional à LGBTfobia, com acompanhamento regular dos dados sobre a violência LGBTfóbica, além de canais seguros de denúncia e mecanismos de apuração e responsabilização de servidores que pratiquem LGBTfobia"
+              "literal_excerpt": "Firme combate a todas as manifestações LGBTfóbicas"
+            }
+          ]
+        },
+        {
+          "candidate": "samara-martins",
+          "text": "Samara Martins se compromete a estabelecer políticas de reparação histórica e cultural, alterando nome de ruas e monumentos que cultuam figuras de escravistas, ditadores e genocidas.",
+          "citations": [
+            {
+              "chunk_id": "1e3b6a90380c98f9",
+              "literal_excerpt": "Estabelecer políticas de reparação histórica e cultural, alterando nome de ruas e monumentos que cultuam figuras de escravistas, ditadores e genocidas"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "1e3b6a90380c98f9",
-          "page": 31,
-          "end_page": 32,
-          "section": "**EMANCIPAÇÃO DAS MULHERES TRABALHADORAS** > COMBATE AO RACISMO",
-          "text": "COMBATE AO RACISMO\n**não negra e o risco relativo de uma pessoa negra ser assassinada aumentou 15,6% entre 2013 e 2023.**\n\n**A população negra no país é de 56%. No entanto, mesmo sendo a maioria da população brasileira, está entre as principais vítimas do capitalismo: são 73% entre os desempregados, 43% da população que não tem acesso a esgotamento sanitário e constituem quase 90% dos mortos pela violência policial.**\n\n**Segundo o Atlas da Violência 2025, em 2023 uma pessoa negra tinha 2,7 vezes mais chances de ser vítima de homicídio do que uma pessoa**\n\n**No sistema prisional, não é diferente: Segundo o Anuário Brasileiro de Segurança Pública 2026, o Brasil chegou a 964.668 pessoas encarceradas em 2025, crescimento de 314,5% desde 2000. Desse enorme contingente, 69,6% dos presos são negros.**\n\n**Vale lembrar que o racismo surgiu no período da dominação europeia, com a escravização dos povos sequestrados do continente africano, e continuou com o sistema capitalista. Sua manutenção visa sustentar a escravidão assalariada, controlar e hierarquizar**\n\n**os trabalhadores para diminuir os salários e aumentar a exploração.**\n\n**A burguesia racista classifica negros e negras como inferiores e criminosos para defender o crescimento da repressão e do fascismo na sociedade. Desse modo, a questão do racismo contra a população negra permanece como um dos problemas estruturais mais importantes da sociedade brasileira.**\n\n**Não é possível superar as profundas desigualdades sociais do país sem enfrentar o racismo, a violência que atinge desproporcionalmente a população negra e as desigualdades históricas de renda, trabalho, educação e acesso aos direitos.**\n\n**A luta contra o racismo é, portanto, inseparável da luta por profundas transformações econômicas e sociais e pela construção de uma sociedade verdadeiramente igualitária.**\n\n**A UP tem propostas para enfrentar essa situação:**\n\n**• Estabelecer políticas de reparação histórica e cultural, alterando nome de ruas e monumentos que cultuam figuras de escravistas, ditadores e genocidas. No seu lugar devemos levantar nomes de heróis explorados e oprimidos.**"
-        },
-        {
-          "chunk_id": "44806154797dd07f",
-          "page": 34,
-          "end_page": 34,
-          "section": "**EMANCIPAÇÃO DAS MULHERES TRABALHADORAS** > COMBATE À LGBTFOBIA",
-          "text": "**A população de pessoas com deficiência é de 14,4 milhões (IBGE, 2022). Somam-se a esses dados pessoas com dificuldade, permanente ou não, na visão, audição, coordenação motora (equilíbrio e força nas mãos, braços ou pernas, por exemplo), déficits sensoriais e na interação social, entre outros.**\n\n**Essa população não somente é vista como descartável pelo capitalismo, como também enfrenta barreiras no acesso à educação e no ingresso e permanência no mercado de trabalho.**\n\n**Das pessoas com deficiência acima de 15 anos, 2,9 milhões são analfabetos, quatro vezes mais do que a média da população sem deficiência, e 63,1% não concluíram o ensino fundamental.**\n\n**É urgente o combate ao capacitismo em todos os espaços e a luta por uma sociedade onde haja respeito a todas as pessoas. Por isso, a luta anticapacitista é parte da luta pelo socialismo. Por isso, a UP defende: com deficiência, ampliando centros públicos de reabilitação, diagnóstico, fisioterapia, terapia ocupacional, fonoaudiologia, saúde mental e fornecimento gratuito de órteses, próteses e tecnologias assistivas.**\n\n**• Fortalecer e ampliar o Benefício de Prestação Continuada (BPC). Ampliar critério de renda para acesso ao benefício, considerando efetivamente os gastos da família com medicamentos, alimentação especial, transporte, cuidadores e tecnologias assistivas; combater**\n\n**cortes arbitrários e burocracias que excluam quem necessita do benefício;**\n\n**• Garantir acesso à educação inclusiva desde a creche até a universidade para toda a população PCD. Ampliar o ensino de libras em toda a rede pública de ensino;**\n\n**• Ampliar a produção nacional de materiais em braile para baratear seu acesso à população cega;**"
-        },
-        {
           "chunk_id": "0d706f9e25a9b950",
           "page": 33,
           "end_page": 34,
           "section": "**EMANCIPAÇÃO DAS MULHERES TRABALHADORAS** > COMBATE À LGBTFOBIA",
           "text": "**Com base nos dados obtidos pelas denúncias recebidas por meio do Disque 100, estima-se que jovens rejeitados por sua família por serem LGBTI+ têm 8,4 vezes mais chances de tentarem suicídio. Essa estatística se traduz em outra: adolescentes lésbicas, gays e bissexuais têm até cinco vezes mais chances de tirarem a própria vida do que jovens heterossexuais.**\n\n**Ainda mais grave é a realidade vivida pelas travestis e mulheres trans trabalhadoras. Segundo pesquisa da Associação Nacional de Travestis e Transexuais (Antra), apenas 4% das mulheres trans têm emprego formal, 6% estão no trabalho informal, enquanto cerca de 90% se encontram em situação de prostituição.**\n\n**mercado, que reforça desigualdades, preconceitos e exclusões históricas.**\n\n**Por isso defendemos:**\n\n**• Firme combate a todas as manifestações LGBTfóbicas. Fortalecer o enfrentamento institucional à LGBTfobia, com acompanhamento regular dos dados sobre a violência LGBTfóbica, além de canais seguros de denúncia e mecanismos de apuração e responsabilização de servidores que pratiquem LGBTfobia.**\n\n**• Garantir uma educação pública livre de LGBTfobia, com protocolos de prevenção e enfrentamento à discriminação e à violência, acolhimento e acompanhamento pedagógico e psicossocial de estudantes LGBT. Formação permanente de professores, gestores e equipes pedagógicas para promoção dos direitos humanos e da permanência estudantil.**\n\n**• Ampliação de todos os programas e serviços especializados de saúde, assistência e seguridade social específicos dessa parcela da população.**\n\n**• Casas de acolhimento LGBTI+: criação de casas e centros de acolhimento para jovens LGBTIA+ expulsos de casa, garantindo moradia, alimentação, acompanhamento psicológico e reinserção escolar ou profissional.**\n\n**Isso revela como, no capitalismo, o trabalho não é garantido como um direito, mas subordinado à lógica do**\n\nA LUTA ANTICAPACITISTA EM DEFESA DOS DIREITOS DAS PESSOAS COM DEFICIÊNCIA"
+        },
+        {
+          "chunk_id": "1e3b6a90380c98f9",
+          "page": 31,
+          "end_page": 32,
+          "section": "**EMANCIPAÇÃO DAS MULHERES TRABALHADORAS** > COMBATE AO RACISMO",
+          "text": "COMBATE AO RACISMO\n**não negra e o risco relativo de uma pessoa negra ser assassinada aumentou 15,6% entre 2013 e 2023.**\n\n**A população negra no país é de 56%. No entanto, mesmo sendo a maioria da população brasileira, está entre as principais vítimas do capitalismo: são 73% entre os desempregados, 43% da população que não tem acesso a esgotamento sanitário e constituem quase 90% dos mortos pela violência policial.**\n\n**Segundo o Atlas da Violência 2025, em 2023 uma pessoa negra tinha 2,7 vezes mais chances de ser vítima de homicídio do que uma pessoa**\n\n**No sistema prisional, não é diferente: Segundo o Anuário Brasileiro de Segurança Pública 2026, o Brasil chegou a 964.668 pessoas encarceradas em 2025, crescimento de 314,5% desde 2000. Desse enorme contingente, 69,6% dos presos são negros.**\n\n**Vale lembrar que o racismo surgiu no período da dominação europeia, com a escravização dos povos sequestrados do continente africano, e continuou com o sistema capitalista. Sua manutenção visa sustentar a escravidão assalariada, controlar e hierarquizar**\n\n**os trabalhadores para diminuir os salários e aumentar a exploração.**\n\n**A burguesia racista classifica negros e negras como inferiores e criminosos para defender o crescimento da repressão e do fascismo na sociedade. Desse modo, a questão do racismo contra a população negra permanece como um dos problemas estruturais mais importantes da sociedade brasileira.**\n\n**Não é possível superar as profundas desigualdades sociais do país sem enfrentar o racismo, a violência que atinge desproporcionalmente a população negra e as desigualdades históricas de renda, trabalho, educação e acesso aos direitos.**\n\n**A luta contra o racismo é, portanto, inseparável da luta por profundas transformações econômicas e sociais e pela construção de uma sociedade verdadeiramente igualitária.**\n\n**A UP tem propostas para enfrentar essa situação:**\n\n**• Estabelecer políticas de reparação histórica e cultural, alterando nome de ruas e monumentos que cultuam figuras de escravistas, ditadores e genocidas. No seu lugar devemos levantar nomes de heróis explorados e oprimidos.**"
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.2849
     },
     "wilson-grassi": {
       "candidate_name": "Veterinário Wilson Grassi",
@@ -434,17 +705,147 @@
       "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
       "statements": [],
       "sources": [],
-      "discard_reasons": {}
+      "discard_reasons": {},
+      "attempts": 2,
+      "best_rerank_score": 0.006,
+      "diagnostics": {
+        "pool_size": 32,
+        "retrieved": [
+          {
+            "chunk_id": "effd09c9c0dda183",
+            "page": 24,
+            "rerank_score": 0.006
+          },
+          {
+            "chunk_id": "f2086ffdc1abfa0a",
+            "page": 56,
+            "rerank_score": 0.0032
+          },
+          {
+            "chunk_id": "e0b5e2bb34b45039",
+            "page": 30,
+            "rerank_score": 0.0032
+          },
+          {
+            "chunk_id": "fb32df75715556c8",
+            "page": 24,
+            "rerank_score": 0.0024
+          },
+          {
+            "chunk_id": "5b664a44d4f70634",
+            "page": 48,
+            "rerank_score": 0.0024
+          },
+          {
+            "chunk_id": "2a3089c04aafbd1d",
+            "page": 57,
+            "rerank_score": 0.0023
+          },
+          {
+            "chunk_id": "1a23507c243f1730",
+            "page": 53,
+            "rerank_score": 0.0017
+          },
+          {
+            "chunk_id": "b34a843c37bc5b11",
+            "page": 7,
+            "rerank_score": 0.0013
+          },
+          {
+            "chunk_id": "74322b754bd0602b",
+            "page": 35,
+            "rerank_score": 0.0012
+          },
+          {
+            "chunk_id": "fbb9896f5140a88d",
+            "page": 19,
+            "rerank_score": 0.001
+          },
+          {
+            "chunk_id": "06df5db2c4ebdff6",
+            "page": 25,
+            "rerank_score": 0.0009
+          },
+          {
+            "chunk_id": "c70608c1926ebd71",
+            "page": 10,
+            "rerank_score": 0.0008
+          },
+          {
+            "chunk_id": "30d2e131ef22bf5b",
+            "page": 36,
+            "rerank_score": 0.0007
+          },
+          {
+            "chunk_id": "df48b3a51e8cf762",
+            "page": 15,
+            "rerank_score": 0.0007
+          },
+          {
+            "chunk_id": "01a53f313d7603de",
+            "page": 29,
+            "rerank_score": 0.0005
+          },
+          {
+            "chunk_id": "3d6693a4e11b04eb",
+            "page": 30,
+            "rerank_score": 0.0005
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "effd09c9c0dda183",
+              "f2086ffdc1abfa0a",
+              "e0b5e2bb34b45039",
+              "fb32df75715556c8"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          },
+          {
+            "chunk_ids": [
+              "1b277e6d1742fa2b",
+              "5b664a44d4f70634",
+              "2a3089c04aafbd1d",
+              "1a23507c243f1730"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "augusto-cury": {
       "candidate_name": "Escritor Augusto Cury",
       "party": "SOLIDARIEDADE",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "augusto-cury",
+          "text": "Escritor Augusto Cury se compromete a proteger a vida, igualdade, autonomia econômica e saúde emocional das mulheres brasileiras.",
+          "citations": [
+            {
+              "chunk_id": "c92b4b27feb3fc3f",
+              "literal_excerpt": "Proteção à vida, igualdade, autonomia econômica e saúde emocional das mulheres brasileiras"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "c92b4b27feb3fc3f",
+          "page": 85,
+          "end_page": 85,
+          "section": "**INTRODUÇÃO** > **7. META NACIONAL** > [E CT",
+          "text": "[E CT\n*\nProteção à vida, igualdade,\nautonomia econômica e\nsaúde emocional das mulheres brasileiras\na\n,\nE\ne\nSS\ne\nq —\nA\n/"
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.1071
     }
   }
 }

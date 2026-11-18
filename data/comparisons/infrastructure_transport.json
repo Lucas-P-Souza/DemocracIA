@@ -2,12 +2,12 @@
   "theme": "infrastructure_transport",
   "theme_name": "Infraestrutura e Transporte",
   "description": "Rodovias, ferrovias, portos, aeroportos, mobilidade urbana, logística e obras de infraestrutura energética e de comunicações.",
-  "generated_at": "2026-11-18T00:21:06",
+  "generated_at": "2026-11-19T00:14:48",
   "model": "qwen2.5:7b-instruct",
-  "prompt_version": "1.4.0",
-  "gate_threshold": 0.077,
+  "prompt_version": "2.1.0",
+  "gate_threshold": null,
   "index_fingerprint": "ea37da457b96",
-  "build_key": "0ea97506d079",
+  "build_key": "daccaa8cffdf",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -18,46 +18,44 @@
       "statements": [
         {
           "candidate": "lula",
-          "text": "Lula propõe dar continuidade aos investimentos em aeroportos regionais e novas rotas aéreas.",
+          "text": "Lula se compromete a dar prosseguimento à política de novos arrendamentos nos portos organizados.",
           "citations": [
             {
               "chunk_id": "771344c4945c52fc",
-              "literal_excerpt": "daremos continuidade ao fortalecimento dos investimentos em aeroportos regionais e medidas de incentivo a novas rotas aéreas"
+              "literal_excerpt": "Além disso, daremos prosseguimento à política de novos arrendamentos nos portos organizados"
             }
           ]
         },
         {
           "candidate": "lula",
-          "text": "Lula propõe investir em mobilidade urbana, renovando a frota de ônibus e construindo novos corredores de ônibus.",
+          "text": "Lula propõe fortalecer o planejamento das ações e dos investimentos em infraestrutura, com uma visão nacional e de longo prazo.",
           "citations": [
             {
-              "chunk_id": "b194ff10c0357bc1",
-              "literal_excerpt": "A atual carteira, entre retomada de obras e novos investimentos, resultará em mais 233 km de metrôs, trens e VLTs e outros 296 km de corredores exclusivos de ônibus no padrão BRT"
+              "chunk_id": "f295b7dfd30fa75d",
+              "literal_excerpt": "Fortalecer o planejamento das ações e dos investimentos em infraestrutura, com uma visão nacional e de longo prazo"
             }
           ]
         }
       ],
       "sources": [
         {
+          "chunk_id": "f295b7dfd30fa75d",
+          "page": 52,
+          "end_page": 53,
+          "section": "**Investimentos em logística**",
+          "text": "**Investimentos em logística**\nFortalecer o planejamento das ações e dos investimentos em infraestrutura, com uma visão nacional e de longo prazo, proporcionará um desenvolvimento mais equilibrado e sustentável nas diferentes regiões do país. A expansão e o aperfeiçoamento do Novo PAC e a contínua revisão dos planos nacional e setoriais\n\nde longo prazo da logística e suas vertentes rodoviária, ferroviária, hidroviária, aérea e marítima serão importantes instrumentos para tornar a infraestrutura mais integrada, priorizando investimentos com maior potencial de redução das desigualdades e descarbonização.\n\nO Novo PAC alcançou o objetivo de retomar os investimentos públicos e privados em infraestrutura no País. No ano de 2025, alcançamos o recorde de investimento em infraestrutura, R$ 280 bilhões e devemos fechar 2026 com nova marca ainda maior, R$ 300 bilhões.\n\nAo organizar a carteira de investimentos estratégicos, o Novo PAC orientou as expectativas dos agentes públicos e privados e desencadeou um ciclo virtuoso de investimento. Os dados de execução apontam a realização de R$1,3 trilhão, com empreendimentos que chegaram a 99% dos municípios. Batemos o recorde de concessões, quadruplicando o número de leilões de rodovias em relação ao governo anterior e alcançando 46% de todas as concessões rodoviárias já realizadas no país.\n\nE tudo isso aconteceu articulando os objetivos de industrialização contidos na Nova Indústria Brasil (NIB), no Plano de Transição Ecológica (PTE) e no desenvolvimento regional. Dessa forma, o Novo PAC estimulou a geração de empregos de qualidade, como na indústria naval e na produção de trens, e em setores que colaboram com a sustentabilidade ambiental, como na geração de energia eólica e solar, na garantia de recursos hídricos no Nordeste brasileiro e nos investimentos em saneamento.\n\nA nova edição do Novo PAC manterá a articulação dos investimentos públicos e privados em infraestrutura logística, dando sequência a obras públicas e concessões. Manteremos o ritmo nas concessões rodoviárias e intensificaremos as de ferrovias em duas frentes: leilão de novos projetos e repactuação dos contratos existentes."
+        },
+        {
           "chunk_id": "771344c4945c52fc",
           "page": 53,
           "end_page": 54,
           "section": "**Investimentos em logística**",
           "text": "Em relação aos aeroportos, tendo em vista que as principais infraestruturas já estão concedidas, daremos continuidade ao fortalecimento dos investimentos em aeroportos regionais e medidas de incentivo a novas rotas aéreas.\n\nAlém disso, daremos prosseguimento à política de novos arrendamentos nos portos organizados, bem como aos processos de concessão da manutenção dos canais de acesso e outros serviços portuários.\n\nEnfim, poucos países possuem tantas oportunidades econômicas com a consolidação de sua infraestrutura. O Brasil tem a possibilidade de cumprir essa missão articulando um plano de desenvolvimento com geração de empregos de qualidade, sustentabilidade ambiental e integração regional."
-        },
-        {
-          "chunk_id": "b194ff10c0357bc1",
-          "page": 46,
-          "end_page": 46,
-          "section": "**Esporte** > **7. Fortalecer o direito à cidade**",
-          "text": "O governo Lula investiu de forma consistente em saneamento. A partir de 2023, foram R$ 23,3 bilhões para novas obras de abastecimento de água, esgotamento sanitário e gestão de resíduos sólidos, além de R$ 3,5 bilhões para retomada e conclusão de obras inacabadas de anos anteriores. Continuaremos, no próximo mandato, a perseguir o objetivo de apoiar estados e municípios a universalizar acesso à água tratada e ao esgotamento sanitário, buscando priorizar periferias historicamente negligenciadas.\n\nA mobilidade urbana é um dos maiores desafios para tornar as médias e grandes cidades espaços mais inclusivos. O tempo perdido em deslocamentos, a precariedade do transporte coletivo, o elevado custo das tarifas e a saturação dos sistemas de transporte reduzem a qualidade de vida da população e comprometem a produtividade da economia. Com o Novo PAC, o governo federal voltou a investir em infraestrutura de transporte e renovação de frota. A atual carteira, entre retomada de obras e novos investimentos, resultará em mais 233 km de metrôs, trens e VLTs e outros 296 km de corredores exclusivos de ônibus no padrão BRT. Permitirá também renovar a frota de ônibus de 144 municípios, com a aquisição de 3.942 ônibus Euro 6, 203 ônibus elétricos e 39 veículos sobre trilhos. Além disso, finalizamos estudos e focaremos em investimentos na integração das regiões metropolitanas e das médias cidades do país.\n\nNosso compromisso é continuar apoiando investimentos em transporte coletivo de alta capacidade e na modernização e eletrificação progressiva das frotas do transporte coletivo. Manteremos a diretriz de apoiar investimentos que gerem demanda para a indústria nacional de equipamentos de transporte, integrando política urbana e política industrial."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 1,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.8294
     },
     "flavio-bolsonaro": {
       "candidate_name": "Flávio Bolsonaro",
@@ -78,11 +76,25 @@
         },
         {
           "candidate": "flavio-bolsonaro",
-          "text": "Flávio Bolsonaro defende a destravação da Ferrogrão e a implantação do Trem do Nordeste.",
+          "text": "Flávio Bolsonaro se compromete a destravar a Ferrogrão e implantar o Trem do Nordeste.",
           "citations": [
             {
               "chunk_id": "5d485664772679c9",
-              "literal_excerpt": "destravar a Ferrogrão ; adotar o trem de cargas que ligará Mato Grosso, o oeste do Paraná e Santa Catarina ; implantar o Trem do Nordeste"
+              "literal_excerpt": "destravar a Ferrogrão ; adotar o trem de cargas que ligará"
+            },
+            {
+              "chunk_id": "5d485664772679c9",
+              "literal_excerpt": "implantar o Trem do Nordeste"
+            }
+          ]
+        },
+        {
+          "candidate": "flavio-bolsonaro",
+          "text": "Flávio Bolsonaro propõe modernizar os marcos regulatórios e adotar um novo modelo de financiamento para toda a infraestrutura.",
+          "citations": [
+            {
+              "chunk_id": "5d485664772679c9",
+              "literal_excerpt": "modernizar os marcos regulatórios e adotar um novo modelo de financiamento para toda a infraestrutura"
             }
           ]
         }
@@ -96,11 +108,9 @@
           "text": "**Logística e transporte**\n_a obra que escoa a safra, baixa o preço e gera emprego_\n\nO Brasil perde uma fortuna no caminho entre quem produz e quem consome. Nossa estratégia de infraestrutura se apoia na iniciativa privada: o Estado garante **segurança jurídica, regras tarifárias estáveis e previsíveis** e respeito à lógica das decisões econômicas privadas, sem intervenções que distorçam os incentivos de mercado, e é sobre essa base que o investimento privado assume a construção e a operação. Vamos **modernizar os marcos regulatórios** e adotar um **novo modelo de financiamento para toda a infraestrutura** , com **fundo lastreado na securitização de ativos e imóveis da União** , **uso intensivo de PPPs e concessões** e **financiamentos do BNDES**\n\n**exclusivamente para obras em território brasileiro** . Com a consolidação fiscal e a queda da taxa de juros, hoje no maior patamar em 19 anos, o investimento alcançará novo patamar.\n\nVamos investir **R$ 900 bilhões em quatro anos** em rodovias, hidrovias, portos, aeroportos e ferrovias. Criaremos os **Corredores Logísticos Inteligentes** de integração nacional, com foco em reduzir o custo da logística, hoje em 15,5% do PIB, muito acima dos 8,8% dos Estados Unidos, desenvolvendo os corredores de escoamento do Centro-Oeste até os portos. No transporte ferroviário, vamos **destravar a Ferrogrão** ; adotar o **trem de cargas que ligará**\n\n**Mato Grosso, o oeste do Paraná e Santa Catarina** ; **implantar o Trem do Nordeste** , uma malha de passageiros ligando capitais da região, para aproximar cidades, movimentar o turismo e integrar o Nordeste; e **concluir a Transnordestina e ampliar o seu escopo** para que a Paraíba e o Rio Grande do Norte sejam contemplados."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.9105
     },
     "zema": {
       "candidate_name": "Romeu Zema",
@@ -111,56 +121,29 @@
       "statements": [
         {
           "candidate": "zema",
-          "text": "Romeu Zema propõe integrar o planejamento da mobilidade urbana ao Ministério da Infraestrutura.",
+          "text": "Romeu Zema propõe construir e executar o maior portfólio de investimentos em infraestrutura da história do país.",
           "citations": [
             {
-              "chunk_id": "4d8e7dcada3a572f",
-              "literal_excerpt": "Integrar o planejamento da mobilidade urbana ao Ministério da Infraestrutura"
-            }
-          ]
-        },
-        {
-          "candidate": "zema",
-          "text": "Romeu Zema propõe ampliar e modernizar a malha ferroviária nacional.",
-          "citations": [
-            {
-              "chunk_id": "9d7c0b5cb5552bf9",
-              "literal_excerpt": "Ampliar e modernizar a malha ferroviária nacional"
-            }
-          ]
-        },
-        {
-          "candidate": "zema",
-          "text": "Romeu Zema propõe expandir a capacidade e aumentar a eficiência do sistema portuário nacional.",
-          "citations": [
-            {
-              "chunk_id": "9d7c0b5cb5552bf9",
-              "literal_excerpt": "Expandir a capacidade e aumentar a eficiência do sistema portuário nacional"
+              "chunk_id": "e39e70bdb36a3a75",
+              "literal_excerpt": "Construir e executar o maior portfólio de investimentos em infraestrutura da história do país"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "4d8e7dcada3a572f",
-          "page": 30,
-          "end_page": 30,
-          "section": "**_ROMEU ZEMA_** > INFRAESTRUTURA E SANEAMENTO > **Reunificar o Ministério da Infraestrutura:** > SUPERAR OS DESAFIOS DOS DIFERENTES SETORES DA INFRAESTRUTURA",
-          "text": "Integrar o planejamento da mobilidade urbana ao Ministério da Infraestrutura, articulando-o com os demais modais e com a logística nacional, e instituir uma política nacional de implantação e expansão dos sistemas estruturantes de transporte coletivo de alta capacidade, com o Governo Federal apoiando a estruturação dos projetos, a coordenação federativa e o cofinanciamento dos investimentos em parceria com estados e municípios, de modo a acelerar a expansão de redes de metrô, trens urbanos, VLTs e outros sistemas de transporte de massa nas principais regiões metropolitanas do país.\n\n**Avançar na concessão de aeroportos e aprimorar os modelos contratuais:**\n\nAtrair investimentos privados para a gestão dos aeroportos brasileiros, com foco na qualidade e eficiência dos serviços, avaliando a viabilidade de integrar os projetos de concessão a outros modais de transporte e de aprimorar a infraestrutura de acesso aos aeroportos.\n\n**Consolidar as hidrovias como corredor estratégico de transporte :**\n\nIntegrar o desenvolvimento da infraestrutura hidroviária ao planejamento logístico nacional, estruturando uma carteira de projetos voltada à expansão da navegação interior, à modernização da infraestrutura aquaviária e à integração com portos, ferrovias e rodovias, e aperfeiçoar os modelos de investimento e gestão para assegurar maior participação privada na execução de obras estruturantes, como dragagem, sinalização, eclusas e acessos hidroviários."
-        },
-        {
-          "chunk_id": "9d7c0b5cb5552bf9",
-          "page": 29,
-          "end_page": 30,
-          "section": "**_ROMEU ZEMA_** > INFRAESTRUTURA E SANEAMENTO > **Reunificar o Ministério da Infraestrutura:** > SUPERAR OS DESAFIOS DOS DIFERENTES SETORES DA INFRAESTRUTURA",
-          "text": "SUPERAR OS DESAFIOS DOS DIFERENTES SETORES DA INFRAESTRUTURA\n**Ampliar e modernizar a malha ferroviária nacional:**\n\nDar destinação célere aos trechos ferroviários ociosos ou devolvidos, estimulando diferentes modelos de exploração, como autorizações ferroviárias, short lines, operadores independentes e novas concessões, assegurando a efetiva aplicação do direito de passagem e avançando também na implantação de corredores ferroviários estruturantes, com prioridade para projetos estratégicos como a FICO, a FIOL e a Ferrogrão, de modo a ampliar a integração logística nacional e reduzir os custos do transporte.\n\n**Expandir a capacidade e aumentar a eficiência do sistema portuário nacional:**\n\nExpandir a infraestrutura portuária, por meio da modernização da gestão e dos processos operacionais, da melhoria dos acessos terrestres e aquaviários, da integração logística dos portos com as malhas ferroviária e rodoviária e do aperfeiçoamento dos modelos de gestão, ampliando a participação privada, observadas as características de cada complexo, para elevar a produtividade, reduzir custos logísticos e fortalecer a competitividade do comércio exterior brasileiro.\n\n**Modernizar a gestão da infraestrutura rodoviária nacional:**\n\nAperfeiçoar os modelos de contratação, financiamento e gestão dos ativos rodoviários, ampliando o uso de concessões e PPPs e de contratos de longo prazo orientados por indicadores de desempenho, inclusive para trechos de menor viabilidade econômica, além de promover o planejamento integrado das malhas federais e estaduais e acelerar a adoção de tecnologias inteligentes para monitoramento, operação, fiscalização e segurança viária, elevando a qualidade da infraestrutura, reduzindo custos logísticos e aumentando a segurança dos usuários.\n\n**Fortalecer a mobilidade urbana como política nacional de infraestrutura:**"
+          "chunk_id": "e39e70bdb36a3a75",
+          "page": 26,
+          "end_page": 27,
+          "section": "**_ROMEU ZEMA_** > INFRAESTRUTURA E SANEAMENTO > DESTRAVAR INVESTIMENTOS EM INFRAESTRUTURA",
+          "text": "DESTRAVAR INVESTIMENTOS EM INFRAESTRUTURA\n**Construir e executar o maior portfólio de investimentos em infraestrutura da história do país:**\n\nElaborar um portfólio robusto de projetos nos mais diferentes setores, com cronograma previsível de oportunidades de investimentos, e promover esses ativos combinando arranjos financeiros que viabilizem investimentos públicos, privados e internacionais, inclusive apoiando estados e municípios a estruturarem seus próprios projetos e ampliarem a carteira de obras viáveis pelo país.\n\n**Ampliar e diversificar o mercado de financiamento e desenvolvimento de projetos de infraestrutura:**\n\nReduzir a dependência dos bancos públicos federais e multilaterais nas etapas de estruturação e financiamento dos projetos; aprimorar os mecanismos de project finance, visando à ampliação da participação do mercado de capitais e de fontes privadas no financiamento dos projetos; e criar um ambiente institucional que estimule a participação de outros atores na estruturação de projetos, de maneira a ampliar a oferta de projetos de infraestrutura nos níveis federal, estadual e municipal.\n\n**Desenvolvimento de novos mecanismos de mitigação de riscos para projetos de infraestrutura:**\n\nAmpliar os instrumentos de garantia, seguros e compartilhamento de riscos, fortalecendo o cardápio dos bancos públicos na oferta de garantias e contas vinculadas, de forma a reduzir o custo de capital, ampliar a bancabilidade dos projetos e atrair mais investidores nacionais e internacionais."
         }
       ],
       "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+        "topic_drift": 1
+      },
+      "attempts": 2,
+      "best_rerank_score": 0.8021
     },
     "ronaldo-caiado": {
       "candidate_name": "Ronaldo Caiado",
@@ -171,32 +154,32 @@
       "statements": [
         {
           "candidate": "ronaldo-caiado",
-          "text": "Ronaldo Caiado propõe instituir um planejamento integrado de longo prazo para infraestrutura.",
+          "text": "Ronaldo Caiado se compromete a substituir obra anunciada por infraestrutura entregue, mantida e integrada, reduzindo o custo logístico, ampliando saneamento e conectividade e diminuindo desigualdades territoriais.",
           "citations": [
             {
-              "chunk_id": "5d3eccdb7181107f",
-              "literal_excerpt": "Instituir um planejamento integrado de longo prazo, com horizonte de trinta anos"
+              "chunk_id": "56d3f284a4616d77",
+              "literal_excerpt": "substituir obra anunciada por infraestrutura entregue, mantida e integrada, reduzindo o custo logístico, ampliando saneamento e conectividade e diminuindo desigualdades territoriais"
             }
           ]
         },
         {
           "candidate": "ronaldo-caiado",
-          "text": "Ronaldo Caiado defende o rebalanceamento da matriz de transportes, priorizando ferrovias, hidrovias e cabotagem.",
+          "text": "Ronaldo Caiado propõe rebalancear a matriz de transportes, priorizando ferrovias, hidrovias, cabotagem e terminais intermodais, conectando regiões produtoras aos portos e reduzindo o custo logístico do país.",
           "citations": [
             {
               "chunk_id": "b0f348a1267383be",
-              "literal_excerpt": "Rebalancear a matriz de transportes, hoje excessivamente concentrada no modal rodoviário, com prioridade a ferrovias, hidrovias, cabotagem e terminais intermodais"
+              "literal_excerpt": "Rebalancear a matriz de transportes, hoje excessivamente concentrada no modal rodoviário, com prioridade a ferrovias, hidrovias, cabotagem e terminais intermodais, conectando as regiões produtoras aos portos e colocando o custo logístico do país em trajetória firme de queda"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "5d3eccdb7181107f",
-          "page": 46,
-          "end_page": 46,
-          "section": "**TEMA 15 · INFRAESTRUTURA** > **Propostas para 2027–2030**",
-          "text": "**Propostas para 2027–2030**\n**1. Plano Nacional de Infraestrutura como política de Estado**\n\nInstituir um planejamento integrado de longo prazo, com horizonte de trinta anos e revisões periódicas, e uma carteira única de projetos priorizados por critérios técnicos de retorno econômico e social. Para que esse planejamento atravesse governos, contará com uma instância técnica independente, de mandato próprio, encarregada de avaliar os grandes projetos, mapear ativos estratégicos de interesse nacional e publicar suas análises de custo e benefício. Planejamento de Estado precisa de um guardião que sobreviva aos ciclos políticos.\n\n**2. Previsibilidade que se converte em indústria**\n\nPublicar a carteira e o cronograma plurianual das obras com antecedência suficiente para que a indústria nacional de máquinas e equipamentos programe capacidade, forme mão de obra e invista, tratando o programa de infraestrutura como aquilo que ele de fato é: o maior instrumento de política industrial de que o país dispõe. Obras previsíveis estimulam investimento e produção nacional; descontinuidade e incerteza favorecem soluções importadas de curto prazo."
+          "chunk_id": "56d3f284a4616d77",
+          "page": 49,
+          "end_page": 49,
+          "section": "**TEMA 15 · INFRAESTRUTURA** > **Indicadores de acompanhamento**",
+          "text": "**Indicadores de acompanhamento**\n- Investimento em infraestrutura, manutenção e participação privada adicional.\n\n- Obras concluídas, paradas resolvidas e projetos com maturidade técnica.\n\n- Custo logístico, tempo de transporte de cargas e participação ferroviária, hidroviária e da cabotagem.\n\n- Cobertura de água, esgoto, drenagem, resíduos e redução de perdas.\n\n- Déficit e inadequação habitacional e famílias retiradas de risco.\n\n- Cobertura e qualidade de conectividade e infraestrutura digital.\n\n- Perdas humanas e econômicas por desastres.\n\n**COMPROMISSO:** substituir obra anunciada por infraestrutura entregue, mantida e integrada, reduzindo o custo logístico, ampliando saneamento e conectividade e diminuindo desigualdades territoriais."
         },
         {
           "chunk_id": "b0f348a1267383be",
@@ -206,11 +189,9 @@
           "text": "Rebalancear a matriz de transportes, hoje excessivamente concentrada no modal rodoviário, com prioridade a ferrovias, hidrovias, cabotagem e terminais intermodais, conectando as regiões produtoras aos portos e colocando o custo logístico do país em trajetória firme de queda. Atualizar a metodologia da tabela de pisos mínimos do frete rodoviário, defasada desde 2022, para refletir os custos reais da atividade e dar previsibilidade tanto ao transportador quanto ao embarcador. Cada real economizado em logística é competitividade devolvida ao produtor brasileiro. Elevar a eficiência do transporte de cargas com digitalização e inteligência de dados, aplicando os mesmos instrumentos para desburocratizar processos ao longo de toda a cadeia de infraestrutura.\n\n**13. Mobilidade urbana articulada à rede de infraestrutura**\n\nIntegrar o transporte público coletivo à carteira nacional de projetos e aos instrumentos de financiamento de longo prazo da infraestrutura, respeitando o pacto federativo: a titularidade é dos Municípios e dos Estados, cabendo à União coordenar, legislar e criar as condições de financiamento que faltam. As diretrizes, instrumentos e as metas do setor estão detalhados no Tema 18 · Mobilidade Urbana."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 1,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.4203
     },
     "renan-santos": {
       "candidate_name": "Renan Santos",
@@ -221,31 +202,11 @@
       "statements": [
         {
           "candidate": "renan-santos",
-          "text": "Renan Santos propõe aumentar a capacidade de portos no Norte e Nordeste.",
+          "text": "Renan Santos propõe aumento da capacidade em portos do Norte e Nordeste, conclusão da expansão do Porto de Alcântara, expansão do Porto de Ilhéus, aceleração do Porto de Itaqui, e modernização da frota naval.",
           "citations": [
             {
               "chunk_id": "e252c3eaf9f32935",
-              "literal_excerpt": "aumento da capacidade no Norte e Nordeste"
-            }
-          ]
-        },
-        {
-          "candidate": "renan-santos",
-          "text": "Renan Santos propõe a expansão do Porto de Ilhéus e a aceleração do Porto de Itaqui.",
-          "citations": [
-            {
-              "chunk_id": "e252c3eaf9f32935",
-              "literal_excerpt": "expansão do Porto de Ilhéus, aceleração do Porto de Itaqui"
-            }
-          ]
-        },
-        {
-          "candidate": "renan-santos",
-          "text": "Renan Santos propõe priorizar a conectividade aeroportuária no Norte do Brasil.",
-          "citations": [
-            {
-              "chunk_id": "e252c3eaf9f32935",
-              "literal_excerpt": "priorizar a conectividade do Norte, com expansão da infraestrutura aeroportuária regional"
+              "literal_excerpt": "aumento da capacidade no Norte e Nordeste, conclusão da expansão do Porto de Alcântara, expansão do Porto de Ilhéus, aceleração do Porto de Itaqui, e modernização da frota naval"
             }
           ]
         }
@@ -259,24 +220,60 @@
           "text": "- Portos: aumento da capacidade no Norte e Nordeste, conclusão da expansão do Porto de Alcântara, expansão do Porto de Ilhéus, aceleração do Porto de Itaqui, e modernização da frota naval.\n\n- Aeroportos: priorizar a conectividade do Norte, com expansão da infraestrutura aeroportuária regional.\n\n- Energia: marco regulatório da transmissão de energia, com desbloqueio do gargalo que hoje impõe _curtailment_ massivo ao Nordeste, retomada decisiva das obras de Angra 3, exploração do hidrogênio verde com abertura para a bacia amazônica, e atenção à fusão nuclear.\n\nA Missão Rondon não é uma lista de obras, mas um pacto pelo desenvolvimento racional do território brasileiro. Reconhece que o Brasil já tem um diagnóstico claro do que precisa ser feito. O que falta é executar, de forma ágil, com fiscalização rigorosa e desenho institucional que incentive a competência técnica e execução rápida dos projetos."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.7246
     },
     "pablo-marcal": {
       "candidate_name": "Pablo Marçal",
       "party": "PRTB",
-      "covered": false,
-      "status": "no_verified_statements",
-      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {
-        "unverified_citation": 2,
-        "unsupported_number": 0
-      }
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "pablo-marcal",
+          "text": "Pablo Marçal se compromete a modernizar modelo de concessão de infraestrutura.",
+          "citations": [
+            {
+              "chunk_id": "b72f4d524dc8e631",
+              "literal_excerpt": "Modernizar modelo de concessão"
+            }
+          ]
+        },
+        {
+          "candidate": "pablo-marcal",
+          "text": "Pablo Marçal propõe lançar o Plano Nacional de Garantir segurança energética.",
+          "citations": [
+            {
+              "chunk_id": "b72f4d524dc8e631",
+              "literal_excerpt": "Lançar o Plano Nacional de Garantir segurança energética"
+            }
+          ]
+        },
+        {
+          "candidate": "pablo-marcal",
+          "text": "Pablo Marçal se compromete a finalizar mais de 20 mil obras públicas federais.",
+          "citations": [
+            {
+              "chunk_id": "b72f4d524dc8e631",
+              "literal_excerpt": "Promover a finalização das mais de 20 mil obras públicas federais"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "b72f4d524dc8e631",
+          "page": 23,
+          "end_page": 24,
+          "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES** > **MISSÃO 3:** Reconstruir o governo brasileiro > **Meio Ambiente**",
+          "text": "**Infraestrutura Energia Petróleo e Gás Mineração** Lançar o Plano Nacional de Garantir segurança energética de Elaborar modelo de exploração da Novo marco de minerais críticos Infraestrutura Integrada longo prazo Margem Equatorial Destravar o potencial de Modernizar modelo de concessão Incentivar produção de energia a crescimento mineral brasileiro de infraestrutura partir de resíduos, waste to energy Programa Nacional de Terras Raras (WTE) Promover a finalização das mais de 20 mil obras públicas federais **Automotivo** inacabadas **Água Semicondutores** Modernizar modelo de concessão Programa Brasil Mobilidade 2035 de infraestrutura Infraestrutura hídrica estratégica Estratégia Nacional de Revogar normas complexas Microeletrônica Universalizar o acesso a agua e **Ferrovias** Política nacional para híbridos flex Parcerias internacionais para esgoto transferência tecnológica **Defesa** Integração ferroviária nacional **Rodovias Aeroportos** Corredor Norte-Sul completo Modernização tecnológica das Integração ferroviária Concessão e duplicação de eixos Forças Armadas Ampliação da conectividade agroindustrial estratégicos Definição do claro papel das Forcas regional Armadas no desenvolvimento e proteção da nação\n\n**MISSÃO 5:** Modernizar os fundamentos produtivos brasileiros\n\n**Objetivo:** Reposicionar o Brasil entre as nações mais influentes do mundo **Estratégia:** Recuperar a competitividade nacional e aumentar a produtividade\n\n**Agronegócio**"
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.3518
     },
     "leonardo-avalanche": {
       "candidate_name": "Leonardo Avalanche",
@@ -287,31 +284,11 @@
       "statements": [
         {
           "candidate": "leonardo-avalanche",
-          "text": "Leonardo Avalanche propõe investir em ferrovias e hidrovias para reduzir a dependência do modal rodoviário.",
-          "citations": [
-            {
-              "chunk_id": "58a7ac1788d089b7",
-              "literal_excerpt": "plano nacional de investimento em rodovia, hidrovia e, principalmente, ferrovia"
-            }
-          ]
-        },
-        {
-          "candidate": "leonardo-avalanche",
-          "text": "Leonardo Avalanche defende a implementação acelerada do Marco Legal das Ferrovias, permitindo a operação de shortlines pelo setor privado.",
+          "text": "Leonardo Avalanche se compromete a acelerar a implementação do Marco Legal das Ferrovias já existente.",
           "citations": [
             {
               "chunk_id": "58a7ac1788d089b7",
               "literal_excerpt": "Nosso governo vai acelerar a implementação dessa legislação já existente"
-            }
-          ]
-        },
-        {
-          "candidate": "leonardo-avalanche",
-          "text": "Leonardo Avalanche propõe investir em portos, terminais e dragagem para viabilizar o uso comercial de trechos hidroviários.",
-          "citations": [
-            {
-              "chunk_id": "58a7ac1788d089b7",
-              "literal_excerpt": "Nosso governo vai investir em porto, terminal e dragagem"
             }
           ]
         }
@@ -326,20 +303,58 @@
         }
       ],
       "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+        "unverified_citation": 1
+      },
+      "attempts": 1,
+      "best_rerank_score": 0.708
     },
     "clariana-barao": {
       "candidate_name": "Clariana Barão",
       "party": "CIDADANIA",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "clariana-barao",
+          "text": "Clariana Barão propõe rodovias e manutenção baseada em desempenho.",
+          "citations": [
+            {
+              "chunk_id": "96f98d76cffd07f0",
+              "literal_excerpt": "Rodovias e manutenção baseada em desempenho"
+            }
+          ]
+        },
+        {
+          "candidate": "clariana-barao",
+          "text": "Clariana Barão se compromete a implantar painéis de indicadores e pilotos no primeiro ano de governo.",
+          "citations": [
+            {
+              "chunk_id": "c2dc52a48e94b41c",
+              "literal_excerpt": "Horizonte: Ano 1; Prioridade de gestão: Implantação dos painéis de indicadores; pilotos"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "96f98d76cffd07f0",
+          "page": 5,
+          "end_page": 5,
+          "section": "**PLANO DE GOVERNO** > **2. Economia - prosperidade que protege** > **2.3 Infraestrutura e logística**",
+          "text": "**2.3 Infraestrutura e logística**\n- Rodovias e manutenção baseada em desempenho\n\n- Ferrovias, hidrovias, portos e cabotagem\n\n- Concessões, PPPs e planejamento de longo prazo\n\nIndicadores sugeridos: custo logístico; tempo de transporte; investimento contratado; qualidade da infraestrutura."
+        },
+        {
+          "chunk_id": "c2dc52a48e94b41c",
+          "page": 15,
+          "end_page": 15,
+          "section": "**PLANO DE GOVERNO** > **Matriz de implementação**",
+          "text": "|Horizonte||Prioridade de gestão|\n|---|---|---|\n|Primeiros<br>dias|100|Diagnóstico de linha de base; desenho de governança; revisão de programas<br>existentes; seleção de entregas rápidas; pactos federativos iniciais.|\n|Ano 1||Implantação dos painéis de indicadores; pilotos; ajustes regulatórios;<br>primeiras contratações e integrações; avaliação trimestral.|\n|Anos 2-3||Escala nacional dos programas com evidência de resultado; correções de<br>desenho; expansão de infraestrutura e formação.|\n|Ano 4||Consolidação, avaliação independente, publicação de resultados e plano de<br>continuidade.|"
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.6242
     },
     "edmilson-costa": {
       "candidate_name": "Edmilson Costa",
@@ -350,7 +365,7 @@
       "statements": [
         {
           "candidate": "edmilson-costa",
-          "text": "Edmilson Costa propõe estatização completa do sistema de transportes em grande escala.",
+          "text": "Edmilson Costa propõe estatização completa do sistema de transportes em grande escala, sob o controle de Conselhos Populares.",
           "citations": [
             {
               "chunk_id": "6511164e280d25fd",
@@ -360,21 +375,11 @@
         },
         {
           "candidate": "edmilson-costa",
-          "text": "Edmilson Costa defende a modernização e ampliação da malha ferroviária e hidroviária nacional.",
+          "text": "Edmilson Costa se compromete a modernização e ampliação da malha ferroviária e hidroviária nacional, reduzindo o custo do transporte das mercadorias e racionalizando os fluxos comerciais no interior do país.",
           "citations": [
             {
               "chunk_id": "6511164e280d25fd",
-              "literal_excerpt": "Modernização e ampliação da malha ferroviária e hidroviária nacional"
-            }
-          ]
-        },
-        {
-          "candidate": "edmilson-costa",
-          "text": "Edmilson Costa propõe a tarifa zero para toda a população em transporte de passageiros nas cidades.",
-          "citations": [
-            {
-              "chunk_id": "6511164e280d25fd",
-              "literal_excerpt": "garantir a tarifa zero para toda a população"
+              "literal_excerpt": "Modernização e ampliação da malha ferroviária e hidroviária nacional, reduzindo o custo do transporte das mercadorias e racionalizando os fluxos comerciais no interior do país"
             }
           ]
         }
@@ -388,98 +393,378 @@
           "text": "**<mark>8 – Transportes públicos para todas e todos</mark>**\n<mark>Estatização completa do sistema de transportes em grande escala, sob o controle de Conselhos Populares: serão reestatizados portos, aeroportos, ferrovias e rodovias. Modernização e ampliação da malha ferroviária e hidroviária nacional, reduzindo o custo do transporte das mercadorias e racionalizando os fluxos comerciais no interior do país. Estímulo à encampação pública pelos municípios de todo o transporte de passageiros nas cidades, centralizando e renovando a estrutura de transporte, com a modernização e ampliação da frota de ônibus, a produção de veículos leves sobre trilhos, ampliação dos metrôs, trens e barcas, especialmente nas grandes metrópoles, de forma a garantir a tarifa zero para toda a população.</mark>"
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.5415
     },
     "hertz-dias": {
       "candidate_name": "Hertz Dias",
       "party": "PSTU",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
-    },
-    "rui-costa-pimenta": {
-      "candidate_name": "Rui Costa Pimenta",
-      "party": "PCO",
-      "covered": false,
-      "status": "below_relevance_gate",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
-    },
-    "samara-martins": {
-      "candidate_name": "Samara Martins",
-      "party": "UP",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
-    },
-    "wilson-grassi": {
-      "candidate_name": "Veterinário Wilson Grassi",
-      "party": "DEMOCRATA",
       "covered": true,
       "status": "covered",
       "status_message": null,
       "statements": [
         {
-          "candidate": "wilson-grassi",
-          "text": "Veterinário Wilson Grassi propõe retomada e conclusão dos corredores ferroviários de carga prioritários.",
+          "candidate": "hertz-dias",
+          "text": "Hertz Dias propõe estatização dos sistemas de transporte urbano e reversão das concessões privadas.",
           "citations": [
             {
-              "chunk_id": "963ab04ca0f8e34c",
-              "literal_excerpt": "retomada e conclusão dos corredores ferroviários de carga prioritários, com cronograma físico publicado e marco de entrega por trecho"
-            }
-          ]
-        },
-        {
-          "candidate": "wilson-grassi",
-          "text": "Veterinário Wilson Grassi defende uso pleno do regime de autorização ferroviária, permitindo ao setor privado construir e operar ferrovia própria.",
-          "citations": [
-            {
-              "chunk_id": "963ab04ca0f8e34c",
-              "literal_excerpt": "Uso pleno do regime de autorização ferroviária, que permite ao setor privado construir e operar ferrovia própria, com o Estado fazendo o que só ele faz: licenciar rápido, desapropriar faixa e garantir estabilidade regulatória"
+              "chunk_id": "6b0a214634535d4b",
+              "literal_excerpt": "Estatização dos sistemas de transporte urbano e reversão das concessões privadas"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "963ab04ca0f8e34c",
-          "page": 46,
-          "end_page": 46,
-          "section": "**Eixo 12 — Infraestrutura, energia e meio ambiente** > **12.1 Logística: o Brasil nos trilhos**",
-          "text": "**12.1 Logística: o Brasil nos trilhos**\nO Brasil escoa a própria safra em cima de caminhão, por rodovia, em distâncias continentais. Isso já é caro hoje. Com o crescimento projetado da produção agrícola e mineral, deixa de ser apenas caro e passa a ser fisicamente inviável: não existe asfalto e não existe frota que absorvam o volume que vem.\n\nConvém dizer com todas as letras o que a proposta não é: não se trata de tirar caminhão da estrada. O caminhão continua sendo insubstituível na ponta, na coleta, na entrega e na distância curta. O que não pode continuar é o país mandar soja de Sorriso ao porto de Santos sobre pneu. Ferrovia carrega o volume; caminhão carrega o resto. Onde os dois modais se dividem certo, o frete cai para todo mundo, inclusive para o caminhoneiro, que troca viagem longa mal paga por viagem curta com mais giro.\n\n- Programa Brasil nos Trilhos: retomada e conclusão dos corredores ferroviários de carga prioritários, com cronograma físico publicado e marco de entrega por trecho.\n\n- Uso pleno do regime de autorização ferroviária, que permite ao setor privado construir e operar ferrovia própria, com o Estado fazendo o que só ele faz: licenciar rápido, desapropriar faixa e garantir estabilidade regulatória.\n\n- Integração ferrovia-porto planejada em conjunto, porque trilho que morre a quinze quilômetros do terminal não resolve nada.\n\n- Hidrovia e cabotagem tratadas no mesmo plano. O Brasil tem litoral e tem rio navegável, e usa mal os dois.\n\n- Critério de priorização por custo logístico por tonelada transportada, publicado por corredor, em vez de escolha por peso político.\n\n- Fiscalização real de contrato de concessão, com penalidade aplicada. O problema brasileiro raramente é o modelo; é a fiscalização que não acontece.\n\n- Saneamento: cobrança da meta de universalização já fixada pelo marco legal de 2020, acompanhada indicador a indicador e por prestador, com transparência sobre quem vai descumprir antes de o prazo vencer. Esgoto tratado é a política de saúde com melhor relação custo-benefício disponível."
+          "chunk_id": "6b0a214634535d4b",
+          "page": 13,
+          "end_page": 14,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Direitos, serviços públicos e melhores condições de vida > TRANSPORTE PÚBLICO",
+          "text": "TRANSPORTE PÚBLICO\nO transporte público é um direito social e condição fundamental para o acesso ao trabalho, à educação, à saúde, à cultura e ao lazer. Mas, ao articular território, trabalho e acesso a direitos, mostra como a organização da cidade está subordinada ao lucro e não às necessidades da população.\n\nAvançam processos de privatização e concessão de metrôs, estradas e ferrovias, aprofundando a mercantilização da mobilidade.\n\nHoje, setores empresariais passam a defender a tarifa zero como forma de ampliar subsídios estatais, garantindo lucros sem assegurar qualidade, expansão da rede ou condições dignas de trabalho. Nesse modelo, o Estado paga mais caro por um serviço que permanece sob controle privado, enquanto a população segue enfrentando superlotação, longas filas e deslocamentos exaustivos.\n\nDefendemos outra lógica: transporte público, estatal, de qualidade e voltado às necessidades da população, e não aos interesses das empresas.\n\nTarifa zero no transporte público\n\nTransporte público estatal, sob controle público e dos trabalhadores\n\nEstatização dos sistemas de transporte urbano e reversão das concessões privadas\n\nContra a privatização de metrôs, estradas e ferrovias\n\nFim dos subsídios públicos às empresas privadas de transporte\n\nAmpliação e integração da rede (ônibus, metrô, trem)\n\nGarantia de qualidade, manutenção adequada e ampliação do número de linhas\n\nRedução do tempo de deslocamento da população trabalhadora\n\nPrioridade para transporte coletivo sobre o individual\n\nCondições dignas de trabalho para os trabalhadores do transporte"
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.132
+    },
+    "rui-costa-pimenta": {
+      "candidate_name": "Rui Costa Pimenta",
+      "party": "PCO",
+      "covered": false,
+      "status": "model_found_no_basis",
+      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
+      "statements": [],
+      "sources": [],
+      "discard_reasons": {},
+      "attempts": 2,
+      "best_rerank_score": 0.0136,
+      "diagnostics": {
+        "pool_size": 18,
+        "retrieved": [
+          {
+            "chunk_id": "04f4ff9a626cbef5",
+            "page": 3,
+            "rerank_score": 0.0136
+          },
+          {
+            "chunk_id": "5e6b7d305b7d0861",
+            "page": 4,
+            "rerank_score": 0.0031
+          },
+          {
+            "chunk_id": "761dbb1c7d990cec",
+            "page": 2,
+            "rerank_score": 0.0016
+          },
+          {
+            "chunk_id": "f62d1af39f4eaa0b",
+            "page": 3,
+            "rerank_score": 0.0015
+          },
+          {
+            "chunk_id": "c842c5c3ff118e9d",
+            "page": 6,
+            "rerank_score": 0.0015
+          },
+          {
+            "chunk_id": "423abca20860947d",
+            "page": 4,
+            "rerank_score": 0.001
+          },
+          {
+            "chunk_id": "fd7d8b6b4c8c1d75",
+            "page": 7,
+            "rerank_score": 0.001
+          },
+          {
+            "chunk_id": "6333db4cc848e22a",
+            "page": 1,
+            "rerank_score": 0.001
+          },
+          {
+            "chunk_id": "3b06757d55a6bc3e",
+            "page": 1,
+            "rerank_score": 0.0008
+          },
+          {
+            "chunk_id": "251d2bd2edd9f88c",
+            "page": 7,
+            "rerank_score": 0.0007
+          },
+          {
+            "chunk_id": "f3225c92d3723dc8",
+            "page": 2,
+            "rerank_score": 0.0007
+          },
+          {
+            "chunk_id": "695c621047bee6e6",
+            "page": 5,
+            "rerank_score": 0.0006
+          },
+          {
+            "chunk_id": "f98c2e7f65503330",
+            "page": 5,
+            "rerank_score": 0.0006
+          },
+          {
+            "chunk_id": "c87e3b75d926cb4e",
+            "page": 5,
+            "rerank_score": 0.0004
+          },
+          {
+            "chunk_id": "85c85e63f8aceb8d",
+            "page": 7,
+            "rerank_score": 0.0004
+          },
+          {
+            "chunk_id": "e77084d5fcc12f42",
+            "page": 6,
+            "rerank_score": 0.0003
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "04f4ff9a626cbef5",
+              "5e6b7d305b7d0861",
+              "761dbb1c7d990cec",
+              "f62d1af39f4eaa0b"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          },
+          {
+            "chunk_ids": [
+              "c842c5c3ff118e9d",
+              "423abca20860947d",
+              "fd7d8b6b4c8c1d75",
+              "6333db4cc848e22a"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
       }
     },
-    "augusto-cury": {
-      "candidate_name": "Escritor Augusto Cury",
-      "party": "SOLIDARIEDADE",
+    "samara-martins": {
+      "candidate_name": "Samara Martins",
+      "party": "UP",
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "samara-martins",
+          "text": "Samara Martins propõe reestatização das Empresas Estratégicas: Estatização imediata da Eletrobras, da Petrobrás (com controle 100% estatal e integração das refinarias), da Vale, das malhas ferroviárias, das companhias de saneamento e de telecomunicações.",
+          "citations": [
+            {
+              "chunk_id": "08edb89008fa84b5",
+              "literal_excerpt": "Reestatização das Empresas Estratégicas: Estatização imediata da Eletrobras, da Petrobrás (com controle 100% estatal e integração das refinarias), da Vale, das malhas ferroviárias, das companhias de saneamento e de telecomunicações"
+            }
+          ]
+        },
+        {
+          "candidate": "samara-martins",
+          "text": "Samara Martins propõe reestatização integral das unidades da CBTU (Companhia Brasileira de Trens Urbanos), reestatizando todas as linhas e empresas de metrôs e trens privatizadas.",
+          "citations": [
+            {
+              "chunk_id": "3a7d1cd25f3f1104",
+              "literal_excerpt": "Fortalecimento e reestatização integral das unidades da CBTU (Companhia Brasileira de Trens Urbanos), reestatizando todas as linhas e empresas de metrôs e trens privatizadas"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "08edb89008fa84b5",
+          "page": 60,
+          "end_page": 60,
+          "section": "**SOBERANIA NACIONAL E FIM DAS PRIVATIZAÇÕES** > FIM DA ESPOLIAÇÃO IMPERIALISTA SOBRE A ECONOMIA NACIONAL",
+          "text": "**• Reestatização das Empresas Estratégicas: Estatização imediata da Eletrobras, da Petrobrás (com controle 100% estatal e integração das refinarias), da Vale, das malhas ferroviárias, das companhias de saneamento e de telecomunicações;**\n\n**• Monopólio público em áreas estratégicas como geração de energia, mineração, produção e distribuição de combustíveis, indústria de defesa.**"
+        },
+        {
+          "chunk_id": "3a7d1cd25f3f1104",
+          "page": 51,
+          "end_page": 52,
+          "section": "**SEGURANÇA PÚBLICA, JUSTIÇA E DESMILITARIZAÇÃO** > DOS ESTATIZAÇÃO MEIOS DE TRANSPORTE COLETIVO",
+          "text": "DOS ESTATIZAÇÃO MEIOS DE TRANSPORTE COLETIVO\n**O povo brasileiro gasta, em média, 2 horas por dia no transporte coletivo. Nas grandes capitais, essa média pode chegar até 3 horas por dia. Isto acontece porque a burguesia brasileira e seus representantes no Estado decidiram que a prioridade nas cidades é em transporte individual por carro ou o transporte coletivo rodoviário.**\n\n**Os capitalistas impuseram seu controle sobre as empresas de ônibus em várias cidades e a cada ano se aliam a governos e prefeituras para impor ao povo aumentos abusivos na passagem. No Brasil, quem ganha salário mínimo gasta, em média, 18% da renda com o transporte público, segundo um estudo publicado pela UnB.**\n\n**Os monopólios privados do transporte coletivo impedem também qualquer expansão da rede de metrôs e trens no Brasil, e para isso conta com apoio dos governos de plantão. Para se ter uma ideia, segundo a ANPTrilhos, em 2023 foram construídos apenas**\n\n**4,1Km de novas linhas de metrô e trem urbano no Brasil inteiro.**\n\n**O governo federal também tem culpa no cartório: não só não combateu os barões do transporte, como também tem dado seguimento ao projeto de privatização das linhas de metrôs da CBTU em Recife e da Transurb em Porto Alegre.**\n\n**A única alternativa para superar esses problemas, portanto, é reverter completamente a atual tendência das políticas de transporte coletivo no país. Por isso defendemos:**\n\n**• Estatização das Empresas de Transporte Coletivo: Fim das concessões e dos cartéis privados de ônibus. Criação de empresas públicas municipais e estaduais para operar frotas estatizadas.**\n\n**• Passe Livre para Toda a População: O transporte deve ser tratado como direito fundamental constitucional, e não como negócio. Transição progressiva para a tarifa zero no transporte coletivo urbano e intermunicipal.**\n\n**• Fortalecimento e reestatização integral das unidades da CBTU (Companhia Brasileira de Trens Urbanos), reestatizando todas as linhas e empresas de metrôs e trens privatizadas**"
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.394
+    },
+    "wilson-grassi": {
+      "candidate_name": "Veterinário Wilson Grassi",
+      "party": "DEMOCRATA",
       "covered": false,
       "status": "no_verified_statements",
       "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
       "statements": [],
       "sources": [],
       "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 2
+        "unverified_citation": 1
+      },
+      "attempts": 2,
+      "best_rerank_score": 0.3437,
+      "diagnostics": {
+        "pool_size": 31,
+        "retrieved": [
+          {
+            "chunk_id": "d90cb87d45cb0713",
+            "page": 46,
+            "rerank_score": 0.3437
+          },
+          {
+            "chunk_id": "963ab04ca0f8e34c",
+            "page": 46,
+            "rerank_score": 0.286
+          },
+          {
+            "chunk_id": "2375e028f802d2c0",
+            "page": 48,
+            "rerank_score": 0.2852
+          },
+          {
+            "chunk_id": "2a3089c04aafbd1d",
+            "page": 57,
+            "rerank_score": 0.0527
+          },
+          {
+            "chunk_id": "a74a89566dc1f4c9",
+            "page": 47,
+            "rerank_score": 0.024
+          },
+          {
+            "chunk_id": "74322b754bd0602b",
+            "page": 35,
+            "rerank_score": 0.0123
+          },
+          {
+            "chunk_id": "509d2d3c23cab183",
+            "page": 42,
+            "rerank_score": 0.0047
+          },
+          {
+            "chunk_id": "be96d54c220ea5cb",
+            "page": 50,
+            "rerank_score": 0.0044
+          },
+          {
+            "chunk_id": "26072c4790f1a57e",
+            "page": 52,
+            "rerank_score": 0.0044
+          },
+          {
+            "chunk_id": "e567d73879800f57",
+            "page": 22,
+            "rerank_score": 0.0041
+          },
+          {
+            "chunk_id": "fbb9896f5140a88d",
+            "page": 19,
+            "rerank_score": 0.0036
+          },
+          {
+            "chunk_id": "ffe041ad80cf2559",
+            "page": 55,
+            "rerank_score": 0.0025
+          },
+          {
+            "chunk_id": "d8bcd377f5720e33",
+            "page": 8,
+            "rerank_score": 0.0021
+          },
+          {
+            "chunk_id": "1b3c91b908da27ee",
+            "page": 44,
+            "rerank_score": 0.0017
+          },
+          {
+            "chunk_id": "48009b7308a16e49",
+            "page": 17,
+            "rerank_score": 0.0016
+          },
+          {
+            "chunk_id": "a9548b4722e9e802",
+            "page": 14,
+            "rerank_score": 0.0015
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "d90cb87d45cb0713",
+              "963ab04ca0f8e34c",
+              "2375e028f802d2c0",
+              "2a3089c04aafbd1d"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {
+              "unverified_citation": 1
+            }
+          },
+          {
+            "chunk_ids": [
+              "be96d54c220ea5cb",
+              "e567d73879800f57",
+              "a74a89566dc1f4c9",
+              "509d2d3c23cab183"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
       }
+    },
+    "augusto-cury": {
+      "candidate_name": "Escritor Augusto Cury",
+      "party": "SOLIDARIEDADE",
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "augusto-cury",
+          "text": "Escritor Augusto Cury propõe um grande programa nacional de integração logística para reduzir o custo do transporte de cargas.",
+          "citations": [
+            {
+              "chunk_id": "0aa35f63733a2408",
+              "literal_excerpt": "Implantaremos um grande programa nacional de integração logística para reduzir o custo do transporte de cargas"
+            }
+          ]
+        },
+        {
+          "candidate": "augusto-cury",
+          "text": "Escritor Augusto Cury se compromete a ampliar as concessões e as parcerias público-privadas para acelerar obras e melhorar a qualidade dos serviços públicos.",
+          "citations": [
+            {
+              "chunk_id": "28cbbc874e22f23b",
+              "literal_excerpt": "ampliaremos as concessões e as parcerias público-privadas, sempre com regras claras, segurança jurídica e rigorosa fiscalização"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "0aa35f63733a2408",
+          "page": 50,
+          "end_page": 50,
+          "section": "**INTRODUÇÃO** > **b) Modernização da logística nacional**",
+          "text": "**b) Modernização da logística nacional**\nRodovias, ferrovias, hidrovias, portos e aeroportos formam a espinha dorsal da economia brasileira. Implantaremos um grande programa nacional de integração logística para reduzir o custo do transporte de cargas, aumentar a competitividade do agronegócio, da indústria e do comércio e conectar de forma eficiente todas as regiões do país.\n\nAlém dos transportes, enfrentaremos o gargalo da armazenagem, que hoje pressiona os preços de venda e gera perdas no escoamento das safras. Estimularemos, por meio de incentivos fiscais e parcerias, a construção e ampliação de armazéns, permitindo que o produtor e as agroindústrias possam armazenar suas safras e negociá-la no momento mais adequado."
+        },
+        {
+          "chunk_id": "28cbbc874e22f23b",
+          "page": 49,
+          "end_page": 50,
+          "section": "**INTRODUÇÃO** > **9. INFRAESTRUTURA PARA O DESENVOLVIMENTO**",
+          "text": "**9. INFRAESTRUTURA PARA O DESENVOLVIMENTO**\n**a) Ampliação das concessões e parcerias público-privadas**\n\nO Estado brasileiro não possui recursos suficientes para realizar sozinho todos os investimentos de que o país necessita. Por isso, ampliaremos as concessões e as parcerias público-privadas, sempre com regras claras, segurança jurídica e rigorosa fiscalização. O objetivo será acelerar obras, melhorar a qualidade dos serviços públicos, atrair investimentos nacionais e internacionais e reduzir o custo da infraestrutura para a sociedade."
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.7253
     }
   }
 }

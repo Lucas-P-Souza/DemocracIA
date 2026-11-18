@@ -2,12 +2,12 @@
   "theme": "economy_employment",
   "theme_name": "Economia e Emprego",
   "description": "Geração de empregos, crescimento econômico, controle da inflação, indústria, comércio, empreendedorismo e crédito.",
-  "generated_at": "2026-11-18T00:02:56",
+  "generated_at": "2026-11-19T00:04:00",
   "model": "qwen2.5:7b-instruct",
-  "prompt_version": "1.4.0",
-  "gate_threshold": 0.077,
+  "prompt_version": "2.1.0",
+  "gate_threshold": null,
   "index_fingerprint": "ea37da457b96",
-  "build_key": "1d7b879ac54d",
+  "build_key": "e46e9d44da17",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -18,56 +18,29 @@
       "statements": [
         {
           "candidate": "lula",
-          "text": "Lula propõe elevar a taxa de investimento da economia.",
+          "text": "Lula propõe aprimorar a política de comércio exterior para melhorar a inserção externa da economia brasileira, estimulando as exportações industriais e a presença em novos mercados.",
           "citations": [
             {
-              "chunk_id": "692f72b78be84c06",
-              "literal_excerpt": "vamos elevar a taxa de investimento da economia"
-            }
-          ]
-        },
-        {
-          "candidate": "lula",
-          "text": "Lula defende a redução sustentada das taxas de juros.",
-          "citations": [
-            {
-              "chunk_id": "692f72b78be84c06",
-              "literal_excerpt": "vamos criar as condições para uma redução sustentada das taxas de juros"
-            }
-          ]
-        },
-        {
-          "candidate": "lula",
-          "text": "Lula pretende aprimorar e fortalecer a neoindustrialização.",
-          "citations": [
-            {
-              "chunk_id": "656f55dd3f3c3a2e",
-              "literal_excerpt": "Vamos continuar integrando as políticas industrial, científica, tecnológica, de inovação e de comércio exterior"
+              "chunk_id": "fe4efa9a137dddda",
+              "literal_excerpt": "Melhorar a inserção externa da economia brasileira será decisivo para garantir escala e competitividade global. Para isso, vamos estimular as exportações industriais, ampliar a presença em novos mercados e tornar a pauta exportadora mais concentrada em produtos com maior valor agregado, e aprimorando continuamente os instrumentos de defesa comercial"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "692f72b78be84c06",
-          "page": 48,
-          "end_page": 49,
-          "section": "**Crescimento com Inclusão e Estabilidade**",
-          "text": "**Crescimento com Inclusão e Estabilidade**\nVamos assegurar que a política econômica siga promovendo o crescimento e que ele continue se traduzindo em melhoria real das condições de vida da população. É preciso sustentar esse crescimento, ano após ano, década após década.\n\nPara isso, vamos elevar a taxa de investimento da economia. Ampliar os investimentos em infraestrutura logística, para dar mais competitividade à produção nacional, e em infraestrutura social, para aprimorar os serviços e os cuidados básicos prestados à população. Também continuaremos a incentivar os investimentos privados na indústria, com foco em inovação e em setores portadores de futuro, para que o Brasil avance posições na corrida tecnológica global.\n\nAo investir em infraestrutura, indústria e crédito produtivo, o Estado induz o aumento da produtividade e o adensamento produtivo, contribuindo para o crescimento sustentável da economia, com postos de trabalho de qualidade.\n\nA taxa de juros é hoje o que a inflação foi no passado no Brasil: promove concentração de renda e desorganiza a nossa economia. Para impulsionar ainda mais os investimentos produtivos e o crescimento econômico de longo prazo, vamos criar as condições para uma redução sustentada das taxas de juros, com inflação controlada e assegurando uma política fiscal responsável. Para isso, manteremos o novo arcabouço fiscal, que controlou o crescimento das despesas sem prejudicar as políticas sociais e permitiu uma redução significativa do déficit primário.\n\nO resultado fiscal virá, como fizemos até aqui, da retomada do crescimento econômico, do controle do aumento do gasto primário, investindo na melhoria da eficiência e da qualidade do gasto público, da promoção de justiça tributária e do combate aos privilégios e às distorções.\n\nA inflação baixa e a estabilidade de preços são pressupostos fundamentais do nosso governo. Manteremos a inflação sob controle de forma duradoura e sustentável, garantindo que a renda real da população cresça acima do custo de vida."
-        },
-        {
-          "chunk_id": "656f55dd3f3c3a2e",
-          "page": 50,
-          "end_page": 50,
+          "chunk_id": "fe4efa9a137dddda",
+          "page": 52,
+          "end_page": 52,
           "section": "**Indústria ainda mais forte, inovadora e verde**",
-          "text": "**Indústria ainda mais forte, inovadora e verde**\nA retomada do crescimento industrial nesse mandato é resultado do enfrentamento do processo de desindustrialização por meio dos investimentos coordenados por uma nova, legítima e indispensável política industrial, a Nova Indústria Brasil (NIB). Somente em financiamentos por meio do Plano Mais Produção (P+P), a NIB terá disponibilizado R$ 860 bilhões entre 2023 e 2026.\n\nNo próximo ciclo governamental, nosso objetivo central será aprimorar e fortalecer a neoindustrialização, repensando o papel da indústria no Brasil a partir das prioridades da sociedade, de suas contribuições para a melhoria das condições de vida das pessoas, para a geração de empregos decentes e para a prosperidade econômica. O foco estratégico está na inovação, IA, minerais críticos e outros ativos capazes de colocar o Brasil de uma vez por todas como protagonista em áreas portadoras de futuro.\n\nVamos continuar integrando as políticas industrial, científica, tecnológica, de inovação e de comércio exterior, combinando cinco objetivos centrais: elevar a produtividade, agregar valor às cadeias produtivas, fortalecer a soberania tecnológica, gerar empregos qualificados e descarbonizar a economia.\n\nAlém disso, o aumento da capacidade inovativa e da produtividade industrial será fundamental para reduzir pressões inflacionárias e melhorar a inserção externa do Brasil por meio da diversificação de mercados.\n\nO governo seguirá fortalecendo e ampliando os investimentos em ciência, tecnologia e inovação, área fundamental para fomentar pesquisas que sustentam o desenvolvimento produtivo do país. Essa estratégia se apoia em uma rede articulada de instituições que financiam a inovação e a modernização produtiva; que sustentam o fomento direto à pesquisa e ao desenvolvimento tecnológico; que conectam a ciência ao agronegócio e à indústria, inovando a ampliando a produtividade; e que apoiam a capacitação e a competitividade de micro, pequenas e médias empresas; e que formam talentos e geram o conhecimento. É desse ecossistema que nascerão novas soluções, que permitirão ao Brasil competir em melhores condições.\n\nComeçamos a enfrentar o desafio da repatriação e fixação de talentos científicos,"
+          "text": "Nosso compromisso será ampliar a produção local em cadeias produtivas estratégicas e fortalecer a inserção do Brasil nas tecnologias da Indústria 4.0, internalizando tecnologias, verticalizando cadeias produtivas e promovendo um amplo processo de digitalização e renovação do maquinário industrial. Nesse esforço, priorizaremos o fortalecimento de setores de alta e média intensidade tecnológica.\n\nDesenvolveremos uma política específica para minerais críticos e terras raras, capaz de organizar suas cadeias produtivas, diferenciar seus usos tecnológicos e evitar a simples exportação de matérias-primas estratégicas. promoveremos uma estratégia regional de mapeamento, beneficiamento e agregação de valor, para inserir o país de forma soberana nas cadeias globais de valor desses recursos.\n\nA política de comércio exterior deve continuar alinhada aos objetivos das políticas industrial, tecnológica e de inovação. Melhorar a inserção externa da economia brasileira será decisivo para garantir escala e competitividade global. Para isso, vamos estimular as exportações industriais, ampliar a presença em novos mercados e tornar a pauta exportadora mais concentrada em produtos com maior valor agregado, e aprimorando continuamente os instrumentos de defesa comercial.\n\nSeguiremos transformando riquezas como a biodiversidade e a matriz energética limpa em vantagens competitivas duradouras, capazes de sustentar a reindustrialização, a inovação e a geração de empregos de qualidade.\n\nContinuaremos a transição justa para uma economia de baixo carbono com distribuição de renda e a justiça social, provando que desenvolvimento produtivo e responsabilidade ambiental caminham juntos."
         }
       ],
       "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+        "unverified_citation": 1
+      },
+      "attempts": 1,
+      "best_rerank_score": 0.285
     },
     "flavio-bolsonaro": {
       "candidate_name": "Flávio Bolsonaro",
@@ -78,29 +51,44 @@
       "statements": [
         {
           "candidate": "flavio-bolsonaro",
-          "text": "Flávio Bolsonaro defende apoiar o pequeno negócio com crédito e internacionalização via BNDES e Apex-Brasil.",
+          "text": "Flávio Bolsonaro se compromete a estabelecer parcerias internacionais para o desenvolvimento do Nordeste.",
           "citations": [
             {
-              "chunk_id": "0c850c82bb9453d4",
-              "literal_excerpt": "crédito para empreender e orientação, pela rede da CAIXA, e apoiar a internacionalização de pequenas e médias empresas via BNDES e Apex-Brasil"
+              "chunk_id": "2c6ffe1f04c3db58",
+              "literal_excerpt": "Desenvolver o Norte é provar que"
+            }
+          ]
+        },
+        {
+          "candidate": "flavio-bolsonaro",
+          "text": "Flávio Bolsonaro propõe retomar o cronograma de adesão à OCDE para integrar o Brasil ao mundo e atrair investimento.",
+          "citations": [
+            {
+              "chunk_id": "5c3265aa56bd2a8a",
+              "literal_excerpt": "retomar o cronograma interrompido de adesão à OCDE"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "0c850c82bb9453d4",
-          "page": 45,
-          "end_page": 46,
-          "section": "**BRASIL QUE PROSPERA** > **Negócio próprio**",
-          "text": "**Negócio próprio**\n_quem emprega a si mesmo tira o país das costas do Estado_\n\nMilhões de brasileiros não querem emprego: querem o próprio negócio. São eles que geram a maior parte das vagas de trabalho no país, e é a eles que o Estado mais atrapalha, com burocracia, imposto e falta de crédito. E muitos desses são jovens, que preferem empregar a si mesmos a esperar pela primeira vaga.\n\nPara quem está começando, vamos criar o **Minha Primeira Empresa** : **menos burocracia** para abrir e formalizar o negócio, **capacitação e orientação pelo Sistema S** , para que o empreendedor aprenda a gerir o que criou, e uma **esteira de crédito e serviços da CAIXA ao seu alcance** , que o acompanhe do primeiro balcão ao primeiro faturamento.\n\nVamos **apoiar o pequeno negócio** com **crédito para empreender** e orientação, pela rede da CAIXA, e apoiar a **internacionalização de pequenas**\n\n**e médias empresas via BNDES e Apex-Brasil** , para que o produto brasileiro chegue mais longe. Somado à redução de tributos sobre a produção que este plano defende e ao Brasil sem Fila, que corta a burocracia de abrir e tocar uma empresa, o recado é um só: quem quer empreender vai encontrar no Estado um parceiro, não um obstáculo."
+          "chunk_id": "2c6ffe1f04c3db58",
+          "page": 61,
+          "end_page": 61,
+          "section": "**BRASIL QUE CRESCE** > **Desenvolvimento regional: reduzir a distância entre as regiões**",
+          "text": "**tecnologia** . Tem as terras raras, matéria-prima sem a qual não existe a economia do século 21. O Nordeste tem tudo para oferecer ao nordestino a chance de prosperar na sua própria terra, atraindo investimento, talento e oportunidade.\n\nO **Norte** guarda o maior patrimônio natural do país, e seu futuro está em **transformar a floresta preservada em riqueza** . A **bioeconomia** é o caminho: gerar renda a partir da floresta em pé, com biotecnologia, fármacos, cosméticos e novos materiais a partir da biodiversidade, o manejo sustentável e a agregação de valor ao que a Amazônia produz, em vez de derrubá-la. Esse desenvolvimento respeita quem vive na região: os povos indígenas e as comunidades quilombolas terão autonomia para decidir sobre as atividades produtivas em suas terras, e o morador da floresta, o ribeirinho e o extrativista serão tratados como parceiros do desenvolvimento, não como obstáculo. A proteção da Amazônia contra o crime e a presença soberana do Estado, são detalhados no bloco sobre meio ambiente. **Desenvolver o Norte é provar que**"
+        },
+        {
+          "chunk_id": "5c3265aa56bd2a8a",
+          "page": 62,
+          "end_page": 63,
+          "section": "**BRASIL QUE CRESCE** > **Brasil no mundo**",
+          "text": "**Brasil no mundo**\n_país integrado ao mundo é país que atrai investimento e emprego_\n\nUm país que produz precisa vender ao mundo e atrair quem queira investir aqui, sem se tornar refém de ninguém. Nosso projeto equilibra a **abertura comercial** com o papel do Estado de **evitar a dependência excessiva em áreas críticas** , como as cadeias de suprimentos e de tecnologia. É uma diplomacia que reconhece o peso de atores que vão além dos Estados, e que trabalha para **aprofundar a inserção do Brasil junto aos principais polos econômicos e tecnológicos do mundo** e para **avançar em acordos que ampliem mercados e reduzam vulnerabilidades** .\n\nO passo mais urgente é **retomar o cronograma interrompido de adesão à OCDE** , incluindo o **fim gradual do IOF sobre o câmbio** , que é condição obrigatória do processo. A adesão à OCDE é mais do que um selo: ela exige **convergência das nossas normas aos padrões internacionais** , melhora a **governança das empresas estatais** , reduz a corrupção e integra o Brasil às melhores práticas globais. Retomar esse referencial permitirá, inclusive, **superar a relativização da Lei das Estatais** conduzida em 2023 por decisão judicial, devolvendo segurança e previsibilidade a quem investe. E vamos nos preparar para uma **abertura comercial** que dê ao setor produtivo acesso a **bens de capital, tecnologia e insumos importados** , num ambiente de concorrência que reduz preços e melhora a oferta ao consumidor.\n\nVamos executar um **plano nacional de integração às cadeias globais de valor** , com apoio real para o setor produtivo ganhar produtividade, tendo como prioridade a **agroindústria avançada, os minerais críticos, a saúde e a economia digital** , e apoiar a **internacionalização das pequenas e médias empresas via BNDES e Apex-Brasil** , para que o produto brasileiro chegue mais longe. Nossa **energia limpa e a sustentabilidade** são vantagens competitivas que sustentam essa projeção: nossa meta para 2030 é posicionar"
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 1,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.473
     },
     "zema": {
       "candidate_name": "Romeu Zema",
@@ -111,81 +99,149 @@
       "statements": [
         {
           "candidate": "zema",
-          "text": "Romeu Zema propõe reformar a tributação das empresas, reduzindo impostos e eliminando burocracia.",
+          "text": "Romeu Zema propõe modernizar as regras trabalhistas para reduzir o custo de contratar e facilitar a formalização de empregos.",
           "citations": [
             {
-              "chunk_id": "a9519e939a53ab27",
-              "literal_excerpt": "Reformar a tributação das empresas, em especial os impostos diretos como o IRPJ, partindo do princípio de que é o Estado, e não o contribuinte, que deve calcular o imposto, com a Receita apurando o valor automaticamente a partir da nota fiscal eletrônica e eliminando anexos, faixas e obrigações acessórias, para que o empreendedor troque tempo e dinheiro gastos com burocracia por investimento, crescimento e geração de empregos"
-            }
-          ]
-        },
-        {
-          "candidate": "zema",
-          "text": "Romeu Zema defende a facilitação da abertura, operação e fechamento de empresas, incentivando a Lei de Liberdade Econômica.",
-          "citations": [
-            {
-              "chunk_id": "a9519e939a53ab27",
-              "literal_excerpt": "Promover o diálogo com o setor produtivo por meio de mesas executivas com vários atores nas principais cadeias de suprimentos para eliminar todas as barreiras no Brasil e avançar com a integração dos municípios brasileiros à REDESIM, além de incentivar que todos os estados e municípios regulamentem a Lei de Liberdade Econômica, nos moldes da Lei Federal"
+              "chunk_id": "f425401e58f02f55",
+              "literal_excerpt": "Preparar o Brasil para o trabalho no século XXI exige reconhecer essa transformação, modernizar as regras trabalhistas, reduzir o custo de contratar e construir um sistema que combine liberdade econômica, proteção social e mais oportunidades para quem quer produzir e prosperar"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "a9519e939a53ab27",
-          "page": 19,
-          "end_page": 19,
-          "section": "**_ROMEU ZEMA_** > DESENVOLVIMENTO ECONÔMICO > **Reduzir os impostos dos empréstimos:** > AJUDAR AS FAMÍLIAS ENDIVIDADAS A SAIR DO ENDIVIDAMENTO",
-          "text": "Reformar a tributação das empresas, em especial os impostos diretos como o IRPJ, partindo do princípio de que é o Estado, e não o contribuinte, que deve calcular o imposto, com a Receita apurando o valor automaticamente a partir da nota fiscal eletrônica e eliminando anexos, faixas e obrigações acessórias, para que o empreendedor troque tempo e dinheiro gastos com burocracia por investimento, crescimento e geração de empregos.\n\n**Facilitar a abertura, operação e o fechamento de empresas:**\n\nPromover o diálogo com o setor produtivo por meio de mesas executivas com vários atores nas principais cadeias de suprimentos para eliminar todas as barreiras no Brasil e avançar com a integração dos municípios brasileiros à REDESIM, além de incentivar que todos os estados e municípios regulamentem a Lei de Liberdade Econômica, nos moldes da Lei Federal."
+          "chunk_id": "f425401e58f02f55",
+          "page": 23,
+          "end_page": 23,
+          "section": "**_ROMEU ZEMA_** > TRABALHO E EMPREGO",
+          "text": "TRABALHO E EMPREGO\nA força de trabalho é o maior ativo de uma nação. O Brasil, porém, ainda não conseguiu transformar seu potencial humano em produtividade e prosperidade. Apesar do avanço da escolaridade nas últimas décadas, a mão de obra brasileira segue com baixa qualificação técnica e distante das exigências da economia moderna.\n\nA realidade do mundo do trabalho mudou: no trimestre encerrado em janeiro de 2026, o país tinha 38,5 milhões de trabalhadores informais, o equivalente a 37,5% da população ocupada fora da CLT. Além disso, cerca de 1,7 milhão de pessoas estavam trabalhando por meio de plataformas digitais em 2024. Ao mesmo tempo, a busca por flexibilidade e autonomia ganhou peso entre os brasileiros: 83% consideram a flexibilidade de horário uma prioridade ao escolher um emprego.\n\nTudo isso mostra que o modelo tradicional já não responde às necessidades de quem quer trabalhar, ganhar mais e organizar melhor a própria vida. O problema é que as regras trabalhistas continuam no século passado, impõem uma dinâmica de trabalho rígida, e encarecem a contratação, o que dificulta a formalização e deixa milhões de trabalhadores em um limbo entre a proteção insuficiente e a burocracia excessiva.\n\nPreparar o Brasil para o trabalho no século XXI exige reconhecer essa transformação, modernizar as regras trabalhistas, reduzir o custo de contratar e construir um sistema que combine liberdade econômica, proteção social e mais oportunidades para quem quer produzir e prosperar. Por isso, propomos enfrentar esses desafios em quatro eixos principais:"
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.6741
     },
     "ronaldo-caiado": {
       "candidate_name": "Ronaldo Caiado",
       "party": "PSD",
-      "covered": true,
-      "status": "covered",
-      "status_message": null,
-      "statements": [
-        {
-          "candidate": "ronaldo-caiado",
-          "text": "Ronaldo Caiado propõe investir produtivamente para gerar empregos de qualidade e elevar a renda das famílias.",
-          "citations": [
-            {
-              "chunk_id": "8dca4c1ebfac1487",
-              "literal_excerpt": "O Brasil precisa voltar a crescer de forma sustentada, gerar empregos de qualidade, elevar a renda das famílias e reduzir dependências externas"
-            }
-          ]
-        },
-        {
-          "candidate": "ronaldo-caiado",
-          "text": "Ronaldo Caiado defende uma política industrial permanente de Estado, integrada à estabilidade macroeconômica e ao protagonismo da iniciativa privada.",
-          "citations": [
-            {
-              "chunk_id": "8dca4c1ebfac1487",
-              "literal_excerpt": "A política industrial será uma política permanente de Estado, integrada à estabilidade macroeconômica, ao equilíbrio fiscal e ao protagonismo da iniciativa privada"
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "8dca4c1ebfac1487",
-          "page": 42,
-          "end_page": 42,
-          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Sumário executivo**",
-          "text": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS**\n**Sumário executivo**\nO Brasil precisa voltar a crescer de forma sustentada, gerar empregos de qualidade, elevar a renda das famílias e reduzir dependências externas. O investimento produtivo será o principal motor de uma economia moderna, inovadora, sustentável e competitiva.\n\nA política industrial será uma política permanente de Estado, integrada à estabilidade macroeconômica, ao equilíbrio fiscal e ao protagonismo da iniciativa privada. O governo coordenará crédito, inovação, formação, energia, compras públicas e comércio exterior, com prioridades transparentes, contrapartidas verificáveis e avaliação de resultados."
-        }
-      ],
+      "covered": false,
+      "status": "no_verified_statements",
+      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
+      "statements": [],
+      "sources": [],
       "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
+        "unverified_citation": 1
+      },
+      "attempts": 2,
+      "best_rerank_score": 0.6305,
+      "diagnostics": {
+        "pool_size": 50,
+        "retrieved": [
+          {
+            "chunk_id": "27eef3327c0b1b92",
+            "page": 53,
+            "rerank_score": 0.6305
+          },
+          {
+            "chunk_id": "592db5f13289c78b",
+            "page": 53,
+            "rerank_score": 0.5253
+          },
+          {
+            "chunk_id": "0dfc066895a72237",
+            "page": 14,
+            "rerank_score": 0.122
+          },
+          {
+            "chunk_id": "8dca4c1ebfac1487",
+            "page": 42,
+            "rerank_score": 0.0915
+          },
+          {
+            "chunk_id": "f7e649b124257624",
+            "page": 22,
+            "rerank_score": 0.0809
+          },
+          {
+            "chunk_id": "af867e43b3e7660b",
+            "page": 15,
+            "rerank_score": 0.0789
+          },
+          {
+            "chunk_id": "6aede3a93aebfa68",
+            "page": 45,
+            "rerank_score": 0.0516
+          },
+          {
+            "chunk_id": "26457008d60192ee",
+            "page": 14,
+            "rerank_score": 0.0448
+          },
+          {
+            "chunk_id": "be67071b067d8d16",
+            "page": 42,
+            "rerank_score": 0.0397
+          },
+          {
+            "chunk_id": "31c0ce90bbcd2e25",
+            "page": 54,
+            "rerank_score": 0.039
+          },
+          {
+            "chunk_id": "e23f4fd730fb8bba",
+            "page": 69,
+            "rerank_score": 0.0344
+          },
+          {
+            "chunk_id": "4fab49da63ce6011",
+            "page": 54,
+            "rerank_score": 0.0257
+          },
+          {
+            "chunk_id": "cb2fc29e51abbf7e",
+            "page": 65,
+            "rerank_score": 0.025
+          },
+          {
+            "chunk_id": "33d21af5b7e84813",
+            "page": 13,
+            "rerank_score": 0.0233
+          },
+          {
+            "chunk_id": "a51fc10fbf9558c5",
+            "page": 42,
+            "rerank_score": 0.0222
+          },
+          {
+            "chunk_id": "b120a5f89ef0f6ad",
+            "page": 15,
+            "rerank_score": 0.0213
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "27eef3327c0b1b92",
+              "592db5f13289c78b",
+              "0dfc066895a72237",
+              "8dca4c1ebfac1487"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          },
+          {
+            "chunk_ids": [
+              "f7e649b124257624",
+              "af867e43b3e7660b",
+              "6aede3a93aebfa68",
+              "26457008d60192ee"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {
+              "unverified_citation": 1
+            }
+          }
+        ]
       }
     },
     "renan-santos": {
@@ -197,59 +253,103 @@
       "statements": [
         {
           "candidate": "renan-santos",
-          "text": "Renan Santos propõe a criação de Zonas Econômicas Especiais (ZEEs) para estimular a indústria e o comércio.",
+          "text": "Renan Santos propõe se comprometer a estabelecer marcos legais e regulatórios permanentes para atrair investimentos em verticalização da cadeia de terras raras.",
           "citations": [
             {
-              "chunk_id": "0d8e2ebb3b0ce9a8",
-              "literal_excerpt": "Zonas Econômicas Especiais (ZEEs) como instrumento estratégico de transformação industrial e desenvolvimento econômico brasileiro"
-            }
-          ]
-        },
-        {
-          "candidate": "renan-santos",
-          "text": "Renan Santos defende a criação de polos industriais no Nordeste para promover o desenvolvimento econômico regional.",
-          "citations": [
-            {
-              "chunk_id": "0d8e2ebb3b0ce9a8",
-              "literal_excerpt": "Pecém (Ceará) e Araripe (Pernambuco), polo interestadual especializado em aço de baixo carbono, na cadeia do gesso do Araripe e em fertilizantes"
+              "chunk_id": "6c55e7326c63aca0",
+              "literal_excerpt": "falta de marcos legais e regulatórios permanentes que estabeleçam previsibilidade suficiente para atrair investimentos de grande envergadura em verticalização da cadeia"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "0d8e2ebb3b0ce9a8",
-          "page": 35,
-          "end_page": 36,
-          "section": "**REFORMAS DE BASE** > **PAÍS DO FUTURO** > **PROPOSTAS E SOLUÇÕES DA MISSÃO**",
-          "text": "**PROPOSTAS E SOLUÇÕES DA MISSÃO**\nO objetivo do presente capítulo é propor a criação de Zonas Econômicas Especiais (ZEEs) como instrumento estratégico de transformação industrial e desenvolvimento econômico brasileiro. A solução central integra três pilares complementares:\n\n- estímulos fiscais por meio de suspensão de direitos aduaneiros e de regime específico de IBS/CBS para a zona (LC 214/2025);\n\n- redução radical da burocracia mediante agências administrativas ágeis (one-stop shops) com aprovação de licenças em até 15 dias;\n\n- infraestrutura de classe mundial dedicada, incluindo energia, conectividade 5G/6G e logística portuária otimizada. O modelo baseia-se em exemplos internacionais bem-sucedidos como Shannon (Irlanda) e Shenzhen (China), adaptados à realidade institucional brasileira.\n\n- Para o desenvolvimento do Nordeste, o documento especifica três polos industriais iniciais com vocações complementares:\n\n- Polo Industrial de Suape (Pernambuco), focado em hidrogênio verde e petroquímica, com suprimento de gás natural pela Copergás;\n\n- Pecém (Ceará) e Araripe (Pernambuco), polo interestadual especializado em aço de baixo carbono, na cadeia do gesso do Araripe e em fertilizantes;\n\n- Aratu-Camaçari (Bahia) direcionado à mobilidade elétrica, baterias e semicondutores.\n\nA governança desses polos opera por meio de Parcerias Público-Privadas (Lei 11.079/2004) e, quando cruzar fronteiras estaduais, de Consórcios Públicos (Lei 11.107/2005), com previsão de expansão para outros estados. Essa estrutura combina eficiência privada com transparência pública, criando ambiente favorável ao investimento de longo prazo.\n\nEm nosso plano de governo também propomos soluções inovadoras para desafios urbanos estruturais. A estratégia de ZEEs para Reurbanização e Desfavelização combate simultaneamente o déficit habitacional de cerca de cerca de 6 milhões de unidades e a informalidade habitacional e do trabalho por meio de:\n\n- desenvolvimento vertical de uso misto;\n\n- integração vertical de cadeias produtivas locais;\n\n- governança articulada com segurança integrada;\n\n- fundos de retenção de riqueza nas comunidades."
+          "chunk_id": "6c55e7326c63aca0",
+          "page": 38,
+          "end_page": 38,
+          "section": "**REFORMAS DE BASE** > **PAÍS DO FUTURO** > **O PROBLEMA**",
+          "text": "O Brasil, ao manter-se como mero exportador de matéria-prima, coloca sua segurança nacional nas mãos de um poder antagônico, expondo-se a riscos de embargo, bloqueio de suprimentos ou retaliação econômica em contextos de conflito geopolítico. Por isso, a soberania brasileira em terras raras é uma questão fundamental de Estado: o direito de determinação própria em questões de defesa, energia e tecnologia. Identificam-se, portanto, os seguintes desafios críticos:\n\n- **1** falta de marcos legais e regulatórios permanentes que estabeleçam previsibilidade suficiente para atrair investimentos de grande envergadura em verticalização da cadeia;\n\n- **2** _inexistência de mecanismos de financiamento estatal robusto e dedicado,_ com dependência crônica de capital privado que foge sistematicamente do setor;\n\n- **3** ausência de parcerias estratégicas estruturadas com potências tecnológicas (Estados Unidos, União Europeia, Japão) capazes de transferir conhecimento e integrar o Brasil em cadeias de suprimento de defesa e tecnologia avançada;\n\n- **4** isolamento diplomático em foros multilaterais sobre segurança de minerais críticos, deixando o Brasil fora das discussões que moldam a geopolítica mineral global;\n\n- **5** _fragilidade institucional frente a ciclos políticos domésticos, que impedem a consolidação de agendas de longo prazo e deixam projetos estratégicos vulneráveis a descontinuidades administrativas._\n\nComplementarmente, identificam-se questões de governança e risco geopolítico que demandam resposta política integrada:\n\n- incapacidade de negociação geopolítica decorrente da fraqueza estrutural do Brasil como ator isolado, impedindo-o de exercer poder de barganha proporcional às suas reservas minerais;\n\n- risco de retaliação econômica coordenada por atores como China, que pode responder a iniciativas brasileiras de verticalização com dumping de preços, bloqueios de mercado ou embargo de tecnologias;\n\n- deficiência de inteligência estratégica e planejamento de longo prazo sobre cenários de conflito geopolítico envolvendo minerais críticos;\n\n- ausência de uma visão integrada que articule terras raras com soberania tecnológica, segurança de defesa e autonomia energética;"
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.6144
     },
     "pablo-marcal": {
       "candidate_name": "Pablo Marçal",
       "party": "PRTB",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "pablo-marcal",
+          "text": "Pablo Marçal propõe lançar o Programa Nacional de Bioeconomia para geração de renda.",
+          "citations": [
+            {
+              "chunk_id": "10a113b8d5287544",
+              "literal_excerpt": "Lançar o Programa Nacional de Bioeconomia para geração de renda"
+            }
+          ]
+        },
+        {
+          "candidate": "pablo-marcal",
+          "text": "Pablo Marçal se compromete a implementar políticas de combate ao comércio ilegal e proteção ao direito dos animais.",
+          "citations": [
+            {
+              "chunk_id": "10a113b8d5287544",
+              "literal_excerpt": "Implementar políticas de combate ao comércio ilegal e proteção ao direito dos animais"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "10a113b8d5287544",
+          "page": 21,
+          "end_page": 23,
+          "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES** > **MISSÃO 3:** Reconstruir o governo brasileiro > **Meio Ambiente**",
+          "text": "**Meio Ambiente**\nLançar o Programa Nacional de Bioeconomia para geração de renda\n\nImplantar programa nacional de recuperação de áreas degradadas e recomposição de nascentes estratégicas para segurança hídrica\n\nRegulamentar e consolidar o mercado brasileiro de carbono, atraindo investimentos privados para conservação ambiental e desenvolvimento sustentável\n\nCombater o desmatamento ilegal Criar política que remunere os serviços ambientais prestados pelas florestas em pé\n\nImplementar políticas de combate ao comércio ilegal e proteção ao direito dos animais\n\n**MISSÃO 4:** Preparar o Brasil para o século XXI\n\n**Objetivo:** Transformar tecnologia em soberania **Estratégia:** Posicionar o Brasil entre as nações líderes da nova economia digital\n\n**Virtualização Conectividade Pesquisa e Desenvolvimento Sistema S** Digitalizar a relação cidadãoDisponibilizar Internet de alta Incentivar inovação aplicada a Reorientar formação profissional Estado velocidade para todos indústria Reorientação para a indústria do Cobertura 5G em todos os futuro **Inteligência Artificial** municípios **Cibersegurança** Internet em 100% das escolas públicas **Programa V.E.T.** Lançar a Estratégia Nacional de IA Proteger infraestrutura nacional Programa Amazônia Conectada Laboratório Nacional de IA Comando Nacional de Defesa Lançar estratégia de Vocação, **Universidade Federal Digital** Incentivar parcerias com centros Digital Educação e Treinamento globais de IA Mapeamento técnico de talentos Criar o Laboratório Nacional de IA Promover capacitação em escala **Datacenters** para direcionamento de capital humano nacional IA aplicada ao SUS Graduação tecnológica online Política de atração de **Tech Gamer** IA aplicada à educação pública nacional investimentos globais Certificações profissionais rápidas IA para na vida das favelas Regime tributário competitivo Plataforma de educação Incentivo e condições tecnológicas continuada Energia dedicada para grandes para a produção de jogos digitais datacenters Desenvolvimento de polo nacional Política nacional de computação de produção de games em nuvem\n\n**MISSÃO 5:** Modernizar os fundamentos produtivos brasileiros\n\n**Objetivo:** Reposicionar o Brasil entre as nações mais influentes do mundo **Estratégia:** Recuperar a competitividade nacional e aumentar a produtividade"
+        }
+      ],
+      "discard_reasons": {
+        "unverified_citation": 1
+      },
+      "attempts": 2,
+      "best_rerank_score": 0.1573
     },
     "leonardo-avalanche": {
       "candidate_name": "Leonardo Avalanche",
       "party": "PRTB",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "leonardo-avalanche",
+          "text": "Leonardo Avalanche propõe investimento pesado em fábricas nacionais de fertilizantes e insumos agrícolas, aproveitando as reservas minerais brasileiras.",
+          "citations": [
+            {
+              "chunk_id": "3d2be5f9cabaf7c7",
+              "literal_excerpt": "investimento pesado em fábricas nacionais de fertilizantes e insumos agrícolas , aproveitando as reservas minerais brasileiras"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "3d2be5f9cabaf7c7",
+          "page": 24,
+          "end_page": 24,
+          "section": "**IPVA de R$ 50 por Mês** > **O Brasil do Agro: Fertilizantes e Insumos Nacionais**",
+          "text": "**O Brasil do Agro: Fertilizantes e Insumos Nacionais**\n_O governo do agro: um plano real pra tirar o produtor rural da pior crise financeira das últimas décadas_\n\n**O governo do agro, com olhos pra quem produz — porque o agro é quem move o Brasil, e um plano real pra tirar o produtor rural da pior crise financeira das últimas décadas.**\n\nO Brasil é celeiro do mundo, mas depende de fertilizante importado pra produzir sua própria comida. Isso encarece tudo — do produtor até o preço no supermercado — e deixa o agronegócio brasileiro **vulnerável a qualquer crise internacional** .\n\n**Na prática:** investimento pesado em **fábricas nacionais de fertilizantes e insumos agrícolas** , aproveitando as reservas minerais brasileiras.\n\n**O governo do agro:** o agro é quem move o Brasil, e por isso o agronegócio não vai ser só uma pauta a mais no nosso governo, vai ser prioridade de verdade — com um presidente que vem de Goiás, um dos estados que mais move o agro brasileiro, e entende o campo na prática. Porque hoje o produtor rural brasileiro está sofrendo como poucas vezes na história. Em estados como o Rio Grande do Sul, o produtor enfrenta uma tempestade perfeita: juro alto, crédito caro, clima instável e um cenário em que, muitas vezes, o custo pra produzir e escoar a safra fica maior do que o valor de venda do produto. Tem produtor que precisou jogar fora colheita inteira porque não compensava colher, transportar e vender. **A dívida do campo gaúcho já soma dezenas de bilhões de reais** , e o desespero chegou a um ponto em que representantes do setor foram ao Congresso alertar sobre casos de produtores tirando a própria vida por não aguentarem mais o peso dessa dívida. Isso é uma tragédia que nosso governo não vai ignorar."
+        }
+      ],
+      "discard_reasons": {
+        "unverified_citation": 1
+      },
+      "attempts": 1,
+      "best_rerank_score": 0.5164
     },
     "clariana-barao": {
       "candidate_name": "Clariana Barão",
@@ -260,21 +360,21 @@
       "statements": [
         {
           "candidate": "clariana-barao",
-          "text": "Clariana Barão propõe empreendedorismo e acesso a crédito responsável.",
+          "text": "Clariana Barão propõe qualificação e reinserção profissional para mulheres.",
           "citations": [
             {
               "chunk_id": "10b8be2f9869f5ef",
-              "literal_excerpt": "Empreendedorismo e acesso a crédito responsável"
+              "literal_excerpt": "Qualificação e reinserção profissional"
             }
           ]
         },
         {
           "candidate": "clariana-barao",
-          "text": "Clariana Barão propõe capacitação gerencial e digital para pequenos negócios.",
+          "text": "Clariana Barão se compromete a simplificar regulatórias e digitalizar o processo de abertura de empresas.",
           "citations": [
             {
-              "chunk_id": "dd1bb301f00fb6d6",
-              "literal_excerpt": "Capacitação gerencial e digital"
+              "chunk_id": "fbfc1f629738a05e",
+              "literal_excerpt": "Digitalização e abertura rápida de empresas"
             }
           ]
         }
@@ -288,28 +388,57 @@
           "text": "**1.3 Autonomia econômica das mulheres**\n- Qualificação e reinserção profissional\n\n- Empreendedorismo e acesso a crédito responsável\n\n- Rede de cuidado para ampliar participação no trabalho\n\nIndicadores sugeridos: taxa de participação feminina; formalização; renda média; sobrevivência de negócios liderados por mulheres."
         },
         {
-          "chunk_id": "dd1bb301f00fb6d6",
+          "chunk_id": "fbfc1f629738a05e",
           "page": 5,
           "end_page": 5,
-          "section": "**PLANO DE GOVERNO** > **2. Economia - prosperidade que protege** > **2.2 Pequenos negócios e empreendedorismo**",
-          "text": "**2.2 Pequenos negócios e empreendedorismo**\n- Crédito produtivo e garantias\n\n- Capacitação gerencial e digital\n\n- Compras públicas acessíveis a pequenos negócios\n\nIndicadores sugeridos: acesso a crédito; inadimplência; sobrevivência empresarial; participação de MPEs em compras públicas."
+          "section": "**PLANO DE GOVERNO** > **2. Economia - prosperidade que protege** > **2.1 Ambiente de negócios simples e previsível**",
+          "text": "**2. Economia - prosperidade que protege**\n**2.1 Ambiente de negócios simples e previsível**\n- Simplificação regulatória\n\n- Digitalização e abertura rápida de empresas\n\n- Segurança jurídica e avaliação de normas\n\nIndicadores sugeridos: tempo e custo para abrir empresa; estoque regulatório revisado; investimento privado; produtividade."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.0048
     },
     "edmilson-costa": {
       "candidate_name": "Edmilson Costa",
       "party": "PCB",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "edmilson-costa",
+          "text": "Edmilson Costa se compromete a revogar todas as contrarreformas neoliberais, como a previdenciária e a trabalhista, bem como o Arcabouço Fiscal, e revogar a autonomia do Banco Central.",
+          "citations": [
+            {
+              "chunk_id": "72446d0cb2452174",
+              "literal_excerpt": "Revogação de todas as contrarreformas neoliberais , como a previdenciária e a trabalhista e do Arcabouço Fiscal, bem como da autonomia do Banco Central"
+            }
+          ]
+        },
+        {
+          "candidate": "edmilson-costa",
+          "text": "Edmilson Costa propõe a reestruturação da dívida interna a partir da criação de uma Comissão Especial para analisar todo o processo de constituição da dívida, bem como suspensão do pagamento dos juros pelo período em estiver sendo realizada a investigação.",
+          "citations": [
+            {
+              "chunk_id": "72446d0cb2452174",
+              "literal_excerpt": "Revogação da Lei de Responsabilidade Fiscal. Restrição dos privilégios e vencimentos dos altos mandatários dos poderes civis e militares. Reestatização das empresas estratégicas, com a adoção de uma política de massivos investimentos públicos e ensino técnico de qualidade, visando a ampliação dos setores de tecnologia/informática e telecomunicações, com vistas à criação de empregos. Reestruturação da dívida interna a partir da criação de uma Comissão Especial para analisar todo o processo de constituição da dívida, bem como suspensão do pagamento dos juros pelo período em estiver sendo realizada a investigação"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "72446d0cb2452174",
+          "page": 13,
+          "end_page": 14,
+          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **16 – Uma política econômica anticapitalista**",
+          "text": "**16 – Uma política econômica anticapitalista**\n**Revogação de todas as contrarreformas neoliberais** , como a previdenciária e a trabalhista e do Arcabouço Fiscal, bem como da autonomia do Banco Central. Fim das terceirizações, das privatizações e de todas as flexibilizações legais e tributárias em favor dos grandes capitalistas. Revogação de todos os cortes orçamentários nos setores de interesse social. **Criação da Lei de Responsabilidade Social** , que assegure recursos para educação, saúde, saneamento, programas sociais e investimentos públicos. Revogação da Lei de Responsabilidade Fiscal. Restrição dos privilégios e vencimentos dos altos mandatários dos poderes civis e militares. Reestatização das empresas estratégicas, com a adoção de uma política de massivos investimentos públicos e ensino técnico de qualidade, visando a ampliação dos setores de tecnologia/informática e telecomunicações, com vistas à criação de empregos. Reestruturação da dívida interna a partir da criação de uma Comissão Especial para analisar todo o processo de constituição da dívida, bem como suspensão do pagamento dos juros pelo período em estiver sendo realizada a investigação. Recuperar as prerrogativas do BNDES como\n\ninstrumento financiador do governo e supridor das necessidades de liquidez da economia. **Reforma tributária** : redução da tributação sobre o consumo, com cobrança progressiva de impostos, de acordo com o rendimento de cada contribuinte, além da criação de um imposto especial sobre lucros e dividendos, grandes fortunas, transações financeiras e heranças."
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.2085
     },
     "hertz-dias": {
       "candidate_name": "Hertz Dias",
@@ -320,29 +449,27 @@
       "statements": [
         {
           "candidate": "hertz-dias",
-          "text": "Hertz Dias propõe um planejamento econômico que vincule produção e consumo, ampliando a base produtiva e reduzindo a jornada de trabalho.",
+          "text": "Hertz Dias propõe reestatizar as empresas estratégicas.",
           "citations": [
             {
-              "chunk_id": "8886a11e35762923",
-              "literal_excerpt": "planejamento econômico que articule produção e consumo, que direcione investimentos para setores capazes de ampliar a base produtiva e que converta ganhos tecnológicos e de produtividade em redução da jornada de trabalho"
+              "chunk_id": "3c9a3daecd5a25ce",
+              "literal_excerpt": "REESTATIZAÇÃO DAS EMPRESAS ESTRATÉGICAS: PELO CONTROLE SOCIAL DOS SETORES ESTRATÉGICOS"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "8886a11e35762923",
-          "page": 7,
-          "end_page": 7,
-          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Planejamento econômico e pleno emprego",
-          "text": "Planejamento econômico e pleno emprego\nNão é possível falar em pleno emprego e renda sem vinculá-los a um conjunto de profundas transformações. Emprego depende de um planejamento econômico que articule produção e consumo, que direcione investimentos para setores capazes de ampliar a base produtiva e que converta ganhos tecnológicos e de produtividade em redução da jornada de trabalho – e, por consequência, em ampliação do número de postos de trabalho.\n\nAo mesmo tempo, é necessário que a produção esteja voltada prioritariamente para o mercado interno, de modo que a produção crescente se vincule ao consumo também crescente dos trabalhadores, sem que um obstaculize o desenvolvimento do outro. Isso apenas é possível com planejamento econômico. Não o mercado que impulsiona de modo irracional a produção e a oferta, restringindo o poder de compra daqueles capazes de consumir essa produção agora alargada. Nem o intervencionismo Estatal via mercado, que procura alargar o consumo por meio de gastos estatais e tributação excessiva, restringindo a capacidade de produção de capitalistas dispersos e alheios a qualquer interesse nacional. O que é necessário é a vinculação da produção ao consumo, da produção de riqueza às necessidades dos trabalhadores e da população."
+          "chunk_id": "3c9a3daecd5a25ce",
+          "page": 26,
+          "end_page": 27,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > As medidas de um plano econômico dos trabalhadores",
+          "text": "As medidas de um plano econômico dos trabalhadores\nREESTATIZAÇÃO DAS EMPRESAS ESTRATÉGICAS: PELO CONTROLE SOCIAL DOS SETORES ESTRATÉGICOS\n\nExpropriação imediata (em grande parte dos casos, reversão de privatização) das grandes empresas privadas dos setores de mineração, petróleo, energia, siderurgia, celulose e das grandes comercializadoras e centralizadoras do agronegócio, incorporando seus ativos ao patrimônio público nacional.\n\nProibição da privatização de empresas estratégicas e reversão das privatizações realizadas nos setores considerados essenciais à soberania econômica, militar e social.\n\nPetrobras 100% estatal e sob controle dos trabalhadores já!\n\nDestinação prioritária dos excedentes dessas empresas à criação e expansão de setores de alta complexidade tecnológica, especialmente nos ramos de refino e de separação de alta pureza de terras raras e minerais críticos, máquinas e equipamentos associadas à estrutura produtiva nacional, infraestrutura digital, química fina e defesa.\n\nAs terras raras são nossas! Pela criação de uma empresa estatal de terras raras sob controle dos trabalhadores\n\nLimitação em 25% da distribuição de dividendos das grandes empresas privadas remanescentes, com reinvestimento obrigatório do excedente produtivo no território nacional.\n\nExpropriação integral da produção nacional de ouro e metais preciosos estratégicos, com incorporação automática às reservas cambiais públicas com vistas à redução da dependência das reservas em dólar e títulos estrangeiros, sejam eles originários, sejam de que país for.\n\nCriação de fundos públicos de investimento produtivo, abastecidos pelos excedentes das empresas expropriadas, e não por impostos, voltados à industrialização, inovação tecnológica e expansão da infraestrutura nacional organicamente associados a todas as universidades e institutos públicos de pesquisa e desenvolvimento.\n\nBancos públicos 100% estatais e reestruturados de modo a se adequarem a uma estratégia nacional de desenvolvimento.\n\nAo passo que essas medidas entrem em pauta, elas colocam diretamente o enfrentamento com os grandes grupos econômicos, o sistema financeiro e o imperialismo, que se apoiam justamente na apropriação desses excedentes."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.611
     },
     "rui-costa-pimenta": {
       "candidate_name": "Rui Costa Pimenta",
@@ -353,29 +480,37 @@
       "statements": [
         {
           "candidate": "rui-costa-pimenta",
-          "text": "Rui Costa Pimenta propõe a redução da jornada de trabalho para 35 horas semanais.",
+          "text": "Rui Costa Pimenta propõe imediata redução das taxas de juros.",
           "citations": [
             {
-              "chunk_id": "f3225c92d3723dc8",
-              "literal_excerpt": "Redução da jornada de trabalho para o máximo de 7 horas por dia, 5 dias por semana (35 horas semanais)"
+              "chunk_id": "c842c5c3ff118e9d",
+              "literal_excerpt": "Imediata redução das taxas de juros"
+            }
+          ]
+        },
+        {
+          "candidate": "rui-costa-pimenta",
+          "text": "Rui Costa Pimenta se compromete a estatizar o sistema financeiro, criando um banco estatal único sob o controle dos trabalhadores.",
+          "citations": [
+            {
+              "chunk_id": "c842c5c3ff118e9d",
+              "literal_excerpt": "Estatização do sistema financeiro; banco estatal único sob o controle dos trabalhadores"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "f3225c92d3723dc8",
-          "page": 2,
-          "end_page": 2,
-          "section": "**Por salário, trabalho e terra** > **02 Reduzir a jornada e acabar com o desemprego**",
-          "text": "**02 Reduzir a jornada e acabar com o desemprego**\nA burguesia tem criado mecanismos para que, diante do medo do desemprego, os trabalhadores aceitem a redução de qualquer garantia trabalhista que ainda lhes resta. Para acabar com o desemprego e gerar milhões de novos postos de trabalho, é preciso conquistar a redução da carga horária sem prejuízo dos salários.\n\n- Redução da jornada de trabalho para o máximo de 7 horas por dia, 5 dias por semana (35 horas semanais): trabalhar menos para que todos trabalhem\n\n- Proibição das demissões; ocupação e controle dos trabalhadores sobre as empresas que demitam ou ameacem fechar\n\n- Salário-desemprego igual ao último salário recebido para todos os trabalhadores demitidos\n\n- Proibição de despejos e cortes de serviços essenciais (como água, luz, gás etc.) para todos os desempregados\n\n- Passe livre nos transportes para desempregados e trabalhadores da economia informal."
+          "chunk_id": "c842c5c3ff118e9d",
+          "page": 6,
+          "end_page": 6,
+          "section": "**Por salário, trabalho e terra** > **11 Fim da ditadura dos bancos e da expropriação do povo**",
+          "text": "**11 Fim da ditadura dos bancos e da expropriação do povo**\nO Brasil tem os maiores juros reais do mundo. Os bancos roubam todos os dias o povo e ficam com quase 50% dos recursos arrecadados em impostos, que fazem falta para a saúde, educação, moradia etc. Culpa da fraudulenta dívida pública, que já foi paga várias vezes.\n\n- **Imediata redução das taxas de juros;**\n\n- Estatização do sistema financeiro; banco estatal único sob o controle dos trabalhadores\n\n- Fim da “independência” do Banco Central\n\n- Cancelamento das dívidas externa e interna com os bancos e grandes credores\n\n- Fim dos impostos sobre o consumo e os salários. Imposto somente sobre os ganhos dos capitalistas e grandes fortunas."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 1
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.3046
     },
     "samara-martins": {
       "candidate_name": "Samara Martins",
@@ -386,66 +521,60 @@
       "statements": [
         {
           "candidate": "samara-martins",
-          "text": "Samara Martins propõe planejamento da economia para atender às necessidades da população.",
+          "text": "Samara Martins propõe implementação do regime de 30 horas sem redução salarial (escala 4x3 ou turnos de 6 horas diárias).",
           "citations": [
             {
-              "chunk_id": "75394beaf27f5e3a",
-              "literal_excerpt": "Planificação da economia para atender às necessidades da população"
-            }
-          ]
-        },
-        {
-          "candidate": "samara-martins",
-          "text": "Samara Martins defende a reindustrialização e a criação de empregos públicos.",
-          "citations": [
-            {
-              "chunk_id": "aba827ca12e1de93",
-              "literal_excerpt": "programa de empregos públicos que uma reindustrialização"
-            }
-          ]
-        },
-        {
-          "candidate": "samara-martins",
-          "text": "Samara Martins propõe fiscalização e combate aos modos de trabalho análogos à escravidão.",
-          "citations": [
-            {
-              "chunk_id": "aba827ca12e1de93",
-              "literal_excerpt": "Fiscalização e combate aos modos de trabalho análogos à escravidão"
+              "chunk_id": "2dc780c4798a7c62",
+              "literal_excerpt": "Fim da Escala 6x1 e Redução da Jornada para 30 Horas Semanais: Implementação do regime de 30 horas sem redução salarial (escala 4x3 ou turnos de 6 horas diárias)"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "75394beaf27f5e3a",
-          "page": 56,
-          "end_page": 56,
-          "section": "**SOBERANIA NACIONAL E FIM DAS PRIVATIZAÇÕES** > CONTROLE SOCIAL DOS MONOPÓLIOS E CONSÓRCIOS CAPITALISTAS E DOS MEIOS DE PRODUÇÃO NOS SETORES ESTRATÉGICOS DA ECONOMIA",
-          "text": "**Elaborar um plano de utilização e adequação de fábricas fechadas ou falidas para gerenciamento cooperativo entre trabalhadores e em benefício da população;**\n\n**• Planificação da economia para atender às necessidades da população e acabar com as desigualdades regionais e sociais. Direcionar a produção para atividades que atendam prioritariamente às necessidades básicas da população;**\n\n**• Política econômica a serviço da população: utilizar todos os instrumentos de política e gestão econômica para garantir o controle e estabilidade de preços e o poder de compra do povo trabalhador;**\n\n**• Política Industrial Ativa e Direcionada a Setores Estratégicos: ações conjuntas e articuladas de financiamento, estímulo à realização de pesquisa e desenvolvimento e transferência de tecnologia para a integração de atividades e polos industriais às cadeias produtivas de maior valor agregado;**\n\n**• Estímulo à construção de redes de economia local e solidária: apoio à organização de feiras agroecológicas, de artesanato e de pequenos produtores locais de bens e serviços, de modo a favorecer a cultura de apoio mútuo e descentralizado dentro das comunidades/bairros;**"
-        },
-        {
-          "chunk_id": "aba827ca12e1de93",
-          "page": 11,
+          "chunk_id": "2dc780c4798a7c62",
+          "page": 10,
           "end_page": 11,
           "section": "F I M I M E D I A T O D A E S C A L A 4 X 3 D A E S C A L A 6 X 1 E ESTABELECIMENTO",
-          "text": "**Segundo o IBGE, 5,9 milhões de pessoas permanecem desempregadas no Brasil. Porém, este dado deve ser analisado junto ao número de trabalhadores informais que representam o maior contingente do país: quase 40 milhões (IBGE 2025).**\n\n**A maior parte destes informais vive sob o jugo da incerteza de sua sobrevivência no dia seguinte, buscando bicos para garantir sua sobrevivência. Vale ressaltar que o desemprego no Brasil não é consequência da falta de capacidade ou da vontade de trabalhar do nosso povo. Pelo contrário, é uma das armas para manter os salários de fome que se pagam atualmente.**\n\n**Por isso, queremos um grande**\n\n**programa de empregos públicos que uma reindustrialização, infraestrutura, habitação, saneamento, reprodução social e doméstica, ferrovias, transição energética, agricultura familiar, ciência e tecnologia:**\n\n**• Planejamento da produção orientado às necessidades sociais, especialmente em setores estratégicos da indústria com cadeias produtivas completas.**\n\n**• Realizar concursos públicos regulares, valorizar carreiras, garantir formação continuada e mesas permanentes de negociação, garantia da Data Base para os servidores públicos.**\n\n**• Fiscalização e combate aos modos de trabalho análogos à escravidão, com expropriação dos criminosos.**\n\n**• Regulamentar de forma imediata o trabalho em plataformas garantindo remuneração mínima, proteção previdenciária, transparência algorítmica, direito de organização e negociação coletiva. Fim da propriedade estrangeira sobre aplicativos, como ocorre com Uber e 99 atualmente.**\n\n**• Organizar empresas públicas e cooperativas de aplicativos sob controle das trabalhadoras e trabalhadores.**\n\n- **Garantia de trabalho no campo com reforma agrária e incentivo estatal à produção camponesa e construção de cooperativas.**"
+          "text": "**• Fim da Escala 6x1 e Redução da Jornada para 30 Horas Semanais: Implementação do regime de 30 horas sem redução salarial (escala 4x3 ou turnos de 6 horas diárias), permitindo a criação de múltiplos turnos nas indústrias e serviços para gerar novos postos formais de trabalho.**\n\nGARANTIA DE EMPREGO E TRABALHO OBRIGATÓRIOS PARA TODAS AS PESSOAS ADULTAS CAPAZES DE TRABALHAR; PROIBIÇÃO DO DA EXPLORAÇÃO T R A B A L H O I N F A N T I L\n\n**O sistema capitalista gera grandes massas de desempregados como resultado de sua contradição fundamental, que é a apropriação individual da riqueza frente à produção social pelas mãos da classe trabalhadora. A burguesia utiliza este fato como instrumento de rebaixamento dos salários, afinal de contas caso um trabalhador rejeite um baixo salário ou condições de contrato existirão outros que aceitem por necessidade urgente.**\n\n**Além disso, a burguesia busca valorizar seu capital em setores de bens ou serviços que possam utilizar os excedentes de pessoas sem trabalho para novas formas de empregálas sob condições precárias.**\n\n**Realizam um grande investimento em propaganda ideológica contra a Consolidação das Leis Trabalhistas (CLT), contra a Carteira de Trabalho**\n\n**e para difundir termos como “empreendedorismo”, buscando levar à ilusão de que trabalhadores e burgueses são a mesma coisa.**\n\n**As relações de trabalho constituídas pelas multinacionais de serviços por aplicativos (Uber, iFood,etc) demonstram o quanto a burguesia busca mecanismos que escondam a real origem da riqueza produzida na sociedade, ao mesmo tempo que lançam mão de práticas super exploratórias para garantir seus lucros.**\n\n**O domínio econômico e, consequentemente, político da burguesia sobre o trabalho social possibilita ataques inclusive a setores que historicamente obtiveram conquistas pela luta popular e nos quais as trabalhadoras e trabalhadores contam com estabilidade e condições mínimas de manutenção, como no serviço público.**"
         }
       ],
       "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+        "unverified_citation": 1
+      },
+      "attempts": 2,
+      "best_rerank_score": 0.0981
     },
     "wilson-grassi": {
       "candidate_name": "Veterinário Wilson Grassi",
       "party": "DEMOCRATA",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "wilson-grassi",
+          "text": "Veterinário Wilson Grassi propõe zerar o custo tributário de contratar, incentivando a formalização do trabalho.",
+          "citations": [
+            {
+              "chunk_id": "667c5099b0345cdf",
+              "literal_excerpt": "Substituída a contribuição patronal sobre a folha, contratar com carteira assinada deixa de ser a forma mais cara de organizar trabalho"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "667c5099b0345cdf",
+          "page": 19,
+          "end_page": 19,
+          "section": "**Eixo 2 — Trabalho, emprego e renda**",
+          "text": "**Eixo 2 — Trabalho, emprego e renda**\nSe o eixo anterior é a engenharia, este é o motivo dela. Desonerar a folha não é efeito colateral simpático da reforma tributária. É o objetivo.\n\n**2.1 Zerar o custo tributário de contratar**\n\nSubstituída a contribuição patronal sobre a folha, contratar com carteira assinada deixa de ser a forma mais cara de organizar trabalho. A aposta é que, caindo o preço do vínculo formal, boa parte da informalidade migra sozinha, sem programa, sem campanha publicitária e sem edital.\n\nÉ uma aposta. Por isso a exigência de medição trimestral publicada: se a formalização não responder, o país fica sabendo pelo próprio governo."
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.0163
     },
     "augusto-cury": {
       "candidate_name": "Escritor Augusto Cury",
@@ -456,46 +585,44 @@
       "statements": [
         {
           "candidate": "augusto-cury",
-          "text": "Escritor Augusto Cury propõe criar 10 milhões de novos empreendedores.",
+          "text": "Escritor Augusto Cury propõe transformar o Brasil em uma potência global de minerais estratégicos, ampliando a capacidade de processamento, industrialização e produção de bens de alto valor agregado.",
           "citations": [
             {
-              "chunk_id": "b23f9e5af2368986",
-              "literal_excerpt": "Nos próximos anos, o Brasil poderá formar uma das maiores economias empreendedoras do mundo"
+              "chunk_id": "f9585c1a158c71e0",
+              "literal_excerpt": "Transformar o Brasil em uma potência global de minerais estratégicos, deixando de ser predominantemente fornecedor de matérias-primas para ampliar sua capacidade de processamento, industrialização e produção de bens de alto valor agregado"
             }
           ]
         },
         {
           "candidate": "augusto-cury",
-          "text": "Escritor Augusto Cury defende a criação do Ministério do Empreendedorismo.",
+          "text": "Escritor Augusto Cury se compromete a criar zonas estratégicas de industrialização ligadas aos minerais críticos, incentivando o processamento e a transformação desses recursos dentro do território nacional.",
           "citations": [
             {
-              "chunk_id": "e169e7ee7baebab9",
-              "literal_excerpt": "Um ministério para preparar o país para a nova economia"
+              "chunk_id": "3e659d4c8a23a904",
+              "literal_excerpt": "Implantação de polos industriais ligados aos minerais críticos"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "b23f9e5af2368986",
-          "page": 40,
-          "end_page": 40,
-          "section": "**INTRODUÇÃO** > **c) 10 milhões de novos empreendedores**",
-          "text": "**c) 10 milhões de novos empreendedores**\nNos próximos anos, o Brasil poderá formar uma das maiores economias empreendedoras do mundo. Nosso plano prevê apoio técnico, crédito, desburocratização e incentivo à inovação para criar milhões de novos empreendedores capazes de impulsionar o crescimento econômico."
+          "chunk_id": "f9585c1a158c71e0",
+          "page": 178,
+          "end_page": 178,
+          "section": "**PROJETO 11 - EMBAIXADAS EMPREENDEDORAS: PEE** > **6. INTEGRAÇÃO COM O AGRO** > A ICI",
+          "text": "A ICI\n**PROJETO 16 - PETRA BR: TERRAS RARAS E MINERAIS ESTRATÉGICOS DO BRASIL Transformar riqueza natural em riqueza nacional.**\n\nTransformar o Brasil em uma potência global de minerais estratégicos, deixando de ser predominantemente fornecedor de matérias-primas para ampliar sua capacidade de processamento, industrialização e produção de bens de alto valor agregado. O Brasil possui recursos minerais estratégicos para a nova economia mundial. O desafio será transformar essa riqueza geológica em tecnologia, indústria, empregos qualificados, pesquisa e desenvolvimento nacional."
         },
         {
-          "chunk_id": "e169e7ee7baebab9",
-          "page": 97,
-          "end_page": 97,
-          "section": "**INTRODUÇÃO** > **5. A PROPOSTA: MINISTÉRIO DO EMPREENDEDORISMO**",
-          "text": "**5. A PROPOSTA: MINISTÉRIO DO EMPREENDEDORISMO**\nUm ministério para preparar o país para a nova economia. Não apenas com crédito,\n\nmas com formação, estrutura e transformação mental."
+          "chunk_id": "3e659d4c8a23a904",
+          "page": 178,
+          "end_page": 179,
+          "section": "**PROJETO 11 - EMBAIXADAS EMPREENDEDORAS: PEE** > **2. MAPA DA DEMANDA GLOBAL**",
+          "text": "**2. MAPA DA DEMANDA GLOBAL**\nConstruir uma política mineral orientada não apenas pelo que o Brasil possui no\n\nsubsolo, mas pela demanda tecnológica das próximas décadas:\n\n- Semicondutores e componentes eletrônicos.\n\n- Baterias e armazenamento de energia.\n\n- Veículos elétricos e motores de alta eficiência.\n\n- Energia renovável.\n\n- Defesa e indústria aeroespacial.\n\n- Robótica e tecnologias avançadas.\n\n**3. REDUÇÃO GRADUAL DA DEPENDÊNCIA DA EXPORTAÇÃO BRUTA**\n\n- Estímulo ao processamento dos minerais dentro do Brasil.\n\n- Políticas tributárias e creditícias que favoreçam produtos de maior valor agregado.\n\n- Desenvolvimento das etapas de separação, refino e transformação industrial.\n\n- Ampliação progressiva da participação brasileira nas cadeias tecnológicas internacionais.\n\nO objetivo será claro: sempre que econômica, tecnológica e ambientalmente viável, agregar valor no Brasil antes de exportar.\n\n**4. CRIAÇÃO DE ZONAS ESTRATÉGICAS DE INDUSTRIALIZAÇÃO**\n\n- Implantação de polos industriais ligados aos minerais críticos.\n\n- Incentivos para processamento e transformação dentro do território nacional.\n\n- Atração de empresas nacionais e internacionais de alta tecnologia.\n\n- Formação de clusters envolvendo mineração, universidades, centros tecnológicos e indústrias.\n\n**5. PARCERIAS INTERNACIONAIS COM TRANSFERÊNCIA DE TECNOLOGIA**\n\n- Grandes acordos de exploração e industrialização deverão buscar contrapartidas para o desenvolvimento brasileiro:\n\n- Transferência e desenvolvimento conjunto de tecnologia.\n\n- Processamento e produção local.\n\n- Formação de pesquisadores e trabalhadores brasileiros.\n\n- Geração de empregos qualificados.\n\n- Instalação de centros de pesquisa e desenvolvimento no Brasil."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.669
     }
   }
 }

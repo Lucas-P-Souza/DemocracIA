@@ -2,12 +2,12 @@
   "theme": "education",
   "theme_name": "Educação",
   "description": "Educação básica, ensino médio, universidades, creches, valorização de professores, alfabetização e ensino técnico.",
-  "generated_at": "2026-11-17T23:47:54",
+  "generated_at": "2026-11-18T23:57:10",
   "model": "qwen2.5:7b-instruct",
-  "prompt_version": "1.4.0",
-  "gate_threshold": 0.077,
+  "prompt_version": "2.1.0",
+  "gate_threshold": null,
   "index_fingerprint": "ea37da457b96",
-  "build_key": "6a1858e2e612",
+  "build_key": "2f8421dd023d",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -18,7 +18,7 @@
       "statements": [
         {
           "candidate": "lula",
-          "text": "Lula propõe expandir a educação em tempo integral.",
+          "text": "Lula se compromete a manter a expansão da educação em tempo integral.",
           "citations": [
             {
               "chunk_id": "11646a60854f3cd1",
@@ -28,32 +28,32 @@
         },
         {
           "candidate": "lula",
-          "text": "Lula defende a continuidade do Pé-de-Meia Licenciatura.",
+          "text": "Lula propõe concluir as obras em curso e implantar novas unidades de ensino superior, como a nova unidade do ITA no Ceará.",
           "citations": [
             {
-              "chunk_id": "b62df198a19b0e79",
-              "literal_excerpt": "elevação da atratividade das licenciaturas, por meio do Pé-de-Meia Licenciatura"
+              "chunk_id": "da30c64762d60a40",
+              "literal_excerpt": "Além de concluir as obras em curso, inclusive dos novos campi, será concluída a implantação da nova unidade do ITA, no Ceará, e da Universidade Indígena e da Universidade do Esporte"
             }
           ]
         },
         {
           "candidate": "lula",
-          "text": "Lula propõe a criação de novos campi de institutos federais de educação técnica e tecnológica.",
+          "text": "Lula se compromete a investir na ampliação e melhoria da qualidade de pós-graduação, especialmente nas regiões menos atendidas.",
           "citations": [
             {
-              "chunk_id": "b62df198a19b0e79",
-              "literal_excerpt": "Serão mais 111 IFs, com novos campus em 106 municípios de todos os estados"
+              "chunk_id": "da30c64762d60a40",
+              "literal_excerpt": "Continuaremos a investir na ampliação e na melhoria da qualidade de pósgraduação nas áreas de conhecimento, nas regiões e nas localidades pouco ou não atendidas"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "b62df198a19b0e79",
-          "page": 32,
-          "end_page": 33,
+          "chunk_id": "da30c64762d60a40",
+          "page": 33,
+          "end_page": 34,
           "section": "**Gestão e Modernização do Estado** > **4. Garantir o Direito à Educação para Transformar Vidas e o País**",
-          "text": "Não existe educação de qualidade sem professores qualificados, valorizados e\n\ncom condições adequadas de trabalho. O Piso Nacional do Magistério será mantido e daremos continuidade às medidas de apoio à formação docente, de elevação da atratividade das licenciaturas, por meio do Pé-de-Meia Licenciatura, e de fixação de docentes em regiões do país e áreas do conhecimento, por meio do Bolsa Mais Professores.\n\nA educação e formação profissional é uma prioridade para os jovens e toda a sociedade brasileira. Por isto, retomamos a expansão da rede de institutos federais de educação técnica e tecnológica, os IFs. Serão mais 111 IFs, com novos campus em 106 municípios de todos os estados. Também criamos o Partiu IF, que oferece cursinho preparatório gratuito para estudantes do nono ano do ensino fundamental, para facilitar o ingresso nos IFs. As duas iniciativas têm um propósito comum – democratizar o acesso à educação técnica de qualidade.\n\nNo novo mandato, continuaremos a expansão da nossa rede de institutos federais, priorizando a interiorização, os vazios educacionais, as periferias urbanas e os municípios com baixa oferta de cursos técnicos.\n\nUma marca de todos os mandatos do Presidente Lula é o financiamento ao ensino superior, fundamental para a formação e produção de conhecimento e condição para a soberania nacional e para a democracia. O orçamento das universidades, para custeio e para investimento, foi restaurado. O Novo PAC destinou recursos para 10 novos campi da rede federal e para 367 obras na infraestrutura das universidades, tais como laboratórios, restaurantes, salas de aula, novas sedes. O ProUni voltou a bater recorde de ofertas de bolsa e renegociamos, por duas vezes, as dívidas do FIES. Reajustamos as bolsas de estudo que estavam congeladas por uma década."
+          "text": "Daremos sequência ao fomento ao ensino superior no próximo mandato. Além de concluir as obras em curso, inclusive dos novos campi, será concluída a implantação da nova unidade do ITA, no Ceará, e da Universidade Indígena e da Universidade do Esporte. Haverá também novo ciclo expansão e interiorização da educação superior pública para superar os vazios educacionais e as assimetrias regionais. Adotaremos medidas para aperfeiçoar a assistência estudantil, para garantir a permanência e a conclusão dos cursos pelos estudantes nas instituições públicas.\n\nContinuaremos a investir na ampliação e na melhoria da qualidade de pósgraduação nas áreas de conhecimento, nas regiões e nas localidades pouco ou não atendidas.\n\nAmpliamos a rede de hospitais universitários com a criação de 13 novas unidades, inclusive onde esta infraestrutura não existia, como Acre e Rondônia. No próximo mandato, avançaremos na implantação de novos hospitais universitários e na sua articulação com o Agora tem Especialistas.\n\nAo priorizarmos a expansão da cobertura das creches, investirmos no ensino em tempo integral e criarmos mais oportunidades de acesso ao ensino técnico e superior, estaremos preparando nossas crianças e jovens para as exigências de um mundo em rápida transformação. A educação é o nosso pacto inegociável com o futuro, um investimento essencial para o desenvolvimento sustentável, inclusivo e soberano do Brasil."
         },
         {
           "chunk_id": "11646a60854f3cd1",
@@ -63,11 +63,9 @@
           "text": "O fomento à expansão da educação em tempo integral terá absoluta prioridade no novo mandato. Entre 2023 e 2025, 1,8 milhão de novas matrículas foram registradas. A partir de 2026, com a inclusão, no Fundeb, do financiamento à educação em tempo integral, a expectativa é que a ampliação dessa modalidade se acelere, garantindo melhores condições de aprendizado para os estudantes.\n\nCom recursos do Novo PAC, apoiamos, no atual mandato, estados e municípios na melhoria e expansão de sua infraestrutura de educação básica. Repassamos recursos para a construção de 686 escolas de educação em tempo integral. Na segunda edição do Novo PAC, manteremos o apoio a estados e municípios. Vale lembrar que o governo Lula também retomou obras que estavam paralisadas em governos anteriores – no caso da educação, são 5.967 creches, escolas, quadras esportivas e outros equipamentos que tiveram seus contratos repactuados e voltaram a receber recursos para conclusão.\n\nTambém com recursos do Novo PAC, estamos levando internet de qualidade às escolas brasileiras, já tendo alcançado 75% delas com conectividade nos parâmetros adequados. Vamos universalizar este serviço no próximo mandato, garantindo acesso a essa dimensão cada vez mais central para a qualidade da educação.\n\nAprovamos a nova lei do ensino médio, buscando reequilibrar a formação geral básica e a formação profissional, e criamos o Pé-de-Meia, para enfrentar o desafio da evasão no ensino médio. O programa já beneficiou 7,3 milhões de jovens e mostrou ter impacto sobre os indicadores de permanência e de participação no Enem. Vamos dar continuidade e fortalecer o Pé-de-Meia. Nenhum jovem em situação de pobreza ou vulnerabilidade social no Brasil deve deixar a escola por falta de renda.\n\nLançamos o MEC Livros e o MEC Idiomas, iniciativas que, ao permitir o acesso via celular, democratizam o acesso a leitura e aprendizagem de inglês e espanhol. No próximo mandato seguiremos ampliando o acervo do MEC Livros e incluindo novas línguas no MEC Idiomas.\n\nContinuaremos exercendo liderança estratégica, apoiando tecnicamente os estados, o Distrito Federal e os municípios para fortalecer a cooperação entre os entes e contribuir com a formação de gestores e equipes técnicas. Avançaremos com o compartilhamento de dados para eficiente execução das políticas educacionais."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.5069
     },
     "flavio-bolsonaro": {
       "candidate_name": "Flávio Bolsonaro",
@@ -78,42 +76,105 @@
       "statements": [
         {
           "candidate": "flavio-bolsonaro",
-          "text": "Flávio Bolsonaro propõe ampliar as Escolas Cívico-Militares e garantir atendimento ao aluno com altas habilidades.",
+          "text": "Flávio Bolsonaro propõe priorizar o método fônico para alfabetização.",
           "citations": [
             {
-              "chunk_id": "4d31125d9285d432",
-              "literal_excerpt": "Vamos ampliar as Escolas Cívico-Militares , que uniram disciplina e bom desempenho onde foram implantadas, e garantir atendimento ao aluno com altas habilidades"
+              "chunk_id": "4ee2bf8f5c81b840",
+              "literal_excerpt": "Vamos priorizar o método fônico , que é o de melhor resultado comprovado pela ciência"
+            }
+          ]
+        },
+        {
+          "candidate": "flavio-bolsonaro",
+          "text": "Flávio Bolsonaro se compromete a criar o Programa Acolher para reforço escolar.",
+          "citations": [
+            {
+              "chunk_id": "4ee2bf8f5c81b840",
+              "literal_excerpt": "vamos criar o Programa Acolher: um aluno com bom desempenho é remunerado para dar reforço aos colegas que precisam"
+            }
+          ]
+        },
+        {
+          "candidate": "flavio-bolsonaro",
+          "text": "Flávio Bolsonaro defende a ampliação da oferta de educação técnica para o ensino médio.",
+          "citations": [
+            {
+              "chunk_id": "bac828aea845cdd3",
+              "literal_excerpt": "ampliar a oferta de educação técnica para os alunos do ensino médio"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "4d31125d9285d432",
-          "page": 35,
-          "end_page": 36,
+          "chunk_id": "4ee2bf8f5c81b840",
+          "page": 34,
+          "end_page": 35,
           "section": "**BRASIL QUE PREPARA** > **Ensinar de verdade**",
-          "text": "A educação será orientada pelo conhecimento e **livre de doutrinação político-partidária** , respeitando a liberdade de consciência e o papel das famílias. Escola é lugar de aprender a pensar, não de aprender o que pensar, e quem decide sobre os valores que o filho recebe são os pais. Vamos ampliar as **Escolas Cívico-Militares** , que uniram disciplina e bom desempenho onde foram implantadas, e garantir atendimento ao **aluno com altas habilidades** , que hoje se perde por falta de estímulo: a política nacional que trata do tema é lei mas segue sem implementação, e nós vamos tirá-la do papel.\n\nVamos ainda levar **robótica, computadores, tablets e internet** às escolas, e incluir **no currículo competências para a economia digital** , preparando o jovem para lidar com o próprio dinheiro, empreender e usar as novas tecnologias, entre elas a inteligência artificial.\n\n**Apoiamos a escola em tempo integral** , para que a criança tenha mais tempo de aprendizado, reforço e atividades formativas, e não fique entregue à própria sorte no contraturno. Manteremos as escolas abertas nas férias com o **Escola**\n\n**nas Férias** , oferecendo esporte, arte, música e literatura em vez de deixar a criança ociosa. E onde faltar vaga na rede pública, a família receberá um **voucher educacional** para matricular o filho em outra escola, porque a prioridade é a criança aprender, não a defesa de um sistema que falhou com ela."
+          "text": "**Ensinar de verdade**\n_escola boa é escola onde o aluno aprende_\n\nHá anos o Brasil empurra alunos de um ano para o outro sem que eles tenham aprendido. A criança que não é alfabetizada na idade certa vira o adolescente que passa de série sem entender a matéria e o jovem que termina a escola sem saber o suficiente para conseguir um bom emprego. E não é por falta de dinheiro: o país **mais do que triplicou o gasto por aluno e continua entre as últimas colocações do mundo** . No PISA, principal avaliação internacional de\n\neducação, o Brasil aparece na **65a posição entre 81 países em matemática** . Faltou método, faltou cobrança e sobrou ideologia.\n\nO começo de tudo é alfabetizar direito. Vamos priorizar o **método fônico** , que é o de melhor resultado comprovado pela ciência, ensinando a criança a ligar cada som à sua letra, em vez das abordagens que fracassaram por décadas.\n\nE, para o aluno com dificuldade ao longo do ensino fundamental, vamos criar o **Programa Acolher: um aluno com bom desempenho é remunerado para dar reforço aos colegas que precisam** , de forma remota ou presencial. Todos ganham, quem precisa recebe ajuda de alguém próximo, que fala a sua língua, e quem ajuda ganha uma renda e aprende ainda mais ao ensinar. O objetivo é claro: ninguém avança de série sem ter aprendido.\n\nA escola será cobrada pelo que existe para fazer. A gestão passa a ser **baseada em indicadores de resultado e proficiência** , e o financiamento seguirá o **orçamento por resultados** , com repasses vinculados a metas de aprendizagem, sem abandonar regiões que enfrentam maiores dificuldades. Os professores terão **qualificação contínua baseada em evidências científicas** , e não em modismos pedagógicos, com formação que os prepare para ensinar bem, e não para militar em sala de aula."
+        },
+        {
+          "chunk_id": "bac828aea845cdd3",
+          "page": 36,
+          "end_page": 36,
+          "section": "**BRASIL QUE PREPARA** > **Preparar para o trabalho que existe**",
+          "text": "**Preparar para o trabalho que existe**\n_estudar tem que levar a emprego, não a um diploma sem uso_\n\nHá jovem formado sem encontrar emprego e empresa com vaga aberta sem encontrar quem saiba fazer. Essa distância entre o que a escola ensina e o que o mercado precisa custa caro duas vezes: custa ao jovem os anos de estudo que não viram trabalho, e custa ao país o crescimento que ele deixa de ter por falta de gente qualificada.\n\nHá anos, setores organizados resistem a um ensino técnico voltado às necessidades reais do mercado, como se preparar o jovem para trabalhar fosse algo menor. Vamos **ampliar a oferta de educação técnica para os alunos do ensino médio** , para que o jovem saia da escola já com uma profissão na mão, e não apenas com um diploma. E vamos fazer essa **formação técnica em**\n\n**parceria com o setor produtivo, com foco na inovação** , de modo que quem forma o profissional converse diretamente com quem vai contratá-lo. Nessa parceria, o **setor produtivo poderá custear bolsas de formação técnica** , financiando a qualificação dos profissionais de que precisa.\n\nA escola também precisa preparar para a economia que vem chegando. Vamos tratar a **formação como vetor da transformação tecnológica** , adequando o que se ensina às profissões do presente e do futuro, e criar a **Política Nacional de Formação de Talentos** , para identificar e desenvolver as habilidades que o mercado de trabalho vai exigir. O Brasil não pode formar gente para o passado enquanto o mundo do trabalho corre para a frente.\n\nNo **ensino superior** , vamos transferir a governança para o **Ministério da Ciência, Tecnologia e Inovações** , unificando ciência e ensino superior sob o mesmo teto. A **CAPES e o CNPq** passarão a priorizar o **impacto produtivo, a inovação e a transferência de tecnologia** , para que a pesquisa feita na universidade chegue à indústria e vire produto, emprego e renda, em vez de ficar na estante. E os **cursos de pós-graduação voltados ao mercado** , o _lato_"
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 1,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.2767
     },
     "zema": {
       "candidate_name": "Romeu Zema",
       "party": "NOVO",
-      "covered": false,
-      "status": "no_verified_statements",
-      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {
-        "unverified_citation": 2,
-        "unsupported_number": 0
-      }
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "zema",
+          "text": "Romeu Zema propõe transferir o ensino superior para o Ministério de Ciência e Tecnologia.",
+          "citations": [
+            {
+              "chunk_id": "455747a1ed4b1781",
+              "literal_excerpt": "Transferir o ensino superior para o Ministério de Ciência e Tecnologia"
+            }
+          ]
+        },
+        {
+          "candidate": "zema",
+          "text": "Romeu Zema se compromete a adotar critérios técnicos para a escolha de reitores das universidades e institutos federais.",
+          "citations": [
+            {
+              "chunk_id": "455747a1ed4b1781",
+              "literal_excerpt": "Adotar critérios técnicos para a escolha de reitores das universidades e institutos federais"
+            }
+          ]
+        },
+        {
+          "candidate": "zema",
+          "text": "Romeu Zema se compromete a premiar universidades e institutos federais por desempenho acadêmico e empregabilidade dos estudantes.",
+          "citations": [
+            {
+              "chunk_id": "455747a1ed4b1781",
+              "literal_excerpt": "Premiar universidades e institutos federais por desempenho acadêmico e empregabilidade dos estudantes"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "455747a1ed4b1781",
+          "page": 54,
+          "end_page": 55,
+          "section": "**_ROMEU ZEMA_** > EDUCAÇÃO SUPERIOR, CIÊNCIA E TECNOLOGIA > DAR UM CHOQUE DE GESTÃO E EFICIÊNCIA NAS UNIVERSIDADES E INSTITUTOS FEDERAIS",
+          "text": "DAR UM CHOQUE DE GESTÃO E EFICIÊNCIA NAS UNIVERSIDADES E INSTITUTOS FEDERAIS\n**Transferir o ensino superior para o Ministério de Ciência e Tecnologia:**\n\nTransferir a gestão do ensino superior do Ministério da Educação para o Ministério de Ciência e Tecnologia, de forma a integrar o ensino superior, o financiamento à pesquisa e o desenvolvimento tecnológico em uma única direção.\n\n**Adotar critérios técnicos para a escolha de reitores das universidades e institutos federais:**\n\nSubstituir o atual modelo de eleição interna de reitores por um processo de escolha técnico e transparente, com participação de conselhos externos e critérios objetivos de capacidade de gestão, despolitizando as universidades e profissionalizando sua gestão.\n\n**Premiar universidades e institutos federais por desempenho acadêmico e empregabilidade dos estudantes:**\n\nCriar incentivos financeiros para universidades e institutos federais com base em indicadores objetivos de qualidade da gestão e acadêmica, como resultados em exames padronizados, empregabilidade dos egressos e produção científica relevante, estimulando as instituições a aprimorar sua gestão e entregar melhores resultados à sociedade."
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 2,
+      "best_rerank_score": 0.404
     },
     "ronaldo-caiado": {
       "candidate_name": "Ronaldo Caiado",
@@ -124,33 +185,16 @@
       "statements": [
         {
           "candidate": "ronaldo-caiado",
-          "text": "Ronaldo Caiado propõe expandir a educação profissional e tecnológica.",
+          "text": "Ronaldo Caiado se compromete a apoiar escolas do 6o ao 9o ano com equipes estáveis, tutoria, projetos interdisciplinares, esporte, cultura, tecnologia e orientação.",
           "citations": [
             {
               "chunk_id": "ee19010ae920995b",
-              "literal_excerpt": "Expandir matrículas articuladas ao ensino médio e à educação de adultos"
-            }
-          ]
-        },
-        {
-          "candidate": "ronaldo-caiado",
-          "text": "Ronaldo Caiado defende a valorização dos professores com experiência externa.",
-          "citations": [
-            {
-              "chunk_id": "f0165dd5e4249ca6",
-              "literal_excerpt": "Valorizar professores com experiência externa"
+              "literal_excerpt": "Apoiar escolas do 6o ao 9o ano com equipes estáveis, tutoria, projetos interdisciplinares, esporte, cultura, tecnologia e orientação"
             }
           ]
         }
       ],
       "sources": [
-        {
-          "chunk_id": "f0165dd5e4249ca6",
-          "page": 33,
-          "end_page": 34,
-          "section": "**TEMA 11 · EDUCAÇÃO** > **Propostas para 2027–2030** > **15. Universidade, empresa e inovação**",
-          "text": "**15. Universidade, empresa e inovação**\nCriar mestrados profissionais robustos, residências tecnológicas e mecanismos simples de parceria entre universidades, ICTs e empresas. Valorizar professores com experiência externa e pesquisadores que gerem conhecimento, patentes, soluções públicas e novos negócios.\n\n**16. Educação de jovens e adultos conectada à oportunidade**\n\nIntegrar alfabetização e conclusão escolar a qualificação, certificação de competências, cuidado infantil e intermediação de trabalho. Oferecer horários flexíveis e modelos híbridos de qualidade para adultos, trabalhadores rurais."
-        },
         {
           "chunk_id": "ee19010ae920995b",
           "page": 33,
@@ -160,10 +204,10 @@
         }
       ],
       "discard_reasons": {
-        "unverified_citation": 1,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+        "unverified_citation": 1
+      },
+      "attempts": 1,
+      "best_rerank_score": 0.5134
     },
     "renan-santos": {
       "candidate_name": "Renan Santos",
@@ -174,21 +218,21 @@
       "statements": [
         {
           "candidate": "renan-santos",
-          "text": "Renan Santos propõe elevar o nível de qualidade das escolas, com foco em língua portuguesa e matemática.",
+          "text": "Renan Santos propõe estabelecer uma ordem disciplinar rígida para as escolas.",
           "citations": [
             {
               "chunk_id": "861d1db13c5bcfcc",
-              "literal_excerpt": "Elevar o nível de qualidade de nossas escolas, com foco especial nas disciplinas básicas do currículo (língua portuguesa e matemática)"
+              "literal_excerpt": "Estabelecer uma ordem disciplinar rígida, que possa restaurar a função de autoridade dos pedagogos e auxiliar na otimização do processo de aprendizado"
             }
           ]
         },
         {
           "candidate": "renan-santos",
-          "text": "Renan Santos propõe criar faculdades que alinhem com as necessidades de desenvolvimento industrial.",
+          "text": "Renan Santos se compromete a implementar um código de conduta para os estudantes com punições objetivas.",
           "citations": [
             {
               "chunk_id": "861d1db13c5bcfcc",
-              "literal_excerpt": "criar faculdades cuja oferta de cursos dialogue com as necessidades de desenvolvimento industrial"
+              "literal_excerpt": "Criar um código de conduta para o estudante, implementado em nível nacional, que lhe prescreva punições objetivas para comportamentos inadequados em sala de aula, com classificação das punições e rol de comportamentos. O código deverá ser amplamente publicizado nas escolas brasileiras"
             }
           ]
         }
@@ -202,11 +246,9 @@
           "text": "Por fim, temos no horizonte uma ambiciosa reforma do ensino superior, dentro da qual devemos também enfrentar uma série de questões centrais, que tensionarão esta relação ainda mais: devemos realocar os recursos atualmente investidos em cursos bacharelescos para a área de STEM; substituir o sistema de cotas por um sistema de bolsas de mérito; criar faculdades cuja oferta de cursos dialogue com as necessidades de desenvolvimento industrial delineadas no plano industrial da Missão; criar centro de pesquisa universitários voltados para explorar o potencial das terras raras e criar a tecnologia capaz de produzir uma cadeia produtiva completa, que vá da extração do minério até a produção de componentes tecnológicos avançados. Nosso modelo deverá ser o de países como China, Cingapura e Israel, entre outros, amplamente exitosos na preparação de quadros qualificados para inovação e tecnologia.\n\nAs propostas principais da Missão para a educação obedecem a duas injunções principais, que foram colocadas como problemas na seção anterior. O partido Missão, portanto, avança com as seguintes propostas fundamentais:\n\n- **1** Elevar o nível de qualidade de nossas escolas, com foco especial nas disciplinas básicas do currículo (língua portuguesa e matemática), assegurando formação sólida em ambas.\n\n- **2** Estabelecer uma ordem disciplinar rígida, que possa restaurar a função de autoridade dos pedagogos e auxiliar na otimização do processo de aprendizado.\n\n- **3** Criar um programa de retenção de talentos no Brasil para mitigar a fuga de cérebros no país, com algumas sugestões sobre a aliança entre produção, empreendedorismo e educação de ponta.\n\n- **4** Abolir o sistema de cotas na educação brasileira e em geral.\n\n- **5** Implementar uma reforma na educação superior brasileira, substituindo a autonomia universitária por uma perspectiva de alinhamento estratégico.\n\n- **6** Criar um código de conduta para o estudante, implementado em nível nacional, que lhe prescreva punições objetivas para comportamentos inadequados em sala de aula, com classificação das punições e rol de comportamentos. O código deverá ser amplamente publicizado nas escolas brasileiras."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 1,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.3263
     },
     "pablo-marcal": {
       "candidate_name": "Pablo Marçal",
@@ -217,11 +259,21 @@
       "statements": [
         {
           "candidate": "pablo-marcal",
-          "text": "Pablo Marçal propõe implantar a educação sobre a vida, trabalho e empreendedorismo.",
+          "text": "Pablo Marçal propõe implantar educação sobre a vida, trabalho e empreendedorismo.",
           "citations": [
             {
               "chunk_id": "c50cb02578852124",
               "literal_excerpt": "Educação: Implantar educação sobre a vida, trabalho e empreendedorismo"
+            }
+          ]
+        },
+        {
+          "candidate": "pablo-marcal",
+          "text": "Pablo Marçal propõe virtualizar a interface cidadão-Estado e empresarizar a periferia.",
+          "citations": [
+            {
+              "chunk_id": "0241d0b0a9ee52ec",
+              "literal_excerpt": "Educação: Virtualização da interface cidadão-Estado Empresarização da periferia"
             }
           ]
         }
@@ -233,13 +285,20 @@
           "end_page": 17,
           "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES**",
           "text": "|**Família**|**Saúde**|**Educação**|**Educação**|\n|---|---|---|---|\n|Fortalecer a família como núcleo<br>central da sociedade|Reduzir filas e ampliar acesso à<br>atenção básica|Implantar educação sobre a vida,<br>trabalho e empreendedorismo|Crédito Mirim: Criação de<br>programa de bonificação para<br>|\n|Lançar o Programa Nacional de|Garantir prontuário único nacional|Letrar empreendedorismo e|alunos da rede publica|\n|Fortalecimento da Família|ldii il id|educação financeira desde o|Universidade Federal Digital|\n|Lançar o Programa Nacional de<br>Combate à Violência Domestica<br>Ampliar a mediação familiar pré-<br>judicial|Teemecna nacona ntegraa<br>ao SUS<br>Lançar o Programa Nacional de<br>Saúde Mental<br>Programa para prevenção de<br>|ensino fundamental<br>Alphabyte: Fortalecer ensino de<br>computação e IA nas escolas<br>Garantir a alfabetização plena até<br>o 2o ano|(UFD)<br>Graduação, Virtualização e<br>Empresarização (GVE)<br>Incentivo à troca de<br>conhecimento e experiências|\n|Inaugurar o Programa Nacional de<br>Paternidade Responsável|doenças, mediante o incentivo da<br>prática de hábitos saudáveis|Bolsa de estudo para engenharia,<br>ciências, matemática e TIC|<br>entre empresas e academia|\n|**Primeira infância**|Pró-Saúde: Programa destinado a<br>conferir maior eficiência à rede de<br>saúde pública e atendimento|ForSuper: Programa de formação<br>para superdotados<br>|**Tríade V.E.M.**|\n||respeitoso aos usuários|Valorização dos professores:||"
+        },
+        {
+          "chunk_id": "0241d0b0a9ee52ec",
+          "page": 17,
+          "end_page": 17,
+          "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES**",
+          "text": "|**Família**|**Saúde**|**Educação**|**Educação**|\n|---|---|---|---|\n|Universalização de creches para<br>famílias vulneráveis<br>Monitoramento nacional do<br>desenvolvimento infantil|<br>Polos Tecnológicos de Saúde - PTS:<br>Promoveremos a criação de polos<br>tecnológicos de saúde com|salario, segurança e capacitação<br>Alfabetização Precoce: Programa<br>que visa estimular o<br>|Virtualização da interface<br>cidadão-Estado<br>Empresarização da periferia|\n|<br>Expandir visitação domiciliar na<br>primeira infância|infraestrutura para o atendimento<br>aos usuários|desenvolvimento cognitivo da<br>criança|Lançar programas comunitários<br>de mudança de mentalidade|"
         }
       ],
       "discard_reasons": {
-        "unverified_citation": 2,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+        "unverified_citation": 1
+      },
+      "attempts": 1,
+      "best_rerank_score": 0.2937
     },
     "leonardo-avalanche": {
       "candidate_name": "Leonardo Avalanche",
@@ -250,39 +309,50 @@
       "statements": [
         {
           "candidate": "leonardo-avalanche",
-          "text": "Leonardo Avalanche propõe modernizar a educação pública com inteligência artificial e foco em empreendedorismo.",
+          "text": "Leonardo Avalanche se compromete a investir tecnologia de verdade dentro da sala de aula, da creche ao ensino médio.",
           "citations": [
             {
-              "chunk_id": "180b3ab9eb14206f",
-              "literal_excerpt": "uso de inteligência artificial para personalizar o ensino no ritmo de cada aluno"
+              "chunk_id": "c3af5d7b20f60d45",
+              "literal_excerpt": "investir tecnologia de verdade dentro da sala de aula , da creche ao ensino médio"
             }
           ]
         },
         {
           "candidate": "leonardo-avalanche",
-          "text": "Leonardo Avalanche defende a inclusão de ensino técnico profissionalizante na educação básica a partir dos 14-15 anos.",
+          "text": "Leonardo Avalanche propõe contratar professores de inglês qualificados e usar inteligência artificial no celular como ferramenta de aprendizado de idioma.",
           "citations": [
             {
-              "chunk_id": "180b3ab9eb14206f",
-              "literal_excerpt": "ensino técnico profissionalizante em toda escola pública a partir dos 14-15 anos"
+              "chunk_id": "fb1956fbeb6d9bee",
+              "literal_excerpt": "contratação de professores de inglês qualificados e, pros que já estão na rede, apoio pra especialização em métodos modernos de ensino"
+            },
+            {
+              "chunk_id": "fb1956fbeb6d9bee",
+              "literal_excerpt": "inteligência artificial no celular como ferramenta de aprendizado de idioma"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "180b3ab9eb14206f",
-          "page": 15,
+          "chunk_id": "c3af5d7b20f60d45",
+          "page": 17,
+          "end_page": 17,
+          "section": "**Tolerância Zero Contra o Crime** > **Educação Moderna com IA e Tecnologia, Voltada para Empreendedorismo**",
+          "text": "E tem o exemplo mais impressionante de todos: **Israel** , um país pequeno, com poucos recursos naturais e cercado de conflito, se tornou uma das nações mais inovadoras do planeta — apelidada mundialmente de \"Startup Nation\" — construindo essa realidade a partir da própria cultura educacional, que incentiva desde cedo o questionamento, a resiliência diante do fracasso e a coragem de empreender. Se um país do tamanho de Israel conseguiu isso sem os recursos naturais e o tamanho que o Brasil tem, imagina o que o Brasil é capaz de construir com educação de verdade.\n\nÉ esse o nosso objetivo final: transformar a própria educação brasileira num polo tecnológico de ponta. Não é só usar tecnologia como ferramenta pontual — é **investir tecnologia de verdade dentro da sala de aula** , da creche ao ensino médio, formando a geração mais preparada tecnologicamente que o Brasil já teve. Um país de gente que sabe empreender, que se conhece e que chega preparada pro primeiro emprego é um país que gera renda, não que só procura emprego. E o governo, diferente da escola particular, tem capacidade de investir muito mais em cada aluno — porque **educação pública de qualidade não deveria ser privilégio de quem pode pagar** . Nossas crianças são o futuro do Brasil, e é na sala de aula que esse futuro começa a ser construído.\n\n**PRA FORMAR O BRASILEIRO DO FUTURO É AVALANCHE NELES**"
+        },
+        {
+          "chunk_id": "fb1956fbeb6d9bee",
+          "page": 16,
           "end_page": 16,
           "section": "**Tolerância Zero Contra o Crime** > **Educação Moderna com IA e Tecnologia, Voltada para Empreendedorismo**",
-          "text": "A escola pública brasileira ainda ensina como se fosse o século passado, enquanto o mundo já mudou. O resultado: **jovens formados sem saber empreender** , sem pensar em gerar renda própria, dependentes de vaga de emprego que muitas vezes não existe. Essa proposta é, antes de tudo, um compromisso com o ensino público: modernizar com tecnologia e empreendedorismo justamente a escola de quem hoje corre atrás dos filhos de escola particular numa corrida desleal, já que o aluno da rede privada costuma ter, há muito mais tempo, contato com idioma, tecnologia e preparo pro mercado.\n\n**Na prática:** uso de **inteligência artificial** para personalizar o ensino no ritmo de cada aluno, currículo com foco em educação financeira, tecnologia e empreendedorismo desde o ensino fundamental — dentro da escola pública.\n\n**Preparado pro primeiro emprego, não só pro vestibular:** hoje o jovem que estuda em escola pública se forma no ensino médio e não sabe fazer nada na prática — não teve ensino técnico, não teve contato com o mercado, chega aos 18 anos sem nenhuma preparação pra conseguir o primeiro emprego, enquanto o aluno de escola particular geralmente já chega mais preparado. Vamos mudar isso: **educação financeira desde cedo** , e **ensino técnico profissionalizante em toda escola pública a partir dos 14-15 anos** —\n\nseguindo o modelo já consolidado nos Estados Unidos, onde o Career and Technical Education está integrado ao ensino médio público em quase todo o país, com curso técnico paralelo às disciplinas regulares. E esse preparo não pode mirar só as profissões de hoje: o currículo vai incluir **domínio prático de inteligência artificial e das ferramentas que vão definir o mercado de trabalho do futuro** , preparando o jovem pra empregos que ainda estão sendo criados, não só pra vagas de um modelo que já está em transformação."
+          "text": "**Inglês será prioridade — de verdade, não só no papel:** o inglês já é obrigatório por lei na escola brasileira desde o 6o ano do fundamental, desde 2017. O problema é que virar lei não fez o aluno aprender: boa parte dos professores da rede pública não tem fluência real no idioma que ensina, e o ensino continua preso à gramática no papel, sem conversação de verdade. Vamos investir pesado nisso: **contratação de professores de inglês qualificados** e, pros que já estão na rede, **apoio pra especialização em métodos modernos de ensino** , trazendo essa atualização pra dentro da sala de aula. Vamos usar **inteligência artificial no celular como ferramenta de aprendizado de idioma** — com o devido monitoramento —, permitindo que o aluno pratique conversação todos os dias, não só uma vez por semana. E vamos olhar pra quem já resolveu esse problema: Holanda, Suécia, Noruega e Dinamarca lideram todos os rankings mundiais de proficiência em inglês como segunda língua, e um dos fatores decisivos é a exposição constante ao idioma — filme e série em áudio original, não dublado. É esse tipo de imersão real, combinada com tecnologia e professor qualificado, que vamos trazer pra escola pública brasileira.\n\n**Uma ficha que acompanha o aluno, não só a nota dele:** vamos usar tecnologia para construir, **desde a creche e o ensino primário** , um acompanhamento individual que identifica em que cada aluno se destaca — suas habilidades, seus talentos, o que desperta nele interesse de verdade. Hoje o padrão é só \"tirar nota boa\", e isso é engessado: uma criança que vai mal em uma matéria já se convence de que não vai ser bem-sucedida na vida, quando na verdade ela pode ser brilhante em outra coisa que a escola nunca deu chance de ela descobrir. Começando essa ficha o mais cedo possível, o Brasil constrói ao longo de toda a trajetória escolar um mapa real do que cada criança tem de melhor — não um retrato parcial, tirado só nos últimos anos antes do vestibular. **Nosso governo vai orientar o aluno pelo que ele tem de melhor, não só cobrar dele o que ele tem de pior.**"
         }
       ],
       "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+        "unverified_citation": 1
+      },
+      "attempts": 1,
+      "best_rerank_score": 0.0815
     },
     "clariana-barao": {
       "candidate_name": "Clariana Barão",
@@ -293,31 +363,31 @@
       "statements": [
         {
           "candidate": "clariana-barao",
-          "text": "Clariana Barão propõe qualificação pedagógica para professores.",
+          "text": "Clariana Barão propõe qualificação pedagógica na educação infantil.",
+          "citations": [
+            {
+              "chunk_id": "e49991ba76068730",
+              "literal_excerpt": "Qualidade pedagógica na educação infantil"
+            }
+          ]
+        },
+        {
+          "candidate": "clariana-barao",
+          "text": "Clariana Barão se compromete a garantir a alfabetização na idade adequada.",
+          "citations": [
+            {
+              "chunk_id": "524d2c37e6b22b07",
+              "literal_excerpt": "Alfabetização na idade adequada"
+            }
+          ]
+        },
+        {
+          "candidate": "clariana-barao",
+          "text": "Clariana Barão defende a formação inicial e continuada dos professores baseada em evidências.",
           "citations": [
             {
               "chunk_id": "e496c9452d445a3f",
               "literal_excerpt": "Formação inicial e continuada baseada em evidências"
-            }
-          ]
-        },
-        {
-          "candidate": "clariana-barao",
-          "text": "Clariana Barão defende a transição estruturada para a alfabetização.",
-          "citations": [
-            {
-              "chunk_id": "e49991ba76068730",
-              "literal_excerpt": "Transição estruturada para alfabetização"
-            }
-          ]
-        },
-        {
-          "candidate": "clariana-barao",
-          "text": "Clariana Barão propõe expansão de formação técnica conectada às vocações regionais.",
-          "citations": [
-            {
-              "chunk_id": "346026d1f9b185ef",
-              "literal_excerpt": "Expansão de formação técnica conectada às vocações regionais"
             }
           ]
         }
@@ -331,11 +401,11 @@
           "text": "**3. Educação - preparar para o futuro**\n**3.1 Primeira infância e prontidão para aprender**\n- Qualidade pedagógica na educação infantil\n\n- Apoio ao desenvolvimento e às famílias\n\n- Transição estruturada para alfabetização\n\nIndicadores sugeridos: cobertura; qualidade observada; desenvolvimento infantil; frequência."
         },
         {
-          "chunk_id": "346026d1f9b185ef",
-          "page": 8,
-          "end_page": 8,
-          "section": "**PLANO DE GOVERNO** > **3. Educação - preparar para o futuro** > **3.5 Ensino médio, técnico e transição para o trabalho**",
-          "text": "**3.5 Ensino médio, técnico e transição para o trabalho**\n- Expansão de formação técnica conectada às vocações regionais\n\n- Orientação de carreira e aprendizagem profissional\n\n- Parcerias com setor produtivo e ensino superior\n\nIndicadores sugeridos: matrículas técnicas; conclusão; emprego após formação; aderência entre curso e ocupação."
+          "chunk_id": "524d2c37e6b22b07",
+          "page": 7,
+          "end_page": 7,
+          "section": "**PLANO DE GOVERNO** > **3. Educação - preparar para o futuro** > **3.2 Alfabetização e aprendizagem essencial**",
+          "text": "**3.2 Alfabetização e aprendizagem essencial**\n- Alfabetização na idade adequada\n\n- Recomposição de aprendizagem\n\n- Avaliação frequente com intervenção pedagógica\n\nIndicadores sugeridos: percentual alfabetizado; proficiência em português e matemática; abandono; recuperação de defasagens."
         },
         {
           "chunk_id": "e496c9452d445a3f",
@@ -345,11 +415,9 @@
           "text": "**3.3 Professor valorizado e apoiado**\n- Formação inicial e continuada baseada em evidências\n\n- Carreira, liderança escolar e boas práticas\n\n- Redução de burocracia e apoio pedagógico\n\nIndicadores sugeridos: formação concluída; absenteísmo; permanência na carreira; evolução de aprendizagem."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.1258
     },
     "edmilson-costa": {
       "candidate_name": "Edmilson Costa",
@@ -360,17 +428,17 @@
       "statements": [
         {
           "candidate": "edmilson-costa",
-          "text": "Edmilson Costa propõe a estatização do sistema privado de ensino.",
+          "text": "Edmilson Costa propõe educação 100% pública e gratuita, com a estatização do sistema privado de ensino.",
           "citations": [
             {
               "chunk_id": "64f8fa6654201a06",
-              "literal_excerpt": "estatização do sistema privado de ensino"
+              "literal_excerpt": "Educação 100% pública e gratuita, com a estatização do sistema privado de ensino"
             }
           ]
         },
         {
           "candidate": "edmilson-costa",
-          "text": "Edmilson Costa defende a ampliação dos Institutos Federais e as Escolas Técnicas.",
+          "text": "Edmilson Costa se compromete a ampliar os Institutos Federais e as Escolas Técnicas.",
           "citations": [
             {
               "chunk_id": "64f8fa6654201a06",
@@ -380,11 +448,11 @@
         },
         {
           "candidate": "edmilson-costa",
-          "text": "Edmilson Costa propõe o fim do vestibular nas universidades federais.",
+          "text": "Edmilson Costa defende o fim do vestibular nas universidades federais e a ampliação das cotas.",
           "citations": [
             {
               "chunk_id": "829273e79d05eef3",
-              "literal_excerpt": "fim do vestibular nas universidades federais"
+              "literal_excerpt": "Promoveremos o fim do vestibular nas universidades federais e a ampliação das cotas (54% para a população negra, refletindo o censo do IBGE e estabelecendo 70 ou 80% de cota para estudantes das escolas públicas)"
             }
           ]
         }
@@ -405,11 +473,9 @@
           "text": "**_Na educação_** , implantaremos o ensino 100% público e gratuito, das creches à pósgraduação, com a estatização do sistema privado de ensino. Os Institutos Federais e as Escolas Técnicas serão ampliados para o interior do Brasil, haverá um amplo programa de valorização dos profissionais da educação e cada estudante terá acesso a um computador em todos os níveis. Promoveremos o fim do vestibular nas universidades federais e a ampliação das cotas (54% para a população negra, refletindo o censo do IBGE e estabelecendo 70 ou 80% de cota para estudantes das escolas públicas). Universalização das cotas para a população trans.\n\nA educação básica pública brasileira constitui o maior sistema educacional da América Latina e um dos maiores do mundo. Segundo os dados mais recentes do Censo Escolar, o país conta com aproximadamente 2,4 milhões de professores e professoras atuando na educação básica, distribuídos entre a educação infantil, os anos iniciais e finais do ensino fundamental e o ensino médio. Esses profissionais atendem mais de 46 milhões de estudantes em todo o território nacional. É preciso implantar em definitivo o Piso Salarial Profissional Nacional como vencimento básico do primeiro nível da carreira, produzindo reflexos em toda a estrutura remuneratória da categoria, preservando assim os planos de carreira, valorizando a formação, reconhecendo o tempo de serviço e impedindo o achatamento salarial.\n\n**_Na cultura_** , será desenvolvida uma política que estimule a criatividade, experimentação e as mais diversas expressões da juventude e dos artistas brasileiros; resgate da cultura popular e de massas, buscando romper com os interesses dos monopólios dominantes nacionais e internacionais e com a mercantilização da cultura e das artes. O sistema capitalista brasileiro mercantilizou e elitizou a cultura e transformou a indústria cultural capitalista num instrumento de luta ideológica permanente para a defesa de seus interesses. A cultura popular ficou sufocada em pequenos núcleos de resistência nos bairros populares, em pequenos grupos nas cidades e a grande maioria da população é obrigada a consumir diariamente essa cultura alienante e manipulada cujo objetivo é perpetuar os privilégios e os interesses das classes dominantes."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.1176
     },
     "hertz-dias": {
       "candidate_name": "Hertz Dias",
@@ -430,17 +496,7 @@
         },
         {
           "candidate": "hertz-dias",
-          "text": "Hertz Dias defende a revogação das propostas curriculares elaboradas pelos grandes empresários da educação.",
-          "citations": [
-            {
-              "chunk_id": "f4cdcd46846aa330",
-              "literal_excerpt": "Revogação das propostas curriculares elaboradas pelos grandes empresários da educação e fundações privadas (BNCC e Novo Ensino Médio)"
-            }
-          ]
-        },
-        {
-          "candidate": "hertz-dias",
-          "text": "Hertz Dias propõe valorização dos profissionais da educação, com carreira e salários dignos.",
+          "text": "Hertz Dias se compromete a valorizar os profissionais da educação, com carreira e salários dignos.",
           "citations": [
             {
               "chunk_id": "f4cdcd46846aa330",
@@ -458,11 +514,9 @@
           "text": "EDUCAÇÃO\nDa mesma forma, garantir educação pública de qualidade exige romper com a lógica que subordina a formação e o conhecimento às necessidades do mercado.\n\nOs grandes grupos empresariais da educação avançam hoje sobre a educação básica. Por intermédio de institutos, fundações e movimentos como o Todos Pela Educação, definem as políticas públicas e influenciam legislações que abrem espaço para diversos mecanismos de apropriação das verbas públicas.\n\nCada vez mais se aprofunda a desigualdade educacional no país: enquanto os filhos dos ricos têm acesso a escolas equipadas e a um ensino completo para aprender a mandar, os filhos da classe trabalhadora estudam em escolas sem estrutura, com um currículo cada vez mais simplificado para aprender a obedecer e se submeter ao trabalho precário. Por isso, o projeto da burguesia para a juventude trabalhadora é a militarização e a plataformização que condicione o aluno a uma realidade de opressão e exploração. O nosso projeto de educação deve buscar transmitir o conhecimento socialmente acumulado e voltado à produção social e coletiva na mão dos trabalhadores.\n\nNenhuma verba pública para os grandes empresários da educação!\n\nFim das Parcerias Público-Privadas (PPP), das terceirizações e da aquisição de materiais e serviços dessas empresas pelas redes públicas de ensino\n\nRevogação das propostas curriculares elaboradas pelos grandes empresários da educação e fundações privadas (BNCC e Novo Ensino Médio). Por propostas curriculares elaboradas pelos trabalhadores da educação.\n\nNão à militarização das escolas e a projetos de controle ideológico, como Escola Sem Partido!\n\nNão à plataformização da educação! Por uma formação completa, crítica e científica nas escolas públicas.\n\nValorização dos profissionais da educação, com carreira e salários dignos\n\nAmpliação de vagas em creches, escolas e universidades públicas\n\nGarantia de permanência estudantil (transporte, alimentação, bolsas)\n\nInvestimento massivo na educação pública.\n\nProdução de conhecimento voltada às necessidades sociais, e não ao mercado\n\nPor um sistema único de educação para todas as crianças e adolescentes. Abaixo o abismo entre educação de ricos e pobres!"
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.3803
     },
     "rui-costa-pimenta": {
       "candidate_name": "Rui Costa Pimenta",
@@ -473,11 +527,11 @@
       "statements": [
         {
           "candidate": "rui-costa-pimenta",
-          "text": "Rui Costa Pimenta defende piso salarial nacional dos professores de, pelo menos, R$8,5 mil.",
+          "text": "Rui Costa Pimenta propõe barrar a destruição da educação e conquistar ensino público, gratuito e de 08 qualidade",
           "citations": [
             {
               "chunk_id": "f98c2e7f65503330",
-              "literal_excerpt": "Piso salarial nacional dos professores de, pelo menos, R$8,5 mil"
+              "literal_excerpt": "Barrar a destruição da educação e conquistar ensino público, gratuito e de 08 qualidade"
             }
           ]
         }
@@ -491,11 +545,9 @@
           "text": "**Barrar a destruição da educação e conquistar ensino público, gratuito e de 08 qualidade**\nA educação deve ser garantida para todo o povo. Para isso, é preciso lutar pelo fim da política de destruição do ensino público levada adiante pelos tubarões do ensino privado e seus lacaios nos governos.\n\n- Abaixo a ditadura nas escolas e a perseguição aos professores e estudantes; eleição direta de todos os postos de gestão\n\n- Mais verbas para a educação; verbas públicas somente para o ensino público\n\n- Revogação de todas as \"reformas\" do regime golpista contra a educação e o ensino público\n\n- Fim dos vestibulares. Livre ingresso nas universidades\n\n- Piso salarial nacional dos professores de, pelo menos, R$8,5 mil\n\n- Escolas e Universidades sob o controle da comunidade escolar: eleição dos diretores e de todos os postos de direção nas escolas; governo tripartite (estudantes, professores e funcionários) nas Universidades\n\n- Jornada de trabalho dos professores de no máximo 30 horas semanais\n\n- Estatização do ensino pago\n\n- Abaixo a censura; fim da proibição do uso de celulares nas escolas."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 1,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.3529
     },
     "samara-martins": {
       "candidate_name": "Samara Martins",
@@ -516,11 +568,11 @@
         },
         {
           "candidate": "samara-martins",
-          "text": "Samara Martins propõe valorização dos profissionais da educação, recomposição salarial e fim de toda forma de terceirização na educação.",
+          "text": "Samara Martins se compromete a recompore os orçamentos das universidades e institutos federais, reativando e ampliando bolsas de ensino.",
           "citations": [
             {
               "chunk_id": "df2fef2a686a5a7d",
-              "literal_excerpt": "Valorização dos profissionais da educação, recomposição salarial, cumprimento integral do acordo com os servidores da última greve, abertura de concursos públicos e fim de toda forma de terceirização na educação"
+              "literal_excerpt": "Reativação e ampliação de bolsas de ensino, pesquisa, extensão e assistência estudantil"
             }
           ]
         }
@@ -534,11 +586,9 @@
           "text": "**• Revogação do Novo Ensino Médio e das Reformas Empresariais: Restauração de uma matriz curricular humanística, científica e crítica para todas as escolas públicas do país.**\n\n**• Destinação de pelo menos 10% do PIB nacional para a educação pública, desde a educação infantil até a pós-graduação.**\n\n**• Efetivar programa de erradicação do analfabetismo no país, envolvendo redes e mobilizadores populares ligados aos movimentos sociais e educacionais.**\n\n**• Recompor os Orçamentos das Universidades e Institutos Federais: Reativação e ampliação de bolsas de ensino, pesquisa, extensão e assistência estudantil. Garantir moradia estudantil, restaurante universitário e transporte. • Fim da Privatização do Ensino: Suspensão do envio de verbas públicas para o ensino privado e estatização progressiva dos grandes conglomerados educacionais do capital financeiro. Federalização das universidades endividadas, a estatização das que estão em débito com o Estado e anistia para todos os estudantes que têm dívidas com o FIES.**\n\n**• Valorização dos profissionais da educação, recomposição salarial, cumprimento integral do acordo com os servidores da última greve, abertura de concursos públicos e fim de toda forma de terceirização na educação.**"
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.1927
     },
     "wilson-grassi": {
       "candidate_name": "Veterinário Wilson Grassi",
@@ -549,32 +599,32 @@
       "statements": [
         {
           "candidate": "wilson-grassi",
-          "text": "Veterinário Wilson Grassi propõe ampliar a rede federal de educação profissional.",
+          "text": "Veterinário Wilson Grassi propõe alfabetização até o fim do segundo ano, com o resultado de cada escola publicado.",
           "citations": [
             {
-              "chunk_id": "4d2d6e4d197fdb29",
-              "literal_excerpt": "Ampliar a rede federal de educação profissional, com abertura de curso orientada pela demanda produtiva da região"
+              "chunk_id": "65402b0ee7f9c0f1",
+              "literal_excerpt": "Alfabetização até o fim do segundo ano, com o resultado de cada escola publicado"
             }
           ]
         },
         {
           "candidate": "wilson-grassi",
-          "text": "Veterinário Wilson Grassi defende a continuidade e endurecimento da política federal de alfabetização na idade certa.",
+          "text": "Veterinário Wilson Grassi se compromete a garantir transparência total do dado por escola, com foco em redes que melhorem ou pioram.",
           "citations": [
             {
               "chunk_id": "30d2e131ef22bf5b",
-              "literal_excerpt": "Continuidade e endurecimento da política federal de alfabetização na idade certa, que já existe desde 2023 e cujo mérito não vamos fingir que é nosso"
+              "literal_excerpt": "Transparência total do dado por escola. Rede que melhora precisa ser reconhecida e rede que piora precisa ser socorrida, e nenhuma das duas coisas acontece com dado escondido"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "4d2d6e4d197fdb29",
-          "page": 36,
-          "end_page": 36,
-          "section": "**Eixo 8 — Educação e formação** > **8.2 Ensino médio e formação técnica**",
-          "text": "**8.2 Ensino médio e formação técnica**\n- Ampliar a rede federal de educação profissional, com abertura de curso orientada pela demanda produtiva da região.\n\n- Integrar ensino médio, formação técnica e o programa de qualificação do Eixo 2, acabando com a duplicação de oferta entre programas federais que não se falam."
+          "chunk_id": "65402b0ee7f9c0f1",
+          "page": 17,
+          "end_page": 17,
+          "section": "**Eixo 1 — Reforma tributária: o Imposto Único Federal** > **1.10 Metas** > **Na escola do seu filho**",
+          "text": "**Na escola do seu filho**\nAlfabetização até o fim do segundo ano, com o resultado de cada escola publicado. Educação física de verdade, com professor formado e material, no lugar da aula vaga com bola no pátio.\n\nE quem tiver talento para o esporte se inscreve sozinho na bolsa federal, sem depender de indicação de federação, com pagamento direto do governo para a conta do atleta."
         },
         {
           "chunk_id": "30d2e131ef22bf5b",
@@ -584,11 +634,9 @@
           "text": "**8.1 Alfabetização na idade certa**\n- Continuidade e endurecimento da política federal de alfabetização na idade certa, que já existe desde 2023 e cujo mérito não vamos fingir que é nosso. O que acrescentamos é condicionalidade: apoio técnico e financeiro vinculado a resultado aferido em avaliação externa, e não apenas a adesão formal do ente.\n\n- Transparência total do dado por escola. Rede que melhora precisa ser reconhecida e rede que piora precisa ser socorrida, e nenhuma das duas coisas acontece com dado escondido."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.3152
     },
     "augusto-cury": {
       "candidate_name": "Escritor Augusto Cury",
@@ -599,46 +647,37 @@
       "statements": [
         {
           "candidate": "augusto-cury",
-          "text": "Escritor Augusto Cury propõe investir na valorização dos professores.",
+          "text": "Escritor Augusto Cury se compromete a priorizar a educação básica como principal política de transformação nacional.",
           "citations": [
             {
-              "chunk_id": "5ccc72824fec5677",
-              "literal_excerpt": "Investiremos em formação continuada, melhoria das condições de trabalho, remuneração baseada também em qualificação e incentivo permanente ao aperfeiçoamento profissional"
+              "chunk_id": "819585d5d607ec1c",
+              "literal_excerpt": "A educação será a principal política de transformação nacional"
             }
           ]
         },
         {
           "candidate": "augusto-cury",
-          "text": "Escritor Augusto Cury propõe aproximar o ensino médio das necessidades da nova economia.",
+          "text": "Escritor Augusto Cury propõe investir na alfabetização na idade certa, na melhoria da aprendizagem, na valorização dos professores e na redução das desigualdades educacionais.",
           "citations": [
             {
-              "chunk_id": "c21b9c5c27806a82",
-              "literal_excerpt": "O Ensino Médio deverá aproximar-se das necessidades da nova economia, fortalecendo sua integração com o ensino técnico, universidades, empresas, centros de inovação e projetos de empreendedorismo"
+              "chunk_id": "819585d5d607ec1c",
+              "literal_excerpt": "Investiremos na alfabetização na idade certa, na melhoria da aprendizagem, na valorização dos professores e na redução das desigualdades educacionais"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "5ccc72824fec5677",
-          "page": 43,
+          "chunk_id": "819585d5d607ec1c",
+          "page": 42,
           "end_page": 43,
-          "section": "**INTRODUÇÃO** > **d) Valorização dos professores**",
-          "text": "**d) Valorização dos professores**\nNenhuma transformação educacional será possível sem professores valorizados. Investiremos em formação continuada, melhoria das condições de trabalho, remuneração baseada também em qualificação e incentivo permanente ao aperfeiçoamento profissional."
-        },
-        {
-          "chunk_id": "c21b9c5c27806a82",
-          "page": 77,
-          "end_page": 77,
-          "section": "**INTRODUÇÃO** > **1. A EDUCAÇÃO COMO PRIORIDADE NACIONAL**",
-          "text": "O Ensino Médio deverá aproximar-se das necessidades da nova economia, fortalecendo sua integração com o ensino técnico, universidades, empresas, centros de inovação e projetos de empreendedorismo.\n\nOs estudantes serão estimulados a desenvolver projetos reais, conhecer diferentes áreas profissionais e construir seus próprios projetos de vida antes da conclusão da educação básica.\n\nQueremos que cada jovem saia da escola preparado para escolher seu caminho: ingressar na universidade, iniciar uma atividade profissional ou criar seu próprio negócio."
+          "section": "**INTRODUÇÃO** > **g) Zonas de Processamento de Exportação**",
+          "text": "**g) Zonas de Processamento de Exportação**\nO Brasil dispõe de um regime de Zonas de Processamento de Exportação criado há décadas e até hoje pouco aproveitado. Faremos desse instrumento uma política efetiva de industrialização, modernizando suas regras, simplificando os processos de habilitação e assegurando prazos definidos para as autorizações, hoje um dos principais obstáculos à instalação de novos projetos.\n\nAs ZPEs oferecem ao investidor tratamento tributário e cambial próprio das operações destinadas ao mercado externo, plenamente compatível com os acordos internacionais firmados pelo país, sem depender de benefícios em extinção. Priorizaremos sua implantação em regiões a serem definidas e junto aos Corredores Estratégicos de Exportação, com contrapartidas claras de investimento, geração de empregos e agregação de valor à produção nacional, atraindo indústrias exportadoras que hoje escolhem outros países por falta de um ambiente competitivo no Brasil.\n\n**h) Crédito e Garantias para o Exportador**\n\nNão basta reduzir tributos e prazos se o exportador brasileiro continuar financiando sua produção a um custo muito superior ao de seus concorrentes internacionais. Ampliaremos e simplificaremos as linhas de financiamento à exportação, com condições compatíveis com as praticadas nos mercados com que competimos, alcançando efetivamente as pequenas e médias empresas, que hoje raramente conseguem acessá-las. Fortaleceremos os mecanismos de garantia e de seguro de crédito à exportação, reduzindo o risco das operações e permitindo que o pequeno\n\nprodutor e a agroindústria vendam ao exterior sem depender de estruturas financeiras que não possuem. Estimularemos ainda a concorrência bancária, inclusive com bancos internacionais, e o uso de instrumentos de mercado de capitais no financiamento do comércio exterior, ampliando a oferta de crédito e reduzindo o custo final para quem gera divisas para o país.\n\n**5. EDUCAÇÃO PARA O BRASIL DO FUTURO**\n\n**a) Prioridade absoluta para a educação básica**\n\nA educação será a principal política de transformação nacional. Investiremos na alfabetização na idade certa, na melhoria da aprendizagem, na valorização dos professores e na redução das desigualdades educacionais. Nenhum país alcançou elevado desenvolvimento econômico sem colocar a educação básica como prioridade absoluta."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 1,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.372
     }
   }
 }

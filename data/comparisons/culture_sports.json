@@ -2,12 +2,12 @@
   "theme": "culture_sports",
   "theme_name": "Cultura e Esporte",
   "description": "Fomento à produção cultural, patrimônio histórico, economia criativa, incentivo ao esporte de base e de alto rendimento e lazer.",
-  "generated_at": "2026-11-18T00:33:33",
+  "generated_at": "2026-11-19T00:24:45",
   "model": "qwen2.5:7b-instruct",
-  "prompt_version": "1.4.0",
-  "gate_threshold": 0.077,
+  "prompt_version": "2.1.0",
+  "gate_threshold": null,
   "index_fingerprint": "ea37da457b96",
-  "build_key": "0484c04374a2",
+  "build_key": "329540b3b3de",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -18,29 +18,44 @@
       "statements": [
         {
           "candidate": "lula",
-          "text": "Lula propõe fortalecer a diplomacia cultural e a internacionalização da produção brasileira.",
+          "text": "Lula se compromete a implementar a Universidade do Esporte.",
           "citations": [
             {
-              "chunk_id": "a6b0c17449147acd",
-              "literal_excerpt": "Continuaremos a fortalecer a diplomacia cultural e a internacionalização da produção brasileira"
+              "chunk_id": "3fa679a3aefc8059",
+              "literal_excerpt": "instituiremos a rede nacional de pesquisa, inovação e tecnologia do esporte"
+            }
+          ]
+        },
+        {
+          "candidate": "lula",
+          "text": "Lula propõe avançar na desconcentração regional e para todas as formas de manifestação cultural.",
+          "citations": [
+            {
+              "chunk_id": "90831b27b6d6b7c7",
+              "literal_excerpt": "Vamos avançar ainda mais na desconcentração regional e para todas as formas de manifestação cultural, fortalecendo nossa diversidade cultural"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "a6b0c17449147acd",
-          "page": 42,
-          "end_page": 43,
+          "chunk_id": "3fa679a3aefc8059",
+          "page": 43,
+          "end_page": 44,
+          "section": "**Esporte**",
+          "text": "**Esporte**\nO atual governo Lula reconstruiu o papel do Estado nas políticas de esporte. Além da recriação do Ministério, com capacidade para formular e implementar políticas públicas eficazes, retomou políticas e reorganizou a legislação do setor, com a aprovação da Nova Lei de Incentivo ao Esporte e a Lei Geral do Esporte.\n\nO Bolsa Atleta teve o valor das bolsas reajustado pela primeira vez desde sua criação e alcançou o maior número de atletas da história – 11 mil contemplados em 2026. Vamos continuar ampliando e fortalecendo o programa, além de manter o patrocínio das empresas estatais para assegurar que no próximo ciclo olímpico e paralímpico avancemos ainda mais na conquista de bons resultados e medalhas. O esporte de alto rendimento continuará sendo apoiado no próximo mandato de Lula.\n\nNo próximo mandato, realizaremos a Copa do Mundo de Futebol Feminino, que ocorrerá pela primeira vez na América do Sul. Continuaremos trabalhando para o sucesso do evento, que ocorrerá em 8 capitais brasileiras, e que tem o potencial de promover ainda mais o Brasil no exterior, estimulando também a atividade turística. Sediar o evento terá também o efeito de estimular ainda mais a prática do futebol feminino no Brasil.\n\nA Universidade do Esporte foi aprovada pelo Congresso Nacional. No próximo mandato, temos a tarefa de implementar a universidade, para formar quadros técnicos e democratizar o acesso ao esporte e instituiremos a rede nacional de pesquisa, inovação e tecnologia do esporte.\n\nNo atual mandato, começamos a implantação de Arenas Brasil em todos os estados com o Novo PAC, apoiamos 500 unidades por todo o Brasil. Ampliaremos este apoio no novo mandato, para assegurar acesso às práticas esportivas em todo o território nacional.\n\nQueremos um país que reconheça a cultura, a economia criativa, e o esporte como forças estratégicas do desenvolvimento nacional, capazes de gerar trabalho, renda, inovação, pertencimento, qualidade de vida e desenvolvimento em todos os territórios brasileiros."
+        },
+        {
+          "chunk_id": "90831b27b6d6b7c7",
+          "page": 40,
+          "end_page": 41,
           "section": "**Cultura**",
-          "text": "Continuaremos a fortalecer a diplomacia cultural e a internacionalização da produção brasileira, ampliando a presença de artistas e obras nacionais no exterior e apoiando fazedores de cultura brasileiros em outros países e imigrantes no Brasil.\n\nEstimularemos o empreendedorismo cultural, a inovação e a formação profissional para gerar empregos e ampliar oportunidades econômicas no setor cultural, ampliando o acesso a crédito para iniciativas de economia criativa. Fomentaremos a oferta de vagas em cursos técnicos e profissionalizantes de formação e qualificação artística Técnica e Cultural.\n\nSancionamos o Marco Legal dos Games, que reconhece e equipara os games a criações culturais. Com isto, esta importante indústria passa a acessar os mecanismos de fomento da Lei Rouanet e da Lei do Audiovisual. Criamos uma classificação específica para o setor na CNAE e, em março/2026, incluímos o setor na Classificação Brasileira de Ocupações, para incentivar a formalização dos gamers. Seguiremos apoiando este setor estratégico, um braço da economia criativa, que gera emprego, em especial para jovens, e projeção internacional, que pode mobilizar investimentos bilionários no país.\n\nAvançaremos na integração da Cultura com a educação, por meio de políticas como o programa Mais Cultura nas Escolas e a ação Arte e Cultura na Educação de Tempo Integral. Queremos consolidar atividades artísticas integradas ao currículo que estimulem a criatividade, a capacidade crítica e o letramento digital, democratizando o acesso da juventude à produção e ao repertório cultural. Estamos comprometidos também com o desenvolvimento de programas específicos voltados para a formação de plateia, promovendo o acesso a experiências culturais e artísticas desde a infância e juventude."
+          "text": "**Cultura**\nA cultura é uma dimensão estratégica da nossa luta pela democracia, pela soberania, pela justiça social e pela sustentabilidade ambiental. A cultura é o campo privilegiado da disputa de valores, visões de mundo e o lócus onde fermentarão as condições necessárias para a consolidação de um projeto de nação que considere todos os brasileiros e brasileiras e que seja sustentável em relação à natureza.\n\nO governo Lula reposicionou a cultura, restabelecendo o diálogo com a sociedade e fortalecendo a cooperação federativa. A recriação do Ministério da Cultura foi um dos passos fundamentais para reafirmar a cultura como um direito fundamental e vetor do desenvolvimento econômico e social. Aprovamos a Lei do Sistema Nacional de Cultura e modernizamos todos os instrumentos de fomento. Os recursos para financiar as atividades culturais nunca foram tão expressivos.\n\nNo quarto mandato do presidente Lula, vamos dar sequência à revolução na política de fomento à cultura brasileira. Os principais instrumentos de fomento – Lei Aldir Blanc e Lei Rouanet – serão aperfeiçoados e implementados de forma\n\ntransparente e democrática, para apoiar todas as artes. Vamos avançar ainda mais na desconcentração regional e para todas as formas de manifestação cultural, fortalecendo nossa diversidade cultural. Para isto, serão ainda mais fortalecidas as instâncias de participação social na elaboração, desenvolvimento e acompanhamento das políticas culturais, como o Conselho Nacional de Política Cultural e os Comitês de Cultura Estaduais.\n\nVamos seguir preservando e difundindo os saberes, as memórias e os patrimônios culturais do Brasil, fortalecendo instituições responsáveis por essas atividades. E vamos cuidar de quem guarda esse patrimônio: mestras e mestres das culturas populares e tradicionais terão políticas de salvaguarda e valorização, com regras claras de direito autoral sobre os saberes que eles mantêm vivos."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 1,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.614
     },
     "flavio-bolsonaro": {
       "candidate_name": "Flávio Bolsonaro",
@@ -51,7 +66,7 @@
       "statements": [
         {
           "candidate": "flavio-bolsonaro",
-          "text": "Flávio Bolsonaro propõe aperfeiçoar as leis de incentivo à cultura, corrigindo distorções e favorecendo o desenvolvimento de outros polos regionais.",
+          "text": "Flávio Bolsonaro se compromete a aperfeiçoar as leis de incentivo, corrigindo distorções e favorecendo o desenvolvimento de outros polos regionais.",
           "citations": [
             {
               "chunk_id": "48c4091f617ccd29",
@@ -61,11 +76,11 @@
         },
         {
           "candidate": "flavio-bolsonaro",
-          "text": "Flávio Bolsonaro defende a preservação do patrimônio histórico brasileiro.",
+          "text": "Flávio Bolsonaro se compromete a assegurar que a categoria feminina, da base ao alto rendimento, seja disputada por atletas do sexo feminino.",
           "citations": [
             {
-              "chunk_id": "48c4091f617ccd29",
-              "literal_excerpt": "preservação do nosso patrimônio histórico"
+              "chunk_id": "5b43ca2b01dd73e1",
+              "literal_excerpt": "Vamos assegurar que a categoria feminina, da base ao alto rendimento, seja disputada por atletas do sexo feminino"
             }
           ]
         }
@@ -77,13 +92,18 @@
           "end_page": 41,
           "section": "**BRASIL QUE PREPARA** > **Cultura que valoriza nossas raízes**",
           "text": "**Cultura que valoriza nossas raízes**\n_menos concentração, mais Brasil na cultura_\n\nO Brasil tem uma formação única. A miscigenação e a construção de um país de imigrantes e de múltiplas culturas são motivos de orgulho, e é essa memória que celebraremos, com a **preservação do nosso patrimônio histórico** , dos centros históricos às obras e acervos que contam quem somos, hoje deteriorados por falta de cuidado.\n\nNa Cultura, valorizaremos as tradições brasileiras e **aperfeiçoaremos as leis de incentivo, corrigindo distorções e favorecendo o desenvolvimento de outros polos regionais** . Com isso, alcançaremos os artistas de grande mérito artístico, porém de pouca projeção, hoje esquecidos pelo modelo atual. Levaremos a arte para perto do público em todo o país, sem subordiná-la a agendas políticas, nos norteando pela transparência, pela liberdade de expressão e pela distinção entre cultura e entretenimento comercial."
+        },
+        {
+          "chunk_id": "5b43ca2b01dd73e1",
+          "page": 40,
+          "end_page": 41,
+          "section": "**BRASIL QUE PREPARA** > **Esporte que forma**",
+          "text": "O esporte feminino foi criado justamente para dar às mulheres um espaço de competição justo. Vamos protegê-lo. Nos últimos anos, confederações internacionais reviram suas regras ao reconhecer que atletas que não nasceram do sexo feminino mantêm, mesmo após tratamento hormonal, vantagens de envergadura, densidade óssea e musculatura que a mulher não\n\ntem como equiparar. Permitir essa desigualdade é punir justamente a atleta que treina a vida inteira, abre mão da família e se dedica ao alto rendimento. **Vamos assegurar que a categoria feminina, da base ao alto rendimento, seja disputada por atletas do sexo feminino** , protegendo a mulher e a lisura da competição de agendas ideológicas."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.0808
     },
     "zema": {
       "candidate_name": "Romeu Zema",
@@ -94,33 +114,16 @@
       "statements": [
         {
           "candidate": "zema",
-          "text": "Romeu Zema propõe apoiar estados e municípios na estruturação de rotas culturais.",
-          "citations": [
-            {
-              "chunk_id": "610f732d50a28ccb",
-              "literal_excerpt": "Apoiar estados e municípios na estruturação de rotas culturais, gastronômicas e patrimoniais"
-            }
-          ]
-        },
-        {
-          "candidate": "zema",
-          "text": "Romeu Zema propõe fortalecer a autonomia de estados e municípios na gestão da cultura.",
+          "text": "Romeu Zema propõe fomentar a produção cultural regional e apoiar a gestão profissional de museus e equipamentos culturais.",
           "citations": [
             {
               "chunk_id": "5a778a6a7094e8d3",
-              "literal_excerpt": "Fortalecer a autonomia de estados e municípios na gestão da cultura"
+              "literal_excerpt": "Concentrar os mecanismos de financiamento à cultura na produção cultural regional e nos artistas locais, com critérios objetivos de elegibilidade e limites de captação para grandes artistas e produtores já consolidados"
             }
           ]
         }
       ],
       "sources": [
-        {
-          "chunk_id": "610f732d50a28ccb",
-          "page": 70,
-          "end_page": 70,
-          "section": "**_ROMEU ZEMA_** > CULTURA E TURISMO > GERAR EMPREGO E RENDA POR MEIO DA CULTURA",
-          "text": "GERAR EMPREGO E RENDA POR MEIO DA CULTURA\n**Tratar a cultura como vetor de desenvolvimento econômico:**\n\nApoiar estados e municípios na estruturação de rotas culturais, gastronômicas e patrimoniais que integrem cultura, turismo e economia criativa como vetores de desenvolvimento regional, com apoio técnico federal, redução de barreiras regulatórias e protagonismo do setor privado na atração de investimentos e na gestão das iniciativas.\n\n**Trabalhar a cultura como ferramenta de soft power brasileiro:**\n\nProjetar internacionalmente elementos da cultura brasileira, como gastronomia, arquitetura, música, festas populares e esportes, por meio de um programa permanente de exportação de cultura, diplomacia cultural e promoção comercial da cultura brasileira.\n\n**Capacitar empreendedores da cultura em habilidades de gestão:**\n\nOferecer junto ao setor privado e ao Sistema S capacitação em gestão, marketing, finanças, acesso a editais e mecanismos de financiamento, prestação de contas e outras habilidades relevantes para para qualificar a atuação de artistas e produtores culturais."
-        },
         {
           "chunk_id": "5a778a6a7094e8d3",
           "page": 69,
@@ -130,10 +133,10 @@
         }
       ],
       "discard_reasons": {
-        "unverified_citation": 1,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+        "unverified_citation": 1
+      },
+      "attempts": 1,
+      "best_rerank_score": 0.2593
     },
     "ronaldo-caiado": {
       "candidate_name": "Ronaldo Caiado",
@@ -144,46 +147,44 @@
       "statements": [
         {
           "candidate": "ronaldo-caiado",
-          "text": "Ronaldo Caiado propõe implementar o Plano Nacional do Esporte 2035 com metas de acesso, formação, alto rendimento, integridade e economia esportiva.",
+          "text": "Ronaldo Caiado se compromete a consolidar o Sistema Nacional de Cultura com metas, financiamento estável, dados, transparência e cooperação federativa.",
           "citations": [
             {
-              "chunk_id": "f83a9f6683ff0597",
-              "literal_excerpt": "Aprovar plano decenal com metas de acesso, formação, alto rendimento, integridade e economia esportiva"
+              "chunk_id": "1df980abbde8807e",
+              "literal_excerpt": "O Sistema Nacional de Cultura será consolidado com metas, financiamento estável, dados, transparência e cooperação federativa"
             }
           ]
         },
         {
           "candidate": "ronaldo-caiado",
-          "text": "Ronaldo Caiado propõe consolidar o Sistema Nacional de Cultura com metas, financiamento estável, dados, transparência e cooperação federativa.",
+          "text": "Ronaldo Caiado propõe assegurar as linguagens artísticas na educação, com professores, materiais, equipamentos e parcerias, priorizando escola de tempo integral, bibliotecas vivas, leitura, música, teatro, dança, audiovisual e patrimônio local.",
           "citations": [
             {
-              "chunk_id": "cca28a904962eba2",
-              "literal_excerpt": "Consolidar transferências fundo a fundo, fortalecer o Fundo Nacional de Cultura e combinar investimento direto, incentivo fiscal, crédito e fundos retornáveis"
+              "chunk_id": "2fbbbd2d40c92312",
+              "literal_excerpt": "Assegurar as linguagens artísticas previstas na legislação, com professores, materiais, equipamentos e parcerias. Priorizar escola de tempo integral, bibliotecas vivas, leitura, música, teatro, dança, audiovisual e patrimônio local"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "f83a9f6683ff0597",
-          "page": 39,
-          "end_page": 40,
-          "section": "**TEMA 13 · ESPORTE: SAÚDE, EDUCAÇÃO, INCLUSÃO E ALTO RENDIMENTO** > **Propostas para 2027–2030** > **1. Plano Nacional do Esporte 2035**",
-          "text": "**Propostas para 2027–2030**\n**1. Plano Nacional do Esporte 2035**\nAprovar plano decenal com metas de acesso, formação, alto rendimento, integridade e economia esportiva. Implementar o Sinesp e o SNIIE, definir responsabilidades de União, estados e municípios, pactuar cofinanciamento e publicar dados por território, modalidade, gênero, idade, raça e deficiência. Manter instância permanente de diálogo com atletas, clubes, federações, confederações, Comitês Olímpico e Paralímpico, universidades e gestores das três esferas para acompanhar prioridades e resultados.\n\n**2. Esporte e educação em todas as etapas**\n\nGarantir educação física de qualidade, iniciação multiesportiva, jogos escolares e acesso a atividades no contraturno e na escola de tempo integral. Apoiar professores, materiais, espaços e parcerias locais sem substituir o currículo. A prioridade será formar hábitos, cooperação, disciplina e repertório motor.\n\n**3. Rede de esporte comunitário e equipamentos vivos**\n\nRecuperar quadras, campos, pistas, piscinas e centros esportivos com plano de uso, manutenção, acessibilidade e gestão compartilhada. Cofinanciar núcleos gratuitos em territórios vulneráveis, abrir\n\nequipamentos escolares à comunidade com segurança e integrar esporte, cultura e lazer. Integrar ao SNIIE cadastro público de equipamentos esportivos e centros de treinamento, públicos e privados, com informações sobre localização, modalidades, acessibilidade, conservação e utilização, para orientar manutenção, ampliação e novos investimentos.\n\n**4. Brasil Ativo: esporte como prevenção em saúde**\n\nIntegrar SUS, escolas, assistência social, cidades e esporte para ampliar atividade física em todas as idades. Prescrição segura, academias ao ar livre, caminhada, ciclismo, grupos para idosos e programas de enfrentamento à obesidade e doenças crônicas terão metas e acompanhamento, sem medicalizar a prática esportiva.\n\n**5. Proteção integral de crianças e adolescentes**"
-        },
-        {
-          "chunk_id": "cca28a904962eba2",
+          "chunk_id": "1df980abbde8807e",
           "page": 28,
           "end_page": 28,
-          "section": "**TEMA 9 · CULTURA** > **Propostas para 2027–2030**",
-          "text": "**Propostas para 2027–2030**\n**1. Plano Nacional de Cultura 2027–2030 com metas**\n\nImplementar o novo ciclo do plano com indicadores, responsáveis, orçamento e monitoramento público. União, estados e municípios pactuarão prioridades e continuidade, evitando que programas sejam desfeitos por mudança de governo.\n\n**2. Sistema Nacional de Cultura e financiamento estável**\n\nConsolidar transferências fundo a fundo, fortalecer o Fundo Nacional de Cultura e combinar investimento direto, incentivo fiscal, crédito e fundos retornáveis. Critérios corrigirão desigualdades regionais e simplificarão acesso de pequenos agentes."
+          "section": "**TEMA 9 · CULTURA** > **Sumário executivo**",
+          "text": "**TEMA 9 · CULTURA**\n**Sumário executivo**\nCultura é direito de cidadania, identidade nacional e cadeia econômica. O plano garantirá continuidade, acesso e profissionalização, superando a lógica de políticas que recomeçam a cada governo. O Sistema Nacional de Cultura será consolidado com metas, financiamento estável, dados, transparência e cooperação federativa.\n\nA prioridade será levar arte e patrimônio a crianças, escolas e territórios hoje descobertos, ao mesmo tempo em que se fortalecem economia criativa, audiovisual, livro, música, jogos, design, patrimônio e cultura digital. O apoio público terá seleção técnica, diversidade regional, prestação de contas proporcional e avaliação de resultado, sem dirigismo ideológico."
+        },
+        {
+          "chunk_id": "2fbbbd2d40c92312",
+          "page": 28,
+          "end_page": 28,
+          "section": "**TEMA 9 · CULTURA** > **Propostas para 2027–2030** > **4. Cultura e arte na educação**",
+          "text": "**4. Cultura e arte na educação**\nAssegurar as linguagens artísticas previstas na legislação, com professores, materiais, equipamentos e parcerias. Priorizar escola de tempo integral, bibliotecas vivas, leitura, música, teatro, dança, audiovisual e patrimônio local."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.3329
     },
     "renan-santos": {
       "candidate_name": "Renan Santos",
@@ -194,21 +195,21 @@
       "statements": [
         {
           "candidate": "renan-santos",
-          "text": "Renan Santos propõe implementar critérios objetivos para avaliação de projetos culturais.",
+          "text": "Renan Santos propõe implementação de critérios objetivos publicizados para avaliação de projetos culturais.",
           "citations": [
             {
               "chunk_id": "7bd70aefbd8eef94",
-              "literal_excerpt": "Implementação de critérios objetivos publicizados para avaliação de projetos"
+              "literal_excerpt": "Implementação de critérios objetivos publicizados para avaliação de projetos, definidos em regulamentos a partir de indicadores claros e mensuráveis"
             }
           ]
         },
         {
           "candidate": "renan-santos",
-          "text": "Renan Santos propõe reformar o IBRAM, responsável pela gestão de museus no Brasil.",
+          "text": "Renan Santos propõe modernização da legislação que estabelece os instrumentos de tombamento do patrimônio histórico.",
           "citations": [
             {
               "chunk_id": "7bd70aefbd8eef94",
-              "literal_excerpt": "Reforma no IBRAM, responsável pela manutenção e gestão do sistema de museus"
+              "literal_excerpt": "Modernização da legislação que estabelece os instrumentos de tombamento, registro, inventário e que rege o funcionamento do IPHAN"
             }
           ]
         }
@@ -222,21 +223,132 @@
           "text": "**PROPOSTAS E SOLUÇÕES DA MISSÃO**\nOs desafios existentes na área de imprensa e cultura no Brasil são de dois tipos: desafios políticos, que envolvem o profundo viés ideológico existente nestas áreas.\n\nPor outro lado, temos problemas de gestão. O sistema de museus no Brasil, organizado e mantido pelo Instituto Brasileiro de Museus (IBRAM), apresenta graves deficiências, tanto no que se refere à cultura de visitação de museus, bastante fraca no Brasil, quanto ao equilíbrio orçamentário do órgão. O mesmo se passa com o Instituto do Patrimônio Histórico e Artístico Nacional (IPHAN) e com sua política excessivamente generosa de tombamentos. Procuramos nos basear nas ideias do plano de governo da candidatura Arthur do Val à prefeitura de São Paulo em 2020, que criticou duramente os tombamentos excessivos motivados por razões políticas. Alterações na governança do IPHAN e mudanças substanciais na sua política de tombamentos devem orientar o capítulo.\n\nNão obstante, o foco principal é, sem dúvida, a alteração da Lei Rouanet (Lei no 8.313/1991), haja vista a profunda insatisfação da população brasileira com o modo como tem sido realizado o fomento à cultura no país. Tendo em vista estas observações, o Partido Missão avança as seguintes propostas:\n\n- **1** Implementação de critérios objetivos publicizados para avaliação de projetos, definidos em regulamentos a partir de indicadores claros e mensuráveis; publicação detalhada dos pareceres técnicos, garantindo transparência integral e objetividade na avaliação dos projetos; teto progressivo de captação para artistas e produtoras com alto faturamento; categorias específicas para artistas iniciais e projetos de pequeno porte, com editais e linhas de incentivo próprias para esse perfil e uma reserva obrigatória de percentual mínimo do orçamento para novos talentos e projetos de primeira obra.\n\n- **2** Modernização da legislação que estabelece os instrumentos de tombamento, registro, inventário e que rege o funcionamento do IPHAN. Conjugado a isso, propomos melhorias na gestão do instituto.\n\n- **3** Reforma no IBRAM, responsável pela manutenção e gestão do sistema de museus no Brasil, com destaque para descontingenciamento de folha e parcerias com OSs."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 1
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.1206
     },
     "pablo-marcal": {
       "candidate_name": "Pablo Marçal",
       "party": "PRTB",
       "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
+      "status": "no_verified_statements",
+      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
       "statements": [],
       "sources": [],
-      "discard_reasons": {}
+      "discard_reasons": {
+        "topic_drift": 2
+      },
+      "attempts": 2,
+      "best_rerank_score": 0.0141,
+      "diagnostics": {
+        "pool_size": 28,
+        "retrieved": [
+          {
+            "chunk_id": "fcd41a7aa8ce6be1",
+            "page": 18,
+            "rerank_score": 0.0141
+          },
+          {
+            "chunk_id": "b4d47fd490a12408",
+            "page": 18,
+            "rerank_score": 0.0035
+          },
+          {
+            "chunk_id": "10a113b8d5287544",
+            "page": 21,
+            "rerank_score": 0.0032
+          },
+          {
+            "chunk_id": "93255ecd922b9403",
+            "page": 10,
+            "rerank_score": 0.0029
+          },
+          {
+            "chunk_id": "e5244198bbd4d72f",
+            "page": 24,
+            "rerank_score": 0.0021
+          },
+          {
+            "chunk_id": "c2eef028f4e9d92d",
+            "page": 10,
+            "rerank_score": 0.0017
+          },
+          {
+            "chunk_id": "c50cb02578852124",
+            "page": 17,
+            "rerank_score": 0.0016
+          },
+          {
+            "chunk_id": "bd3f0caf1a60d8d1",
+            "page": 21,
+            "rerank_score": 0.0016
+          },
+          {
+            "chunk_id": "0241d0b0a9ee52ec",
+            "page": 17,
+            "rerank_score": 0.0006
+          },
+          {
+            "chunk_id": "317e78d26ab371b5",
+            "page": 10,
+            "rerank_score": 0.0005
+          },
+          {
+            "chunk_id": "a926ef7fe7bff001",
+            "page": 5,
+            "rerank_score": 0.0004
+          },
+          {
+            "chunk_id": "171294ebc912e065",
+            "page": 8,
+            "rerank_score": 0.0003
+          },
+          {
+            "chunk_id": "2f324e120091b815",
+            "page": 7,
+            "rerank_score": 0.0003
+          },
+          {
+            "chunk_id": "28346f7222093e03",
+            "page": 27,
+            "rerank_score": 0.0002
+          },
+          {
+            "chunk_id": "8bd87c4cf5643df4",
+            "page": 6,
+            "rerank_score": 0.0002
+          },
+          {
+            "chunk_id": "3a437c4bba54b0a1",
+            "page": 10,
+            "rerank_score": 0.0002
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "fcd41a7aa8ce6be1",
+              "b4d47fd490a12408",
+              "10a113b8d5287544",
+              "93255ecd922b9403"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {
+              "topic_drift": 2
+            }
+          },
+          {
+            "chunk_ids": [
+              "2f324e120091b815",
+              "8bd87c4cf5643df4",
+              "da92fe173c933f95",
+              "e5244198bbd4d72f"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "leonardo-avalanche": {
       "candidate_name": "Leonardo Avalanche",
@@ -246,47 +358,328 @@
       "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
       "statements": [],
       "sources": [],
-      "discard_reasons": {}
+      "discard_reasons": {},
+      "attempts": 2,
+      "best_rerank_score": 0.0046,
+      "diagnostics": {
+        "pool_size": 36,
+        "retrieved": [
+          {
+            "chunk_id": "16c812c78b291225",
+            "page": 44,
+            "rerank_score": 0.0046
+          },
+          {
+            "chunk_id": "b235b39f3f1f1ae4",
+            "page": 37,
+            "rerank_score": 0.0031
+          },
+          {
+            "chunk_id": "8b83a9f3d0c1577b",
+            "page": 2,
+            "rerank_score": 0.0026
+          },
+          {
+            "chunk_id": "7730f5cb26306c04",
+            "page": 42,
+            "rerank_score": 0.0005
+          },
+          {
+            "chunk_id": "34bf8352653e07d9",
+            "page": 46,
+            "rerank_score": 0.0005
+          },
+          {
+            "chunk_id": "94eca07a19414b0c",
+            "page": 38,
+            "rerank_score": 0.0004
+          },
+          {
+            "chunk_id": "1626ef5d7791f532",
+            "page": 29,
+            "rerank_score": 0.0004
+          },
+          {
+            "chunk_id": "92b70e303c280e2c",
+            "page": 43,
+            "rerank_score": 0.0004
+          },
+          {
+            "chunk_id": "2b9dbc168adac503",
+            "page": 14,
+            "rerank_score": 0.0003
+          },
+          {
+            "chunk_id": "c3af5d7b20f60d45",
+            "page": 17,
+            "rerank_score": 0.0003
+          },
+          {
+            "chunk_id": "b1e0eb7794e144eb",
+            "page": 1,
+            "rerank_score": 0.0002
+          },
+          {
+            "chunk_id": "1b31c7cf0a19c147",
+            "page": 8,
+            "rerank_score": 0.0002
+          },
+          {
+            "chunk_id": "3278fe3aab3b81b1",
+            "page": 39,
+            "rerank_score": 0.0002
+          },
+          {
+            "chunk_id": "dec20e63d3abf406",
+            "page": 19,
+            "rerank_score": 0.0002
+          },
+          {
+            "chunk_id": "6e99ad69bc48ec89",
+            "page": 1,
+            "rerank_score": 0.0002
+          },
+          {
+            "chunk_id": "0f30cac3a6284157",
+            "page": 43,
+            "rerank_score": 0.0002
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "16c812c78b291225",
+              "b235b39f3f1f1ae4",
+              "8b83a9f3d0c1577b",
+              "7730f5cb26306c04"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          },
+          {
+            "chunk_ids": [
+              "94eca07a19414b0c",
+              "92b70e303c280e2c",
+              "c3af5d7b20f60d45",
+              "1b31c7cf0a19c147"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "clariana-barao": {
       "candidate_name": "Clariana Barão",
       "party": "CIDADANIA",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "clariana-barao",
+          "text": "Clariana Barão se compromete a implementar programas comunitários de movimento e uso ampliado de espaços escolares e públicos.",
+          "citations": [
+            {
+              "chunk_id": "6d98ad0963af85f8",
+              "literal_excerpt": "Programas comunitários de movimento - Uso ampliado de espaços escolares e públicos"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "6d98ad0963af85f8",
+          "page": 11,
+          "end_page": 11,
+          "section": "**PLANO DE GOVERNO** > **5. Saúde - cuidar antes da doença** > **5.4 Esporte e atividade física como saúde**",
+          "text": "**5.4 Esporte e atividade física como saúde**\n- Programas comunitários de movimento\n\n- Uso ampliado de espaços escolares e públicos\n\n- Prescrição e encaminhamento para atividade física quando indicado\n\nIndicadores sugeridos: nível de atividade física; participação; obesidade e sedentarismo; cobertura territorial."
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.0051
     },
     "edmilson-costa": {
       "candidate_name": "Edmilson Costa",
       "party": "PCB",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "edmilson-costa",
+          "text": "Edmilson Costa propõe resgate da cultura popular e de massas, incentivando a criação de novos espaços culturais nos bairros.",
+          "citations": [
+            {
+              "chunk_id": "b20a36daa8a1d806",
+              "literal_excerpt": "Estímulo à criação de novos espaços culturais nos bairros e territórios, como forma de garantir o amplo acesso da população às artes e o surgimento de novos talentos culturais nas regiões populares"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "b20a36daa8a1d806",
+          "page": 10,
+          "end_page": 11,
+          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **7 – Cultura Popular**",
+          "text": "**7 – Cultura Popular**\nResgate da cultura popular e de massas, de forma a envolver intelectuais, artistas, novos formadores e a juventude no desenvolvimento de uma cultura democrática, na qual todos possam ter acesso, buscando romper com os interesses dos monopólios dominantes nacionais e internacionais e com a mercantilização da cultura e das artes. Incentivar os jovens artistas a criar e expor sua criatividade cultural tanto nos bairros populares quanto nos locais tradicionais da cultura. Estímulo à criação de novos espaços\n\nculturais nos bairros e territórios, como forma de garantir o amplo acesso da população às artes e o surgimento de novos talentos culturais nas regiões populares."
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.0163
     },
     "hertz-dias": {
       "candidate_name": "Hertz Dias",
       "party": "PSTU",
       "covered": false,
-      "status": "below_relevance_gate",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
-    },
-    "rui-costa-pimenta": {
-      "candidate_name": "Rui Costa Pimenta",
-      "party": "PCO",
-      "covered": false,
       "status": "model_found_no_basis",
       "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
       "statements": [],
       "sources": [],
-      "discard_reasons": {}
+      "discard_reasons": {},
+      "attempts": 2,
+      "best_rerank_score": 0.0008,
+      "diagnostics": {
+        "pool_size": 35,
+        "retrieved": [
+          {
+            "chunk_id": "d160442f9536f9a5",
+            "page": 4,
+            "rerank_score": 0.0008
+          },
+          {
+            "chunk_id": "2724be94c862e021",
+            "page": 1,
+            "rerank_score": 0.0006
+          },
+          {
+            "chunk_id": "f4cdcd46846aa330",
+            "page": 11,
+            "rerank_score": 0.0004
+          },
+          {
+            "chunk_id": "a8f184032ebd802b",
+            "page": 21,
+            "rerank_score": 0.0004
+          },
+          {
+            "chunk_id": "61fb5450e066a7e2",
+            "page": 6,
+            "rerank_score": 0.0004
+          },
+          {
+            "chunk_id": "5efba9e862b88f1e",
+            "page": 5,
+            "rerank_score": 0.0003
+          },
+          {
+            "chunk_id": "3c9a3daecd5a25ce",
+            "page": 26,
+            "rerank_score": 0.0002
+          },
+          {
+            "chunk_id": "4cc322548d8b218c",
+            "page": 3,
+            "rerank_score": 0.0002
+          },
+          {
+            "chunk_id": "6b0a214634535d4b",
+            "page": 13,
+            "rerank_score": 0.0002
+          },
+          {
+            "chunk_id": "019a3577dd7faaac",
+            "page": 6,
+            "rerank_score": 0.0002
+          },
+          {
+            "chunk_id": "4032d566d38717f4",
+            "page": 28,
+            "rerank_score": 0.0002
+          },
+          {
+            "chunk_id": "d822b3defe1da20a",
+            "page": 4,
+            "rerank_score": 0.0001
+          },
+          {
+            "chunk_id": "7d8b5732cb872c8d",
+            "page": 25,
+            "rerank_score": 0.0001
+          },
+          {
+            "chunk_id": "57397531401f3e26",
+            "page": 8,
+            "rerank_score": 0.0001
+          },
+          {
+            "chunk_id": "8435378404511bc5",
+            "page": 9,
+            "rerank_score": 0.0001
+          },
+          {
+            "chunk_id": "7f0fead81bd28563",
+            "page": 7,
+            "rerank_score": 0.0001
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "d160442f9536f9a5",
+              "2724be94c862e021",
+              "f4cdcd46846aa330",
+              "a8f184032ebd802b"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          },
+          {
+            "chunk_ids": [
+              "6b0a214634535d4b",
+              "3c9a3daecd5a25ce",
+              "81223d66b02fec78",
+              "b1f87fd7990fd4f1"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
+    },
+    "rui-costa-pimenta": {
+      "candidate_name": "Rui Costa Pimenta",
+      "party": "PCO",
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "rui-costa-pimenta",
+          "text": "Rui Costa Pimenta propõe pesados investimentos na cultura popular, patrocínio público das festas populares, sob o controle das organizações populares e dos trabalhadores do setor.",
+          "citations": [
+            {
+              "chunk_id": "85c85e63f8aceb8d",
+              "literal_excerpt": "Pesados investimentos na cultura popular, patrocínio público das festas populares, sob o controle das organizações populares e dos trabalhadores do setor"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "85c85e63f8aceb8d",
+          "page": 7,
+          "end_page": 7,
+          "section": "**Por salário, trabalho e terra** > **Em defesa do futebol, do carnaval e de todas as manifestações da cultura 14 popular**",
+          "text": "**Em defesa do futebol, do carnaval e de todas as manifestações da cultura 14 popular**\nPara a burguesia e a direita e seus partidos, o povo não tem direito à festa, não tem direito à confraternização. Só ao trabalho e à opressão pela corja capitalista.\n\n- Contra a política da direita de atacar sistematicamente todas as manifestações culturais do povo, como o carnaval, o samba e o futebol, garantir os recursos públicos necessários para o acesso à cultura e ao esporte, pondo fim aos monopólios do setor\n\n- Fim da perseguição às torcidas organizadas. Controle dos clubes pelos torcedores e pelos trabalhadores do setor\n\n- Pesados investimentos na cultura popular, patrocínio público das festas populares, sob o controle das organizações populares e dos trabalhadores do setor."
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.1047
     },
     "samara-martins": {
       "candidate_name": "Samara Martins",
@@ -297,7 +690,7 @@
       "statements": [
         {
           "candidate": "samara-martins",
-          "text": "Samara Martins propõe criar um Sistema Nacional Público de Esporte e Lazer.",
+          "text": "Samara Martins propõe criar um Sistema Nacional Público de Esporte e Lazer, para massificar o esporte nos bairros populares e fortalecer o esporte amador e popular.",
           "citations": [
             {
               "chunk_id": "95b4118a8795c815",
@@ -307,7 +700,7 @@
         },
         {
           "candidate": "samara-martins",
-          "text": "Samara Martins defende garantir esporte público nas escolas.",
+          "text": "Samara Martins se compromete a garantir esporte público nas escolas, ampliando a educação física e as práticas esportivas na rede pública, com professores concursados, infraestrutura adequada, materiais gratuitos e atividades esportivas no contraturno.",
           "citations": [
             {
               "chunk_id": "95b4118a8795c815",
@@ -325,21 +718,50 @@
           "text": "**GARANTIR LIVRE ACESSO DO POVO de pessoas AO ESPORTE**\n**jogos. O resultado é que milhões de pessoas estão endividadas e viciadas nas chamadas bets, um crime contra a economia popular que fica impune dado o imenso poder do capital na sociedade.**\n\n**O esporte, no capitalismo, segue a mesma lógica de mercado. O caso mais escandaloso é o do futebol, onde fundos de especuladores se apropriam de clubes que foram muitas vezes construídos pelo esforço coletivo das massas populares.**\n\n**Assim, em vez de contribuir para a saúde pública, o esporte se transformou, no capitalismo, em mais uma fonte de exploração do povo e enriquecimento da classe rica. É preciso acabar com essa roubalheira e promover a democratização e massificação do esporte, garantindo acesso gratuito e universal às práticas esportivas, integrando-as**\n\n**Não bastasse, casas de apostas promovem um verdadeiro assalto do salário do trabalhador prometendo dinheiro fácil a quem apostar em**\n\n**ao sistema educacional, ao local de trabalho e aos bairros populares.**\n\n**A Unidade Popular defende:**\n\n**• Criar um Sistema Nacional Público de Esporte e Lazer, para massificar o esporte nos bairros populares e fortalecer o esporte amador e popular;**\n\n**• Construir e recuperar quadras, campos, piscinas, pistas, ginásios e centros esportivos públicos, priorizando periferias, comunidades rurais, indígenas e regiões com menor infraestrutura.**\n\n**• Garantir esporte público nas escolas. Ampliar a educação física e as práticas esportivas na rede pública, com professores concursados, infraestrutura adequada, materiais gratuitos e atividades esportivas no contraturno.**\n\n**• Democratizar as entidades esportivas. Condicionar recursos e benefícios públicos às confederações, federações e demais entidades à transparência das contas, eleições democráticas, participação de atletas e trabalhadores e combate à corrupção e aos privilégios de dirigentes.**\n\n**• Valorizar atletas e trabalhadores do esporte. Garantir direitos trabalhistas e previdenciários a atletas, treinadores e demais profissionais, combatendo contratos precários;**\n\n- **Fortalecer o esporte feminino**\n\n- **e combater a desigualdade, assegurando igualdade de condições estruturais aos campeonatos femininos.**"
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.2083
     },
     "wilson-grassi": {
       "candidate_name": "Veterinário Wilson Grassi",
       "party": "DEMOCRATA",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "wilson-grassi",
+          "text": "Veterinário Wilson Grassi propõe revisão da estrutura de valores da bolsa atleta, tomando como referência o custo real de treinamento e de calendário competitivo da modalidade.",
+          "citations": [
+            {
+              "chunk_id": "6c393a33dfcb6a5f",
+              "literal_excerpt": "Revisão da estrutura de valores por categoria, tomando como referência o custo real de treinamento e de calendário competitivo da modalidade, apurado em estudo técnico publicado antes da fixação"
+            }
+          ]
+        },
+        {
+          "candidate": "wilson-grassi",
+          "text": "Veterinário Wilson Grassi se compromete a garantir cobertura previdenciária e seguro de acidente para o atleta bolsista de alto rendimento.",
+          "citations": [
+            {
+              "chunk_id": "6c393a33dfcb6a5f",
+              "literal_excerpt": "Cobertura previdenciária e seguro de acidente para o atleta bolsista de alto rendimento, que hoje se machuca em serviço do país e fica sem nada"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "6c393a33dfcb6a5f",
+          "page": 39,
+          "end_page": 39,
+          "section": "**Eixo 9 — Esporte: formar atleta, não só premiar medalha**",
+          "text": "- Inscrição individual e direta do atleta e do paratleta na plataforma federal, sem exigência de indicação, anuência ou intermediação de federação ou confederação.\n\n- Comprovação por resultado oficial verificável em competição reconhecida, extraído de base pública. Se o resultado existe e é auditável, a entidade não precisa carimbar nada.\n\n- Contrato direto entre o atleta e a União, com pagamento em conta do próprio atleta e sem repasse por terceiro.\n\n- Metas objetivas de manutenção, avaliadas periodicamente: participação em competição, evolução de marca ou de ranking e cumprimento do plano de treinamento apresentado. Quem não cumpre, sai. Quem cumpre, renova sem depender de simpatia.\n\n- Recurso administrativo com prazo e resposta fundamentada para quem for indeferido, e publicação da lista completa de contemplados, valores e critérios aplicados.\n\n**9.3 Bolsa que cobre o custo real de competir**\n\nBolsa que não paga treinador, equipamento e viagem não forma atleta de ponta. Forma atleta que sobrevive.\n\n- Revisão da estrutura de valores por categoria, tomando como referência o custo real de treinamento e de calendário competitivo da modalidade, apurado em estudo técnico publicado antes da fixação.\n\n- Componente adicional destinado a equipe técnica, equipamento e deslocamento, prestado com comprovação simples, para não transformar o atleta em departamento de contabilidade.\n\n- Paridade de tratamento entre atleta e paratleta, com reconhecimento do custo adicional de acessibilidade, equipamento adaptado e acompanhamento especializado.\n\n- Cobertura previdenciária e seguro de acidente para o atleta bolsista de alto rendimento, que hoje se machuca em serviço do país e fica sem nada.\n\n- Prioridade orçamentária para modalidades não olímpicas de rendimento e para modalidades com base instalada e sem patrocínio privado, que são exatamente as que o mercado não financia."
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.1011
     },
     "augusto-cury": {
       "candidate_name": "Escritor Augusto Cury",
@@ -350,21 +772,11 @@
       "statements": [
         {
           "candidate": "augusto-cury",
-          "text": "Escritor Augusto Cury propõe valorização da cultura brasileira como ativo estratégico.",
-          "citations": [
-            {
-              "chunk_id": "3b3205968063883b",
-              "literal_excerpt": "A cultura será tratada como ativo estratégico do país"
-            }
-          ]
-        },
-        {
-          "candidate": "augusto-cury",
-          "text": "Escritor Augusto Cury impulsionará a economia criativa como setor estratégico de geração de empregos e exportação de conteúdo cultural.",
+          "text": "Escritor Augusto Cury propõe fomentar a economia criativa como setor estratégico de geração de empregos, inovação e exportação de conteúdo cultural brasileiro.",
           "citations": [
             {
               "chunk_id": "ab6d4f2b3a16e773",
-              "literal_excerpt": "A economia criativa será impulsionada como setor estratégico de geração de empregos, inovação e exportação de conteúdo cultural"
+              "literal_excerpt": "A economia criativa será impulsionada como setor estratégico de geração de empregos, inovação e exportação de conteúdo cultural brasileiro"
             }
           ]
         }
@@ -376,20 +788,11 @@
           "end_page": 62,
           "section": "**INTRODUÇÃO** > **b) Economia criativa**",
           "text": "**b) Economia criativa**\nA economia criativa será impulsionada como setor estratégico de geração de empregos, inovação e exportação de conteúdo cultural brasileiro."
-        },
-        {
-          "chunk_id": "3b3205968063883b",
-          "page": 62,
-          "end_page": 62,
-          "section": "**INTRODUÇÃO** > **a) Valorização da cultura brasileira**",
-          "text": "**19. CULTURA, IDENTIDADE E COESÃO NACIONAL**\n**a) Valorização da cultura brasileira**\nA cultura será tratada como ativo estratégico do país, com incentivo à produção artística, audiovisual, musical, literária e digital, fortalecendo a identidade nacional."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.0713
     }
   }
 }

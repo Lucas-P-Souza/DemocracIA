@@ -2,12 +2,12 @@
   "theme": "social_assistance_poverty",
   "theme_name": "Assistência Social e Combate à Pobreza",
   "description": "Programas de transferência de renda, combate à fome, erradicação da pobreza e proteção a famílias em vulnerabilidade social.",
-  "generated_at": "2026-11-18T00:26:37",
+  "generated_at": "2026-11-19T00:19:19",
   "model": "qwen2.5:7b-instruct",
-  "prompt_version": "1.4.0",
-  "gate_threshold": 0.077,
+  "prompt_version": "2.1.0",
+  "gate_threshold": null,
   "index_fingerprint": "ea37da457b96",
-  "build_key": "a59ae226a185",
+  "build_key": "33552681c6fb",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -17,17 +17,157 @@
       "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
       "statements": [],
       "sources": [],
-      "discard_reasons": {}
+      "discard_reasons": {},
+      "attempts": 2,
+      "best_rerank_score": 0.456,
+      "diagnostics": {
+        "pool_size": 28,
+        "retrieved": [
+          {
+            "chunk_id": "d42acbd8fd5e150c",
+            "page": 58,
+            "rerank_score": 0.456
+          },
+          {
+            "chunk_id": "76c64a95e852609d",
+            "page": 18,
+            "rerank_score": 0.1993
+          },
+          {
+            "chunk_id": "4cf73e6f7cc7c38b",
+            "page": 11,
+            "rerank_score": 0.0517
+          },
+          {
+            "chunk_id": "e4640ccf24a00ef5",
+            "page": 7,
+            "rerank_score": 0.0377
+          },
+          {
+            "chunk_id": "e22f9793f78885a7",
+            "page": 23,
+            "rerank_score": 0.0304
+          },
+          {
+            "chunk_id": "11646a60854f3cd1",
+            "page": 31,
+            "rerank_score": 0.028
+          },
+          {
+            "chunk_id": "afa857f2a8a2f840",
+            "page": 45,
+            "rerank_score": 0.0273
+          },
+          {
+            "chunk_id": "4a7ef65ea5e1310d",
+            "page": 25,
+            "rerank_score": 0.0273
+          },
+          {
+            "chunk_id": "8e0bd709cc8a7ba1",
+            "page": 59,
+            "rerank_score": 0.0169
+          },
+          {
+            "chunk_id": "c18b94a7ef703e6f",
+            "page": 34,
+            "rerank_score": 0.0154
+          },
+          {
+            "chunk_id": "85f03732cab1b851",
+            "page": 81,
+            "rerank_score": 0.0144
+          },
+          {
+            "chunk_id": "ba06f1b0cae2811d",
+            "page": 63,
+            "rerank_score": 0.0129
+          },
+          {
+            "chunk_id": "2b883730e30613a9",
+            "page": 79,
+            "rerank_score": 0.0112
+          },
+          {
+            "chunk_id": "8b69de6929e7511c",
+            "page": 12,
+            "rerank_score": 0.0109
+          },
+          {
+            "chunk_id": "a600092302c1fc8d",
+            "page": 26,
+            "rerank_score": 0.0101
+          },
+          {
+            "chunk_id": "676bfa9716bc533e",
+            "page": 64,
+            "rerank_score": 0.0094
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "d42acbd8fd5e150c",
+              "76c64a95e852609d",
+              "4cf73e6f7cc7c38b",
+              "e4640ccf24a00ef5"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          },
+          {
+            "chunk_ids": [
+              "e22f9793f78885a7",
+              "11646a60854f3cd1",
+              "afa857f2a8a2f840",
+              "85f03732cab1b851"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "flavio-bolsonaro": {
       "candidate_name": "Flávio Bolsonaro",
       "party": "PL",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "flavio-bolsonaro",
+          "text": "Flávio Bolsonaro se compromete a manter os programas sociais existentes, com aperfeiçoamento da gestão, correção de distorções e combate às fraudes.",
+          "citations": [
+            {
+              "chunk_id": "38ed81a2454dd9b1",
+              "literal_excerpt": "vamos manter os programas sociais existentes , com aperfeiçoamento da gestão, correção de distorções e combate às fraudes"
+            }
+          ]
+        },
+        {
+          "candidate": "flavio-bolsonaro",
+          "text": "Flávio Bolsonaro se compromete a garantir o retorno imediato e sem fila ao benefício após o seguro-desemprego, mantidas as condições de elegibilidade.",
+          "citations": [
+            {
+              "chunk_id": "38ed81a2454dd9b1",
+              "literal_excerpt": "garantiremos o retorno imediato e sem fila ao benefício após o seguro-desemprego , mantidas as condições de elegibilidade, para que ninguém tenha medo de tentar um emprego e acabar desamparado se não der certo"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "38ed81a2454dd9b1",
+          "page": 42,
+          "end_page": 43,
+          "section": "**BRASIL QUE PROSPERA** > **Da proteção à autonomia**",
+          "text": "**Da proteção à autonomia**\n_o programa social é o começo da caminhada, não o fim_\n\nExiste uma mentira que a esquerda repete há vinte anos: a de que só ela cuida dos pobres. Os números dizem o contrário. Em 2020, no auge da maior pandemia em cem anos, a extrema pobreza no Brasil caiu para a menor marca da história — apenas 1,95% da população, graças ao Auxílio Emergencial. Não foi discurso: foi a proteção chegando a quem mais precisava, no pior momento possível. E não paramos aí: criamos o Auxílio Brasil, que triplicou o valor pago às famílias. \" _Nenhum brasileiro fica para trás\"_ não é uma frase de campanha para nós; é o que já fizemos quando o mundo desabou.\n\nPor isso, o compromisso é claro e vem em primeiro lugar: vamos **manter os programas sociais existentes** , com aperfeiçoamento da gestão, correção de distorções e combate às fraudes. Quem depende hoje da ajuda do Estado para pôr comida na mesa não vai ter essa ajuda tirada. Ponto.\n\nMas manter não basta, e é aqui que nos separamos da esquerda. Para eles, o programa social é destino: quanto mais gente dependente, melhor, porque dependência vira voto. Para nós, o programa social é ponto de partida. Ele é a rede que segura a queda e, ao mesmo tempo, o primeiro degrau de uma escada que precisa levar a algum lugar.\n\nPor isso, o **beneficiário de programa social terá prioridade em todas as ações do Estado voltadas ao trabalho** : prioridade nos programas de primeiro emprego, nas ações de qualificação profissional e na intermediação de mão de obra. Criaremos uma **trilha de qualificação e intermediação** desenhada especialmente para quem recebe o benefício, para que a saída não seja um salto no escuro, mas um caminho com apoio em cada passo. E garantiremos\n\no **retorno imediato e sem fila ao benefício após o seguro-desemprego** , mantidas as condições de elegibilidade, para que ninguém tenha medo de tentar um emprego e acabar desamparado se não der certo."
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.2471
     },
     "zema": {
       "candidate_name": "Romeu Zema",
@@ -38,43 +178,26 @@
       "statements": [
         {
           "candidate": "zema",
-          "text": "Romeu Zema propõe unificar os critérios de pobreza no Brasil.",
-          "citations": [
-            {
-              "chunk_id": "f96e54885d178e90",
-              "literal_excerpt": "Unificar os critérios de pobreza no Brasil"
-            }
-          ]
-        },
-        {
-          "candidate": "zema",
-          "text": "Romeu Zema propõe concentrar recursos de transferências de renda no Bolsa Família.",
-          "citations": [
-            {
-              "chunk_id": "f96e54885d178e90",
-              "literal_excerpt": "Concentrar recursos de transferências de renda no Bolsa Família"
-            }
-          ]
-        },
-        {
-          "candidate": "zema",
-          "text": "Romeu Zema propõe criar o programa Casas da Cidadania para oferecer apoio social a famílias em situação de vulnerabilidade.",
+          "text": "Romeu Zema propõe criar o programa Casas da Cidadania.",
           "citations": [
             {
               "chunk_id": "ce5926460fdf60d3",
               "literal_excerpt": "Criar o programa Casas da Cidadania"
             }
           ]
+        },
+        {
+          "candidate": "zema",
+          "text": "Romeu Zema se compromete a premiar as famílias que conseguirem deixar a dependência dos programas sociais.",
+          "citations": [
+            {
+              "chunk_id": "ce5926460fdf60d3",
+              "literal_excerpt": "Premiar as famílias que conseguirem deixar a dependência dos programas sociais"
+            }
+          ]
         }
       ],
       "sources": [
-        {
-          "chunk_id": "f96e54885d178e90",
-          "page": 63,
-          "end_page": 63,
-          "section": "**_ROMEU ZEMA_** > DESENVOLVIMENTO SOCIAL > **Criar o programa Casas da Cidadania:** > COMBATER FRAUDES E MELHORAR O FUNCIONAMENTO DOS PROGRAMAS SOCIAIS",
-          "text": "COMBATER FRAUDES E MELHORAR O FUNCIONAMENTO DOS PROGRAMAS SOCIAIS\n**Unificar os critérios de pobreza no Brasil:**\n\nUnificar os critérios de pobreza no Brasil adotados nas políticas públicas de assistência social, definindo com clareza quem é o público-alvo dos programas sociais e garantindo que os esforços do Estado sejam voltados para retirar essas pessoas da pobreza de forma definitiva.\n\n**Concentrar recursos de transferências de renda no Bolsa Família:**\n\nUnificar os programas federais que atendem os mesmos públicos no Bolsa Família, aprimorando a focalização do gasto nas famílias que mais precisam e reduzindo fraudes e custos administrativos desnecessários."
-        },
         {
           "chunk_id": "ce5926460fdf60d3",
           "page": 63,
@@ -83,11 +206,9 @@
           "text": "**Criar o programa Casas da Cidadania:**\nReestruturar os esforços do governo na superação da pobreza, oferecendo a cada família em situação de vulnerabilidade um programa de apoio baseado em um Plano de Desenvolvimento Social familiar integrando ações de capacitação, inclusão no mercado de trabalho, incremento de renda, acesso à moradia e acesso a outros serviços e programas sociais a partir de diagnósticos individualizados que considerem as competências, interesses e trajetórias de cada pessoa.\n\n**Impedir que adultos saudáveis permaneçam no Bolsa Família se recusarem trabalho ou não estiverem cursando EJA ou cursos profissionalizantes:**\n\nPermitir que adultos saudáveis e aptos ao trabalho permaneçam no Bolsa Família apenas enquanto estiverem buscando emprego, estudando ou se qualificando profissionalmente, com possibilidade de suspensão do benefício para quem, sem justificativa, recusar ofertas formais de trabalho intermediadas pelo poder público, exceto os brasileiros responsáveis pelos cuidados de crianças pequenas, idosos e pessoas com deficiência em situação de dependência.\n\n**Premiar as famílias que conseguirem deixar a dependência dos programas sociais:**\n\nConceder um prêmio de R$5 mil às famílias que deixarem o Bolsa Família após superar o limite de renda, premiando quem aceita uma oportunidade, entra na formalidade, começa a empreender e conquista sua própria autonomia."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.9131
     },
     "ronaldo-caiado": {
       "candidate_name": "Ronaldo Caiado",
@@ -98,21 +219,11 @@
       "statements": [
         {
           "candidate": "ronaldo-caiado",
-          "text": "Ronaldo Caiado propõe integrar programas de transferência de renda com educação, saúde e trabalho.",
+          "text": "Ronaldo Caiado se compromete a integrar Cadastro Único, SUAS, saúde, educação, trabalho e habitação com governança, consentimento e proteção de dados.",
           "citations": [
             {
               "chunk_id": "ccb8762ed825e54b",
-              "literal_excerpt": "Integrar Cadastro Único, SUAS, saúde, educação, trabalho e habitação"
-            }
-          ]
-        },
-        {
-          "candidate": "ronaldo-caiado",
-          "text": "Ronaldo Caiado defende a preservação dos programas de transferência de renda com regras de transição para quem ingressa no trabalho formal.",
-          "citations": [
-            {
-              "chunk_id": "ccb8762ed825e54b",
-              "literal_excerpt": "Preservar os programas de transferência de renda, atualizar cadastros e combater fraude"
+              "literal_excerpt": "Integrar Cadastro Único, SUAS, saúde, educação, trabalho e habitação com governança, consentimento e proteção de dados"
             }
           ]
         }
@@ -127,40 +238,103 @@
         }
       ],
       "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+        "unverified_citation": 1
+      },
+      "attempts": 1,
+      "best_rerank_score": 0.9255
     },
     "renan-santos": {
       "candidate_name": "Renan Santos",
       "party": "MISSÃO",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "renan-santos",
+          "text": "Renan Santos se compromete a substituir o Bolsa Família por um programa de Frentes Cidadãs que incentive a inserção dos beneficiários ao mercado formal de trabalho.",
+          "citations": [
+            {
+              "chunk_id": "e6ba1a50144e98ce",
+              "literal_excerpt": "Frentes Cidadas 4 eixos de reforma substituem o Bolsa Família: trabalho remunerado em prol da justiça tributária, legislação trabalhista, regulação financeira e comunidade governança"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "e6ba1a50144e98ce",
+          "page": 20,
+          "end_page": 20,
+          "section": "**REFORMAS DE BASE** > **A RESPOSTA DA MISSÃO**",
+          "text": "**A RESPOSTA DA MISSÃO**\nFrentes Cidadas 4 eixos de reforma substituem o Bolsa Família: trabalho remunerado em prol da justiça tributária, legislação trabalhista, regulação financeira e comunidade governança"
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.0965
     },
     "pablo-marcal": {
       "candidate_name": "Pablo Marçal",
       "party": "PRTB",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "pablo-marcal",
+          "text": "Pablo Marçal se compromete a manter o Programa Bolsa Família.",
+          "citations": [
+            {
+              "chunk_id": "6e18479bfcd8bf7a",
+              "literal_excerpt": "Proteção integral à vida e à dignidade da pessoa humana, mantendo o Programa Bolsa Família"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "6e18479bfcd8bf7a",
+          "page": 12,
+          "end_page": 12,
+          "section": "**MARÇAL PRESIDENTE** > **DIREITOS E GARANTIAS. COMPROMISSO COM A VIDA**",
+          "text": "**DIREITOS E GARANTIAS. COMPROMISSO COM A VIDA**\n**COMPROMISSO COM A DIGNIDADE, A CIDADANIA E OS DIREITOS CONSTITUCIONAIS.**\n\nO desenvolvimento econômico somente é legítimo quando alcança todos os brasileiros.\n\nO Governo terá como princípio inegociável a proteção dos direitos e garantias fundamentais previstos na Constituição Federal, assegurando igualdade perante a lei, respeito à dignidade humana e ampliação das oportunidades para todos os cidadãos.\n\nO Brasil é uma nação diversa, formada por diferentes povos, culturas, tradições e realidades regionais. Essa diversidade constitui uma riqueza nacional e deve ser protegida e valorizada. Nosso compromisso é garantir:\n\n- Proteção integral à vida e à dignidade da pessoa humana, mantendo o Programa Bolsa Família;\n\n- Respeito aos direitos constitucionais dos povos indígenas, comunidades quilombolas e povos tradicionais;\n\n- Ampliação das oportunidades de educação, qualificação profissional e geração de renda para populações vulneráveis;\n\n- Promoção da acessibilidade e inclusão das pessoas com deficiência;\n\n- Combate à pobreza por meio da emancipação econômica e não da dependência permanente;\n\n- Presença efetiva do Estado onde ele é mais necessário, especialmente nas regiões historicamente menos assistidas.\n\nA verdadeira justiça social não consiste em criar dependência, mas em garantir que cada cidadão tenha condições reais de prosperar com liberdade, dignidade e autonomia."
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.2288
     },
     "leonardo-avalanche": {
       "candidate_name": "Leonardo Avalanche",
       "party": "PRTB",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "leonardo-avalanche",
+          "text": "Leonardo Avalanche se compromete a criar o Abraço Azul, uma rede de apoio real à família atípica.",
+          "citations": [
+            {
+              "chunk_id": "05b86feaab86fd93",
+              "literal_excerpt": "Nosso governo vai criar o Abraço Azul , uma rede nacional presente nas principais cidades do país"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "05b86feaab86fd93",
+          "page": 34,
+          "end_page": 35,
+          "section": "**IPVA de R$ 50 por Mês** > **Abraço Azul: Apoio Real à Família Atípica**",
+          "text": "**Abraço Azul: uma rede de apoio de verdade, não só um benefício em dinheiro:** o Brasil já oferece o BPC, benefício em dinheiro pra pessoa com deficiência de baixa renda — mas isso não resolve o problema real: a mãe atípica não consegue trabalhar, não tem tempo pra si mesma, e frequentemente enfrenta tudo isso sozinha depois do abandono do parceiro. **Nosso governo vai criar o Abraço Azul** , uma rede nacional presente nas principais cidades do país, oferecendo: apoio jurídico gratuito pra mãe que precisa garantir direito do filho; apoio psicológico gratuito pra mãe, não só pra criança; e espaço de cuidado qualificado — uma espécie de creche especializada em criança atípica — pra que a mãe consiga, finalmente, sair de casa, trabalhar ou simplesmente descansar, sabendo que o filho está em boas mãos. Isso vale pra criança pequena e também mais velha: o cuidado de uma pessoa autista não tem prazo de validade, e o apoio do Estado também não deveria ter.\n\n**Escola e creche especializada, pensada pra atender de verdade:** além de exigir profissional qualificado nas escolas regulares, **nosso governo vai investir em creche e escola com estrutura própria pra**\n\n**atender criança atípica** , em rede com o Abraço Azul — pra que existir uma opção de cuidado especializado deixe de ser privilégio de quem pode pagar clínica particular, e passe a ser direito de qualquer família brasileira."
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.1284
     },
     "clariana-barao": {
       "candidate_name": "Clariana Barão",
@@ -170,7 +344,116 @@
       "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
       "statements": [],
       "sources": [],
-      "discard_reasons": {}
+      "discard_reasons": {},
+      "attempts": 2,
+      "best_rerank_score": 0.0208,
+      "diagnostics": {
+        "pool_size": 24,
+        "retrieved": [
+          {
+            "chunk_id": "c91fa8ca038728aa",
+            "page": 15,
+            "rerank_score": 0.0208
+          },
+          {
+            "chunk_id": "ab3d10e6df59806f",
+            "page": 2,
+            "rerank_score": 0.0155
+          },
+          {
+            "chunk_id": "758062033ba9a1e7",
+            "page": 11,
+            "rerank_score": 0.011
+          },
+          {
+            "chunk_id": "a81cd2f4855e79a6",
+            "page": 3,
+            "rerank_score": 0.0064
+          },
+          {
+            "chunk_id": "308e18d5a43fe89f",
+            "page": 13,
+            "rerank_score": 0.0043
+          },
+          {
+            "chunk_id": "10b8be2f9869f5ef",
+            "page": 3,
+            "rerank_score": 0.0042
+          },
+          {
+            "chunk_id": "28f81a42d6ddce3b",
+            "page": 3,
+            "rerank_score": 0.0032
+          },
+          {
+            "chunk_id": "52b52c901a765d4f",
+            "page": 4,
+            "rerank_score": 0.0021
+          },
+          {
+            "chunk_id": "dc975d0329d89796",
+            "page": 6,
+            "rerank_score": 0.002
+          },
+          {
+            "chunk_id": "e49991ba76068730",
+            "page": 7,
+            "rerank_score": 0.0019
+          },
+          {
+            "chunk_id": "bb99771e80d3d66b",
+            "page": 11,
+            "rerank_score": 0.0015
+          },
+          {
+            "chunk_id": "6762a71611b7a3e1",
+            "page": 11,
+            "rerank_score": 0.001
+          },
+          {
+            "chunk_id": "524d2c37e6b22b07",
+            "page": 7,
+            "rerank_score": 0.0007
+          },
+          {
+            "chunk_id": "0b0d174048786b0f",
+            "page": 3,
+            "rerank_score": 0.0006
+          },
+          {
+            "chunk_id": "6d98ad0963af85f8",
+            "page": 11,
+            "rerank_score": 0.0005
+          },
+          {
+            "chunk_id": "346026d1f9b185ef",
+            "page": 8,
+            "rerank_score": 0.0005
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "c91fa8ca038728aa",
+              "ab3d10e6df59806f",
+              "758062033ba9a1e7",
+              "a81cd2f4855e79a6"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          },
+          {
+            "chunk_ids": [
+              "10b8be2f9869f5ef",
+              "308e18d5a43fe89f",
+              "28f81a42d6ddce3b",
+              "52b52c901a765d4f"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "edmilson-costa": {
       "candidate_name": "Edmilson Costa",
@@ -181,31 +464,21 @@
       "statements": [
         {
           "candidate": "edmilson-costa",
-          "text": "Edmilson Costa propõe a criação de uma rede de restaurantes e mercados populares nos municípios.",
+          "text": "Edmilson Costa propõe a criação de uma rede de restaurantes e mercados populares nos municípios, começando pelas áreas mais pobres do país, como forma de reduzir emergencialmente a fome e o preço dos alimentos.",
           "citations": [
             {
               "chunk_id": "897034042bb72c53",
-              "literal_excerpt": "Criação de uma rede de restaurantes e mercados populares nos municípios"
+              "literal_excerpt": "Criação de uma rede de restaurantes e mercados populares nos municípios, começando pelas áreas mais pobres do país, como forma de reduzir emergencialmente a fome e o preço dos alimentos"
             }
           ]
         },
         {
           "candidate": "edmilson-costa",
-          "text": "Edmilson Costa defende a ampliação dos estoques reguladores através da Conab e em parceria com movimentos populares e agricultura familiar.",
+          "text": "Edmilson Costa se compromete a garantir a recuperação gradual do poder de compra dos salários, especialmente do salário-mínimo, visando alcançar o piso do salário-mínimo do Dieese.",
           "citations": [
             {
-              "chunk_id": "897034042bb72c53",
-              "literal_excerpt": "Fortalecimento e ampliação dos estoques reguladores através da Conab"
-            }
-          ]
-        },
-        {
-          "candidate": "edmilson-costa",
-          "text": "Edmilson Costa propõe a criação em massa de empregos, controle de preços dos itens da cesta básica e recomposição dos estoques reguladores.",
-          "citations": [
-            {
-              "chunk_id": "897034042bb72c53",
-              "literal_excerpt": "Criação em massa de empregos, controle de preços dos itens da cesta básica, recomposição completa dos estoques reguladores"
+              "chunk_id": "363f5d02da51dd7f",
+              "literal_excerpt": "Recuperação gradual do poder de compra dos salários, especialmente do salário-mínimo, visando alcançar o piso do salário-mínimo do Dieese"
             }
           ]
         }
@@ -217,13 +490,18 @@
           "end_page": 9,
           "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **2 – Combate à fome e política de pleno emprego**",
           "text": "**2 – Combate à fome e política de pleno emprego**\nCriação de uma rede de restaurantes e mercados populares nos municípios, começando pelas áreas mais pobres do país, como forma de reduzir emergencialmente a fome e o preço dos alimentos, devendo o governo suprir essas instituições mediante a aquisição de grãos, verduras e legumes diretamente do produtor. Fortalecimento e ampliação dos estoques reguladores através da Conab (Companhia Nacional de Abastecimento) e em parceria com os movimentos populares e a agricultura familiar. Criação em massa de empregos, controle de preços dos itens da cesta básica, recomposição completa dos estoques reguladores, restaurantes populares, dentre outros, visando a eliminação da fome e a resolução do problema das pessoas em situação de rua. Organização das frentes de trabalho urbanas e rurais nos bairros mais pobres, associadas a funções de zeladoria, obras de saneamento, habitação, de reforma de escolas e hospitais, privilegiando os desempregados e setores mais precários da classe trabalhadora, como as famílias inscritas no CadÚnico."
+        },
+        {
+          "chunk_id": "363f5d02da51dd7f",
+          "page": 14,
+          "end_page": 14,
+          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **<mark>17 – Direitos Sociais e Trabalhistas, Previdência e Assistência Social</mark>**",
+          "text": "**<mark>17 – Direitos Sociais e Trabalhistas, Previdência e Assistência Social</mark>**\n<mark>Recuperação gradual do poder de compra dos salários, especialmente do salário-mínimo, visando alcançar o piso do salário-mínimo do Dieese. Garantia do direito ao trabalho para todos, com redução da jornada de trabalho para 30 horas sem redução de salário e o fim da escala 6x1. Expansão da previdência pública para a universalidade, com a garantia da cobertura de aposentadorias, pensões e benefícios para todos e todas. Ampliação dos serviços de assistência para a infância, com o fortalecimento e a expansão dos conselhos tutelares, creches e orfanatos, o incentivo à adoção e o combate à exploração do trabalho infantil. Maior atenção aos adolescentes e adultos, com o fortalecimento e a expansão dos Caps e dos abrigos para pessoas em condição de rua, para mulheres vítimas de violência, além de abrigos e de serviço de acompanhamento para idosos e idosas. Será reforçado e ampliado o seguro-desemprego e garantido o provimento de auxílios emergenciais e outras formas de cobertura para situações de vulnerabilidade.</mark>"
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.3314
     },
     "hertz-dias": {
       "candidate_name": "Hertz Dias",
@@ -233,7 +511,116 @@
       "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
       "statements": [],
       "sources": [],
-      "discard_reasons": {}
+      "discard_reasons": {},
+      "attempts": 2,
+      "best_rerank_score": 0.0501,
+      "diagnostics": {
+        "pool_size": 26,
+        "retrieved": [
+          {
+            "chunk_id": "63e5fcc6231d6b0f",
+            "page": 29,
+            "rerank_score": 0.0501
+          },
+          {
+            "chunk_id": "f2b0887fb73c3aa7",
+            "page": 2,
+            "rerank_score": 0.046
+          },
+          {
+            "chunk_id": "ab70fb119328673e",
+            "page": 2,
+            "rerank_score": 0.0408
+          },
+          {
+            "chunk_id": "7f0fead81bd28563",
+            "page": 7,
+            "rerank_score": 0.0129
+          },
+          {
+            "chunk_id": "bb4aabf5d1056998",
+            "page": 11,
+            "rerank_score": 0.0102
+          },
+          {
+            "chunk_id": "57397531401f3e26",
+            "page": 8,
+            "rerank_score": 0.0078
+          },
+          {
+            "chunk_id": "f4871ac8a4a8bde1",
+            "page": 24,
+            "rerank_score": 0.0076
+          },
+          {
+            "chunk_id": "9113566b37525d30",
+            "page": 14,
+            "rerank_score": 0.0074
+          },
+          {
+            "chunk_id": "d160442f9536f9a5",
+            "page": 4,
+            "rerank_score": 0.0069
+          },
+          {
+            "chunk_id": "582d30beaf55fdae",
+            "page": 27,
+            "rerank_score": 0.0061
+          },
+          {
+            "chunk_id": "55ebb872a433a9cc",
+            "page": 10,
+            "rerank_score": 0.0032
+          },
+          {
+            "chunk_id": "7d8b5732cb872c8d",
+            "page": 25,
+            "rerank_score": 0.0029
+          },
+          {
+            "chunk_id": "a8f184032ebd802b",
+            "page": 21,
+            "rerank_score": 0.0028
+          },
+          {
+            "chunk_id": "8435378404511bc5",
+            "page": 9,
+            "rerank_score": 0.0028
+          },
+          {
+            "chunk_id": "09645593fe625039",
+            "page": 22,
+            "rerank_score": 0.0021
+          },
+          {
+            "chunk_id": "ad1af245ebc15918",
+            "page": 15,
+            "rerank_score": 0.0019
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "63e5fcc6231d6b0f",
+              "f2b0887fb73c3aa7",
+              "ab70fb119328673e",
+              "7f0fead81bd28563"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          },
+          {
+            "chunk_ids": [
+              "57397531401f3e26",
+              "f4871ac8a4a8bde1",
+              "8435378404511bc5",
+              "09645593fe625039"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "rui-costa-pimenta": {
       "candidate_name": "Rui Costa Pimenta",
@@ -243,17 +630,147 @@
       "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
       "statements": [],
       "sources": [],
-      "discard_reasons": {}
+      "discard_reasons": {},
+      "attempts": 2,
+      "best_rerank_score": 0.0396,
+      "diagnostics": {
+        "pool_size": 18,
+        "retrieved": [
+          {
+            "chunk_id": "761dbb1c7d990cec",
+            "page": 2,
+            "rerank_score": 0.0396
+          },
+          {
+            "chunk_id": "423abca20860947d",
+            "page": 4,
+            "rerank_score": 0.0082
+          },
+          {
+            "chunk_id": "3b06757d55a6bc3e",
+            "page": 1,
+            "rerank_score": 0.0058
+          },
+          {
+            "chunk_id": "fd7d8b6b4c8c1d75",
+            "page": 7,
+            "rerank_score": 0.0043
+          },
+          {
+            "chunk_id": "c842c5c3ff118e9d",
+            "page": 6,
+            "rerank_score": 0.0027
+          },
+          {
+            "chunk_id": "c87e3b75d926cb4e",
+            "page": 5,
+            "rerank_score": 0.0021
+          },
+          {
+            "chunk_id": "5e6b7d305b7d0861",
+            "page": 4,
+            "rerank_score": 0.0019
+          },
+          {
+            "chunk_id": "f3225c92d3723dc8",
+            "page": 2,
+            "rerank_score": 0.0018
+          },
+          {
+            "chunk_id": "f62d1af39f4eaa0b",
+            "page": 3,
+            "rerank_score": 0.0017
+          },
+          {
+            "chunk_id": "04f4ff9a626cbef5",
+            "page": 3,
+            "rerank_score": 0.0016
+          },
+          {
+            "chunk_id": "251d2bd2edd9f88c",
+            "page": 7,
+            "rerank_score": 0.0011
+          },
+          {
+            "chunk_id": "695c621047bee6e6",
+            "page": 5,
+            "rerank_score": 0.001
+          },
+          {
+            "chunk_id": "f98c2e7f65503330",
+            "page": 5,
+            "rerank_score": 0.0007
+          },
+          {
+            "chunk_id": "6333db4cc848e22a",
+            "page": 1,
+            "rerank_score": 0.0006
+          },
+          {
+            "chunk_id": "e77084d5fcc12f42",
+            "page": 6,
+            "rerank_score": 0.0005
+          },
+          {
+            "chunk_id": "20b58f7975d9081e",
+            "page": 7,
+            "rerank_score": 0.0004
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "761dbb1c7d990cec",
+              "423abca20860947d",
+              "3b06757d55a6bc3e",
+              "fd7d8b6b4c8c1d75"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          },
+          {
+            "chunk_ids": [
+              "251d2bd2edd9f88c",
+              "c842c5c3ff118e9d",
+              "c87e3b75d926cb4e",
+              "5e6b7d305b7d0861"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "samara-martins": {
       "candidate_name": "Samara Martins",
       "party": "UP",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "samara-martins",
+          "text": "Samara Martins se compromete a aumentar de 100% o salário mínimo no primeiro momento de governo.",
+          "citations": [
+            {
+              "chunk_id": "f43f5e274e9a3b03",
+              "literal_excerpt": "Elevação Imediata dos salários e Aumento de 100% do Salário Mínimo"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "f43f5e274e9a3b03",
+          "page": 9,
+          "end_page": 9,
+          "section": "PROGRAMA DA UNIDADE POPULAR PELO SOCIALISMO",
+          "text": "de trabalho, são duas coisas completamente distintas, como a ração consumida por um cavalo e o tempo em que este pode carregar o cavaleiro.”\n\n**Mas ao longo da história este mínimo necessário para sobreviver muda de acordo com a força que a burguesia tem de impor menores salários frente à capacidade de pressão da classe trabalhadora por maiores valores, esta contradição é o início da luta de classes na sociedade capitalista. No Brasil de 2026, aproximadamente 35 milhões de trabalhadores e trabalhadoras recebem até um salário mínimo de R$ 1621,00 (IBGE 2025). Esse valor está longe de garantir a subsistência básica da classe dos assalariados.**\n\n**Segundo dados da Pesquisa Nacional de Cesta Básica de Alimentos Conab/Dieese de julho de 2026, a cesta básica para uma família nas maiores capitais varia entre R$ 855,00 e R$ 915,00, com grande parte das famílias vivendo com aluguéis que chegam a mais de R$ 1.000,00 em bairros periféricos. Somente nestes dois itens de custos de vida temos um acumulado maior que todo o valor do salário mínimo, como sabemos que para sobreviver em uma cidade são necessários custos com transporte, vestuário, saúde, educação, lazer etc.**\n\n**Não por acaso, o Dieese estima em quase R$ 8 mil o salário mínimo necessário para uma família sobreviver com dignidade.**\n\n**Por isso, a Unidade Popular apresenta como proposta emergencial o aumento de 100% do salário mínimo, proposta que será executada no primeiro momento de governo, que marcará o início da elevação geral dos salários e mudanças sobre o controle da economia por meio do controle popular e planejamento socialista. Para isso é necessário garantir: • Elevação Imediata dos salários e Aumento de 100% do Salário Mínimo. Reajuste imediato para cobrir os custos reais da cesta básica e da vida familiar (rumo ao valor calculado pelo DIEESE), acompanhado de valorização permanente acima da inflação.**\n\n**• F i m d o A r c a b o u ç o F i s c a l garantindo o reajuste nos benefícios de aposentadoria e assistência social.**"
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.0778
     },
     "wilson-grassi": {
       "candidate_name": "Veterinário Wilson Grassi",
@@ -263,17 +780,147 @@
       "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
       "statements": [],
       "sources": [],
-      "discard_reasons": {}
+      "discard_reasons": {},
+      "attempts": 2,
+      "best_rerank_score": 0.0327,
+      "diagnostics": {
+        "pool_size": 39,
+        "retrieved": [
+          {
+            "chunk_id": "befbcc4ccb9f623f",
+            "page": 13,
+            "rerank_score": 0.0327
+          },
+          {
+            "chunk_id": "74322b754bd0602b",
+            "page": 35,
+            "rerank_score": 0.0232
+          },
+          {
+            "chunk_id": "2f36abdf14084215",
+            "page": 33,
+            "rerank_score": 0.0168
+          },
+          {
+            "chunk_id": "6e3243023c4560fe",
+            "page": 16,
+            "rerank_score": 0.0074
+          },
+          {
+            "chunk_id": "9db90c437788786a",
+            "page": 34,
+            "rerank_score": 0.007
+          },
+          {
+            "chunk_id": "fbb9896f5140a88d",
+            "page": 19,
+            "rerank_score": 0.0067
+          },
+          {
+            "chunk_id": "f1389321dcbd59bc",
+            "page": 12,
+            "rerank_score": 0.0067
+          },
+          {
+            "chunk_id": "c70608c1926ebd71",
+            "page": 10,
+            "rerank_score": 0.0062
+          },
+          {
+            "chunk_id": "1b1735aa139aec15",
+            "page": 18,
+            "rerank_score": 0.0058
+          },
+          {
+            "chunk_id": "509d2d3c23cab183",
+            "page": 42,
+            "rerank_score": 0.0044
+          },
+          {
+            "chunk_id": "8c64ccdaa2595585",
+            "page": 20,
+            "rerank_score": 0.004
+          },
+          {
+            "chunk_id": "775faf81150cf282",
+            "page": 16,
+            "rerank_score": 0.0034
+          },
+          {
+            "chunk_id": "20e2e9b6fd3b11df",
+            "page": 37,
+            "rerank_score": 0.0034
+          },
+          {
+            "chunk_id": "139866c937331334",
+            "page": 8,
+            "rerank_score": 0.0031
+          },
+          {
+            "chunk_id": "e36d92414b005340",
+            "page": 43,
+            "rerank_score": 0.0029
+          },
+          {
+            "chunk_id": "b09ad696d69f9079",
+            "page": 41,
+            "rerank_score": 0.0015
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "befbcc4ccb9f623f",
+              "74322b754bd0602b",
+              "2f36abdf14084215",
+              "6e3243023c4560fe"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          },
+          {
+            "chunk_ids": [
+              "f1389321dcbd59bc",
+              "c70608c1926ebd71",
+              "775faf81150cf282",
+              "139866c937331334"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "augusto-cury": {
       "candidate_name": "Escritor Augusto Cury",
       "party": "SOLIDARIEDADE",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "augusto-cury",
+          "text": "Escritor Augusto Cury propõe a criação do Banco Mundial do Empreendedor para financiar pequenos negócios, permitindo que milhões de pessoas deixem a condição de dependência para assumir o protagonismo de sua própria história.",
+          "citations": [
+            {
+              "chunk_id": "348cfd7df5457b18",
+              "literal_excerpt": "propomos a criação do Banco Mundial do Empreendedor , destinado a financiar pequenos negócios, agricultura, comércio, serviços e inovação, permitindo que milhões de pessoas deixem a condição de dependência para assumir o protagonismo de sua própria história"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "348cfd7df5457b18",
+          "page": 158,
+          "end_page": 159,
+          "section": "**PROJETO 11 - EMBAIXADAS EMPREENDEDORAS: PEE** > **5. DO ASSISTENCIALISMO AO PROTAGONISMO**",
+          "text": "**5. DO ASSISTENCIALISMO AO PROTAGONISMO**\nAlimentar quem tem fome é uma obrigação ética.\n\nMas oferecer oportunidades para produzir renda é construir dignidade.\n\nPor isso, propomos a criação do **Banco Mundial do Empreendedor** , destinado a financiar pequenos negócios, agricultura, comércio, serviços e inovação, permitindo que milhões de pessoas deixem a condição de dependência para assumir o protagonismo de sua própria história.\n\n**6. UMA GOVERNANÇA GLOBAL BASEADA NA COOPERAÇÃO**\n\nEsse fundo deverá ser administrado com transparência e responsabilidade, reunindo organismos internacionais como a ONU, a FAO, o Programa Mundial de Alimentos, o Banco Mundial e os países do G20.\n\nA gestão será baseada em metas, auditorias independentes e mecanismos permanentes de prestação de contas, garantindo que cada recurso chegue efetivamente às populações que mais necessitam."
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.4221
     }
   }
 }

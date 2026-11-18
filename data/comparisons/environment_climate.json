@@ -2,12 +2,12 @@
   "theme": "environment_climate",
   "theme_name": "Meio Ambiente e Clima",
   "description": "Mudanças climáticas, combate ao desmatamento, preservação da Amazônia, transição energética e desenvolvimento sustentável.",
-  "generated_at": "2026-11-18T00:15:37",
+  "generated_at": "2026-11-19T00:11:08",
   "model": "qwen2.5:7b-instruct",
-  "prompt_version": "1.4.0",
-  "gate_threshold": 0.077,
+  "prompt_version": "2.1.0",
+  "gate_threshold": null,
   "index_fingerprint": "ea37da457b96",
-  "build_key": "e0f04d6a3355",
+  "build_key": "fcb3dd6099e0",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -18,39 +18,37 @@
       "statements": [
         {
           "candidate": "lula",
-          "text": "Lula propõe alcançar o desmatamento líquido zero até 2030.",
+          "text": "Lula propõe seguir fortalecendo instrumentos e equipamentos que assegurem a preservação de nossa biodiversidade, sem abdicar de seu potencial para o desenvolvimento do país.",
           "citations": [
             {
-              "chunk_id": "d4aa1f3b4fbe0269",
-              "literal_excerpt": "Para isto, todas as instâncias do governo persistirão atuando de forma integrada na implementação dos planos de controle e prevenção do desmatamento e na implementação plena do Plano Nacional de Manejo Integrado do Fogo"
+              "chunk_id": "d81930bebedacdb0",
+              "literal_excerpt": "Vamos seguir fortalecendo instrumentos e equipamentos que assegurem a preservação de nossa biodiversidade, sem abdicar de seu potencial para o desenvolvimento do país"
             }
           ]
         },
         {
           "candidate": "lula",
-          "text": "Lula defende a transição energética e a destinação de terras para unidades de conservação.",
+          "text": "Lula propõe aprimorar a implementação de programas de Pagamento por Serviços Ambientais (PSA) voltados à biodiversidade e reconhecer legalmente a restauração biocultural como estratégia de Estado, distinta e complementar à restauração florestal convencional.",
           "citations": [
             {
-              "chunk_id": "d4aa1f3b4fbe0269",
-              "literal_excerpt": "Vamos avançar na destinação das terras públicas para unidades de conservação, territórios indígenas e quilombolas ou assentamentos, e reforçar a regularização fundiária"
+              "chunk_id": "d81930bebedacdb0",
+              "literal_excerpt": "Vamos aprimorar a implementação de programas de Pagamento por Serviços Ambientais (PSA) voltados à biodiversidade e reconhecer legalmente a restauração biocultural como estratégia de Estado, distinta e complementar à restauração florestal convencional"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "d4aa1f3b4fbe0269",
-          "page": 70,
-          "end_page": 71,
+          "chunk_id": "d81930bebedacdb0",
+          "page": 71,
+          "end_page": 72,
           "section": "**Micro, pequenas e médias empresas** > **11. Promover a Sustentabilidade Ambiental e Climática**",
-          "text": "A transformação ecológica é uma oportunidade histórica do Brasil no século XXI. Não é um custo a pagar, é um caminho para desenvolver o país.\n\nNo próximo mandato, continuaremos trabalhando para alcançar o desmatamento líquido zero até 2030, meta que reafirmamos. Para isto, todas as instâncias do governo persistirão atuando de forma integrada na implementação dos planos de controle e prevenção do desmatamento e na implementação plena do Plano Nacional de Manejo Integrado do Fogo. Continuaremos mobilizando políticas para assegurar a efetividade do Código Florestal e da Lei da Mata Atlântica. Vamos avançar na destinação das terras públicas para unidades de conservação, territórios indígenas e quilombolas ou assentamentos, e reforçar a regularização fundiária.\n\nVamos contribuir, no contexto internacional, para implementar o mapa do caminho para eliminação global do desmatamento, articulando instrumentos nacionais com compromissos internacionais.\n\nArticularemos as políticas e mobilizaremos todos os atores governamentais, privados e da sociedade civil para que cumpramos a nossa nova NDC. Continuaremos acompanhando e participando do debate internacional sobre a construção de um mapa do caminho global para longe dos combustíveis fósseis, preservando soberania e segurança energéticas, responsabilidade ambiental e social e previsibilidade regulatória.\n\nSeguiremos ampliando os instrumentos necessários para o financiamento climático. O Fundo Clima e o Eco Invest continuarão a ser instrumentos fundamentais para o financiar a descarbonização da economia. O Fundo Florestas Tropicais para Sempre implementará suas estruturas de governança para que os investimentos possam começar a ocorrer.\n\nEntendemos que o fortalecimento de arranjos regionais de planejamento e governança, envolvendo União, estados, municípios, consórcios públicos, universidades, instituições financeiras e setor produtivo, permitirá acelerar a implementação de políticas climáticas, compartilhar capacidades técnicas, estruturar projetos de escala regional e ampliar a eficiência dos investimentos públicos."
+          "text": "Vamos seguir fortalecendo instrumentos e equipamentos que assegurem a preservação de nossa biodiversidade, sem abdicar de seu potencial para o desenvolvimento do país. Incentivaremos a criação de Reservas Particulares do Patrimônio Natural (RPPNs) e buscaremos avançar em uma política de valorização dos 75 parques nacionais, integrando conservação ambiental, turismo sustentável, desenvolvimento regional e educação ambiental.\n\nA proteção ambiental continuará caminhando ao lado da defesa dos direitos animais. Vamos ampliar o ProPatinhas, fortalecendo as caravanas de castração, e dar continuidade ao SinPatinhas, cadastro nacional de cães e gatos. Por meio da retomada da participação social, criamos a Conferência Nacional de Direitos dos Animais, espaço permanente de diálogo federativo para orientar as políticas do\n\nsetor, com nova edição prevista para 2028. Seguiremos fortalecendo o combate aos maus-tratos, com penas que assegurem que essas práticas não se repitam, avançando nesta agenda com prioridade e participação social.\n\nVamos aprimorar a implementação de programas de Pagamento por Serviços Ambientais (PSA) voltados à biodiversidade e reconhecer legalmente a restauração biocultural como estratégia de Estado, distinta e complementar à restauração florestal convencional.\n\nNo próximo mandato, avançaremos na inclusão da Caatinga como ativo estratégico para a adaptação às mudanças do clima e para a mitigação das emissões de gases de efeito estufa. O governo deverá continuar estruturando mecanismos permanentes de financiamento climático para o Semiárido brasileiro, reconhecendo que adaptação climática, combate à desertificação e restauração ecológica constituem investimentos estratégicos para o desenvolvimento nacional.\n\nSeguiremos fortalecendo e aprimorando as ações de fiscalização. Buscaremos dialogar com o setor produtivo nacional para estabelecer mecanismos de rastreabilidade e devida diligência nas cadeias produtivas. Vamos expandir monitoramento satelital e uso de inteligência artificial no combate a crimes ambientais.\n\nO Novo PAC retomou os investimentos de segurança hídrica, investindo R$ 15 bilhões em obras complementares da transposição do São Francisco e em 2.800 km de canais e adutoras, 2,2 milhões de m3 em novos reservatórios, recuperação de 162 barragens e construção de 172,4 mil cisternas."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 2,
+      "best_rerank_score": 0.3598
     },
     "flavio-bolsonaro": {
       "candidate_name": "Flávio Bolsonaro",
@@ -61,46 +59,54 @@
       "statements": [
         {
           "candidate": "flavio-bolsonaro",
-          "text": "Flávio Bolsonaro propõe zerar o desmatamento ilegal até 2029.",
+          "text": "Flávio Bolsonaro se compromete a consolidar o mercado regulado de carbono com segurança jurídica.",
+          "citations": [
+            {
+              "chunk_id": "86e7eaaea6750f82",
+              "literal_excerpt": "vamos consolidar o mercado regulado de carbono com segurança jurídica"
+            }
+          ]
+        },
+        {
+          "candidate": "flavio-bolsonaro",
+          "text": "Flávio Bolsonaro se compromete a criar mecanismos de incentivo econômico à preservação, ampliando o pagamento por serviços ambientais.",
+          "citations": [
+            {
+              "chunk_id": "86e7eaaea6750f82",
+              "literal_excerpt": "Vamos criar mecanismos de incentivo econômico à preservação , ampliando o pagamento por serviços ambientais"
+            }
+          ]
+        },
+        {
+          "candidate": "flavio-bolsonaro",
+          "text": "Flávio Bolsonaro se compromete a zerar o desmatamento ilegal até 2029, com aprimoramento de sistemas de fiscalização ambiental.",
           "citations": [
             {
               "chunk_id": "67af228a129e19a2",
               "literal_excerpt": "zerar o desmatamento ilegal até 2029"
             }
           ]
-        },
-        {
-          "candidate": "flavio-bolsonaro",
-          "text": "Flávio Bolsonaro propõe criar mecanismos de incentivo econômico à preservação.",
-          "citations": [
-            {
-              "chunk_id": "86e7eaaea6750f82",
-              "literal_excerpt": "criar mecanismos de incentivo econômico à preservação"
-            }
-          ]
         }
       ],
       "sources": [
-        {
-          "chunk_id": "67af228a129e19a2",
-          "page": 58,
-          "end_page": 59,
-          "section": "**BRASIL QUE CRESCE** > **Meio ambiente: o ativo verde do Brasil**",
-          "text": "_Proteção dos biomas e combate ao crime ambiental._ O Brasil protegerá **todos os seus biomas** , respeitando as diferenças ambientais, sociais e econômicas de cada um. Teremos a meta de **zerar o desmatamento ilegal até 2029** , retomando e levando até o fim o compromisso que já assumimos no Governo Bolsonaro perante o mundo, e combateremos as queimadas ilegais, fortalecendo a prevenção, o monitoramento, a fiscalização e o combate aos crimes ambientais, com ferramentas aperfeiçoadas por **inteligência artificial, bancos de dados em tempo real, imagens de satélite e ação coordenada das agências do Estado** . Vamos **integrar e aprimorar os sistemas e bases de dados já existentes** , utilizando informações fundiárias e ambientais e monitoramento por satélite para tornar a fiscalização mais eficiente e direcionada. O foco será identificar e combater a grilagem de terras, a ocupação ilegal de áreas públicas e os responsáveis pelo desmatamento ilegal, sem criar novas obrigações ou custos desnecessários para o produtor rural que atua dentro da lei. Quem produz respeitando a legislação deve ser tratado como parceiro na proteção ambiental, e não submetido à presunção de irregularidade. Combater o crime ambiental é separar com clareza quem produz legalmente de quem se apropria do patrimônio público e destrói o meio ambiente para lucrar.\n\n_Amazônia: soberania e oportunidade._ A Amazônia ocupa posição estratégica para o Brasil e para o mundo, mas pertence, antes de tudo, **aos brasileiros** . Sua proteção será conduzida com **soberania, presença do Estado e oportunidade para quem vive na região** . Vamos **fortalecer a fiscalização ambiental** , com prioridade para as áreas de maior pressão de desmatamento e queimadas, usando inteligência, satélite e atuação coordenada dos órgãos federais para identificar as áreas críticas com mais rapidez. Vamos **ampliar a cooperação com os países vizinhos** contra os crimes ambientais transfronteiriços e reforçar o combate às organizações criminosas envolvidas\n\nem desmatamento, extração ilegal de madeira, garimpo ilegal e ocupação irregular de terras públicas."
-        },
         {
           "chunk_id": "86e7eaaea6750f82",
           "page": 57,
           "end_page": 58,
           "section": "**BRASIL QUE CRESCE** > **Meio ambiente: o ativo verde do Brasil**",
           "text": "**Meio ambiente: o ativo verde do Brasil**\n_preservar e produzir ao mesmo tempo_\n\nO Brasil tem a maior floresta tropical e uma das matrizes de energia mais limpas do planeta. Isso é um patrimônio que temos o dever de preservar para os nossos filhos e, ao mesmo tempo, uma vantagem que quase nenhum país\n\ntem. Tratamos o **meio ambiente como um ativo estratégico, não como um obstáculo ao desenvolvimento** : quem cuida da floresta em pé e dos rios limpos protege a natureza e gera renda ao fazê-lo. E rio limpo também depende de esgoto tratado: uma das maiores agendas ambientais da nossa história foi o Marco Legal do Saneamento, aprovado no governo Bolsonaro, cuja universalização vamos levar adiante, como já detalhado no Brasil que Prospera.\n\nE vamos consolidar o **mercado regulado de carbono com segurança jurídica** , posicionando o Brasil como fornecedor global de ativos ambientais, e impulsionar a **bioeconomia** , com biotecnologia, fármacos, cosméticos e novos materiais a partir da biodiversidade.\n\n_Preservar deve gerar oportunidade._ Vamos criar **mecanismos de incentivo econômico à preservação** , ampliando o **pagamento por serviços ambientais** e desenvolvendo instrumentos capazes de **remunerar produtores, comunidades e proprietários rurais** que conservam a vegetação nativa, recuperam áreas degradadas e protegem os recursos hídricos. O\n\nprodutor que preserva e cumpre a legislação ambiental deve ser reconhecido como **parceiro da conservação** , não como suspeito. Garantiremos o **uso responsável e sustentável dos recursos naturais** , com segurança jurídica e respeito às peculiaridades de cada região, e faremos da **tecnologia, da assistência técnica, da capacitação e do crédito** os instrumentos que transformam conservação em desenvolvimento e renda. Preservar tem que compensar para quem preserva."
+        },
+        {
+          "chunk_id": "67af228a129e19a2",
+          "page": 58,
+          "end_page": 59,
+          "section": "**BRASIL QUE CRESCE** > **Meio ambiente: o ativo verde do Brasil**",
+          "text": "_Proteção dos biomas e combate ao crime ambiental._ O Brasil protegerá **todos os seus biomas** , respeitando as diferenças ambientais, sociais e econômicas de cada um. Teremos a meta de **zerar o desmatamento ilegal até 2029** , retomando e levando até o fim o compromisso que já assumimos no Governo Bolsonaro perante o mundo, e combateremos as queimadas ilegais, fortalecendo a prevenção, o monitoramento, a fiscalização e o combate aos crimes ambientais, com ferramentas aperfeiçoadas por **inteligência artificial, bancos de dados em tempo real, imagens de satélite e ação coordenada das agências do Estado** . Vamos **integrar e aprimorar os sistemas e bases de dados já existentes** , utilizando informações fundiárias e ambientais e monitoramento por satélite para tornar a fiscalização mais eficiente e direcionada. O foco será identificar e combater a grilagem de terras, a ocupação ilegal de áreas públicas e os responsáveis pelo desmatamento ilegal, sem criar novas obrigações ou custos desnecessários para o produtor rural que atua dentro da lei. Quem produz respeitando a legislação deve ser tratado como parceiro na proteção ambiental, e não submetido à presunção de irregularidade. Combater o crime ambiental é separar com clareza quem produz legalmente de quem se apropria do patrimônio público e destrói o meio ambiente para lucrar.\n\n_Amazônia: soberania e oportunidade._ A Amazônia ocupa posição estratégica para o Brasil e para o mundo, mas pertence, antes de tudo, **aos brasileiros** . Sua proteção será conduzida com **soberania, presença do Estado e oportunidade para quem vive na região** . Vamos **fortalecer a fiscalização ambiental** , com prioridade para as áreas de maior pressão de desmatamento e queimadas, usando inteligência, satélite e atuação coordenada dos órgãos federais para identificar as áreas críticas com mais rapidez. Vamos **ampliar a cooperação com os países vizinhos** contra os crimes ambientais transfronteiriços e reforçar o combate às organizações criminosas envolvidas\n\nem desmatamento, extração ilegal de madeira, garimpo ilegal e ocupação irregular de terras públicas."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 1,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.7157
     },
     "zema": {
       "candidate_name": "Romeu Zema",
@@ -111,39 +117,47 @@
       "statements": [
         {
           "candidate": "zema",
-          "text": "Romeu Zema propõe promover educação ambiental baseada em evidências e no pensamento crítico.",
+          "text": "Romeu Zema se compromete a garantir um licenciamento ambiental que proteja o meio ambiente sem prejudicar o desenvolvimento econômico.",
           "citations": [
             {
-              "chunk_id": "f9feaf0cd4583855",
-              "literal_excerpt": "Promover visões que colocam preservação e desenvolvimento como objetivos complementares"
+              "chunk_id": "ae6927507917ac5f",
+              "literal_excerpt": "Garantir critérios técnicos, previsibilidade e segurança jurídica no licenciamento ambiental, assegurando o cumprimento do Código Florestal e a análise do CAR, sem penalizar quem produz e investe dentro da lei"
             }
           ]
         },
         {
           "candidate": "zema",
-          "text": "Romeu Zema defende fortalecer oportunidades de educação profissional e tecnológica voltada a mercados agroambientais.",
+          "text": "Romeu Zema se compromete a combater com rigor a grilagem e o desmatamento ilegal, integrando forças de segurança, órgãos ambientais e o sistema de justiça.",
           "citations": [
             {
-              "chunk_id": "f9feaf0cd4583855",
-              "literal_excerpt": "Fortalecer oportunidades de educação profissional e tecnológica voltada a mercados agroambientais"
+              "chunk_id": "ae6927507917ac5f",
+              "literal_excerpt": "Combater com rigor a grilagem e o desmatamento ilegal, integrando forças de segurança, órgãos ambientais e o sistema de justiça, com monitoramento por satélite, punição efetiva dos infratores e proteção às comunidades indígenas"
+            }
+          ]
+        },
+        {
+          "candidate": "zema",
+          "text": "Romeu Zema propõe atraindo investimentos para universalizar o acesso à água potável, à coleta e ao tratamento de esgoto e viabilizar a eliminação de lixões.",
+          "citations": [
+            {
+              "chunk_id": "ae6927507917ac5f",
+              "literal_excerpt": "Avançar na implementação do Novo Marco do Saneamento, atraindo investimentos nacionais e internacionais para universalizar o acesso à água potável, à coleta e ao tratamento de esgoto e viabilizar a eliminação de lixões"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "f9feaf0cd4583855",
-          "page": 49,
-          "end_page": 49,
-          "section": "**_ROMEU ZEMA_** > MEIO AMBIENTE > PROMOVER EDUCAÇÃO AMBIENTAL SEM RADICALISMO",
-          "text": "PROMOVER EDUCAÇÃO AMBIENTAL SEM RADICALISMO\n**Promover visões que colocam preservação e desenvolvimento como objetivos complementares:**\n\nPromover educação ambiental baseada em evidências e no pensamento crítico, valorizando os avanços brasileiros em tecnologia agroambiental e energia renovável como prova de que crescimento e conservação são compatíveis.\n\n**Fortalecer oportunidades de educação profissional e tecnológica voltada a mercados agroambientais:**\n\nAproximar escolas, universidades, setor produtivo e pesquisa aplicada para formar profissionais capazes de atuar em bioeconomia, energias renováveis e produção sustentável, conciliando prosperidade e conservação ambiental."
+          "chunk_id": "ae6927507917ac5f",
+          "page": 47,
+          "end_page": 48,
+          "section": "**_ROMEU ZEMA_** > MEIO AMBIENTE > CONSERVAR A NATUREZA SEM TRAVAR O DESENVOLVIMENTO",
+          "text": "CONSERVAR A NATUREZA SEM TRAVAR O DESENVOLVIMENTO\n**Garantir um licenciamento ambiental que proteja o meio ambiente sem prejudicar o desenvolvimento econômico:**\n\nGarantir critérios técnicos, previsibilidade e segurança jurídica no licenciamento ambiental, assegurando o cumprimento do Código Florestal e a análise do CAR, sem penalizar quem produz e investe dentro da lei.\n\n**Enfrentar a grilagem e o desmatamento ilegal:**\n\nCombater com rigor a grilagem e o desmatamento ilegal, integrando forças de segurança, órgãos ambientais e o sistema de justiça, com monitoramento por satélite, punição efetiva dos infratores e proteção às comunidades indígenas.\n\n**Melhorar o saneamento básico e a gestão de resíduos no país, atraindo investimentos para alcançar as metas do Novo Marco do Saneamento:**\n\nAvançar na implementação do Novo Marco do Saneamento, atraindo investimentos nacionais e internacionais para universalizar o acesso à água potável, à coleta e ao tratamento de esgoto e viabilizar a eliminação de lixões.\n\nTRANSFORMAR O NOSSO POTENCIAL AMBIENTAL EM RIQUEZA\n\n**Agregar valor aos produtos da bioeconomia nacional:**\n\nSimplificar regras e remover empecilhos a indústrias e startups ligadas à biodiversidade e ao manejo sustentável de espécies nativas, como açaí, castanhas e fármacos vegetais, criando as condições necessárias para que o setor privado lidere o desenvolvimento de diversas regiões do país.\n\n**Desenvolver o turismo com as belezas naturais brasileiras:**\n\nEstruturar destinos de turismo sustentável, aproveitando a biodiversidade e os biomas brasileiros, concedendo parques nacionais, qualificando mão de obra local e garantindo infraestrutura e marco regulatório que preservem o patrimônio natural.\n\n**Aproveitar oportunidades de atração de recursos internacionais em mercados de carbono:**\n\nEstabelecer um ambiente de negócios seguro e desburocratizado para a comercialização voluntária de créditos de carbono com o mercado internacional, garantindo que o patrimônio ambiental seja um ativo lucrativo para produtores e comunidades, sem criar novos tributos ou custos para os brasileiros."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.9694
     },
     "ronaldo-caiado": {
       "candidate_name": "Ronaldo Caiado",
@@ -154,46 +168,27 @@
       "statements": [
         {
           "candidate": "ronaldo-caiado",
-          "text": "Ronaldo Caiado propõe combater desmatamento, grilagem e garimpo ilegal.",
+          "text": "Ronaldo Caiado se compromete a proteger a soberania e a floresta, garantir segurança e serviços públicos e transformar conhecimento, biodiversidade e trabalho em prosperidade para quem vive na Amazônia.",
           "citations": [
             {
-              "chunk_id": "df20682f82805dd0",
-              "literal_excerpt": "O Estado será rigoroso contra desmatamento, grilagem, garimpo ilegal, incêndios criminosos e poluição"
-            }
-          ]
-        },
-        {
-          "candidate": "ronaldo-caiado",
-          "text": "Ronaldo Caiado defende a transição energética e a liderança na transição energética.",
-          "citations": [
-            {
-              "chunk_id": "f8a656b1edc31205",
-              "literal_excerpt": "O Brasil transformará seus ativos ambientais em prosperidade por meio da bioeconomia, do pagamento por serviços ambientais, do mercado de carbono de alta integridade, da agricultura de baixo carbono, da restauração de bacias e da liderança na transição energética"
+              "chunk_id": "75af89df8ff700b4",
+              "literal_excerpt": "COMPROMISSO: proteger a soberania e a floresta, garantir segurança e serviços públicos e transformar conhecimento, biodiversidade e trabalho em prosperidade para quem vive na Amazônia"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "f8a656b1edc31205",
-          "page": 3,
-          "end_page": 3,
-          "section": "**CARTA DE COMPROMISSO**",
-          "text": "O Brasil voltará a produzir, transformar e inovar. Não aceitaremos continuar exportando minério, grão e conhecimento bruto para importar máquinas, tecnologia e empregos qualificados. O agronegócio, a indústria, a mineração responsável, a energia, a infraestrutura e a ciência serão articulados em uma estratégia nacional de desenvolvimento. A iniciativa privada será o principal motor da economia; ao Estado caberá garantir estabilidade, concorrência, infraestrutura, capital humano, regulação de qualidade e instrumentos para que inovação e investimento de longo prazo aconteçam.\n\nDesenvolvimento e proteção ambiental serão tratados como aliados. Vamos combater com rigor o desmatamento, a grilagem e a mineração ilegal, ao mesmo tempo em que daremos previsibilidade ao empreendedor regular e remuneração a quem conserva. O Brasil transformará seus ativos ambientais em prosperidade por meio da bioeconomia, do pagamento por serviços ambientais, do mercado de carbono de alta integridade, da agricultura de baixo carbono, da restauração de bacias e da liderança na transição energética.\n\nA política externa voltará a servir ao interesse nacional. O Brasil dialogará com todos, sem alinhamentos automáticos e sem antagonismos gratuitos. O Itamaraty terá como prioridades abrir mercados, atrair investimento produtivo, proteger brasileiros no exterior, fortalecer a integração regional, defender regras multilaterais e negociar parcerias que tragam tecnologia e valor agregado para o país. Nossos alimentos, nossa energia limpa, nossa biodiversidade e nossos minerais estratégicos serão instrumentos de desenvolvimento, não de dependência.\n\nEste Plano reúne propostas para os quatro anos de governo e uma visão de longo prazo. Ele será traduzido em projetos de lei, atos administrativos, pactos federativos, metas do Plano Plurianual e compromissos anuais de execução. O que estiver sob responsabilidade direta do Executivo começará a ser implementado desde o primeiro dia. O que depender do Congresso será encaminhado com transparência, estimativa de impacto e disposição para o diálogo.\n\nO Brasil precisa voltar a confiar em si mesmo. Vamos construir um governo de ordem democrática, segurança, responsabilidade, trabalho e progresso. Um governo que não confunda firmeza com intolerância, nem diálogo com omissão. Um governo que respeite as instituições, diga a verdade e entregue resultados."
-        },
-        {
-          "chunk_id": "df20682f82805dd0",
-          "page": 50,
-          "end_page": 50,
-          "section": "**TEMA 16 · MEIO AMBIENTE** > **Sumário executivo**",
-          "text": "**TEMA 16 · MEIO AMBIENTE**\n**Sumário executivo**\nO Brasil será uma potência ambiental que transforma conservação em prosperidade. A política ambiental deixará de ser campo de polarização entre permissividade e punição indiscriminada. O Estado será rigoroso contra desmatamento, grilagem, garimpo ilegal, incêndios criminosos e poluição, e parceiro de quem quer se regularizar, investir e produzir dentro da lei.\n\nA agenda combinará segurança jurídica no licenciamento, cooperação federativa, ciência e tecnologia, mercado de carbono, pagamento por serviços ambientais, bioeconomia, proteção dos biomas, adaptação climática, segurança hídrica, saneamento e economia circular. A natureza será tratada como ativo soberano do povo brasileiro e base de uma nova economia."
+          "chunk_id": "75af89df8ff700b4",
+          "page": 71,
+          "end_page": 71,
+          "section": "**TEMA 23 · REGIÃO AMAZÔNICA** > **Indicadores de acompanhamento**",
+          "text": "**Indicadores de acompanhamento**\n- Terras públicas destinadas, áreas regularizadas e sobreposições fundiárias solucionadas **.**\n\n- Desmatamento, queimadas, extração ilegal de madeira e áreas recuperadas.\n\n- Redes criminosas desarticuladas e ativos ilícitos bloqueados e recuperados.\n\n- Famílias e comunidades remuneradas por conservação e produção sustentável.\n\n- Planos de manejo implantados e produção florestal legal rastreada.\n\n- Patentes, produtos, empresas e investimentos originados da biodiversidade amazônica.\n\n- Indicações geográficas, marcas coletivas e renda gerada por produtos e turismo.\n\n- Comunidades atendidas por energia confiável, conectividade, saúde e transporte.\n\n- Redução do uso de óleo diesel nos sistemas isolados.\n\n- Pesquisadores, profissionais e empresas formados ou fixados na região.\n\n**COMPROMISSO:** proteger a soberania e a floresta, garantir segurança e serviços públicos e transformar conhecimento, biodiversidade e trabalho em prosperidade para quem vive na Amazônia."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.6551
     },
     "renan-santos": {
       "candidate_name": "Renan Santos",
@@ -203,7 +198,116 @@
       "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
       "statements": [],
       "sources": [],
-      "discard_reasons": {}
+      "discard_reasons": {},
+      "attempts": 2,
+      "best_rerank_score": 0.0234,
+      "diagnostics": {
+        "pool_size": 41,
+        "retrieved": [
+          {
+            "chunk_id": "da89ab24c2d009ea",
+            "page": 5,
+            "rerank_score": 0.0234
+          },
+          {
+            "chunk_id": "768aac5d28db3ad2",
+            "page": 38,
+            "rerank_score": 0.021
+          },
+          {
+            "chunk_id": "1b7039cfbd14eb48",
+            "page": 23,
+            "rerank_score": 0.0207
+          },
+          {
+            "chunk_id": "c10d105021bb9616",
+            "page": 39,
+            "rerank_score": 0.0141
+          },
+          {
+            "chunk_id": "d7156ed2429edafd",
+            "page": 39,
+            "rerank_score": 0.0139
+          },
+          {
+            "chunk_id": "e252c3eaf9f32935",
+            "page": 24,
+            "rerank_score": 0.0113
+          },
+          {
+            "chunk_id": "ab0a614b53b6f337",
+            "page": 33,
+            "rerank_score": 0.011
+          },
+          {
+            "chunk_id": "e6fde7318a66530d",
+            "page": 34,
+            "rerank_score": 0.0036
+          },
+          {
+            "chunk_id": "b147a3bcfa152257",
+            "page": 42,
+            "rerank_score": 0.0035
+          },
+          {
+            "chunk_id": "803adaa2943b8446",
+            "page": 19,
+            "rerank_score": 0.0027
+          },
+          {
+            "chunk_id": "0d8e2ebb3b0ce9a8",
+            "page": 35,
+            "rerank_score": 0.0019
+          },
+          {
+            "chunk_id": "13138d7bd2392a67",
+            "page": 7,
+            "rerank_score": 0.0018
+          },
+          {
+            "chunk_id": "7977cfc614fc69b9",
+            "page": 34,
+            "rerank_score": 0.0015
+          },
+          {
+            "chunk_id": "b0e7dfdce9c5d6e6",
+            "page": 10,
+            "rerank_score": 0.0014
+          },
+          {
+            "chunk_id": "8460c1de5a041051",
+            "page": 38,
+            "rerank_score": 0.0014
+          },
+          {
+            "chunk_id": "7d43e1ccd27ee0c7",
+            "page": 46,
+            "rerank_score": 0.0011
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "da89ab24c2d009ea",
+              "768aac5d28db3ad2",
+              "1b7039cfbd14eb48",
+              "c10d105021bb9616"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          },
+          {
+            "chunk_ids": [
+              "e252c3eaf9f32935",
+              "0d8e2ebb3b0ce9a8",
+              "7d43e1ccd27ee0c7",
+              "38f218a53680514b"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "pablo-marcal": {
       "candidate_name": "Pablo Marçal",
@@ -214,7 +318,7 @@
       "statements": [
         {
           "candidate": "pablo-marcal",
-          "text": "Pablo Marçal propõe lançar o Programa Nacional de Bioeconomia.",
+          "text": "Pablo Marçal propõe lançar o Programa Nacional de Bioeconomia para geração de renda.",
           "citations": [
             {
               "chunk_id": "10a113b8d5287544",
@@ -224,7 +328,7 @@
         },
         {
           "candidate": "pablo-marcal",
-          "text": "Pablo Marçal propõe implantar programa nacional de recuperação de áreas degradadas e recomposição de nascentes estratégicas.",
+          "text": "Pablo Marçal se compromete a implantar programa nacional de recuperação de áreas degradadas e recomposição de nascentes estratégicas para segurança hídrica.",
           "citations": [
             {
               "chunk_id": "10a113b8d5287544",
@@ -234,7 +338,7 @@
         },
         {
           "candidate": "pablo-marcal",
-          "text": "Pablo Marçal propõe regulamentar e consolidar o mercado brasileiro de carbono.",
+          "text": "Pablo Marçal se compromete a regulamentar e consolidar o mercado brasileiro de carbono, atraindo investimentos privados para conservação ambiental e desenvolvimento sustentável.",
           "citations": [
             {
               "chunk_id": "10a113b8d5287544",
@@ -252,21 +356,40 @@
           "text": "**Meio Ambiente**\nLançar o Programa Nacional de Bioeconomia para geração de renda\n\nImplantar programa nacional de recuperação de áreas degradadas e recomposição de nascentes estratégicas para segurança hídrica\n\nRegulamentar e consolidar o mercado brasileiro de carbono, atraindo investimentos privados para conservação ambiental e desenvolvimento sustentável\n\nCombater o desmatamento ilegal Criar política que remunere os serviços ambientais prestados pelas florestas em pé\n\nImplementar políticas de combate ao comércio ilegal e proteção ao direito dos animais\n\n**MISSÃO 4:** Preparar o Brasil para o século XXI\n\n**Objetivo:** Transformar tecnologia em soberania **Estratégia:** Posicionar o Brasil entre as nações líderes da nova economia digital\n\n**Virtualização Conectividade Pesquisa e Desenvolvimento Sistema S** Digitalizar a relação cidadãoDisponibilizar Internet de alta Incentivar inovação aplicada a Reorientar formação profissional Estado velocidade para todos indústria Reorientação para a indústria do Cobertura 5G em todos os futuro **Inteligência Artificial** municípios **Cibersegurança** Internet em 100% das escolas públicas **Programa V.E.T.** Lançar a Estratégia Nacional de IA Proteger infraestrutura nacional Programa Amazônia Conectada Laboratório Nacional de IA Comando Nacional de Defesa Lançar estratégia de Vocação, **Universidade Federal Digital** Incentivar parcerias com centros Digital Educação e Treinamento globais de IA Mapeamento técnico de talentos Criar o Laboratório Nacional de IA Promover capacitação em escala **Datacenters** para direcionamento de capital humano nacional IA aplicada ao SUS Graduação tecnológica online Política de atração de **Tech Gamer** IA aplicada à educação pública nacional investimentos globais Certificações profissionais rápidas IA para na vida das favelas Regime tributário competitivo Plataforma de educação Incentivo e condições tecnológicas continuada Energia dedicada para grandes para a produção de jogos digitais datacenters Desenvolvimento de polo nacional Política nacional de computação de produção de games em nuvem\n\n**MISSÃO 5:** Modernizar os fundamentos produtivos brasileiros\n\n**Objetivo:** Reposicionar o Brasil entre as nações mais influentes do mundo **Estratégia:** Recuperar a competitividade nacional e aumentar a produtividade"
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.287
     },
     "leonardo-avalanche": {
       "candidate_name": "Leonardo Avalanche",
       "party": "PRTB",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "leonardo-avalanche",
+          "text": "Leonardo Avalanche se compromete a instalar rede de drones de vigilância cobrindo a Amazônia inteira, monitorando em tempo real desmatamento ilegal, garimpo clandestino, contaminação de rio e qualquer exploração estrangeira irregular.",
+          "citations": [
+            {
+              "chunk_id": "9e7367e9f58f95c7",
+              "literal_excerpt": "Vamos instalar rede de drones de vigilância cobrindo a Amazônia inteira, monitorando em tempo real desmatamento ilegal, garimpo clandestino, contaminação de rio e qualquer exploração estrangeira irregular da nossa água, da nossa madeira e da nossa biodiversidade"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "9e7367e9f58f95c7",
+          "page": 28,
+          "end_page": 28,
+          "section": "**IPVA de R$ 50 por Mês** > **Equipar as Forças Armadas**",
+          "text": "**Vigilância por drone na Amazônia:** só em maio do ano passado, a Amazônia perdeu **960 km2 de floresta num único mês** — um aumento de 92% em relação ao mesmo período do ano anterior. Entre 2018 e 2024, o garimpo ilegal sozinho já destruiu mais de **2 milhões de hectares de floresta** na bacia amazônica — uma área do tamanho do estado de Sergipe —, contaminando rio e solo com mercúrio, substância que a Organização Mundial da Saúde classifica entre as dez químicas mais preocupantes pra saúde pública do planeta. Segundo levantamento do MapBiomas, **96% dos alertas de desmatamento validados em 2025 continham indício de irregularidade** . E não é só madeireira e garimpeiro: existem relatos recorrentes de organização criminosa internacional atuando nas fronteiras da Amazônia, lucrando com extração ilegal de madeira, ouro e recurso natural, muitas vezes usando a mesma rota pra tráfico de droga. Isso está acontecendo numa área de milhões de quilômetros quadrados, que hoje não tem vigilância suficiente pra ser fiscalizada de verdade. **Nosso governo não vai mais tolerar isso.** Vamos instalar rede de drones de vigilância cobrindo a Amazônia inteira, monitorando em tempo real desmatamento ilegal, garimpo clandestino, contaminação de rio e qualquer exploração estrangeira irregular da nossa água, da nossa madeira e da nossa biodiversidade. A Amazônia é uma das maiores riquezas naturais que o Brasil tem, e esse governo vai ser o primeiro a cuidar dela com a seriedade que ela merece — não deixando mais nenhum hectare ser roubado por falta de vigilância.\n\n**O que está em jogo: nossas riquezas estratégicas:** o Brasil está entre os 10 países com mais riqueza natural do mundo — reservas estimadas em mais de US$ 21 trilhões, segundo levantamento internacional. Toda essa riqueza está, hoje, desprotegida: sem capacidade real de defesa, o Brasil depende de que nenhuma outra nação decida explorar ou avançar sobre o que é nosso, porque não temos como responder a essa ameaça se ela vier. O Brasil tem a Amazônia Azul — 3,5 milhões de km2 de área"
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.2283
     },
     "clariana-barao": {
       "candidate_name": "Clariana Barão",
@@ -276,7 +399,116 @@
       "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
       "statements": [],
       "sources": [],
-      "discard_reasons": {}
+      "discard_reasons": {},
+      "attempts": 2,
+      "best_rerank_score": 0.0043,
+      "diagnostics": {
+        "pool_size": 29,
+        "retrieved": [
+          {
+            "chunk_id": "c2dc52a48e94b41c",
+            "page": 15,
+            "rerank_score": 0.0043
+          },
+          {
+            "chunk_id": "cbdb9942eb1fa9dc",
+            "page": 5,
+            "rerank_score": 0.0039
+          },
+          {
+            "chunk_id": "701082e29c1f5292",
+            "page": 1,
+            "rerank_score": 0.0034
+          },
+          {
+            "chunk_id": "308e18d5a43fe89f",
+            "page": 13,
+            "rerank_score": 0.0015
+          },
+          {
+            "chunk_id": "ff079a5297da33ed",
+            "page": 14,
+            "rerank_score": 0.0011
+          },
+          {
+            "chunk_id": "52b52c901a765d4f",
+            "page": 4,
+            "rerank_score": 0.0004
+          },
+          {
+            "chunk_id": "346026d1f9b185ef",
+            "page": 8,
+            "rerank_score": 0.0001
+          },
+          {
+            "chunk_id": "33054ae444ae2d9a",
+            "page": 9,
+            "rerank_score": 0.0001
+          },
+          {
+            "chunk_id": "c91fa8ca038728aa",
+            "page": 15,
+            "rerank_score": 0.0001
+          },
+          {
+            "chunk_id": "dc975d0329d89796",
+            "page": 6,
+            "rerank_score": 0.0001
+          },
+          {
+            "chunk_id": "0b0d174048786b0f",
+            "page": 3,
+            "rerank_score": 0.0001
+          },
+          {
+            "chunk_id": "b81d5e0a0b3ffdb3",
+            "page": 13,
+            "rerank_score": 0.0001
+          },
+          {
+            "chunk_id": "a81cd2f4855e79a6",
+            "page": 3,
+            "rerank_score": 0.0
+          },
+          {
+            "chunk_id": "758062033ba9a1e7",
+            "page": 11,
+            "rerank_score": 0.0
+          },
+          {
+            "chunk_id": "96f98d76cffd07f0",
+            "page": 5,
+            "rerank_score": 0.0
+          },
+          {
+            "chunk_id": "e49991ba76068730",
+            "page": 7,
+            "rerank_score": 0.0
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "c2dc52a48e94b41c",
+              "cbdb9942eb1fa9dc",
+              "701082e29c1f5292",
+              "308e18d5a43fe89f"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          },
+          {
+            "chunk_ids": [
+              "ff079a5297da33ed",
+              "52b52c901a765d4f",
+              "346026d1f9b185ef",
+              "33054ae444ae2d9a"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "edmilson-costa": {
       "candidate_name": "Edmilson Costa",
@@ -287,31 +519,31 @@
       "statements": [
         {
           "candidate": "edmilson-costa",
-          "text": "Edmilson Costa propõe combate rigoroso ao desmatamento em todos os ecossistemas.",
+          "text": "Edmilson Costa propõe combate rigoroso ao desmatamento em todos os ecossistemas, com uma profunda revisão nos processos de produção mineral.",
           "citations": [
             {
               "chunk_id": "b8cd7ba7572e3a43",
-              "literal_excerpt": "Combate rigoroso ao desmatamento em todos os ecossistemas"
+              "literal_excerpt": "Combate rigoroso ao desmatamento em todos os ecossistemas, à mineração ilegal, com uma profunda revisão nos processos de produção mineral em curso"
             }
           ]
         },
         {
           "candidate": "edmilson-costa",
-          "text": "Edmilson Costa defende a expansão das reservas florestais e a revisão do Código Florestal.",
+          "text": "Edmilson Costa se compromete a proteção, titulação, demarcação e expansão das terras indígenas, quilombolas e populações tradicionais.",
           "citations": [
             {
-              "chunk_id": "1fc6c945b169200d",
-              "literal_excerpt": "Serão expandidas as reservas florestais e as áreas de proteção ambiental atuais, com a revisão do Código Florestal"
+              "chunk_id": "b8cd7ba7572e3a43",
+              "literal_excerpt": "Proteção, titulação, demarcação e expansão das terras indígenas, quilombolas e populações tradicionais, dotando esses segmentos de efetiva tutela e condições de permanência e vivência em seus territórios"
             }
           ]
         },
         {
           "candidate": "edmilson-costa",
-          "text": "Edmilson Costa propõe a transição para energias alternativas e a destinação de lucro para investimentos ambientais.",
+          "text": "Edmilson Costa defende a expansão de parques nacionais e reservas florestais, bem como a construção de uma empresa pública para gerir e produzir de forma sustentável bens e serviços ambientais.",
           "citations": [
             {
               "chunk_id": "b8cd7ba7572e3a43",
-              "literal_excerpt": "Investimentos em energias alternativas (solar, eólica, biomassa, de maré) e biocombustíveis, aumentando a diversificação, soberania e segurança energética e diminuindo os impactos ambientais, através de destinação de percentual do lucro da produção para este fim"
+              "literal_excerpt": "Programas de reflorestamento com espécies nativas e incentivo à produção agroflorestal, com base no conhecimento empírico de povos e comunidades, além da ampliação dos parques nacionais e das reservas florestais"
             }
           ]
         }
@@ -323,20 +555,11 @@
           "end_page": 11,
           "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **<mark>9 – Preservação do meio ambiente</mark>**",
           "text": "**<mark>9 – Preservação do meio ambiente</mark>**\nCombate rigoroso ao desmatamento em todos os ecossistemas, à mineração ilegal, com uma profunda revisão nos processos de produção mineral em curso. Proteção, titulação, demarcação e expansão das terras indígenas, quilombolas e populações tradicionais, dotando esses segmentos de efetiva tutela e condições de permanência e vivência em seus territórios. Programas de reflorestamento com espécies nativas e incentivo à produção agroflorestal, com base no conhecimento empírico de povos e comunidades, além da ampliação dos parques nacionais e das reservas florestais. Controle sobre a região amazônica, pantanal e outros biomas, visando a eliminação do desmatamento e do garimpo ilegal, garantindo plena proteção aos povos originários. Defesa dos recursos naturais da biodiversidade e todos os biomas do país, bem como a construção de uma empresa pública para gerir e produzir de forma sustentável bens e serviços ambientais. Proteção aos aquíferos em território brasileiro e negociação com os países vizinhos para a utilização sustentável dessa imensa fonte de água. Investimentos em energias alternativas (solar, eólica, biomassa, de maré) e biocombustíveis, aumentando a diversificação, soberania e segurança energética e diminuindo os impactos ambientais, através de destinação de percentual do lucro da produção para este fim."
-        },
-        {
-          "chunk_id": "1fc6c945b169200d",
-          "page": 8,
-          "end_page": 8,
-          "section": "**2. NA ECONOMIA:** > **4. NOS SERVIÇOS PÚBLICOS E NO MEIO AMBIENTE:**",
-          "text": "<mark>Será promovida a integração das políticas ambientais com as políticas industrial, de energia, de ciência e tecnologia, de educação, de agropecuária, de comércio exterior, de cidades e outras. Serão reforçadas as ações voltadas para a redução das emissões de gases do efeito estufa, o combate ao desmatamento, a promoção de ações de reflorestamento, de fortalecimento e ampliação da coleta e do reaproveitamento de resíduos sólidos (lixo). Promoveremos o fim dos “lixões” descobertos, a redução da escala da atividade pecuária e da geração de energia pela queima de combustíveis fósseis, com estímulo a programas de reciclagem de materiais, de reuso e de remanufatura de produtos. Serão adotadas restrições crescentes à produção e ao consumo de produtos descartáveis de plástico. Serão expandidas as reservas florestais e as áreas de proteção ambiental atuais, com a revisão do Código Florestal, ampliação das matas ciliares e da cobertura florestal, proteção e recuperação de nascentes, de rios, lagos e fontes, manguezais, restingas e outros sistemas naturais. Será operada implantação de taxação sobre emissões de gases poluentes e sobre e outros danos ambientais, como a contaminação dos solos e das águas. Serão reativados e reforçados os órgãos de fiscalização e controle ambiental.</mark>"
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.8601
     },
     "hertz-dias": {
       "candidate_name": "Hertz Dias",
@@ -347,7 +570,7 @@
       "statements": [
         {
           "candidate": "hertz-dias",
-          "text": "Hertz Dias propõe o fim dos créditos públicos e dos subsídios estatais ao grande agronegócio.",
+          "text": "Hertz Dias propõe fim dos créditos públicos e dos subsídios estatais ao grande agronegócio.",
           "citations": [
             {
               "chunk_id": "ad1af245ebc15918",
@@ -357,21 +580,11 @@
         },
         {
           "candidate": "hertz-dias",
-          "text": "Hertz Dias defende a recuperação das áreas desmatadas e dos biomas devastados pelo agronegócio.",
+          "text": "Hertz Dias se compromete a recuperação das áreas desmatadas e dos biomas devastados pelo agronegócio.",
           "citations": [
             {
               "chunk_id": "ad1af245ebc15918",
               "literal_excerpt": "Recuperação das áreas desmatadas e dos biomas devastados pelo agronegócio"
-            }
-          ]
-        },
-        {
-          "candidate": "hertz-dias",
-          "text": "Hertz Dias propõe a demarcação imediata das terras indígenas e titulação dos territórios quilombolas.",
-          "citations": [
-            {
-              "chunk_id": "ad1af245ebc15918",
-              "literal_excerpt": "Reparação e demarcação imediata das terras indígenas, titulação dos territórios quilombolas e proteção das comunidades tradicionais"
             }
           ]
         }
@@ -385,11 +598,9 @@
           "text": "É preciso enfrentar o agronegócio e os governos capitalistas e defender medidas visando o fim do uso de agrotóxicos, a recuperação de áreas degradadas, a promoção da agroecologia e a aceleração da demarcação de terras indígenas e territórios quilombolas:\n\nFim dos créditos públicos e dos subsídios estatais ao grande agronegócio\n\nRecuperação das áreas desmatadas e dos biomas devastados pelo agronegócio.\n\nReparação e demarcação imediata das terras indígenas, titulação dos territórios quilombolas e proteção das comunidades tradicionais\n\nReconhecimento e reparação das populações atingidas por crimes ambientais\n\nGarantia do direito à autodefesa de todas as comunidades e militantes que lutam em defesa do meio ambiente diante da violência patronal e estatal.\n\nNão à exploração do petróleo da Margem Equatorial!\n\nNão à privatização dos rios da Amazônia das hidrovias!\n\nPlanos de prevenção contra os efeitos do aquecimento global, tais como: prevenção contra enchentes; prevenção contra deslizamentos de áreas de risco, que atingem as moradias mais precárias.\n\nPlanos de emergência e defesa civil: alertas e evacuação, com participação comunitária\n\nImpedir que a ocupação do solo seja feita pela especulação imobiliária.\n\nReflorestamento urbano\n\nDefesa dos rios e recursos hídricos que foram privatizados.\n\nÉ preciso superar o modelo do grande agronegócio e construir formas de produção que respeitem os territórios, os povos e os limites ecológicos da Terra. Também para garantir soberania alimentar, acabar com a fome no Brasil e produzir uma agricultura livre de agrotóxicos.\n\nÉ crescente a incompatibilidade entre a expansão do agronegócio e a preservação da Amazônia em um contexto de crise climática global.\n\nDiante do colapso ambiental em curso, torna-se cada vez mais evidente que não é possível continuar apostando em um modelo agrícola baseado na destruição de florestas, na exportação de commodities e na apropriação de territórios tradicionais. Em um planeta que já enfrenta eventos climáticos extremos cada vez mais frequentes, insistir nesse caminho significa aprofundar uma crise que ameaça tanto a natureza quanto a própria sobrevivência humana."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.6127
     },
     "rui-costa-pimenta": {
       "candidate_name": "Rui Costa Pimenta",
@@ -399,7 +610,116 @@
       "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
       "statements": [],
       "sources": [],
-      "discard_reasons": {}
+      "discard_reasons": {},
+      "attempts": 2,
+      "best_rerank_score": 0.0572,
+      "diagnostics": {
+        "pool_size": 18,
+        "retrieved": [
+          {
+            "chunk_id": "251d2bd2edd9f88c",
+            "page": 7,
+            "rerank_score": 0.0572
+          },
+          {
+            "chunk_id": "423abca20860947d",
+            "page": 4,
+            "rerank_score": 0.0012
+          },
+          {
+            "chunk_id": "04f4ff9a626cbef5",
+            "page": 3,
+            "rerank_score": 0.0007
+          },
+          {
+            "chunk_id": "20b58f7975d9081e",
+            "page": 7,
+            "rerank_score": 0.0002
+          },
+          {
+            "chunk_id": "6333db4cc848e22a",
+            "page": 1,
+            "rerank_score": 0.0002
+          },
+          {
+            "chunk_id": "fd7d8b6b4c8c1d75",
+            "page": 7,
+            "rerank_score": 0.0002
+          },
+          {
+            "chunk_id": "c842c5c3ff118e9d",
+            "page": 6,
+            "rerank_score": 0.0001
+          },
+          {
+            "chunk_id": "f62d1af39f4eaa0b",
+            "page": 3,
+            "rerank_score": 0.0001
+          },
+          {
+            "chunk_id": "3b06757d55a6bc3e",
+            "page": 1,
+            "rerank_score": 0.0001
+          },
+          {
+            "chunk_id": "695c621047bee6e6",
+            "page": 5,
+            "rerank_score": 0.0001
+          },
+          {
+            "chunk_id": "5e6b7d305b7d0861",
+            "page": 4,
+            "rerank_score": 0.0001
+          },
+          {
+            "chunk_id": "761dbb1c7d990cec",
+            "page": 2,
+            "rerank_score": 0.0001
+          },
+          {
+            "chunk_id": "f98c2e7f65503330",
+            "page": 5,
+            "rerank_score": 0.0
+          },
+          {
+            "chunk_id": "1b0936f33f8f465d",
+            "page": 4,
+            "rerank_score": 0.0
+          },
+          {
+            "chunk_id": "e77084d5fcc12f42",
+            "page": 6,
+            "rerank_score": 0.0
+          },
+          {
+            "chunk_id": "f3225c92d3723dc8",
+            "page": 2,
+            "rerank_score": 0.0
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "251d2bd2edd9f88c",
+              "423abca20860947d",
+              "04f4ff9a626cbef5",
+              "20b58f7975d9081e"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          },
+          {
+            "chunk_ids": [
+              "6333db4cc848e22a",
+              "fd7d8b6b4c8c1d75",
+              "c842c5c3ff118e9d",
+              "f62d1af39f4eaa0b"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "samara-martins": {
       "candidate_name": "Samara Martins",
@@ -410,21 +730,31 @@
       "statements": [
         {
           "candidate": "samara-martins",
-          "text": "Samara Martins defende a proteção da Amazônia e demarcação imediata de terras indígenas.",
+          "text": "Samara Martins propõe vincular a reindustrialização a metas de redução de poluentes, eficiência energética, economia solidária, tecnologias limpas e recuperação de áreas degradadas.",
           "citations": [
             {
-              "chunk_id": "8f33785ae1bd14f0",
-              "literal_excerpt": "DEMARCAÇÃO E POSSE IMEDIATA DAS TERRAS INDÍGENAS E QUILOMBOLAS"
+              "chunk_id": "3c18f74ef62c1b8f",
+              "literal_excerpt": "Vincular a reindustrialização a metas de redução de poluentes, eficiência energética, economia solidária, tecnologias limpas e recuperação de áreas degradadas"
             }
           ]
         },
         {
           "candidate": "samara-martins",
-          "text": "Samara Martins propõe realizar programa de transição de matrizes energéticas.",
+          "text": "Samara Martins se compromete a combater desmatamento ilegal, garimpo, grilagem, contaminação por mercúrio e crimes ambientais de grandes empresas.",
           "citations": [
             {
               "chunk_id": "3c18f74ef62c1b8f",
-              "literal_excerpt": "Realizar programa de transição de matrizes energéticas e de extração de matérias primas que respeite a conservação da natureza e evite catástrofes ambientais"
+              "literal_excerpt": "Combater desmatamento ilegal, garimpo, grilagem, contaminação por mercúrio e crimes ambientais de grandes empresas"
+            }
+          ]
+        },
+        {
+          "candidate": "samara-martins",
+          "text": "Samara Martins defende a demarcação e posse imediata de todas as terras indígenas e quilombolas.",
+          "citations": [
+            {
+              "chunk_id": "3c18f74ef62c1b8f",
+              "literal_excerpt": "Demarcação e posse imediata de todas as terras indígenas e quilombolas"
             }
           ]
         }
@@ -436,20 +766,11 @@
           "end_page": 64,
           "section": "/ **MEIO AMBIENTE, TRANSIÇÃO ECOLÓGICA E DEFESA DA NATUREZA**",
           "text": "**Defendemos um modelo de produção que possibilite desenvolvimento econômico, social, humano, tecnológico e biotecnológico, mas mantendo a floresta em pé, garantindo que os recursos minerais e toda biodiversidade ainda existente permitam ao povo o usufruto dos seus benefícios climáticos, medicinais, culturais e etc.**\n\n**São propostas da UP:**\n\n**• Vincular a reindustrialização a metas de redução de poluentes, eficiência energética, economia solidária, tecnologias limpas e recuperação de áreas degradadas;**\n\n**• Criar frentes emergenciais de trabalho para recuperação ambiental, reflorestamento, proteção de nascentes, prevenção de incêndios, manejo de resíduos e adaptação urbana;**\n\n**• Proibição de Agrotóxicos Banidos no Exterior: Banimento do uso de pesticidas perigosos à saúde e ao meio ambiente, com incentivo à transição para a produção agroecológica e diversificada;**\n\n**• Demarcação e posse imediata de todas as terras indígenas e quilombolas; garantir aos indígenas escolas diferenciadas, incentivar e apoiar às línguas indígenas; defender a cultura e os direitos dos povos originários e tradicionais.**\n\n**• Realizar programa de transição de matrizes energéticas e de extração de matérias primas que respeite a conservação da natureza e evite catástrofes ambientais;**\n\n**• Combater desmatamento ilegal, garimpo, grilagem, contaminação por mercúrio e crimes ambientais de grandes empresas;**\n\n**• Proteger Amazônia, Cerrado, Caatinga, Mata Atlântica, Pantanal e Pampa, reconhecendo que cada bioma exige políticas próprias e participação das populações que nele vivem;**\n\n**• Garantir que as decisões sobre terras, florestas, rios e riquezas minerais sejam submetidas ao interesse público e à participação das populações amazônicas e dos demais biomas;**\n\n**Apoio à luta de todos os povos e países pela libertação da dominação capitalista e da espoliação imperialista. Defesa da soberania, independência e autodeterminação dos povos.**"
-        },
-        {
-          "chunk_id": "8f33785ae1bd14f0",
-          "page": 61,
-          "end_page": 62,
-          "section": "/ **MEIO AMBIENTE, TRANSIÇÃO ECOLÓGICA E DEFESA DA NATUREZA**",
-          "text": "/ **MEIO AMBIENTE, TRANSIÇÃO ECOLÓGICA E DEFESA DA NATUREZA**\nDEFESA E PROTEÇÃO DO MEIO AMBIENTE E DA NATUREZA; PROIBIÇÃO DA DESTRUIÇÃO DE FLORESTAS; ESTABELECIMENTO DO CONTROLE POPULAR SOBRE A AMAZÔNIA E EXPULSÃO DE TODOS OS MONOPÓLIOS ESTRANGEIROS DA REGIÃO;\n\nDEMARCAÇÃO E POSSE IMEDIATA DAS TERRAS INDÍGENAS E QUILOMBOLAS.\n\n**O modo de produção capitalista também coloca em risco a natureza e a vida no planeta. São cada vez mais frequentes desastres naturais, resultados diretos da ação predatória dos monopólios e dos países imperialistas.**\n\n**A intensificação da exploração da Terra aumenta a poluição, o desmatamento, a destruição de milhares de espécies animais e vegetais e o aquecimento global. Além disso, a apropriação da natureza pelos monopólios impede uma gestão coletiva e sustentável dos recursos, reforçando desigualdades sociais e agravando os impactos da crise ambiental sobre populações mais pobres.**\n\n**Nos últimos 50 anos, a quantidade de desastres climáticos aumentou cinco vezes, segundo a Organização Meteorológica Mundial (OMM). Entre 1970 e 2019, foram registrados onze mil eventos climáticos extremos, que resultaram na morte de mais de dois milhões de pessoas e em perdas econômicas superiores a 4,3 trilhões de dólares.**\n\n**Entre os exemplos mais marcantes dessa escalada estão ondas de calor e incêndios florestais, enchentes e tempestades, secas e crise hídrica, degelo e elevação do nível do mar, entre outros.**\n\n**O Brasil registrou 7.539 desastres climáticos apenas entre 2020 e 2023, o que representa um aumento de 222% em relação aos 2.335 eventos computados durante toda a década de 1990, segundo dados oficiais do Cemaden. Os efeitos destes desastres atingem com maior força trabalhadores, periferias urbanas, povos indígenas, comunidades tradicionais e populações com menor acesso à infraestrutura.**"
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 1,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.9167
     },
     "wilson-grassi": {
       "candidate_name": "Veterinário Wilson Grassi",
@@ -470,21 +791,11 @@
         },
         {
           "candidate": "wilson-grassi",
-          "text": "Veterinário Wilson Grassi propõe licenciamento ambiental com prazo definido e análise técnica de qualidade.",
+          "text": "Veterinário Wilson Grassi se compromete a adotar medidas para a proteção de animais em desastres, conforme previsto na Lei no 15.355/2026.",
           "citations": [
             {
               "chunk_id": "1b277e6d1742fa2b",
-              "literal_excerpt": "Licenciamento ambiental com prazo definido e análise técnica de qualidade"
-            }
-          ]
-        },
-        {
-          "candidate": "wilson-grassi",
-          "text": "Veterinário Wilson Grassi propõe adaptar a defesa civil para incluir a proteção de animais em desastres, conforme a Lei no 15.355/2026.",
-          "citations": [
-            {
-              "chunk_id": "1b277e6d1742fa2b",
-              "literal_excerpt": "Efeito do descumprimento sobre gratificação de desempenho e sobre a permanência em cargo de direção, e, no caso de concessionária, sobre a medição contratual do período"
+              "literal_excerpt": "Adaptação climática com foco em defesa civil, incluindo a proteção de animais em desastres prevista na Lei no 15.355/2026"
             }
           ]
         }
@@ -498,11 +809,9 @@
           "text": "**12.3 Meio ambiente e clima**\n- Combater o desmatamento ilegal com inteligência, rastreabilidade da cadeia produtiva e responsabilização patrimonial, com o mesmo instrumental do Pilar 2 do Eixo 3.\n\n- Licenciamento ambiental com prazo definido e análise técnica de qualidade. Demora não é rigor; costuma ser falta de gente.\n\n- Responsável nomeado para cada processo de licenciamento e para cada marco de obra, com prazo correndo em painel público e apuração automática ao ser descumprido, na mesma regra de ônus adotada no Eixo 2. Prazo sem responsável identificado é prazo decorativo.\n\n- Efeito do descumprimento sobre gratificação de desempenho e sobre a permanência em cargo de direção, e, no caso de concessionária, sobre a medição contratual do período.\n\n- Adaptação climática com foco em defesa civil, incluindo a proteção de animais em desastres prevista na Lei no 15.355/2026.\n\n**Mineração em terra indígena: sair da clandestinidade**\n\nHoje o garimpo em terra indígena é ilegal e acontece assim mesmo. O resultado dessa combinação é conhecido: mercúrio no rio, pista clandestina, invasão armada, doença e nenhum centavo para a comunidade que mora ali. A proibição no papel não protegeu ninguém; apenas entregou a atividade ao crime.\n\nDefendemos abrir o debate sobre um regime legal de aproveitamento mineral em terra indígena com participação econômica dos indígenas e responsabilidade ambiental. E é preciso dizer, com a franqueza que este plano prometeu, que o caminho jurídico é estreito e demorado.\n\n- A Constituição, no art. 231, §3o, exige autorização do Congresso Nacional caso a caso, oitiva das comunidades afetadas e participação delas nos resultados da lavra, na forma da lei — lei que até hoje não foi editada.\n\n- O art. 231, §7o afasta das terras indígenas o dispositivo constitucional que manda o Estado favorecer a organização da atividade garimpeira em cooperativas, e o art. 23, alínea “a”, da Lei no 7.805/1989 exclui expressamente a permissão de lavra garimpeira nessas áreas.\n\nRegularizar garimpo, e não apenas mineração, exige mexer nesse ponto — o que é matéria do Congresso e provavelmente do Supremo."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.0745
     },
     "augusto-cury": {
       "candidate_name": "Escritor Augusto Cury",
@@ -513,7 +822,7 @@
       "statements": [
         {
           "candidate": "augusto-cury",
-          "text": "Escritor Augusto Cury propõe que o Brasil terá papel central nas negociações globais sobre clima e meio ambiente, defendendo um modelo de desenvolvimento sustentável.",
+          "text": "Escritor Augusto Cury defende um modelo de desenvolvimento sustentável que reconheça a importância da Amazônia e da biodiversidade como ativos estratégicos do país.",
           "citations": [
             {
               "chunk_id": "764eaf08344024b0",
@@ -523,21 +832,11 @@
         },
         {
           "candidate": "augusto-cury",
-          "text": "Escritor Augusto Cury defende a criação de polos econômicos sustentáveis nas cidades amazônicas.",
+          "text": "Escritor Augusto Cury se compromete a transformar o Brasil na maior potência mundial em energia limpa, com protagonismo em hidrogênio verde, solar, eólica e energia oceânica.",
           "citations": [
             {
-              "chunk_id": "c597aa0c4333db3f",
-              "literal_excerpt": "Criação de polos econômicos sustentáveis"
-            }
-          ]
-        },
-        {
-          "candidate": "augusto-cury",
-          "text": "Escritor Augusto Cury propõe proteger o meio ambiente brasileiro com tecnologia de ponta, ciência e mobilização social.",
-          "citations": [
-            {
-              "chunk_id": "fe348f2b7df356b6",
-              "literal_excerpt": "Preservar florestas é preservar a vida, a economia e o futuro"
+              "chunk_id": "5ed73e012001b096",
+              "literal_excerpt": "Transformar o Brasil na maior potência mundial em energia limpa, com protagonismo em hidrogênio verde, solar, eólica e energia oceânica — convertendo abundância natural em riqueza, tecnologia e liderança global"
             }
           ]
         }
@@ -551,25 +850,18 @@
           "text": "**d) Diplomacia climática e ambiental**\nO Brasil terá papel central nas negociações globais sobre clima e meio ambiente, defendendo um modelo de desenvolvimento sustentável que reconheça a importância da Amazônia e da biodiversidade como ativos estratégicos do país."
         },
         {
-          "chunk_id": "c597aa0c4333db3f",
-          "page": 183,
-          "end_page": 184,
-          "section": "**PROJETO 11 - EMBAIXADAS EMPREENDEDORAS: PEE** > **8.2 DESENVOLVIMENTO DAS CIDADES AMAZÔNICAS** > - Programas de infraestrutura básica",
-          "text": "**8.2 DESENVOLVIMENTO DAS CIDADES AMAZÔNICAS**\n- Programas de infraestrutura básica\n- Saneamento\n\n- Energia limpa\n\n- Conectividade digital\n\n- Criação de polos econômicos sustentáveis"
-        },
-        {
-          "chunk_id": "fe348f2b7df356b6",
-          "page": 182,
-          "end_page": 182,
-          "section": "**PROJETO 11 - EMBAIXADAS EMPREENDEDORAS: PEE** > **VISÃO DO PETRA-BR** > **PROJETO 17 - FLORESTA VIVA – BR**",
-          "text": "**PROJETO 17 - FLORESTA VIVA – BR**\n**Plano Estratégico de Proteção Ambiental e Combate Inteligente a Incêndios**\n\nProteger o meio ambiente brasileiro com tecnologia de ponta, ciência e mobilização social, reconhecendo que o planeta é um sistema vivo que exige cuidado contínuo. Preservar florestas é preservar a vida, a economia e o futuro."
+          "chunk_id": "5ed73e012001b096",
+          "page": 175,
+          "end_page": 175,
+          "section": "**PROJETO 11 - EMBAIXADAS EMPREENDEDORAS: PEE** > **Energia limpa. Futuro sustentável**",
+          "text": "**PROJETO 15 - ENERGIAS RENOVÁVEIS DO BRASIL: PENER-BR**\n**Energia limpa. Futuro sustentável**\nTransformar o Brasil na maior potência mundial em energia limpa, com protagonismo em hidrogênio verde, solar, eólica e energia oceânica — convertendo abundância natural em riqueza, tecnologia e liderança global."
         }
       ],
       "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+        "unverified_citation": 1
+      },
+      "attempts": 1,
+      "best_rerank_score": 0.7313
     }
   }
 }

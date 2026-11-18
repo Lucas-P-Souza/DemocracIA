@@ -2,12 +2,12 @@
   "theme": "science_technology_innovation",
   "theme_name": "Ciência, Tecnologia e Inovação",
   "description": "Pesquisa científica, transformação digital, inteligência artificial, inclusão digital, conectividade e apoio a startups.",
-  "generated_at": "2026-11-18T00:29:59",
+  "generated_at": "2026-11-19T00:22:13",
   "model": "qwen2.5:7b-instruct",
-  "prompt_version": "1.4.0",
-  "gate_threshold": 0.077,
+  "prompt_version": "2.1.0",
+  "gate_threshold": null,
   "index_fingerprint": "ea37da457b96",
-  "build_key": "413a5aac14d0",
+  "build_key": "3eae172ca75d",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -18,39 +18,44 @@
       "statements": [
         {
           "candidate": "lula",
-          "text": "Lula propõe formar talentos para consolidar um hub nacional de competências digitais.",
+          "text": "Lula propõe fortalecer e ampliar os investimentos em ciência, tecnologia e inovação, fomentando pesquisas que sustentam o desenvolvimento produtivo do país.",
           "citations": [
             {
-              "chunk_id": "b5103e1ae7943aea",
-              "literal_excerpt": "Também formaremos talentos para consolidar um hub nacional de competências digitais"
+              "chunk_id": "656f55dd3f3c3a2e",
+              "literal_excerpt": "O governo seguirá fortalecendo e ampliando os investimentos em ciência, tecnologia e inovação, área fundamental para fomentar pesquisas que sustentam o desenvolvimento produtivo do país"
             }
           ]
         },
         {
           "candidate": "lula",
-          "text": "Lula propõe avançar na oferta de conectividade significativa, reduzindo o déficit de fibra óptica.",
+          "text": "Lula propõe avançar na infraestrutura computacional soberana, com supercomputadores desenvolvidos e operados por instituições nacionais.",
           "citations": [
             {
-              "chunk_id": "b5103e1ae7943aea",
-              "literal_excerpt": "Vamos reduzir o déficit de fibra óptica que ainda atinge 11% dos municípios"
+              "chunk_id": "ad6817fab21c332c",
+              "literal_excerpt": "Vamos avançar numa infraestrutura computacional soberana, com supercomputadores desenvolvidos e operados por instituições nacionais"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "b5103e1ae7943aea",
-          "page": 55,
+          "chunk_id": "656f55dd3f3c3a2e",
+          "page": 50,
+          "end_page": 50,
+          "section": "**Indústria ainda mais forte, inovadora e verde**",
+          "text": "**Indústria ainda mais forte, inovadora e verde**\nA retomada do crescimento industrial nesse mandato é resultado do enfrentamento do processo de desindustrialização por meio dos investimentos coordenados por uma nova, legítima e indispensável política industrial, a Nova Indústria Brasil (NIB). Somente em financiamentos por meio do Plano Mais Produção (P+P), a NIB terá disponibilizado R$ 860 bilhões entre 2023 e 2026.\n\nNo próximo ciclo governamental, nosso objetivo central será aprimorar e fortalecer a neoindustrialização, repensando o papel da indústria no Brasil a partir das prioridades da sociedade, de suas contribuições para a melhoria das condições de vida das pessoas, para a geração de empregos decentes e para a prosperidade econômica. O foco estratégico está na inovação, IA, minerais críticos e outros ativos capazes de colocar o Brasil de uma vez por todas como protagonista em áreas portadoras de futuro.\n\nVamos continuar integrando as políticas industrial, científica, tecnológica, de inovação e de comércio exterior, combinando cinco objetivos centrais: elevar a produtividade, agregar valor às cadeias produtivas, fortalecer a soberania tecnológica, gerar empregos qualificados e descarbonizar a economia.\n\nAlém disso, o aumento da capacidade inovativa e da produtividade industrial será fundamental para reduzir pressões inflacionárias e melhorar a inserção externa do Brasil por meio da diversificação de mercados.\n\nO governo seguirá fortalecendo e ampliando os investimentos em ciência, tecnologia e inovação, área fundamental para fomentar pesquisas que sustentam o desenvolvimento produtivo do país. Essa estratégia se apoia em uma rede articulada de instituições que financiam a inovação e a modernização produtiva; que sustentam o fomento direto à pesquisa e ao desenvolvimento tecnológico; que conectam a ciência ao agronegócio e à indústria, inovando a ampliando a produtividade; e que apoiam a capacitação e a competitividade de micro, pequenas e médias empresas; e que formam talentos e geram o conhecimento. É desse ecossistema que nascerão novas soluções, que permitirão ao Brasil competir em melhores condições.\n\nComeçamos a enfrentar o desafio da repatriação e fixação de talentos científicos,"
+        },
+        {
+          "chunk_id": "ad6817fab21c332c",
+          "page": 54,
           "end_page": 55,
           "section": "**Economia digital**",
-          "text": "Também formaremos talentos para consolidar um hub nacional de competências digitais, reforçando a articulação entre polos de inovação, universidades, centros de pesquisa e setor produtivo.\n\nAo mesmo tempo, avançaremos ainda mais na oferta de conectividade significativa. Vamos reduzir o déficit de fibra óptica que ainda atinge 11% dos municípios e ampliar o 5G no campo, com prioridade para Norte, Nordeste e periferias. Manteremos o uso do FUST, que voltou a operar depois de mais de duas décadas, como instrumentos de apoio a investimentos em conectividade em todo o país.\n\nVamos consolidar a transparência algorítmica e a rastreabilidade de conteúdo sintético, ancoradas no Centro Nacional de Transparência Algorítmica – porque democracia não convive com decisão automatizada que ninguém pode examinar."
+          "text": "**Economia digital**\nGarantiremos a soberania digital para que o Brasil e os brasileiros tenham capacidade de desenvolver, operar, regular e governar tecnologias estratégicas e as infraestruturas críticas das quais dependem a economia, os serviços públicos, a ciência, a defesa e a democracia. Isso também significa assegurar que o ambiente digital esteja submetido às leis brasileiras, proteja os direitos fundamentais e sirva ao interesse público. É esse conjunto de capacidades que garantirá ao país liberdade de escolha e autodeterminação sobre seu futuro digital.\n\nPara que o Brasil ocupe posição de liderança em áreas estratégicas como inteligência artificial, transformação digital, biotecnologia, fármacos avançados e transição energética, precisamos avançar nos elos da cadeia de valor da transformação digital. No próximo ciclo, vamos fomentar o desenvolvimento do ecossistema nacional de tecnologia digital, desde a cadeia de datacenters até os serviços de nuvem, com destaque para o fortalecimento da inteligência artificial desenvolvida por empresas brasileiras. Mobilizaremos investimentos, inovação, compras governamentais e sinergias entre empresas públicas e privadas, universidades e centros de pesquisa, fortalecendo a capacidade nacional nas cadeias digitais.\n\nVamos avançar numa infraestrutura computacional soberana, com supercomputadores desenvolvidos e operados por instituições nacionais. Vamos assegurar que a expansão de data centers e infraestruturas de inteligência artificial seja acompanhada de salvaguardas socioambientais obrigatórias,\n\nexigindo eficiência energética, utilização progressiva de fontes 100% renováveis e avaliação de impactos sobre o sistema elétrico, hídrico e populações locais. Além disso, a instalação dos datacenters em solo brasileiro deve prever contrapartidas de conteúdo local e capacidade computacional para o mercado interno.\n\nVamos desenvolver e sustentar modelos de linguagem em português e outras línguas, voltados aos problemas do País, apoiados numa plataforma nacional de dados para treinamento e avaliação. Junto disso, estabeleceremos regras e infraestrutura para uma economia de dados.\n\nVamos acelerar a difusão da inteligência artificial no setor produtivo, com foco em agro, saúde e serviços financeiros. Vamos investir em instituições públicas de pesquisa e desenvolvimento que já desenvolvem IA e na indústria que produz tecnologia de hardware e software de alto desempenho no país. E vamos levar essa transformação digital à pequena empresa e à economia popular."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.6811
     },
     "flavio-bolsonaro": {
       "candidate_name": "Flávio Bolsonaro",
@@ -61,27 +66,17 @@
       "statements": [
         {
           "candidate": "flavio-bolsonaro",
-          "text": "Flávio Bolsonaro propõe modernizar o Estado e ser motor de produtividade da economia através da tecnologia.",
+          "text": "Flávio Bolsonaro propõe ampliar a oferta de educação técnica para os alunos do ensino médio.",
           "citations": [
             {
-              "chunk_id": "257d75415a8bb18b",
-              "literal_excerpt": "modernizar o Estado e ser motor de produtividade da economia"
+              "chunk_id": "bac828aea845cdd3",
+              "literal_excerpt": "ampliar a oferta de educação técnica para os alunos do ensino médio"
             }
           ]
         },
         {
           "candidate": "flavio-bolsonaro",
-          "text": "Flávio Bolsonaro defende a Estratégia Nacional de Inteligência Artificial para micro, pequenas e médias empresas.",
-          "citations": [
-            {
-              "chunk_id": "257d75415a8bb18b",
-              "literal_excerpt": "Estratégia Nacional de Inteligência Artificial vai difundir a IA para as micro, pequenas e médias empresas"
-            }
-          ]
-        },
-        {
-          "candidate": "flavio-bolsonaro",
-          "text": "Flávio Bolsonaro propõe fortalecer parques tecnológicos e expandir incubadoras para apoiar startups de base tecnológica.",
+          "text": "Flávio Bolsonaro se compromete a fortalecer os parques tecnológicos, expandir as incubadoras e apoiar as startups de base tecnológica.",
           "citations": [
             {
               "chunk_id": "257d75415a8bb18b",
@@ -97,23 +92,61 @@
           "end_page": 57,
           "section": "**BRASIL QUE CRESCE** > **Tecnologia e inovação**",
           "text": "**Tecnologia e inovação**\n_a inovação que faz o pequeno vender mais e o jovem trabalhar sem sair do país_\n\nDaremos alta prioridade à pesquisa e ao desenvolvimento, que são a base da inovação. A tecnologia terá, ao mesmo tempo, duas funções: **modernizar o Estado e ser motor de produtividade da economia** . A primeira já foi tratada no Brasil sem Fila, com o Estado Digital que coloca todos os serviços públicos na palma da mão do cidadão. A segunda é a deste capítulo: usar a tecnologia para fazer a economia brasileira produzir mais e melhor.\n\nA tecnologia não é assunto de elite: é o que multiplica o valor do trabalho de todos. A **Estratégia Nacional de Inteligência Artificial** vai difundir a IA para as **micro, pequenas e médias empresas** em larga escala, com prioridade para indústria, agronegócio, saúde e logística.\n\nMais do que usar a inteligência artificial, o Brasil tem tudo para produzi-la. Podemos reunir o que poucos países têm ao mesmo tempo: energia limpa e barata para alimentar os data centers, os minerais críticos que são a matériaprima da tecnologia, e o talento de um povo criativo, que este Plano se compromete a formar. **Não seremos apenas consumidores de tecnologia: seremos também seus desenvolvedores e produtores** . Esses elementos, hoje tratados como peças soltas, formam uma única estratégia nacional para tornar o **Brasil protagonista da economia do século 21** .\n\nPara isso, o Estado atuará como indutor, pelas compras públicas, pelo GovTech e pelo investimento em pesquisa, e vamos elevar a participação brasileira nas patentes de inteligência artificial. Proporemos uma **legislação voltada à liberdade de criar e inovar** , inspirada nas melhores práticas internacionais, para que a tecnologia seja desenvolvida aqui sem entraves, em vez de\n\nsufocada por regras que afugentam o investimento. E vamos construir o ambiente onde a inovação nasce: **fortalecer os parques tecnológicos, expandir as incubadoras, apoiar as startups de base tecnológica e aproximar universidades e empresas** , com a gestão das universidades integrada à ciência e à tecnologia. É assim que o jovem encontra trabalho qualificado sem precisar deixar o país."
+        },
+        {
+          "chunk_id": "bac828aea845cdd3",
+          "page": 36,
+          "end_page": 36,
+          "section": "**BRASIL QUE PREPARA** > **Preparar para o trabalho que existe**",
+          "text": "**Preparar para o trabalho que existe**\n_estudar tem que levar a emprego, não a um diploma sem uso_\n\nHá jovem formado sem encontrar emprego e empresa com vaga aberta sem encontrar quem saiba fazer. Essa distância entre o que a escola ensina e o que o mercado precisa custa caro duas vezes: custa ao jovem os anos de estudo que não viram trabalho, e custa ao país o crescimento que ele deixa de ter por falta de gente qualificada.\n\nHá anos, setores organizados resistem a um ensino técnico voltado às necessidades reais do mercado, como se preparar o jovem para trabalhar fosse algo menor. Vamos **ampliar a oferta de educação técnica para os alunos do ensino médio** , para que o jovem saia da escola já com uma profissão na mão, e não apenas com um diploma. E vamos fazer essa **formação técnica em**\n\n**parceria com o setor produtivo, com foco na inovação** , de modo que quem forma o profissional converse diretamente com quem vai contratá-lo. Nessa parceria, o **setor produtivo poderá custear bolsas de formação técnica** , financiando a qualificação dos profissionais de que precisa.\n\nA escola também precisa preparar para a economia que vem chegando. Vamos tratar a **formação como vetor da transformação tecnológica** , adequando o que se ensina às profissões do presente e do futuro, e criar a **Política Nacional de Formação de Talentos** , para identificar e desenvolver as habilidades que o mercado de trabalho vai exigir. O Brasil não pode formar gente para o passado enquanto o mundo do trabalho corre para a frente.\n\nNo **ensino superior** , vamos transferir a governança para o **Ministério da Ciência, Tecnologia e Inovações** , unificando ciência e ensino superior sob o mesmo teto. A **CAPES e o CNPq** passarão a priorizar o **impacto produtivo, a inovação e a transferência de tecnologia** , para que a pesquisa feita na universidade chegue à indústria e vire produto, emprego e renda, em vez de ficar na estante. E os **cursos de pós-graduação voltados ao mercado** , o _lato_"
         }
       ],
       "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+        "unverified_citation": 1
+      },
+      "attempts": 1,
+      "best_rerank_score": 0.9247
     },
     "zema": {
       "candidate_name": "Romeu Zema",
       "party": "NOVO",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "zema",
+          "text": "Romeu Zema propõe concentrar recursos de pesquisa, ciência e tecnologia nas instituições com histórico comprovado de produção científica relevante.",
+          "citations": [
+            {
+              "chunk_id": "075385cac6a583d7",
+              "literal_excerpt": "Concentrar recursos de pesquisa, ciência e tecnologia nas instituições com histórico comprovado de produção científica relevante, criando um modelo de financiamento baseado em desempenho que premie resultados e atraia talentos"
+            }
+          ]
+        },
+        {
+          "candidate": "zema",
+          "text": "Romeu Zema se compromete a vincular bolsas de mestrado e doutorado à relevância científica das pesquisas e sua aplicação prática.",
+          "citations": [
+            {
+              "chunk_id": "075385cac6a583d7",
+              "literal_excerpt": "Vincular bolsas de mestrado e doutorado à relevância científica das pesquisas e sua aplicação prática: Reformular os critérios de concessão de bolsas, como as da Capes e do CNPq, para priorizar pesquisas com impacto científico mensurável ou que resolvam um problema real do mercado, utilizando também bolsas dentro de empresas privadas"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "075385cac6a583d7",
+          "page": 55,
+          "end_page": 56,
+          "section": "**_ROMEU ZEMA_** > EDUCAÇÃO SUPERIOR, CIÊNCIA E TECNOLOGIA > IMPULSIONAR A CIÊNCIA E TECNOLOGIA BRASILEIRA",
+          "text": "IMPULSIONAR A CIÊNCIA E TECNOLOGIA BRASILEIRA\n**Impulsionar as instituições que desenvolvem pesquisa, ciência e tecnologia de ponta:**\n\nConcentrar recursos de pesquisa, ciência e tecnologia nas instituições com histórico comprovado de produção científica relevante, criando um modelo de financiamento baseado em desempenho que premie resultados e atraia talentos.\n\n**Permitir que universidades públicas federais tenham profissionais dedicados unicamente ao ensino ou à pesquisa:**\n\nPermitir que as universidades tenham professores e pesquisadores de excelência sem que necessariamente o mesmo profissional precise exercer as duas funções.\n\n**Vincular bolsas de mestrado e doutorado à relevância científica das pesquisas e sua aplicação prática:**\n\nReformular os critérios de concessão de bolsas, como as da Capes e do CNPq, para priorizar pesquisas com impacto científico mensurável ou que resolvam um problema real do mercado, utilizando também bolsas dentro de empresas privadas.\n\n**Ampliar a transparência do gasto público à inovação:**\n\nPublicar em formato aberto quem recebeu recursos de apoio público à inovação, com nome do beneficiário, valor e resultado alcançado, como os da Lei do Bem, os editais e a subvenção econômica da Finep, os empréstimos do FNDCT, os repasses a organizações sociais e as chamadas do CNPq, permitindo que a sociedade cobre entrega de quem recebe dinheiro do contribuinte.\n\nCONECTAR AS UNIVERSIDADES ÀS DEMANDAS DO MERCADO\n\n**Fortalecer a formação dos brasileiros em ciências, tecnologias, engenharias e matemáticas:**\n\nAmpliar as vagas e o financiamento de bolsas de pesquisa para as áreas de ciências, tecnologia, engenharia e matemática, alinhando a oferta do ensino superior às demandas da economia e aos setores com maior potencial de geração de renda e inovação para o Brasil.\n\n**Eliminar barreiras à criação de centros de inovação e pesquisa de empresas dentro das universidades brasileiras:**\n\nCriar um ambiente regulatório que facilite a instalação de centros de pesquisa e desenvolvimento, com apoio do setor produtivo dentro das universidades públicas, aproximando a produção científica das demandas reais do mercado e gerando o financiamento privado complementar às instituições."
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.4263
     },
     "ronaldo-caiado": {
       "candidate_name": "Ronaldo Caiado",
@@ -124,26 +157,43 @@
       "statements": [
         {
           "candidate": "ronaldo-caiado",
-          "text": "Ronaldo Caiado propõe assegurar financiamento estável para a ciência.",
+          "text": "Ronaldo Caiado propõe financiamento estável e previsível para a ciência.",
           "citations": [
             {
               "chunk_id": "40ae9508d867fbfb",
-              "literal_excerpt": "Assegurar execução plurianual do FNDCT"
+              "literal_excerpt": "Assegurar execução plurianual do FNDCT, proteção contra contingenciamentos, governança transparente, avaliação por resultados e estímulo a fundos patrimoniais que deem estabilidade às instituições e aos projetos de longo prazo"
             }
           ]
         },
         {
           "candidate": "ronaldo-caiado",
-          "text": "Ronaldo Caiado propõe criar indicador oficial de conectividade digital por município e faixa de renda.",
+          "text": "Ronaldo Caiado propõe segurança jurídica para exportar serviços digitais.",
           "citations": [
             {
-              "chunk_id": "40ae9508d867fbfb",
-              "literal_excerpt": "criar indicador oficial por município e faixa de renda"
+              "chunk_id": "149e2d87675fe25a",
+              "literal_excerpt": "Definir de forma objetiva a exportação pelo local de consumo e fruição, uniformizar interpretações da Receita e do Comitê Gestor do IBS, proteger a transição contra autuações retroativas por mudança de entendimento, simplificar câmbio e remessas e produzir estatísticas oficiais do setor"
+            }
+          ]
+        },
+        {
+          "candidate": "ronaldo-caiado",
+          "text": "Ronaldo Caiado se compromete a construir capacidade nacional em semicondutores e computação quântica.",
+          "citations": [
+            {
+              "chunk_id": "149e2d87675fe25a",
+              "literal_excerpt": "Construir capacidade nacional de forma gradual, priorizando etapas em que o Brasil possa competir, apoiar nichos estratégicos com Finep e BNDES, desenvolver fornecedores e reduzir dependência em componentes críticos, ao mesmo tempo em que o país participa da pesquisa e das aplicações emergentes em computação quântica"
             }
           ]
         }
       ],
       "sources": [
+        {
+          "chunk_id": "149e2d87675fe25a",
+          "page": 27,
+          "end_page": 27,
+          "section": "**TEMA 8 · CIÊNCIA, TECNOLOGIA E INOVAÇÃO** > **Propostas para 2027–2030**",
+          "text": "**11. Segurança jurídica para exportar serviços digitais.** Definir de forma objetiva a exportação pelo local de consumo e fruição, uniformizar interpretações da Receita e do Comitê Gestor do IBS, proteger a transição contra autuações retroativas por mudança de entendimento, simplificar câmbio e remessas e produzir estatísticas oficiais do setor.\n\n**12. Semicondutores e computação quântica: presença na fronteira.** Construir capacidade nacional de forma gradual, priorizando etapas em que o Brasil possa competir, apoiar nichos estratégicos com Finep e BNDES, desenvolver fornecedores e reduzir dependência em componentes críticos, ao mesmo tempo em que o país participa da pesquisa e das aplicações emergentes em computação quântica.\n\n**13. Inteligência artificial, robótica e sistemas autônomos a serviço do país.** Aplicar essas tecnologias à saúde, educação, agronegócio, segurança, Justiça, logística e gestão pública; estimular a indústria nacional de automação e aeronaves remotamente pilotadas; e usar compras públicas competitivas como primeira demanda para soluções brasileiras.\n\n**14. Espaço, 6G e autonomia em posicionamento.** Estimular satélites de observação, comunicações e defesa, inclusive órbita baixa para áreas remotas; consolidar Alcântara como espaçoporto; retomar veículos lançadores; adensar a indústria nacional; preparar o país para o 6G; e assegurar redundância de navegação e posicionamento sobre o território, a Amazônia Azul e a América do Sul.\n\n**15. Infraestrutura pública digital e diplomacia tecnológica.** Transformar PIX, gov.br, open finance e outras soluções brasileiras em instrumentos de cooperação e exportação; diversificar parcerias de computação e tecnologia; liderar coalizões de potências médias para ampliar o acesso global à capacidade computacional; e usar a política externa para atrair investimento, conhecimento e mercado.\n\n**16. Ciência e inovação como política de Estado.** Concentrar missões em bioeconomia, agricultura digital, saúde, transição energética, cibersegurança, semicondutores, economia espacial e serviços digitais, com metas públicas, avaliação independente, continuidade entre governos e prestação de contas sobre impacto tecnológico, econômico, social e regional."
+        },
         {
           "chunk_id": "40ae9508d867fbfb",
           "page": 26,
@@ -152,63 +202,164 @@
           "text": "**Propostas para 2027–2030**\n**1. Financiamento estável e previsível para a ciência.** Assegurar execução plurianual do FNDCT, proteção contra contingenciamentos, governança transparente, avaliação por resultados e estímulo a fundos patrimoniais que deem estabilidade às instituições e aos projetos de longo prazo.\n\n**2. Inovação empresarial com pontes que funcionam.** Modernizar e simplificar a Lei do Bem, ampliar seu alcance a pequenas e médias empresas, dar segurança jurídica aos incentivos, expandir crédito, subvenção, capital de risco e encomendas tecnológicas e medir o sucesso por tecnologia transferida, produto no mercado, produtividade e exportação.\n\n**3. Talento: formar, atrair e reter.** Fortalecer ciência, matemática, computação e inteligência artificial desde a educação básica; valorizar bolsas e carreiras; repatriar brasileiros e atrair pesquisadores; apoiar formação nas melhores universidades; e criar contrapartidas que transformem o investimento público em capacidade nacional.\n\n**4. Conectividade significativa como meta nacional.** Levar fibra e backhaul ao interior e à Amazônia, acelerar infovias, usar satélites de órbita baixa como complemento regulado e orientar editais de espectro por cobertura e qualidade. Colocar o FUST a serviço de escolas, unidades de saúde e conectividade rural; ampliar recondicionamento e doação de equipamentos; reduzir a carga tributária do smartphone de entrada, como uma forma de subsídio e inclusão digital da população de baixa renda; promover letramento digital; e criar indicador oficial por município e faixa de renda.\n\n**5. Inteligência artificial: desenvolvimento antes da dependência.** Adotar marco legal centrado no uso, no dano e no risco concreto, com transparência, responsabilização e não discriminação, supervisão dos reguladores setoriais, coordenação central leve, ambientes experimentais e tratamento proporcional para pesquisa e pequenas empresas. O objetivo será proteger direitos sem licenciar a matemática nem bloquear a inovação."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 1,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.992
     },
     "renan-santos": {
       "candidate_name": "Renan Santos",
       "party": "MISSÃO",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
-    },
-    "pablo-marcal": {
-      "candidate_name": "Pablo Marçal",
-      "party": "PRTB",
       "covered": true,
       "status": "covered",
       "status_message": null,
       "statements": [
         {
-          "candidate": "pablo-marcal",
-          "text": "Pablo Marçal defende a criação de um Laboratório Nacional de Inteligência Artificial.",
+          "candidate": "renan-santos",
+          "text": "Renan Santos propõe implementar o Marco Brasileiro da Inteligência Artificial (MBIA) com o objetivo de tornar o Brasil o maior exportador de inferência computacional do hemisfério ocidental.",
           "citations": [
             {
-              "chunk_id": "10a113b8d5287544",
-              "literal_excerpt": "Criar o Laboratório Nacional de IA"
-            }
-          ]
-        },
-        {
-          "candidate": "pablo-marcal",
-          "text": "Pablo Marçal planeja lançar a Estratégia Nacional de Inteligência Artificial.",
-          "citations": [
-            {
-              "chunk_id": "10a113b8d5287544",
-              "literal_excerpt": "Lançar a Estratégia Nacional de IA"
+              "chunk_id": "d3302cbdd21d7649",
+              "literal_excerpt": "Favorece políticas de incentivo para a instalação de datacenters e o arcabouço regulatório que permita o Brasil tornar-se o maior exportador de inferência computacional do hemisfério ocidental, transformando o Nordeste, em especial, na “Arábia Saudita do Brasil"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "10a113b8d5287544",
-          "page": 21,
-          "end_page": 23,
-          "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES** > **MISSÃO 3:** Reconstruir o governo brasileiro > **Meio Ambiente**",
-          "text": "**Meio Ambiente**\nLançar o Programa Nacional de Bioeconomia para geração de renda\n\nImplantar programa nacional de recuperação de áreas degradadas e recomposição de nascentes estratégicas para segurança hídrica\n\nRegulamentar e consolidar o mercado brasileiro de carbono, atraindo investimentos privados para conservação ambiental e desenvolvimento sustentável\n\nCombater o desmatamento ilegal Criar política que remunere os serviços ambientais prestados pelas florestas em pé\n\nImplementar políticas de combate ao comércio ilegal e proteção ao direito dos animais\n\n**MISSÃO 4:** Preparar o Brasil para o século XXI\n\n**Objetivo:** Transformar tecnologia em soberania **Estratégia:** Posicionar o Brasil entre as nações líderes da nova economia digital\n\n**Virtualização Conectividade Pesquisa e Desenvolvimento Sistema S** Digitalizar a relação cidadãoDisponibilizar Internet de alta Incentivar inovação aplicada a Reorientar formação profissional Estado velocidade para todos indústria Reorientação para a indústria do Cobertura 5G em todos os futuro **Inteligência Artificial** municípios **Cibersegurança** Internet em 100% das escolas públicas **Programa V.E.T.** Lançar a Estratégia Nacional de IA Proteger infraestrutura nacional Programa Amazônia Conectada Laboratório Nacional de IA Comando Nacional de Defesa Lançar estratégia de Vocação, **Universidade Federal Digital** Incentivar parcerias com centros Digital Educação e Treinamento globais de IA Mapeamento técnico de talentos Criar o Laboratório Nacional de IA Promover capacitação em escala **Datacenters** para direcionamento de capital humano nacional IA aplicada ao SUS Graduação tecnológica online Política de atração de **Tech Gamer** IA aplicada à educação pública nacional investimentos globais Certificações profissionais rápidas IA para na vida das favelas Regime tributário competitivo Plataforma de educação Incentivo e condições tecnológicas continuada Energia dedicada para grandes para a produção de jogos digitais datacenters Desenvolvimento de polo nacional Política nacional de computação de produção de games em nuvem\n\n**MISSÃO 5:** Modernizar os fundamentos produtivos brasileiros\n\n**Objetivo:** Reposicionar o Brasil entre as nações mais influentes do mundo **Estratégia:** Recuperar a competitividade nacional e aumentar a produtividade"
+          "chunk_id": "d3302cbdd21d7649",
+          "page": 43,
+          "end_page": 43,
+          "section": "**PARTE 2: MARCO BRASILEIRO DA INTELIGÊNCIA ARTIFICIAL**",
+          "text": "**PARTE 2: MARCO BRASILEIRO DA INTELIGÊNCIA ARTIFICIAL**\nO MBIA é uma arquitetura de catorze medidas distribuídas também em cinco eixos. A tese é simples: nenhuma medida isolada resolve; o conjunto, sim, pode mudar o regime.\n\nO **Eixo I** ataca o obstáculo mais evidente ao desenvolvimento das empresas brasileiras de IA: a combinação de escassez de capital paciente com tributação punitiva ao reinvestimento. Suas medidas visam a reduzir impostos sobre empresas de tecnologia, facilitar a distribuição de _stock options_ e maximizar o investimento em _venture capital_ por fundos brasileiros.\n\nO **Eixo II** se articula em três movimentos: reter, formar e repatriar os jovens talentosos do Brasil, garantindo que contribuam para o desenvolvimento tecnológico do país.\n\nO **Eixo III** ataca o problema da dependência computacional do exterior. Favorece políticas de incentivo para a instalação de _datacenters_ e o arcabouço regulatório que permita o Brasil tornar-se o maior exportador de inferência computacional do hemisfério ocidental, transformando o Nordeste, em especial, na “Arábia Saudita do Brasil”.\n\nO **Eixo IV** é aquele em que as duas frentes deste capítulo se encontram. Pela **Base Agro-Bio Nacional** , visamos à unificação técnica do maior acervo de dados agropecuários do planeta, viabilizando também a criação de drones agrícolas e robótica movidos por IA proprietária brasileira.\n\nPor fim, o Eixo V entrega os dois projetos mais ambiciosos do MBIA. O Projeto Abaporu será um laboratório nacional de inteligência artificial com capital privado majoritário, governança independente e mandato concentrado na exploração das vantagens competitivas únicas do nosso país. As Zonas Econômicas de Alta Inteligência (ZEAIs) serão a aplicação das ZEEs à inteligência artificial, um subtipo ao lado das ZEEs de defesa e de terras raras dos capítulos 10 e 11, com regime regulatório, tributário e energético próprio da cadeia da IA."
         }
       ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.6545
+    },
+    "pablo-marcal": {
+      "candidate_name": "Pablo Marçal",
+      "party": "PRTB",
+      "covered": false,
+      "status": "no_verified_statements",
+      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
+      "statements": [],
+      "sources": [],
       "discard_reasons": {
-        "unverified_citation": 1,
-        "unsupported_number": 0,
-        "topic_drift": 0
+        "unverified_citation": 2
+      },
+      "attempts": 2,
+      "best_rerank_score": 0.4144,
+      "diagnostics": {
+        "pool_size": 26,
+        "retrieved": [
+          {
+            "chunk_id": "171294ebc912e065",
+            "page": 8,
+            "rerank_score": 0.4144
+          },
+          {
+            "chunk_id": "10a113b8d5287544",
+            "page": 21,
+            "rerank_score": 0.3698
+          },
+          {
+            "chunk_id": "93255ecd922b9403",
+            "page": 10,
+            "rerank_score": 0.31
+          },
+          {
+            "chunk_id": "c50cb02578852124",
+            "page": 17,
+            "rerank_score": 0.0981
+          },
+          {
+            "chunk_id": "0241d0b0a9ee52ec",
+            "page": 17,
+            "rerank_score": 0.0273
+          },
+          {
+            "chunk_id": "c2eef028f4e9d92d",
+            "page": 10,
+            "rerank_score": 0.0237
+          },
+          {
+            "chunk_id": "eb4b9b577962431f",
+            "page": 26,
+            "rerank_score": 0.017
+          },
+          {
+            "chunk_id": "97671e28226f97e3",
+            "page": 19,
+            "rerank_score": 0.0098
+          },
+          {
+            "chunk_id": "9ceb935a72f6652e",
+            "page": 25,
+            "rerank_score": 0.009
+          },
+          {
+            "chunk_id": "0c02994df84e7b3f",
+            "page": 25,
+            "rerank_score": 0.007
+          },
+          {
+            "chunk_id": "6813d6fe9fb10aa0",
+            "page": 15,
+            "rerank_score": 0.0059
+          },
+          {
+            "chunk_id": "c510123bfb2e22f2",
+            "page": 20,
+            "rerank_score": 0.0045
+          },
+          {
+            "chunk_id": "38a53ce4b08bb7f1",
+            "page": 21,
+            "rerank_score": 0.0045
+          },
+          {
+            "chunk_id": "2f324e120091b815",
+            "page": 7,
+            "rerank_score": 0.0025
+          },
+          {
+            "chunk_id": "b4d47fd490a12408",
+            "page": 18,
+            "rerank_score": 0.0025
+          },
+          {
+            "chunk_id": "b4fdd85af39b81cf",
+            "page": 20,
+            "rerank_score": 0.0019
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "171294ebc912e065",
+              "10a113b8d5287544",
+              "93255ecd922b9403",
+              "c50cb02578852124"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {
+              "unverified_citation": 1
+            }
+          },
+          {
+            "chunk_ids": [
+              "97671e28226f97e3",
+              "6813d6fe9fb10aa0",
+              "c2eef028f4e9d92d",
+              "eb4b9b577962431f"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {
+              "unverified_citation": 1
+            }
+          }
+        ]
       }
     },
     "leonardo-avalanche": {
@@ -220,21 +371,21 @@
       "statements": [
         {
           "candidate": "leonardo-avalanche",
-          "text": "Leonardo Avalanche propõe a recomposição do orçamento da Capes e a criação de um polo tecnológico de escala mundial.",
+          "text": "Leonardo Avalanche propõe tornar o Brasil o maior polo tecnológico do mundo.",
           "citations": [
             {
               "chunk_id": "0bd734ded3c5ff74",
-              "literal_excerpt": "caiu de R$ 5,13 bilhões em 2012 para R$ 2,48 bilhões hoje"
+              "literal_excerpt": "Será nossa meta prioritária tornar o Brasil, ao longo dos próximos anos, o maior polo tecnológico do mundo"
             }
           ]
         },
         {
           "candidate": "leonardo-avalanche",
-          "text": "Leonardo Avalanche defende a inclusão de tecnologia de ponta em todas as universidades federais e centros de pesquisa.",
+          "text": "Leonardo Avalanche se compromete a criar um polo tecnológico de escala mundial em território brasileiro, com incentivo fiscal pesado para empresas brasileiras de tecnologia.",
           "citations": [
             {
               "chunk_id": "dec20e63d3abf406",
-              "literal_excerpt": "toda universidade federal e centro de pesquisa do Brasil"
+              "literal_excerpt": "O centro dessa proposta é o incentivo fiscal pesado pra empresa brasileira de tecnologia nascer, crescer e virar referência mundial daqui"
             }
           ]
         }
@@ -255,71 +406,319 @@
           "text": "**Incentivo fiscal pra empresa brasileira nascer e crescer aqui — não só pra empresa estrangeira vir:** esse é o ponto mais importante da proposta, e precisa ficar bem claro: um polo tecnológico não é feito só de multinacional estrangeira se instalando no Brasil pra aproveitar mão de obra barata. **O centro dessa proposta é o incentivo fiscal pesado pra empresa brasileira de tecnologia nascer, crescer e virar referência mundial daqui** — empresa nossa, capital nosso, tecnologia nossa, levando o nome do Brasil pro mundo. Empresa estrangeira que quiser investir e trazer capital pra cá também é bem-vinda, mas o protagonismo é da empresa brasileira. Não vamos repetir a lógica de só servir de mão de obra barata pra tecnologia de fora — vamos criar a nossa própria.\n\n**Na prática:** criação de um **polo tecnológico de escala mundial** em território brasileiro, com incentivo fiscal pesado pra empresa brasileira de tecnologia, parcerias internacionais, e retomada forte do investimento em pesquisa científica através da recomposição do orçamento de Capes e CNPq. O Vale do Silício, o maior polo tecnológico do mundo, não nasceu por acaso: foi construído com décadas de investimento público pesado em universidade e pesquisa, somado a incentivo fiscal. É esse modelo, adaptado à escala e à riqueza natural do Brasil, que vamos replicar aqui — com protagonismo brasileiro.\n\n**Tecnologia de ponta em toda universidade federal e centro de pesquisa:** esse polo tecnológico não é só pra empresa estrangeira nem só pra quem trabalha com startup: é um compromisso de trazer tecnologia de ponta pra dentro de **toda universidade federal e centro de pesquisa do Brasil** , com laboratório equipado, bolsa de pesquisa com valor real e carreira científica estruturada — pro pesquisador brasileiro deixar de precisar escolher entre continuar a pesquisa dele com estrutura sucateada ou fazer as malas pro exterior. Essa tecnologia também vai chegar em toda escola pública do país, como já detalhamos no nosso plano de educação — porque um polo tecnológico de verdade começa na sala de aula, passa pela universidade e chega no laboratório de pesquisa, não é privilégio de uma única cidade ou de um único setor."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.8922
     },
     "clariana-barao": {
       "candidate_name": "Clariana Barão",
       "party": "CIDADANIA",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "clariana-barao",
+          "text": "Clariana Barão propõe inclusão de competências digitais na educação.",
+          "citations": [
+            {
+              "chunk_id": "5f7af1070b4968b8",
+              "literal_excerpt": "Educação financeira, cidadania e competências digitais"
+            }
+          ]
+        },
+        {
+          "candidate": "clariana-barao",
+          "text": "Clariana Barão se compromete a incorporar tecnologias na saúde com base em segurança, eficácia e custo-efetividade.",
+          "citations": [
+            {
+              "chunk_id": "758062033ba9a1e7",
+              "literal_excerpt": "Incorporação ao SUS baseada em segurança, eficácia e custo-efetividade"
+            }
+          ]
+        },
+        {
+          "candidate": "clariana-barao",
+          "text": "Clariana Barão defende a utilização de inteligência artificial na saúde com governança, auditoria e privacidade.",
+          "citations": [
+            {
+              "chunk_id": "411ab66bc4d23109",
+              "literal_excerpt": "IA como apoio clínico e administrativo com governança, auditoria e privacidade"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "5f7af1070b4968b8",
+          "page": 7,
+          "end_page": 7,
+          "section": "**PLANO DE GOVERNO** > **3. Educação - preparar para o futuro** > **3.4 Escola para o século XXI**",
+          "text": "**3.4 Escola para o século XXI**\n- Tecnologia e inteligência artificial com uso responsável\n\n- Pensamento crítico, ciência e resolução de problemas\n\n- Educação financeira, cidadania e competências digitais\n\nIndicadores sugeridos: conectividade escolar; competências digitais; desempenho em ciências; participação em programas."
+        },
+        {
+          "chunk_id": "758062033ba9a1e7",
+          "page": 11,
+          "end_page": 11,
+          "section": "**PLANO DE GOVERNO** > **5. Saúde - cuidar antes da doença** > **5.3 Inovação e terapias com avaliação científica**",
+          "text": "**5.3 Inovação e terapias com avaliação científica**\n- Via transparente de avaliação de novas tecnologias\n\n- Pesquisa clínica e produção nacional\n\n- Incorporação ao SUS baseada em segurança, eficácia e custo-efetividade\n\nIndicadores sugeridos: tempo de avaliação; estudos nacionais; tecnologias avaliadas; desfechos e custo por benefício."
+        },
+        {
+          "chunk_id": "411ab66bc4d23109",
+          "page": 12,
+          "end_page": 12,
+          "section": "**PLANO DE GOVERNO** > **5. Saúde - cuidar antes da doença** > **5.5 Saúde digital e acesso**",
+          "text": "**5.5 Saúde digital e acesso**\n- Telemedicina integrada à rede\n\n- Regulação inteligente de filas\n\n- IA como apoio clínico e administrativo com governança, auditoria e privacidade\n\nIndicadores sugeridos: tempo de espera; teleatendimentos resolutivos; absenteísmo em consultas; segurança e qualidade dos sistemas."
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.3451
     },
     "edmilson-costa": {
       "candidate_name": "Edmilson Costa",
       "party": "PCB",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "edmilson-costa",
+          "text": "Edmilson Costa propõe investimentos robustos no CEITEC (Centro Nacional de Tecnologia Eletrônica Avançada), única fábrica de chips semicondutores da América Latina.",
+          "citations": [
+            {
+              "chunk_id": "64f8fa6654201a06",
+              "literal_excerpt": "Investimentos robustos no CEITEC (Centro Nacional de Tecnologia Eletrônica Avançada), única fábrica de chips semicondutores da América Latina"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "64f8fa6654201a06",
+          "page": 10,
+          "end_page": 10,
+          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **6 – Educação pública de qualidade para toda a população**",
+          "text": "**6 – Educação pública de qualidade para toda a população**\nEducação 100% pública e gratuita, com a estatização do sistema privado de ensino. Ampliação dos Institutos Federais e as Escolas Técnicas. Programa de valorização dos profissionais da educação. Fim do vestibular e ampliação das cotas. Piso Salarial Profissional Nacional como vencimento básico do primeiro nível da carreira de professores e professoras da educação básica. Fim das escolas cívico-militares. Defesa de uma educação laica e socialmente referenciada e de políticas de ciência e tecnologia em prol de um projeto popular de soberania nacional. Aumento da dotação orçamentária para a promoção do desenvolvimento científico e tecnológico realizado a partir das universidades, instituições públicas e empresas estatais. Expansão dos programas de bolsas de mestrado e doutorado e de apoio à pesquisa, para o atendimento prioritário das demandas da classe trabalhadora, como meio ambiente, desenvolvimento urbano, tecnologias de saúde e produção de medicamentos, estudos sociais, artes, formação de professores/as e outros. Investimentos robustos no CEITEC (Centro Nacional de Tecnologia Eletrônica Avançada), única fábrica de chips semicondutores da América Latina. O Conselho Administrativo do CEITEC terá representação majoritária dos trabalhadores em geral e dos trabalhadores da empresa. Política de reindustrialização e criação de Big Techs públicas e nacionais, articulada com o monopólio estatal e soberano das terras raras e minerais críticos."
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.113
     },
     "hertz-dias": {
       "candidate_name": "Hertz Dias",
       "party": "PSTU",
-      "covered": false,
-      "status": "below_relevance_gate",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "hertz-dias",
+          "text": "Hertz Dias propõe a construção de uma infraestrutura digital sob controle público e dos trabalhadores.",
+          "citations": [
+            {
+              "chunk_id": "de010f2351e2408b",
+              "literal_excerpt": "Gestão democrática da infraestrutura digital por conselhos"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "de010f2351e2408b",
+          "page": 29,
+          "end_page": 29,
+          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > O financiamento do plano dos trabalhadores > SOBERANIA DIGITAL",
+          "text": "Gestão democrática da infraestrutura digital por conselhos compostos por trabalhadores da tecnologia, dos trabalhadores que utilizam esses sistemas e daqueles cujo conhecimento é embutido nos sistemas, com poder de auditoria sobre algoritmos e sistemas automatizados.\n\nRedução automática da jornada de trabalho, sem redução salarial, na proporção dos ganhos de produtividade oriundos do uso de ferramentas de inteligência artificial e correlatas.\n\nGarantia do direito à desconexão no trabalho remoto, proibindo mecanismos de disponibilidade permanente e jornada invisível.\n\nProibição de sistemas invasivos de vigilância digital e de monitoramento opaco de desempenho, assegurando transparência e controle social sobre todas as ferramentas digitais utilizadas no trabalho.\n\nA construção de uma infraestrutura digital sob controle público e dos trabalhadores também se coloca como parte desse mesmo processo: garantir soberania sobre os dados, a produção e o conhecimento implica enfrentar o controle privado e estrangeiro dessas ferramentas.\n\nTodas essas medidas, no entanto, não podem ser implementadas dentro dos limites atuais da institucionalidade e da correlação de forças existente.\n\nElas exigem mobilização;organização; e enfrentamento direto com os interesses dominantes.Ao lutar pelas suas reivindicações até o final, a classe trabalhadora é levada a esse enfrentamento.\n\nÉ esse processo que coloca, na prática, a necessidade de organização independente e da construção de poder por parte dos trabalhadores. Sem isso, mesmo as medidas mais necessárias permanecem bloqueadas."
+        }
+      ],
+      "discard_reasons": {
+        "unverified_citation": 1
+      },
+      "attempts": 1,
+      "best_rerank_score": 0.2829
     },
     "rui-costa-pimenta": {
       "candidate_name": "Rui Costa Pimenta",
       "party": "PCO",
       "covered": false,
-      "status": "below_relevance_gate",
+      "status": "model_found_no_basis",
       "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
       "statements": [],
       "sources": [],
-      "discard_reasons": {}
+      "discard_reasons": {},
+      "attempts": 2,
+      "best_rerank_score": 0.0025,
+      "diagnostics": {
+        "pool_size": 17,
+        "retrieved": [
+          {
+            "chunk_id": "695c621047bee6e6",
+            "page": 5,
+            "rerank_score": 0.0025
+          },
+          {
+            "chunk_id": "5e6b7d305b7d0861",
+            "page": 4,
+            "rerank_score": 0.0006
+          },
+          {
+            "chunk_id": "c842c5c3ff118e9d",
+            "page": 6,
+            "rerank_score": 0.0006
+          },
+          {
+            "chunk_id": "04f4ff9a626cbef5",
+            "page": 3,
+            "rerank_score": 0.0005
+          },
+          {
+            "chunk_id": "761dbb1c7d990cec",
+            "page": 2,
+            "rerank_score": 0.0004
+          },
+          {
+            "chunk_id": "f98c2e7f65503330",
+            "page": 5,
+            "rerank_score": 0.0004
+          },
+          {
+            "chunk_id": "f62d1af39f4eaa0b",
+            "page": 3,
+            "rerank_score": 0.0004
+          },
+          {
+            "chunk_id": "f3225c92d3723dc8",
+            "page": 2,
+            "rerank_score": 0.0004
+          },
+          {
+            "chunk_id": "fd7d8b6b4c8c1d75",
+            "page": 7,
+            "rerank_score": 0.0001
+          },
+          {
+            "chunk_id": "423abca20860947d",
+            "page": 4,
+            "rerank_score": 0.0001
+          },
+          {
+            "chunk_id": "c87e3b75d926cb4e",
+            "page": 5,
+            "rerank_score": 0.0001
+          },
+          {
+            "chunk_id": "e77084d5fcc12f42",
+            "page": 6,
+            "rerank_score": 0.0001
+          },
+          {
+            "chunk_id": "6333db4cc848e22a",
+            "page": 1,
+            "rerank_score": 0.0001
+          },
+          {
+            "chunk_id": "1b0936f33f8f465d",
+            "page": 4,
+            "rerank_score": 0.0001
+          },
+          {
+            "chunk_id": "251d2bd2edd9f88c",
+            "page": 7,
+            "rerank_score": 0.0001
+          },
+          {
+            "chunk_id": "3b06757d55a6bc3e",
+            "page": 1,
+            "rerank_score": 0.0
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "695c621047bee6e6",
+              "5e6b7d305b7d0861",
+              "c842c5c3ff118e9d",
+              "04f4ff9a626cbef5"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          },
+          {
+            "chunk_ids": [
+              "761dbb1c7d990cec",
+              "f98c2e7f65503330",
+              "f62d1af39f4eaa0b",
+              "f3225c92d3723dc8"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "samara-martins": {
       "candidate_name": "Samara Martins",
       "party": "UP",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "samara-martins",
+          "text": "Samara Martins propõe ampliar o número de bolsas de pesquisa nos cursos de graduação e pós-graduação.",
+          "citations": [
+            {
+              "chunk_id": "fe97c55b2c4b40f0",
+              "literal_excerpt": "Ampliar o número de bolsas de pesquisa nos cursos de graduação e pós-graduação"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "fe97c55b2c4b40f0",
+          "page": 23,
+          "end_page": 23,
+          "section": "**SAÚDE PÚBLICA E VALORIZAÇÃO DO SUS** > GARANTIA DE SAÚDE PÚBLICA E GRATUITA PARA TODOS; FIM DA EXPLORAÇÃO DOS PLANOS DE SAÚDE PRIVADOS",
+          "text": "- **Ampliar o número de bolsas de pesquisa nos cursos de graduação e pós-graduação.**\n\n- **Investir em ciência e tecnologia com vistas a fortalecer a soberania econômica, criando mecanismos de maior participação e controle popular na agenda de pesquisa e nos seus resultados. estudantes que têm dívidas com o FIES.**\n\n**• Valorização dos profissionais da educação, recomposição salarial, cumprimento integral do acordo com os servidores da última greve, abertura de concursos públicos e fim de toda forma de terceirização na educação.**\n\n- **Ampliar as instituições de**\n\n- **pesquisa e integrá-las aos programas de pós-graduação.**\n\n- **Ampliar o número de bolsas**\n\n- **de pesquisa nos cursos de graduação e pós-graduação.**\n\n**• Investir em ciência e tecnologia com vistas a fortalecer a soberania econômica, criando mecanismos de maior participação e controle popular na agenda de pesquisa e nos seus resultados.**"
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.3102
     },
     "wilson-grassi": {
       "candidate_name": "Veterinário Wilson Grassi",
       "party": "DEMOCRATA",
-      "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {}
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "wilson-grassi",
+          "text": "Veterinário Wilson Grassi propõe criar carreira federal de pesquisador com ingresso por processo seletivo público de base curricular e de produção.",
+          "citations": [
+            {
+              "chunk_id": "f2ec699b72c88d3e",
+              "literal_excerpt": "Carreira federal de pesquisador, com ingresso por processo seletivo público de base curricular e de produção, e não apenas por prova escrita, porque produção científica não se mede em múltipla escolha"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "f2ec699b72c88d3e",
+          "page": 36,
+          "end_page": 37,
+          "section": "**Eixo 8 — Educação e formação** > **8.3 A PEC da Pesquisa**",
+          "text": "**8.3 A PEC da Pesquisa**\nO Brasil forma pesquisador com dinheiro público e entrega o resultado de graça para quem paga melhor. Doutor formado aqui, com anos de bolsa bancada pelo contribuinte, recebe proposta lá fora e vai — porque aqui ele vive de bolsa de valor que não sustenta uma família e sem nenhuma perspectiva de carreira. O país paga a formação e o exterior colhe a produção. É o pior negócio que o Estado brasileiro faz de forma sistemática.\n\nBolsa não é salário. Não gera vínculo, não gera previdência, não gera progressão e acaba quando acaba o edital. Enquanto pesquisa for tratada como estágio prolongado, o país vai continuar exportando cérebro formado com o nosso imposto.\n\nO governo enviará ao Congresso a Proposta de Emenda à Constituição da Pesquisa, com um objetivo simples de enunciar: pesquisador que cumprir os requisitos deixa de ser bolsista e passa a ser servidor público, com carreira, com vínculo e com salário compatível com a qualificação que ele tem.\n\n- Carreira federal de pesquisador, com ingresso por processo seletivo público de base curricular e de produção, e não apenas por prova escrita, porque produção científica não se mede em múltipla escolha.\n\n- Requisitos objetivos de ingresso e de permanência, fixados na regulamentação: titulação, produção verificável, orientação de novos pesquisadores e metas periódicas avaliadas por pares.\n\n- Vinculação da carreira à instituição de pesquisa e à universidade, com o pesquisador podendo também lecionar, de modo que quem produz conhecimento forme a geração seguinte.\n\n- Remuneração de entrada compatível com a de carreiras federais de nível equivalente. O parâmetro é essa comparação, e não o valor histórico da bolsa.\n\n- Fomento em todas as áreas, sem lista de temas privilegiados por conveniência política do momento. Ciência básica também entra, porque ninguém sabe de antemão qual descoberta vira vacina.\n\n- Cláusula de contrapartida: quem ingressar na carreira com financiamento público de formação assume compromisso de permanência por prazo determinado, com regras claras de desligamento — sem transformar isso em prisão profissional."
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.0316
     },
     "augusto-cury": {
       "candidate_name": "Escritor Augusto Cury",
@@ -330,31 +729,21 @@
       "statements": [
         {
           "candidate": "augusto-cury",
-          "text": "Escritor Augusto Cury propõe ampliar investimentos em ciência, pesquisa e desenvolvimento.",
+          "text": "Escritor Augusto Cury propõe ampliar significativamente os investimentos em ciência, pesquisa e desenvolvimento, com foco em áreas estratégicas.",
           "citations": [
             {
               "chunk_id": "94fe9f1841a9000b",
-              "literal_excerpt": "Ampliaremos significativamente os investimentos em ciência, pesquisa e desenvolvimento"
+              "literal_excerpt": "Ampliaremos significativamente os investimentos em ciência, pesquisa e desenvolvimento, com foco em áreas estratégicas como biotecnologia, energia, saúde, defesa e inteligência artificial"
             }
           ]
         },
         {
           "candidate": "augusto-cury",
-          "text": "Escritor Augusto Cury defende a criação de uma política nacional para desenvolvimento, regulação e aplicação da inteligência artificial.",
+          "text": "Escritor Augusto Cury se compromete a criar uma política nacional para desenvolvimento, regulação e aplicação da inteligência artificial em serviços públicos, educação, saúde, segurança e gestão governamental.",
           "citations": [
             {
               "chunk_id": "bcc250c935663cb5",
-              "literal_excerpt": "Criaremos uma política nacional para desenvolvimento, regulação e aplicação da IA"
-            }
-          ]
-        },
-        {
-          "candidate": "augusto-cury",
-          "text": "Escritor Augusto Cury propõe fortalecer as universidades como centros de inovação, estimulando a criação de startups universitárias.",
-          "citations": [
-            {
-              "chunk_id": "9ced532e1403da5f",
-              "literal_excerpt": "As universidades brasileiras serão fortalecidas como polos de inovação"
+              "literal_excerpt": "Criaremos uma política nacional para desenvolvimento, regulação e aplicação da IA em serviços públicos, educação, saúde, segurança e gestão governamental, garantindo soberania tecnológica e competitividade global"
             }
           ]
         }
@@ -373,20 +762,11 @@
           "end_page": 58,
           "section": "**INTRODUÇÃO** > **b) Estratégia nacional de inteligência artificial**",
           "text": "**b) Estratégia nacional de inteligência artificial**\nA inteligência artificial será tratada como infraestrutura estratégica de Estado. Criaremos uma política nacional para desenvolvimento, regulação e aplicação da IA em serviços públicos, educação, saúde, segurança e gestão governamental, garantindo soberania tecnológica e competitividade global. Para isso, estabeleceremos um Marco Legal seguro para a IA, que garanta inovação com ética e segurança jurídica. Ao mesmo tempo, aumentaremos o investimento em Ciência, Tecnologia e Inovação (CT&I), fomentando ecossistemas que conectem universidades e empresas para gerar soluções aplicadas e produtos de alto valor agregado."
-        },
-        {
-          "chunk_id": "9ced532e1403da5f",
-          "page": 58,
-          "end_page": 58,
-          "section": "**INTRODUÇÃO** > **c) Universidades como centros de inovação**",
-          "text": "**c) Universidades como centros de inovação**\nAs universidades brasileiras serão fortalecidas como polos de inovação, com maior integração entre academia, setor produtivo e governo. Estimularemos a criação de startups universitárias, laboratórios avançados e centros de pesquisa aplicada. Estimularemos milhares de profissionais a fazerem mestrado e doutorado em inteligência artificial aplicada a produtos inovadores em todas as áreas do ecossistema econômico, tais como biotecnologia, medicamentos, química fina, drones, materiais resistentes, energia renovável, produtos derivados de terras raras, eletromecânica, robótica etc..\n\n**d) Soberania digital e proteção de dados**\n\nO Brasil deve proteger seus dados estratégicos e sua infraestrutura digital. Fortaleceremos a soberania digital, a segurança cibernética e a proteção de dados pessoais, reduzindo dependências externas em áreas críticas."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 0,
-        "unsupported_number": 0,
-        "topic_drift": 0
-      }
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.9593
     }
   }
 }
