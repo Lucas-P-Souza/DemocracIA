@@ -1,7 +1,12 @@
 import React, { useState, useEffect } from "react";
 import { Trophy, HelpCircle, CheckCircle, XCircle, RotateCcw, ArrowRight } from "lucide-react";
 import { Candidate, GameQuestion } from "../types";
-import { fetchGameQuestions } from "../api";
+import { fetchGameQuestions, fetchThemes } from "../api";
+import { displayName, shuffle } from "../candidates";
+import { StatusTag } from "../components/StatusTag";
+
+const QUESTIONS_PER_GAME = 10;
+const OPTIONS_PER_QUESTION = 4;
 
 interface GameViewProps {
   candidates: Candidate[];
@@ -15,17 +20,29 @@ export const GameView: React.FC<GameViewProps> = ({ candidates }) => {
   const [score, setScore] = useState(0);
   const [isFinished, setIsFinished] = useState(false);
   const [options, setOptions] = useState<string[]>([]);
+  const [themeNames, setThemeNames] = useState<Record<string, string>>({});
+  const [loadError, setLoadError] = useState<string | null>(null);
 
   useEffect(() => {
-    fetchGameQuestions().then((questions) => {
-      setAllQuestions(questions);
-      startNewGame(questions);
-    }).catch(console.error);
+    fetchGameQuestions()
+      .then((questions) => {
+        setAllQuestions(questions);
+        startNewGame(questions);
+      })
+      .catch((err: unknown) =>
+        setLoadError(err instanceof Error ? err.message : "Falha ao carregar questões do jogo")
+      );
   }, [candidates]);
+
+  useEffect(() => {
+    fetchThemes()
+      .then((themes) => setThemeNames(Object.fromEntries(themes.map((t) => [t.id, t.name]))))
+      .catch(() => setThemeNames({}));
+  }, []);
 
   const startNewGame = (questionsPool = allQuestions) => {
     if (questionsPool.length === 0) return;
-    const shuffled = [...questionsPool].sort(() => 0.5 - Math.random()).slice(0, 10);
+    const shuffled = shuffle(questionsPool).slice(0, QUESTIONS_PER_GAME);
     setSessionQuestions(shuffled);
     setCurrentIndex(0);
     setSelectedOption(null);
@@ -37,10 +54,13 @@ export const GameView: React.FC<GameViewProps> = ({ candidates }) => {
   const generateOptions = (currentQ: GameQuestion) => {
     if (!currentQ || candidates.length === 0) return;
     const correct = currentQ.correct_candidate;
-    const others = candidates.filter((c) => c.slug !== correct).map((c) => c.slug);
-    const shuffledOthers = others.sort(() => 0.5 - Math.random()).slice(0, 3);
-    const fourOptions = [correct, ...shuffledOthers].sort(() => 0.5 - Math.random());
-    setOptions(fourOptions);
+    const distractors = shuffle(candidates.filter((c) => c.slug !== correct).map((c) => c.slug)).slice(
+      0,
+      OPTIONS_PER_QUESTION - 1
+    );
+    const chosen = new Set([correct, ...distractors]);
+    const alphabetical = candidates.filter((c) => chosen.has(c.slug)).map((c) => c.slug);
+    setOptions(alphabetical.includes(correct) ? alphabetical : [...alphabetical, correct]);
   };
 
   const handleSelectOption = (slug: string) => {
@@ -66,7 +86,7 @@ export const GameView: React.FC<GameViewProps> = ({ candidates }) => {
   if (sessionQuestions.length === 0) {
     return (
       <div className="max-w-2xl mx-auto px-4 py-20 text-center">
-        <p className="text-slate-500 text-sm">Carregando perguntas do jogo...</p>
+        <p className="text-slate-500 text-sm">{loadError || "Carregando perguntas do jogo..."}</p>
       </div>
     );
   }
@@ -109,7 +129,6 @@ export const GameView: React.FC<GameViewProps> = ({ candidates }) => {
 
   return (
     <div className="max-w-2xl mx-auto px-4 py-8">
-      {/* Header & Progress */}
       <div className="mb-6">
         <div className="flex items-center justify-between text-xs font-semibold text-slate-500 mb-2">
           <span>Questão {currentIndex + 1} de {sessionQuestions.length}</span>
@@ -123,11 +142,10 @@ export const GameView: React.FC<GameViewProps> = ({ candidates }) => {
         </div>
       </div>
 
-      {/* Question Card */}
       <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-6 sm:p-8 shadow-sm mb-6">
         <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-slate-400 mb-4">
           <HelpCircle className="w-4 h-4 text-emerald-600" />
-          <span>Tema: {currentQ.theme.replace("_", " ")}</span>
+          <span>Tema: {themeNames[currentQ.theme] || currentQ.theme.replace(/_/g, " ")}</span>
         </div>
 
         <blockquote className="text-base sm:text-lg font-medium leading-relaxed text-slate-800 dark:text-slate-100 italic mb-6 border-l-4 border-emerald-500 pl-4 py-1">
@@ -136,7 +154,6 @@ export const GameView: React.FC<GameViewProps> = ({ candidates }) => {
 
         <p className="text-xs font-semibold text-slate-500 mb-3">De quem é essa proposta?</p>
 
-        {/* Options Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
           {options.map((slug) => {
             const cand = candidates.find((c) => c.slug === slug);
@@ -163,8 +180,9 @@ export const GameView: React.FC<GameViewProps> = ({ candidates }) => {
                 className={`p-4 rounded-2xl border text-left font-semibold text-sm transition-all flex items-center justify-between shadow-xs ${buttonStyle}`}
               >
                 <div>
-                  <div className="font-bold">{cand?.ballot_name || slug}</div>
+                  <div className="font-bold">{cand ? displayName(cand) : slug}</div>
                   <div className="text-[11px] opacity-70">{cand?.party || cand?.party_acronym}</div>
+                  <StatusTag note={cand?.status_note} className="mt-1" />
                 </div>
                 {answered && isThisCorrect && <CheckCircle className="w-5 h-5 text-emerald-600 shrink-0" />}
                 {answered && isThisSelected && !isThisCorrect && <XCircle className="w-5 h-5 text-rose-600 shrink-0" />}
@@ -173,15 +191,19 @@ export const GameView: React.FC<GameViewProps> = ({ candidates }) => {
           })}
         </div>
 
-        {/* Feedback & Provenance */}
         {answered && (
           <div className="mt-6 pt-6 border-t border-slate-100 dark:border-slate-800 animate-fadeIn">
             <div className={`p-4 rounded-2xl mb-4 ${isCorrect ? "bg-emerald-50 dark:bg-emerald-950/40 text-emerald-900 dark:text-emerald-200" : "bg-amber-50 dark:bg-amber-950/40 text-amber-900 dark:text-amber-200"}`}>
-              <p className="font-bold text-sm mb-1">
-                {isCorrect ? "Correto!" : `Resposta certa: ${correctCandidateObj?.ballot_name || currentQ.correct_candidate} (${correctCandidateObj?.party_acronym})`}
+              <p className="font-bold text-sm mb-1 flex flex-wrap items-center gap-1.5">
+                <span>
+                  {isCorrect ? "Correto!" : "Resposta certa:"}{" "}
+                  {correctCandidateObj ? displayName(correctCandidateObj) : currentQ.correct_candidate}
+                  {correctCandidateObj ? ` (${correctCandidateObj.party_acronym})` : ""}
+                </span>
+                <StatusTag note={correctCandidateObj?.status_note} />
               </p>
               <p className="text-xs opacity-90">
-                Esta proposta consta na **Página {currentQ.source.page}** do plano oficial protocolado no TSE.
+                Esta proposta consta na <strong>página {currentQ.source.page}</strong> do plano de governo protocolado no TSE.
               </p>
             </div>
 

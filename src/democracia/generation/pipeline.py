@@ -3,15 +3,16 @@ from __future__ import annotations
 import json
 import logging
 import re
+import time
 import unicodedata
 from collections import Counter
 from collections.abc import Sequence
 from functools import lru_cache
 from typing import Any
 
-import yaml
 from pydantic import ValidationError
 
+from democracia.candidates import load_candidates
 from democracia.generation.llm_client import LLMClient, get_llm_client
 from democracia.generation.prompts import build_generation_messages
 from democracia.generation.verify import (
@@ -87,21 +88,23 @@ def _is_cross_candidate_attribution(
 
 @lru_cache(maxsize=1)
 def _load_candidates_metadata() -> list[dict[str, Any]]:
-    config_path = settings.data_dir.parent / "config" / "candidates.yaml"
-    if config_path.exists():
-        with open(config_path, encoding="utf-8") as f:
-            data = yaml.safe_load(f) or {}
-            return list(data.get("candidates", []))
-    return []
+    return [c.model_dump() for c in load_candidates()]
+
+
+def _budget_spent(deadline: float | None) -> bool:
+    return deadline is not None and time.monotonic() >= deadline
 
 
 def _resolve_candidates(candidates: Sequence[str] | None) -> list[str]:
-    if candidates:
-        return list(candidates)
+    # Ballot-name order keeps any single candidate from always leading multi-candidate answers.
     metadata = _load_candidates_metadata()
-    if metadata:
-        return [c["slug"] for c in metadata if "slug" in c]
-    return []
+    display_names: dict[str, str] = {
+        c["slug"]: str(c.get("ballot_name") or c.get("name") or c["slug"])
+        for c in metadata
+        if "slug" in c
+    }
+    slugs: list[str] = list(dict.fromkeys(candidates)) if candidates else list(display_names)
+    return sorted(slugs, key=lambda slug: (_normalize_token(display_names.get(slug) or slug), slug))
 
 
 def _detect_mentioned_candidates(
@@ -143,7 +146,8 @@ def _detect_mentioned_candidates(
                 matched.append(slug)
                 break
 
-    return matched
+    matched_set = set(matched)
+    return [slug for slug in available_candidates if slug in matched_set]
 
 
 def _abstain_code(model_outcomes: Counter[str]) -> AbstainCode:
@@ -162,7 +166,13 @@ def answer(
     top_k_per_candidate: int | None = None,
     embedder: Any = None,
     reranker: Any = None,
+    deadline: float | None = None,
 ) -> Answer:
+    """Answer a question per candidate with verified citations.
+
+    `deadline` is a `time.monotonic()` value; once it passes, no further LLM calls are
+    started and the remaining candidates are reported in `skipped_candidates`.
+    """
     k = top_k_per_candidate or settings.rerank_top_k_per_candidate
     llm = client or get_llm_client(component="chatbot")
     target_candidates = _resolve_candidates(candidates)
@@ -214,8 +224,13 @@ def answer(
     discard_reasons: Counter[DiscardReason] = Counter()
     model_outcomes: Counter[str] = Counter()
     all_sources: list[RetrievedChunk] = []
+    skipped: list[str] = []
 
-    for cand, _score, chunks in scored_eligible:
+    for position, (cand, _score, chunks) in enumerate(scored_eligible):
+        if _budget_spent(deadline):
+            skipped = [slug for slug, _, _ in scored_eligible[position:]]
+            logger.warning("Time budget spent; skipping candidates: %s", ", ".join(skipped))
+            break
         cand_info = cand_meta.get(cand, {})
         ballot_name = cand_info.get("ballot_name") or cand_info.get("name") or cand
         party = cand_info.get("party_acronym") or cand_info.get("party") or ""
@@ -229,7 +244,11 @@ def answer(
         )
 
         parsed: GeneratedAnswer | None = None
+        timed_out = False
         for attempt in range(2):
+            if attempt > 0 and _budget_spent(deadline):
+                timed_out = True
+                break
             raw = llm.generate(messages, schema=GeneratedAnswer)
             try:
                 parsed = GeneratedAnswer.model_validate_json(raw)
@@ -242,6 +261,9 @@ def answer(
                     e,
                 )
 
+        if timed_out:
+            skipped.append(cand)
+            continue
         if parsed is None:
             model_outcomes["invalid"] += 1
             continue
@@ -285,17 +307,27 @@ def answer(
             all_sources.extend(used_chunks if used_chunks else chunks)
 
     if not all_verified:
+        if skipped:
+            reason = (
+                "O tempo limite da consulta foi atingido antes que fosse possível verificar "
+                "uma resposta. Selecione menos candidatos e tente novamente."
+            )
+            code: AbstainCode = "time_budget_exceeded"
+        else:
+            reason = (
+                "As informações encontradas nos planos não foram suficientes "
+                "para sustentar afirmações verificáveis com citações literais."
+            )
+            code = _abstain_code(model_outcomes)
         return Answer(
             question=question,
             abstain=True,
-            abstain_reason=(
-                "As informações encontradas nos planos não foram suficientes "
-                "para sustentar afirmações verificáveis com citações literais."
-            ),
-            abstain_code=_abstain_code(model_outcomes),
+            abstain_reason=reason,
+            abstain_code=code,
             verified_statements=[],
             discarded_statements_count=discard_reasons.total(),
             discard_reasons=dict(discard_reasons),
+            skipped_candidates=skipped,
             sources=all_sources,
         )
 
@@ -306,5 +338,6 @@ def answer(
         verified_statements=all_verified,
         discarded_statements_count=discard_reasons.total(),
         discard_reasons=dict(discard_reasons),
+        skipped_candidates=skipped,
         sources=all_sources,
     )

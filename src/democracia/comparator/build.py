@@ -10,6 +10,7 @@ from typing import Any
 
 import yaml
 
+from democracia.candidates import load_candidates as load_candidate_models
 from democracia.generation.llm_client import LLMClient, get_llm_client
 from democracia.generation.pipeline import answer
 from democracia.generation.prompts import PROMPT_VERSION
@@ -44,16 +45,20 @@ def load_themes() -> list[dict[str, Any]]:
 
 
 def load_candidates() -> list[dict[str, Any]]:
-    path = PROJECT_ROOT / "config" / "candidates.yaml"
-    if not path.exists():
-        return []
-    with open(path, encoding="utf-8") as f:
-        data = yaml.safe_load(f) or {}
-    return data.get("candidates", [])
+    # Config order without registration status keeps the build keys of existing comparison
+    # files stable; neither affects the generated cells.
+    return [
+        c.model_dump(exclude={"status", "status_note"})
+        for c in load_candidate_models(sort_by_ballot_name=False)
+    ]
+
+
+def comparisons_dir() -> Path:
+    return PROJECT_ROOT / "data" / "comparisons"
 
 
 def load_comparison(theme_id: str) -> dict[str, Any] | None:
-    comp_file = PROJECT_ROOT / "data" / "comparisons" / f"{theme_id}.json"
+    comp_file = comparisons_dir() / f"{theme_id}.json"
     if not comp_file.exists():
         return None
     try:
@@ -158,7 +163,7 @@ def build_comparisons(
     UI can tell "no proposal found" apart from "could not verify". Files built on another
     index, prompt version or gate threshold are rebuilt.
     """
-    output_dir = PROJECT_ROOT / "data" / "comparisons"
+    output_dir = comparisons_dir()
     output_dir.mkdir(parents=True, exist_ok=True)
 
     themes = load_comparator_themes()

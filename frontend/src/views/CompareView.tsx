@@ -2,6 +2,8 @@ import React, { useState, useEffect } from "react";
 import { GitCompare, BookOpen, AlertCircle, CheckCircle, ChevronDown, ChevronUp } from "lucide-react";
 import { Candidate, Theme, ComparisonData } from "../types";
 import { fetchThemes, fetchComparison } from "../api";
+import { displayName } from "../candidates";
+import { StatusTag } from "../components/StatusTag";
 
 interface CompareViewProps {
   candidates: Candidate[];
@@ -9,39 +11,54 @@ interface CompareViewProps {
 
 export const CompareView: React.FC<CompareViewProps> = ({ candidates }) => {
   const [themes, setThemes] = useState<Theme[]>([]);
-  const [selectedThemeId, setSelectedThemeId] = useState<string>("health");
+  const [selectedThemeId, setSelectedThemeId] = useState<string>("");
   const [comparisonData, setComparisonData] = useState<ComparisonData | null>(null);
-  const [selectedCandidates, setSelectedCandidates] = useState<string[]>(["lula", "flavio-bolsonaro", "zema"]);
+  const [selectedCandidates, setSelectedCandidates] = useState<string[]>(() => candidates.map((c) => c.slug));
   const [loading, setLoading] = useState(false);
+  const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [expandedSources, setExpandedSources] = useState<Record<string, boolean>>({});
 
   useEffect(() => {
-    fetchThemes().then((t) => {
-      setThemes(t);
-      if (t.length > 0 && !selectedThemeId) {
-        setSelectedThemeId(t[0].id);
-      }
-    }).catch(console.error);
+    setSelectedCandidates(candidates.map((c) => c.slug));
+  }, [candidates]);
+
+  useEffect(() => {
+    fetchThemes()
+      .then((t) => {
+        setThemes(t);
+        if (t.length > 0) {
+          setSelectedThemeId((current) => current || t[0].id);
+        }
+      })
+      .catch((err: unknown) => setErrorMessage(err instanceof Error ? err.message : "Falha ao carregar temas"));
   }, []);
 
   useEffect(() => {
     if (!selectedThemeId) return;
+    let stale = false;
     setLoading(true);
+    setErrorMessage(null);
     fetchComparison(selectedThemeId)
-      .then((data) => setComparisonData(data))
-      .catch((err) => {
-        console.error(err);
-        setComparisonData(null);
+      .then((data) => {
+        if (!stale) setComparisonData(data);
       })
-      .finally(() => setLoading(false));
+      .catch((err: unknown) => {
+        if (stale) return;
+        setComparisonData(null);
+        setErrorMessage(err instanceof Error ? err.message : null);
+      })
+      .finally(() => {
+        if (!stale) setLoading(false);
+      });
+    return () => {
+      stale = true;
+    };
   }, [selectedThemeId]);
 
   const toggleCandidate = (slug: string) => {
-    if (selectedCandidates.includes(slug)) {
-      setSelectedCandidates(selectedCandidates.filter((s) => s !== slug));
-    } else {
-      setSelectedCandidates([...selectedCandidates, slug]);
-    }
+    setSelectedCandidates((prev) =>
+      prev.includes(slug) ? prev.filter((s) => s !== slug) : [...prev, slug]
+    );
   };
 
   const selectAll = () => setSelectedCandidates(candidates.map((c) => c.slug));
@@ -52,24 +69,23 @@ export const CompareView: React.FC<CompareViewProps> = ({ candidates }) => {
   };
 
   const activeCandidates = comparisonData
-    ? selectedCandidates.filter((slug) => slug in comparisonData.candidates)
+    ? candidates
+        .filter((c) => selectedCandidates.includes(c.slug) && c.slug in comparisonData.candidates)
+        .map((c) => c.slug)
     : [];
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-      {/* Header */}
       <div className="mb-6">
         <h1 className="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
           <GitCompare className="w-6 h-6 text-emerald-600" /> Comparador Temático Multi-Candidato
         </h1>
         <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">
-          Compare as propostas oficiais dos candidatos por eixo programático. Todos os dados são auditados por guardrails de verificação literal.
+          Resumos gerados por IA a partir dos planos de governo, por eixo temático. Cada proposta exibida cita um trecho conferido literalmente no plano; confira os trechos de cada candidato.
         </p>
       </div>
 
-      {/* Controls Bar */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8 bg-white dark:bg-slate-900 p-4 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm">
-        {/* Theme Picker */}
         <div>
           <label className="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">
             1. Selecione o Eixo Temático:
@@ -87,7 +103,6 @@ export const CompareView: React.FC<CompareViewProps> = ({ candidates }) => {
           </select>
         </div>
 
-        {/* Candidate Selection */}
         <div className="md:col-span-2">
           <div className="flex items-center justify-between mb-2">
             <label className="block text-xs font-semibold uppercase tracking-wider text-slate-500">
@@ -110,13 +125,17 @@ export const CompareView: React.FC<CompareViewProps> = ({ candidates }) => {
                 <button
                   key={c.slug}
                   onClick={() => toggleCandidate(c.slug)}
-                  className={`text-xs px-2.5 py-1 rounded-full font-medium transition-all ${
+                  title={c.status_note || undefined}
+                  className={`text-xs px-2.5 py-1 rounded-full font-medium transition-all flex items-center gap-1.5 ${
                     active
                       ? "bg-slate-900 text-white dark:bg-emerald-600"
                       : "bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:bg-slate-200"
                   }`}
                 >
-                  {c.ballot_name || c.name} ({c.party_acronym})
+                  <span>
+                    {displayName(c)} ({c.party_acronym})
+                  </span>
+                  <StatusTag note={c.status_note} />
                 </button>
               );
             })}
@@ -124,7 +143,6 @@ export const CompareView: React.FC<CompareViewProps> = ({ candidates }) => {
         </div>
       </div>
 
-      {/* Comparison Grid */}
       {loading ? (
         <div className="text-center py-20 text-slate-500">
           <div className="w-8 h-8 mx-auto border-3 border-emerald-600 border-t-transparent rounded-full animate-spin mb-3" />
@@ -132,13 +150,24 @@ export const CompareView: React.FC<CompareViewProps> = ({ candidates }) => {
         </div>
       ) : !comparisonData ? (
         <div className="p-8 text-center bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800">
-          <p className="text-sm text-slate-600 dark:text-slate-400">Nenhum dado pré-computado encontrado para este tema.</p>
+          <p className="text-sm text-slate-600 dark:text-slate-400">
+            {errorMessage || "Nenhum dado pré-computado encontrado para este tema."}
+          </p>
         </div>
       ) : (
         <div>
           <div className="mb-6 p-4 bg-emerald-50/60 dark:bg-emerald-950/20 border border-emerald-200/60 dark:border-emerald-800/40 rounded-2xl">
             <h2 className="text-base font-bold text-emerald-950 dark:text-emerald-300">{comparisonData.theme_name}</h2>
             <p className="text-xs text-emerald-800 dark:text-emerald-400 mt-1">{comparisonData.description}</p>
+            {comparisonData.model && (
+              <p className="text-[11px] text-emerald-700/80 dark:text-emerald-500 mt-2">
+                Resumos gerados pelo modelo {comparisonData.model}
+                {comparisonData.generated_at
+                  ? ` em ${new Date(comparisonData.generated_at).toLocaleDateString("pt-BR")}`
+                  : ""}
+                .
+              </p>
+            )}
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -157,11 +186,16 @@ export const CompareView: React.FC<CompareViewProps> = ({ candidates }) => {
                     <div className="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-3 mb-4">
                       <div>
                         <h3 className="font-bold text-base text-slate-900 dark:text-white">
-                          {candData.candidate_name || candObj?.ballot_name || slug}
+                          {candData.candidate_name || (candObj ? displayName(candObj) : slug)}
                         </h3>
-                        <span className="text-xs font-semibold px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
-                          {candData.party || candObj?.party_acronym || "Oficial"}
-                        </span>
+                        <div className="flex flex-wrap items-center gap-1.5 mt-1">
+                          {(candData.party || candObj?.party_acronym) && (
+                            <span className="text-xs font-semibold px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                              {candData.party || candObj?.party_acronym}
+                            </span>
+                          )}
+                          <StatusTag note={candObj?.status_note} />
+                        </div>
                       </div>
                       {candData.covered ? (
                         <span className="flex items-center gap-1 text-[11px] font-semibold text-emerald-600 bg-emerald-50 dark:bg-emerald-950 px-2 py-1 rounded-md">

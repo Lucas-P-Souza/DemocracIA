@@ -17,6 +17,18 @@ logger = logging.getLogger(__name__)
 T = TypeVar("T", bound=BaseModel)
 
 
+class LLMUnavailableError(RuntimeError):
+    """The LLM backend could not be reached or failed to produce a response."""
+
+
+class LLMModelNotFoundError(LLMUnavailableError):
+    """The LLM backend is running but does not have the requested model."""
+
+    def __init__(self, model: str) -> None:
+        super().__init__(f"Model '{model}' is not available on the LLM server.")
+        self.model = model
+
+
 class LLMClient(Protocol):
     def generate(
         self,
@@ -27,9 +39,14 @@ class LLMClient(Protocol):
 
 
 class OllamaClient:
-    def __init__(self, model: str | None = None, host: str | None = None) -> None:
+    def __init__(
+        self,
+        model: str | None = None,
+        host: str | None = None,
+        timeout: float | None = None,
+    ) -> None:
         self.model = model or settings.llm_model
-        self.client = ollama.Client(host=host)
+        self.client = ollama.Client(host=host, timeout=timeout or settings.ollama_timeout_seconds)
 
     def generate(
         self,
@@ -58,12 +75,18 @@ class OllamaClient:
                 if content:
                     return content
                 return '{"no_base": true, "statements": []}'
+            except ollama.ResponseError as e:
+                if e.status_code == 404:
+                    raise LLMModelNotFoundError(self.model) from e
+                last_error = e
+                logger.warning("Ollama request attempt %d failed: %s", attempt + 1, e)
+                time.sleep(1.0)
             except Exception as e:
                 last_error = e
                 logger.warning("Ollama request attempt %d failed: %s", attempt + 1, e)
                 time.sleep(1.0)
 
-        raise RuntimeError(
+        raise LLMUnavailableError(
             f"Ollama generation failed for model '{self.model}'. Verify that the server is running."
         ) from last_error
 
@@ -82,7 +105,7 @@ class GeminiClient:
 
                 self._client = genai.Client()
             except Exception as e:
-                raise RuntimeError(
+                raise LLMUnavailableError(
                     "Google GenAI client could not be initialized. "
                     "Ensure GEMINI_API_KEY is configured."
                 ) from e
@@ -137,7 +160,7 @@ class GeminiClient:
                 return text
             except Exception as e:
                 if attempt == 3:
-                    raise RuntimeError(f"Gemini API call failed after retries: {e}") from e
+                    raise LLMUnavailableError(f"Gemini API call failed after retries: {e}") from e
                 time.sleep(backoff)
                 backoff *= 2.0
 

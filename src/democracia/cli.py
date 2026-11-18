@@ -100,22 +100,25 @@ def ask(
     model: str | None = typer.Option(None, help="Modelo LLM a usar"),
 ) -> None:
     """Faz uma pergunta ao LLM com base nos planos de governo."""
-    from democracia.generation.llm_client import get_llm_client
+    from democracia.generation.llm_client import LLMUnavailableError, get_llm_client
     from democracia.generation.pipeline import answer
+    from democracia.generation.reporting import describe_discards, describe_llm_error
 
     client = get_llm_client(component="chatbot", model=model) if model else None
     targets = candidate if candidate else None
 
     console.print(f"[bold blue]Pergunta:[/bold blue] {query}")
-    result = answer(question=query, candidates=targets, client=client)
+    try:
+        result = answer(question=query, candidates=targets, client=client)
+    except LLMUnavailableError as exc:
+        console.print(f"[red]{describe_llm_error(exc)}[/red]")
+        raise typer.Exit(code=1) from exc
 
+    discard_note = describe_discards(result)
     if result.abstain:
         console.print(f"[yellow]Abstenção:[/yellow] {result.abstain_reason}")
-        if result.discarded_statements_count > 0:
-            console.print(
-                f"[dim]Afirmações descartadas por falta de comprovação: "
-                f"{result.discarded_statements_count}[/dim]"
-            )
+        if discard_note:
+            console.print(f"[dim]{discard_note}[/dim]")
         return
 
     console.print("\n[bold green]Resposta Verificada:[/bold green]")
@@ -124,11 +127,8 @@ def ask(
         for cit in stmt.citations:
             console.print(f'    [dim]• Citação ({cit.chunk_id}): "{cit.literal_excerpt}"[/dim]')
 
-    if result.discarded_statements_count > 0:
-        console.print(
-            f"\n[dim]Nota: {result.discarded_statements_count} afirmação(ões) sem citação "
-            "comprovada foram descartadas pelos guardrails.[/dim]"
-        )
+    if discard_note:
+        console.print(f"\n[dim]Nota: {discard_note}[/dim]")
 
     if result.sources:
         table = Table(title="\nFontes Utilizadas")

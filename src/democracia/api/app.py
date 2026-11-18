@@ -1,26 +1,44 @@
 from __future__ import annotations
 
-from typing import Any
+import logging
+import threading
+import time
+from pathlib import Path
+from typing import Annotated, Any, Literal
 
-import yaml
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Request
+from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, StringConstraints
 
-from democracia.app.helpers import rewrite_query
-from democracia.comparator.build import load_comparator_themes, load_comparison
+from democracia.candidates import load_candidates
+from democracia.comparator.build import comparisons_dir, load_comparator_themes, load_comparison
 from democracia.game.build_questions import load_game_questions
-from democracia.generation.llm_client import get_llm_client
+from democracia.generation.llm_client import LLMUnavailableError, get_llm_client
 from democracia.generation.pipeline import answer
+from democracia.generation.query_rewrite import rewrite_query
+from democracia.generation.reporting import describe_llm_error, describe_skipped_candidates
 from democracia.indexing.embed import Embedder
 from democracia.retrieval.rerank import Reranker
-from democracia.schemas import Candidate
+from democracia.schemas import Candidate, DiscardReason
 from democracia.settings import PROJECT_ROOT, settings
+
+logger = logging.getLogger(__name__)
+
+MAX_QUESTION_CHARS = 1000
+MAX_HISTORY_ENTRIES = 10
+MAX_HISTORY_ENTRY_CHARS = 2000
+
+INDEX_MISSING_DETAIL = (
+    "O índice de busca ainda não foi construído. Execute `make ingest` e `make index` "
+    "antes de usar o chat."
+)
 
 app = FastAPI(
     title="DemocracIA API",
-    description="Factual, auditable API for 2026 Brazilian Presidential Government Plans.",
+    description="Question answering over the 2026 Brazilian presidential government plans.",
     version="1.0.0",
 )
 
@@ -32,33 +50,58 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+_model_lock = threading.Lock()
 _cached_embedder: Embedder | None = None
 _cached_reranker: Reranker | None = None
 
 
 def get_shared_embedder() -> Embedder:
     global _cached_embedder
-    if _cached_embedder is None:
-        _cached_embedder = Embedder(settings.embed_model, device="cpu", fp16=False)
-    return _cached_embedder
+    with _model_lock:
+        if _cached_embedder is None:
+            _cached_embedder = Embedder(settings.embed_model, device="cpu", fp16=False)
+        return _cached_embedder
 
 
 def get_shared_reranker() -> Reranker:
     global _cached_reranker
-    if _cached_reranker is None:
-        _cached_reranker = Reranker(settings.rerank_model, device="cuda", fp16=True)
-    return _cached_reranker
+    with _model_lock:
+        if _cached_reranker is None:
+            _cached_reranker = Reranker(settings.rerank_model, device="cuda", fp16=True)
+        return _cached_reranker
+
+
+def index_chunks_file() -> Path:
+    return settings.index_dir / "chunks.jsonl"
+
+
+def count_indexed_chunks(chunks_file: Path) -> int:
+    if not chunks_file.exists():
+        return 0
+    with open(chunks_file, encoding="utf-8") as f:
+        return sum(1 for line in f if line.strip())
+
+
+def is_index_ready() -> bool:
+    chunks_file = index_chunks_file()
+    return chunks_file.exists() and chunks_file.stat().st_size > 0
+
+
+QuestionText = Annotated[
+    str, StringConstraints(strip_whitespace=True, min_length=1, max_length=MAX_QUESTION_CHARS)
+]
+HistoryText = Annotated[str, StringConstraints(max_length=MAX_HISTORY_ENTRY_CHARS)]
 
 
 class ChatHistoryEntry(BaseModel):
-    role: str
-    content: str
+    role: Literal["user", "assistant"]
+    content: HistoryText
 
 
 class ChatRequest(BaseModel):
-    question: str
+    question: QuestionText
     candidates: list[str] | None = None
-    history: list[ChatHistoryEntry] = Field(default_factory=list)
+    history: list[ChatHistoryEntry] = Field(default_factory=list, max_length=MAX_HISTORY_ENTRIES)
 
 
 class SourcePayload(BaseModel):
@@ -69,47 +112,137 @@ class SourcePayload(BaseModel):
     text: str
 
 
+class CitationPayload(BaseModel):
+    chunk_id: str
+    literal_excerpt: str
+    source_index: int
+
+
+class StatementPayload(BaseModel):
+    candidate: str
+    candidate_name: str
+    party: str
+    status_note: str | None = None
+    text: str
+    citations: list[CitationPayload]
+
+
 class ChatResponse(BaseModel):
     original_question: str
     rewritten_question: str
     abstain: bool
     abstain_reason: str | None = None
-    verified_statements: list[dict[str, Any]] = Field(default_factory=list)
+    verified_statements: list[StatementPayload] = Field(default_factory=list)
     discarded_statements_count: int = 0
+    discard_reasons: dict[DiscardReason, int] = Field(default_factory=dict)
+    skipped_candidates: list[str] = Field(default_factory=list)
+    notice: str | None = None
     sources: list[SourcePayload] = Field(default_factory=list)
+
+
+class ThemePayload(BaseModel):
+    id: str
+    name: str
+    description: str = ""
+    keywords: list[str] = Field(default_factory=list)
+
+
+class StatsResponse(BaseModel):
+    candidates: int
+    indexed_chunks: int
+    comparison_themes: int
+    game_questions: int
+    chat_model: str
+    comparator_model: str
+    embed_model: str
+    rerank_model: str
+
+
+def _validation_detail(exc: RequestValidationError) -> str:
+    errors = exc.errors()
+    if not errors:
+        return "Requisição inválida."
+    loc = tuple(str(part) for part in errors[0].get("loc", ()))
+    field = loc[1] if len(loc) > 1 else ""
+    if field == "question":
+        return f"A pergunta deve ter entre 1 e {MAX_QUESTION_CHARS} caracteres."
+    if field == "history":
+        if len(loc) == 2:
+            return f"O histórico aceita no máximo {MAX_HISTORY_ENTRIES} mensagens."
+        if loc[-1] == "role":
+            return "Cada mensagem do histórico deve ter o papel 'user' ou 'assistant'."
+        return (
+            f"Cada mensagem do histórico deve ter no máximo {MAX_HISTORY_ENTRY_CHARS} caracteres."
+        )
+    if field == "candidates":
+        return "A lista de candidatos deve conter apenas identificadores em texto."
+    return "Requisição inválida."
+
+
+@app.exception_handler(RequestValidationError)
+async def handle_validation_error(request: Request, exc: RequestValidationError) -> JSONResponse:
+    return JSONResponse(status_code=400, content={"detail": _validation_detail(exc)})
 
 
 @app.get("/api/candidates", response_model=list[Candidate])
 def list_candidates() -> list[Candidate]:
-    config_file = PROJECT_ROOT / "config" / "candidates.yaml"
-    if not config_file.exists():
-        return []
-    with open(config_file, encoding="utf-8") as f:
-        data = yaml.safe_load(f) or {}
-    return [Candidate(**c) for c in data.get("candidates", [])]
+    return load_candidates()
+
+
+@app.get("/api/stats", response_model=StatsResponse)
+def get_stats() -> StatsResponse:
+    output_dir = comparisons_dir()
+    themes_with_data = [
+        t for t in load_comparator_themes() if (output_dir / f"{t['id']}.json").exists()
+    ]
+    return StatsResponse(
+        candidates=len(load_candidates()),
+        indexed_chunks=count_indexed_chunks(index_chunks_file()),
+        comparison_themes=len(themes_with_data),
+        game_questions=len(load_game_questions()),
+        chat_model=settings.llm_model,
+        comparator_model=settings.comparator_model,
+        embed_model=settings.embed_model,
+        rerank_model=settings.rerank_model,
+    )
 
 
 @app.post("/api/chat", response_model=ChatResponse)
 def handle_chat(payload: ChatRequest) -> ChatResponse:
-    question = payload.question.strip()
-    if not question:
-        raise HTTPException(status_code=400, detail="Question cannot be empty.")
+    deadline = time.monotonic() + settings.chat_request_budget_seconds
+    candidates_meta = {c.slug: c for c in load_candidates()}
 
-    history_dicts = [{"role": h.role, "content": h.content} for h in payload.history]
+    target_candidates: list[str] | None = None
+    if payload.candidates is not None:
+        if not payload.candidates:
+            raise HTTPException(status_code=400, detail="Selecione ao menos um candidato.")
+        unknown = sorted(set(payload.candidates) - candidates_meta.keys())
+        if unknown:
+            raise HTTPException(
+                status_code=400,
+                detail=f"Candidato(s) desconhecido(s): {', '.join(unknown)}.",
+            )
+        target_candidates = list(dict.fromkeys(payload.candidates))
+
+    if not is_index_ready():
+        raise HTTPException(status_code=503, detail=INDEX_MISSING_DETAIL)
+
+    history = [{"role": h.role, "content": h.content} for h in payload.history]
     llm_client = get_llm_client(component="chatbot")
 
-    rewritten = rewrite_query(question, history_dicts, client=llm_client)
-
-    embedder = get_shared_embedder()
-    reranker = get_shared_reranker()
-
-    result = answer(
-        question=rewritten,
-        candidates=payload.candidates if payload.candidates else None,
-        client=llm_client,
-        embedder=embedder,
-        reranker=reranker,
-    )
+    try:
+        rewritten = rewrite_query(payload.question, history, client=llm_client)
+        result = answer(
+            question=rewritten,
+            candidates=target_candidates,
+            client=llm_client,
+            embedder=get_shared_embedder(),
+            reranker=get_shared_reranker(),
+            deadline=deadline,
+        )
+    except LLMUnavailableError as exc:
+        logger.error("Chat request failed because the LLM is unavailable: %s", exc)
+        raise HTTPException(status_code=503, detail=describe_llm_error(exc)) from exc
 
     sources_out: list[SourcePayload] = []
     chunk_to_source_index: dict[str, int] = {}
@@ -117,8 +250,7 @@ def handle_chat(payload: ChatRequest) -> ChatResponse:
         cid = s.chunk.chunk_id
         if cid in chunk_to_source_index:
             continue
-        new_index = len(sources_out) + 1
-        chunk_to_source_index[cid] = new_index
+        chunk_to_source_index[cid] = len(sources_out) + 1
         sources_out.append(
             SourcePayload(
                 chunk_id=cid,
@@ -129,51 +261,51 @@ def handle_chat(payload: ChatRequest) -> ChatResponse:
             )
         )
 
-    verified_out: list[dict[str, Any]] = []
-    candidates_meta = {c.slug: c for c in list_candidates()}
-
+    verified_out: list[StatementPayload] = []
     for stmt in result.verified_statements:
-        cand_slug = stmt.candidate or ""
-        c_meta = candidates_meta.get(cand_slug)
-        citations_payload: list[dict[str, Any]] = []
-        for cit in stmt.citations:
-            s_idx = chunk_to_source_index.get(cit.chunk_id, 1)
-            citations_payload.append(
-                {
-                    "chunk_id": cit.chunk_id,
-                    "literal_excerpt": cit.literal_excerpt,
-                    "source_index": s_idx,
-                }
-            )
-
+        slug = stmt.candidate or ""
+        meta = candidates_meta.get(slug)
         verified_out.append(
-            {
-                "candidate": cand_slug,
-                "candidate_name": (
-                    c_meta.ballot_name or c_meta.name
-                    if c_meta
-                    else cand_slug.replace("-", " ").title()
+            StatementPayload(
+                candidate=slug,
+                candidate_name=(
+                    (meta.ballot_name or meta.name) if meta else slug.replace("-", " ").title()
                 ),
-                "party": c_meta.party_acronym if c_meta else "",
-                "text": stmt.text,
-                "citations": citations_payload,
-            }
+                party=meta.party_acronym if meta else "",
+                status_note=meta.status_note if meta else None,
+                text=stmt.text,
+                citations=[
+                    CitationPayload(
+                        chunk_id=cit.chunk_id,
+                        literal_excerpt=cit.literal_excerpt,
+                        source_index=chunk_to_source_index.get(cit.chunk_id, 1),
+                    )
+                    for cit in stmt.citations
+                ],
+            )
         )
 
+    skipped_names = [
+        (meta.ballot_name or meta.name) if (meta := candidates_meta.get(slug)) else slug
+        for slug in result.skipped_candidates
+    ]
     return ChatResponse(
-        original_question=question,
+        original_question=payload.question,
         rewritten_question=rewritten,
         abstain=result.abstain,
         abstain_reason=result.abstain_reason,
         verified_statements=verified_out,
         discarded_statements_count=result.discarded_statements_count,
+        discard_reasons=result.discard_reasons,
+        skipped_candidates=result.skipped_candidates,
+        notice=None if result.abstain else describe_skipped_candidates(skipped_names) or None,
         sources=sources_out,
     )
 
 
-@app.get("/api/comparisons/themes")
-def list_themes() -> list[dict[str, Any]]:
-    return load_comparator_themes()
+@app.get("/api/comparisons/themes", response_model=list[ThemePayload])
+def list_themes() -> list[ThemePayload]:
+    return [ThemePayload.model_validate(t) for t in load_comparator_themes()]
 
 
 @app.get("/api/comparisons/{theme_id}")
@@ -182,7 +314,7 @@ def get_comparison(theme_id: str) -> dict[str, Any]:
     if data is None:
         raise HTTPException(
             status_code=404,
-            detail=f"Comparison data for theme '{theme_id}' not found.",
+            detail=f"Comparação para o tema '{theme_id}' não encontrada.",
         )
     return data
 

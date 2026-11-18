@@ -242,3 +242,12 @@ def test_build_comparisons_uses_the_comparator_model_by_default(comparator_env: 
         build_comparisons(embedder=_ConstantEmbedder(), reranker=object())  # type: ignore[arg-type]
 
     factory.assert_called_once_with(component="comparator", model=settings.comparator_model)
+
+
+def test_load_candidates_keeps_config_order_without_registration_status() -> None:
+    from democracia.comparator.build import load_candidates
+
+    candidates = load_candidates()
+    assert [c["slug"] for c in candidates[:3]] == ["lula", "flavio-bolsonaro", "zema"]
+    assert all("status" not in c and "status_note" not in c for c in candidates)
+    assert candidates[0]["ballot_name"] == "Lula"

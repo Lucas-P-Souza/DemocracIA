@@ -1,5 +1,7 @@
 import json
 
+import pytest
+
 from democracia.generation.llm_client import FakeLLMClient
 from democracia.generation.verify import verify_answer
 from democracia.schemas import Chunk, Citation, GeneratedAnswer, RetrievedChunk, Statement
@@ -322,6 +324,84 @@ def test_verify_answer_filters_invalid_citation_within_statement() -> None:
     )
 
 
+class _ScriptedOllama:
+    def __init__(self, errors: list[Exception], **kwargs: object) -> None:
+        self.kwargs = kwargs
+        self.errors = errors
+        self.calls = 0
+
+    def chat(self, **kwargs: object) -> object:
+        self.calls += 1
+        raise self.errors.pop(0)
+
+
+def _patch_ollama(
+    monkeypatch: pytest.MonkeyPatch, errors: list[Exception]
+) -> list[_ScriptedOllama]:
+    from democracia.generation import llm_client
+
+    created: list[_ScriptedOllama] = []
+
+    def factory(**kwargs: object) -> _ScriptedOllama:
+        created.append(_ScriptedOllama(list(errors), **kwargs))
+        return created[-1]
+
+    monkeypatch.setattr(llm_client.ollama, "Client", factory)
+    monkeypatch.setattr(llm_client.time, "sleep", lambda _seconds: None)
+    return created
+
+
+def test_ollama_client_passes_request_timeout(monkeypatch: pytest.MonkeyPatch) -> None:
+    from democracia.generation.llm_client import OllamaClient
+    from democracia.settings import settings
+
+    created = _patch_ollama(monkeypatch, [])
+    OllamaClient(model="qwen2.5:3b-instruct")
+    OllamaClient(model="qwen2.5:3b-instruct", timeout=30.0)
+
+    assert created[0].kwargs["timeout"] == settings.ollama_timeout_seconds
+    assert created[1].kwargs["timeout"] == 30.0
+
+
+def test_ollama_client_reports_missing_model_without_retrying(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    import ollama
+
+    from democracia.generation.llm_client import LLMModelNotFoundError, OllamaClient
+
+    created = _patch_ollama(
+        monkeypatch, [ollama.ResponseError("model 'qwen2.5:3b-instruct' not found", 404)]
+    )
+    client = OllamaClient(model="qwen2.5:3b-instruct")
+
+    with pytest.raises(LLMModelNotFoundError) as excinfo:
+        client.generate([{"role": "user", "content": "Quais as propostas para o SUS?"}])
+
+    assert excinfo.value.model == "qwen2.5:3b-instruct"
+    assert created[0].calls == 1
+
+
+def test_ollama_client_reports_unreachable_server_after_retry(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    from democracia.generation.llm_client import (
+        LLMModelNotFoundError,
+        LLMUnavailableError,
+        OllamaClient,
+    )
+
+    refused = ConnectionError("Failed to connect to Ollama")
+    created = _patch_ollama(monkeypatch, [refused, refused])
+    client = OllamaClient(model="qwen2.5:3b-instruct")
+
+    with pytest.raises(LLMUnavailableError) as excinfo:
+        client.generate([{"role": "user", "content": "Quais as propostas para o SUS?"}])
+
+    assert not isinstance(excinfo.value, LLMModelNotFoundError)
+    assert created[0].calls == 2
+
+
 def test_fake_llm_client_default_response() -> None:
     client = FakeLLMClient()
     messages = [{"role": "user", "content": "Qual a proposta para a segurança pública?"}]
@@ -453,11 +533,40 @@ def test_detect_mentioned_candidates() -> None:
         )
         assert set(detected) == {"lula", "tarcisio-de-freitas"}
 
+        detected_ordered = _detect_mentioned_candidates(
+            "O que Tarcísio e Flávio propõem?",
+            available_candidates=["flavio-bolsonaro", "lula", "tarcisio-de-freitas"],
+        )
+        assert detected_ordered == ["flavio-bolsonaro", "tarcisio-de-freitas"]
+
         detected_none = _detect_mentioned_candidates(
             "Quais as propostas gerais para saúde?",
             available_candidates=["lula", "tarcisio-de-freitas"],
         )
         assert detected_none == []
+
+
+def test_resolve_candidates_orders_by_ballot_name() -> None:
+    from unittest.mock import patch
+
+    from democracia.generation.pipeline import _resolve_candidates
+
+    fake_metadata = [
+        {"slug": "lula", "ballot_name": "Lula"},
+        {"slug": "flavio-bolsonaro", "ballot_name": "Flávio Bolsonaro"},
+        {"slug": "zema", "ballot_name": "Romeu Zema"},
+        {"slug": "augusto-cury", "ballot_name": "Escritor Augusto Cury"},
+    ]
+
+    with patch(
+        "democracia.generation.pipeline._load_candidates_metadata", return_value=fake_metadata
+    ):
+        assert _resolve_candidates(None) == ["augusto-cury", "flavio-bolsonaro", "lula", "zema"]
+        assert _resolve_candidates(["zema", "lula", "flavio-bolsonaro"]) == [
+            "flavio-bolsonaro",
+            "lula",
+            "zema",
+        ]
 
 
 def test_answer_processes_all_eligible_candidates() -> None:
@@ -907,3 +1016,156 @@ def test_answer_reports_abstain_codes() -> None:
     assert run(weak, []) == "below_relevance_gate"
     assert run(relevant, [no_base]) == "model_found_no_basis"
     assert run(relevant, ["not json", "still not json"]) == "invalid_model_output"
+
+
+def test_rewrite_query_without_history_returns_question() -> None:
+    from democracia.generation.query_rewrite import rewrite_query
+
+    client = FakeLLMClient(responses=["Quais as propostas para segurança pública?"])
+    query = "Quais as propostas para segurança pública?"
+    assert rewrite_query(query, history=[], client=client) == query
+    assert client.calls == []
+
+
+def test_rewrite_query_uses_history() -> None:
+    from democracia.generation.query_rewrite import rewrite_query
+
+    client = FakeLLMClient(
+        responses=['"Quais as propostas de Romeu Zema para a segurança pública?"']
+    )
+    history = [
+        {"role": "user", "content": "O que Lula propõe para a segurança pública?"},
+        {"role": "assistant", "content": "Lula: Criação do Ministério da Segurança Pública."},
+    ]
+    result = rewrite_query("E o Zema?", history=history, client=client)
+
+    assert result == "Quais as propostas de Romeu Zema para a segurança pública?"
+    assert len(client.calls) == 1
+    assert "Criação do Ministério da Segurança Pública" in client.calls[0][0]["content"]
+
+
+def test_rewrite_query_propagates_unavailable_llm() -> None:
+    from democracia.generation.llm_client import LLMUnavailableError
+    from democracia.generation.query_rewrite import rewrite_query
+
+    class FailingClient:
+        def generate(self, *args: object, **kwargs: object) -> str:
+            raise LLMUnavailableError("Ollama generation failed")
+
+    history = [{"role": "user", "content": "O que os planos dizem sobre o SUS?"}]
+    with pytest.raises(LLMUnavailableError):
+        rewrite_query("E sobre vacinação?", history=history, client=FailingClient())
+
+
+def test_rewrite_query_rejects_invalid_outputs() -> None:
+    from democracia.generation.query_rewrite import rewrite_query
+
+    history = [
+        {"role": "user", "content": "Quais as propostas para o ensino fundamental?"},
+        {"role": "assistant", "content": "Lula: Ampliação da educação em tempo integral."},
+    ]
+    invalid_outputs = [
+        "",
+        "   ",
+        '{"question": "Quais as propostas de Lula para o ensino médio?"}',
+        "Quais as propostas de Lula para o ensino médio? " * 10,
+        "Claro! Aqui está a pergunta reescrita para a busca",
+        "Quais as propostas?\nObservação: considerei o histórico.",
+    ]
+    for output in invalid_outputs:
+        client = FakeLLMClient(responses=[output])
+        result = rewrite_query("E para o ensino médio?", history=history, client=client)
+        assert result == "E para o ensino médio?", output
+
+
+def test_rewrite_query_ignores_empty_history_entries() -> None:
+    from democracia.generation.query_rewrite import rewrite_query
+
+    client = FakeLLMClient(responses=["Quais as propostas para o saneamento básico?"])
+    history = [{"role": "assistant", "content": ""}]
+    assert rewrite_query("E o saneamento?", history=history, client=client) == "E o saneamento?"
+    assert client.calls == []
+
+
+def _budget_search_results() -> dict[str, list[RetrievedChunk]]:
+    return {
+        cand: [
+            _make_retrieved_chunk(
+                f"chk_{cand}",
+                "Ampliaremos a rede de creches públicas em tempo integral nas capitais.",
+                candidate=cand,
+            )
+        ]
+        for cand in ("rede-a", "rede-b")
+    }
+
+
+def _creche_answer(cand: str) -> str:
+    return GeneratedAnswer(
+        no_base=False,
+        statements=[
+            Statement(
+                text="Ampliação da rede de creches públicas em tempo integral.",
+                citations=[
+                    Citation(
+                        chunk_id=f"chk_{cand}",
+                        literal_excerpt="Ampliaremos a rede de creches públicas em tempo integral",
+                    )
+                ],
+            )
+        ],
+    ).model_dump_json()
+
+
+def test_answer_skips_remaining_candidates_once_budget_is_spent(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    from unittest.mock import patch
+
+    from democracia.generation import pipeline
+
+    clock = {"now": 0.0}
+    monkeypatch.setattr(pipeline.time, "monotonic", lambda: clock["now"])
+
+    class SlowClient(FakeLLMClient):
+        def generate(self, messages, schema=None, temperature=0.0):  # type: ignore[no-untyped-def]
+            clock["now"] += 100.0
+            return super().generate(messages, schema, temperature)
+
+    client = SlowClient(responses=[_creche_answer("rede-a"), _creche_answer("rede-b")])
+    with patch.object(pipeline, "search", return_value=_budget_search_results()):
+        result = pipeline.answer(
+            "Quais as propostas para creches?",
+            candidates=["rede-a", "rede-b"],
+            client=client,
+            deadline=50.0,
+        )
+
+    assert len(client.calls) == 1
+    assert result.abstain is False
+    assert [s.candidate for s in result.verified_statements] == ["rede-a"]
+    assert result.skipped_candidates == ["rede-b"]
+
+
+def test_answer_abstains_when_budget_is_spent_before_generation(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    from unittest.mock import patch
+
+    from democracia.generation import pipeline
+
+    monkeypatch.setattr(pipeline.time, "monotonic", lambda: 200.0)
+    client = FakeLLMClient(responses=[_creche_answer("rede-a")])
+    with patch.object(pipeline, "search", return_value=_budget_search_results()):
+        result = pipeline.answer(
+            "Quais as propostas para creches?",
+            candidates=["rede-a", "rede-b"],
+            client=client,
+            deadline=100.0,
+        )
+
+    assert client.calls == []
+    assert result.abstain is True
+    assert result.abstain_code == "time_budget_exceeded"
+    assert result.skipped_candidates == ["rede-a", "rede-b"]
+    assert "tempo limite" in (result.abstain_reason or "")
