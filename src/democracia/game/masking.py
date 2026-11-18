@@ -1,80 +1,149 @@
 from __future__ import annotations
 
 import re
+import unicodedata
+from collections.abc import Iterable, Mapping
+from dataclasses import dataclass, field
+from functools import lru_cache
 from typing import Any
 
-IDENTITY_LEAK_PATTERNS = [
-    r"\bmeu\s+governo\b",
-    r"\bnosso\s+governo\b",
-    r"\bno\s+meu\s+mandato\b",
-    r"\bno\s+nosso\s+mandato\b",
-    r"\bquando\s+fui\s+presidente\b",
-    r"\bquando\s+fui\s+governador\b",
-    r"\bquando\s+governei\b",
-    r"\bquando\s+governamos\b",
-    r"\bmeu\s+partido\b",
-    r"\bnosso\s+partido\b",
-    r"\bminas\s+gerais\b",
-    r"\bgoverno\s+de\s+minas\b",
-    r"\bcidade\s+administrativa\b",
-    r"\bpal[aá]cio\s+do\s+planalto\b",
-    r"\bsenador\s+pelo\s+rio\b",
-    r"\brio\s+de\s+janeiro\b",
-    r"\bbolsa\s+fam[ií]lia\b",
-    r"\baux[ií]lio\s+brasil\b",
-    r"\bminha\s+casa\s+minha\s+vida\b",
-]
+from democracia.textutils import normalize
+
+CANDIDATE_TOKEN = "[CANDIDATO]"
+PARTY_TOKEN = "[PARTIDO]"
+NUMBER_TOKEN = "[NÚMERO]"
+MASK_TOKENS = (CANDIDATE_TOKEN, PARTY_TOKEN, NUMBER_TOKEN)
+
+_ELECTORAL_NUMBER_CONTEXT = (
+    r"(?:\b(?:n[úu]mero|vote|votem|votar|legenda|tecle|teclar)\b|\bn\.?[º°])"
+    r"\s*:?\s*(?:(?:n[oa]|o|a)\s+)?"
+)
+# Bill numbers ("PL 2159/2021", "PL nº 2.780") reuse party acronyms and must not be masked.
+_NOT_FOLLOWED_BY_NUMBER = r"(?!\s*(?:n\.?[º°o]\.?\s*)?\d)"
+# Keeps law numbers ("Lei nº 13.415"), ordinals ("13º salário") and ranges out of the match.
+_NUMBER_END = r"(?![\wº°]|[.,/-]\d)"
 
 
-def mask_entities(text: str, candidates: list[dict[str, Any]]) -> str:
-    masked = text
-
-    party_terms: set[str] = set()
-    candidate_terms: set[str] = set()
-    number_terms: set[str] = set()
-
-    for cand in candidates:
-        if cand.get("party"):
-            party_terms.add(str(cand["party"]).strip())
-        if cand.get("party_acronym"):
-            party_terms.add(str(cand["party_acronym"]).strip())
-
-        if cand.get("name"):
-            candidate_terms.add(str(cand["name"]).strip())
-        if cand.get("ballot_name"):
-            candidate_terms.add(str(cand["ballot_name"]).strip())
-        for alias in cand.get("aliases", []):
-            candidate_terms.add(str(alias).strip())
-
-        if cand.get("number") is not None:
-            number_terms.add(str(cand["number"]).strip())
-
-    sorted_candidates = sorted(candidate_terms, key=len, reverse=True)
-    for term in sorted_candidates:
-        if not term:
-            continue
-        pattern = re.compile(rf"\b{re.escape(term)}\b", re.IGNORECASE)
-        masked = pattern.sub("[CANDIDATO]", masked)
-
-    sorted_parties = sorted(party_terms, key=len, reverse=True)
-    for term in sorted_parties:
-        if not term:
-            continue
-        pattern = re.compile(rf"\b{re.escape(term)}\b", re.IGNORECASE)
-        masked = pattern.sub("[PARTIDO]", masked)
-
-    for num in number_terms:
-        if not num:
-            continue
-        pattern = re.compile(rf"\b{re.escape(num)}\b")
-        masked = pattern.sub("[NÚMERO]", masked)
-
-    return masked
+def _strip_accents(text: str) -> str:
+    return "".join(c for c in unicodedata.normalize("NFD", text) if unicodedata.category(c) != "Mn")
 
 
-def has_identity_leak(text: str) -> bool:
-    lowered = text.lower()
-    for pattern_str in IDENTITY_LEAK_PATTERNS:
-        if re.search(pattern_str, lowered, re.IGNORECASE):
-            return True
-    return False
+def _case_variants(term: str) -> set[str]:
+    folded = _strip_accents(term)
+    return {term, term.upper(), folded, folded.upper()}
+
+
+def _whole_word(alternatives: Iterable[str]) -> str:
+    ordered = sorted(set(alternatives), key=len, reverse=True)
+    return r"(?<!\w)(?:" + "|".join(re.escape(a) for a in ordered) + r")(?!\w)"
+
+
+class EntityMasker:
+    """Replace candidate names, party names and ballot numbers with mask tokens.
+
+    Names and party full names match case-sensitively (plus their all-caps and unaccented
+    forms); acronyms match only as whole uppercase words. Terms listed in `common_words`
+    are ordinary Portuguese words ("Novo", "Missão"): as aliases they are never masked and
+    as party names they are masked only right after "partido". Ballot numbers are masked
+    only in an electoral context ("número 13", "vote 22", "nº 30").
+    """
+
+    def __init__(self, candidates: list[dict[str, Any]], common_words: Iterable[str] = ()):
+        common = frozenset(normalize(w) for w in common_words)
+        names: set[str] = set()
+        party_names: set[str] = set()
+        contextual_party_names: set[str] = set()
+        acronyms: set[str] = set()
+        numbers: set[str] = set()
+
+        for cand in candidates:
+            for key in ("name", "ballot_name"):
+                if cand.get(key):
+                    names.update(_case_variants(str(cand[key]).strip()))
+            for alias in cand.get("aliases", []):
+                alias = str(alias).strip()
+                if alias and normalize(alias) not in common:
+                    names.update(_case_variants(alias))
+            if cand.get("party"):
+                party = str(cand["party"]).strip()
+                target = contextual_party_names if normalize(party) in common else party_names
+                target.update(_case_variants(party))
+            if cand.get("party_acronym"):
+                acronym = str(cand["party_acronym"]).strip().upper()
+                acronyms.update({acronym, _strip_accents(acronym)})
+            if cand.get("number") is not None:
+                numbers.add(str(cand["number"]).strip())
+
+        self._substitutions: list[tuple[re.Pattern[str], str]] = []
+        if names:
+            self._substitutions.append((re.compile(_whole_word(names)), CANDIDATE_TOKEN))
+        if party_names:
+            self._substitutions.append((re.compile(_whole_word(party_names)), PARTY_TOKEN))
+        if contextual_party_names:
+            pattern = r"(?<!\w)([Pp]artido|PARTIDO)\s+" + _whole_word(contextual_party_names)
+            self._substitutions.append((re.compile(pattern), rf"\1 {PARTY_TOKEN}"))
+        if acronyms:
+            pattern = _whole_word(acronyms) + _NOT_FOLLOWED_BY_NUMBER
+            self._substitutions.append((re.compile(pattern), PARTY_TOKEN))
+        if numbers:
+            group = "|".join(re.escape(n) for n in sorted(numbers, key=len, reverse=True))
+            pattern = rf"({_ELECTORAL_NUMBER_CONTEXT})(?<!\d)(?:{group}){_NUMBER_END}"
+            self._substitutions.append((re.compile(pattern, re.IGNORECASE), rf"\1{NUMBER_TOKEN}"))
+
+    def mask(self, text: str) -> str:
+        for pattern, replacement in self._substitutions:
+            text = pattern.sub(replacement, text)
+        return text
+
+
+def mask_entities(
+    text: str,
+    candidates: list[dict[str, Any]],
+    common_words: Iterable[str] = (),
+) -> str:
+    return EntityMasker(candidates, common_words).mask(text)
+
+
+def contains_mask_token(text: str) -> bool:
+    return any(token in text for token in MASK_TOKENS)
+
+
+@lru_cache(maxsize=4096)
+def matching_form(text: str) -> str:
+    """Lowercase, unaccented text with punctuation and hyphens folded to single spaces."""
+    return re.sub(r"[\W_]+", " ", normalize(text)).strip()
+
+
+def find_identity_leak(text: str, terms: Iterable[str]) -> str | None:
+    """Return the first denylisted term found in `text` as a whole-word phrase, or None.
+
+    Both sides go through `matching_form`, so "Pé-de-Meia" also catches "pé de meia".
+    """
+    haystack = f" {matching_form(text)} "
+    for term in terms:
+        needle = matching_form(term)
+        if needle and f" {needle} " in haystack:
+            return term
+    return None
+
+
+@dataclass(frozen=True)
+class GameDenylist:
+    global_terms: tuple[str, ...] = ()
+    candidate_terms: Mapping[str, tuple[str, ...]] = field(default_factory=dict)
+    mask_exempt_terms: tuple[str, ...] = ()
+    template_labels: tuple[str, ...] = ()
+
+    def terms_for(self, candidate_slug: str) -> tuple[str, ...]:
+        return self.global_terms + self.candidate_terms.get(candidate_slug, ())
+
+    @classmethod
+    def from_mapping(cls, data: Mapping[str, Any]) -> GameDenylist:
+        return cls(
+            global_terms=tuple(data.get("global") or ()),
+            candidate_terms={
+                slug: tuple(terms or ()) for slug, terms in (data.get("candidates") or {}).items()
+            },
+            mask_exempt_terms=tuple(data.get("mask_exempt_terms") or ()),
+            template_labels=tuple(data.get("template_labels") or ()),
+        )
