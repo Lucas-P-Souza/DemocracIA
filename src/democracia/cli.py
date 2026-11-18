@@ -103,16 +103,21 @@ def ask(
     from democracia.generation.llm_client import LLMUnavailableError, get_llm_client
     from democracia.generation.pipeline import answer
     from democracia.generation.reporting import describe_discards, describe_llm_error
+    from democracia.indexing.embed import Embedder
+    from democracia.settings import settings
 
     client = get_llm_client(component="chatbot", model=model) if model else None
     targets = candidate if candidate else None
+    embedder = Embedder(settings.embed_model, device="cpu", fp16=False)
 
     console.print(f"[bold blue]Pergunta:[/bold blue] {query}")
     try:
-        result = answer(question=query, candidates=targets, client=client)
+        result = answer(question=query, candidates=targets, client=client, embedder=embedder)
     except LLMUnavailableError as exc:
         console.print(f"[red]{describe_llm_error(exc)}[/red]")
         raise typer.Exit(code=1) from exc
+    finally:
+        embedder.unload()
 
     discard_note = describe_discards(result)
     if result.abstain:
