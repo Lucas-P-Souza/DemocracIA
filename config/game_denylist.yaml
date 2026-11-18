@@ -1,0 +1,157 @@
+# Terms that reveal or strongly signal the author of a game excerpt.
+# Matching is whole-word, case- and accent-insensitive, with hyphens folded to spaces.
+# `global` applies to every candidate; `candidates.<slug>` applies to that candidate's
+# own excerpts (running mates, home states, signature programs, slogans, self-references).
+
+global:
+  - nosso governo
+  - meu governo
+  - nossa gestão
+  - minha gestão
+  - nosso mandato
+  - meu mandato
+  - atual mandato
+  - primeiro mandato
+  - terceiro mandato
+  - governo anterior
+  - governos anteriores
+  - gestões anteriores
+  - gestão anterior
+  - quando fui presidente
+  - quando fui governador
+  - quando governei
+  - quando governamos
+  - fui reeleito
+  - fui eleito
+  - como governador
+  - nosso partido
+  - meu partido
+  - nossa candidatura
+  - minha candidatura
+  - esta candidatura
+  - nossa chapa
+  - vice presidente
+  - vice presidência
+  - candidato a presidente
+  - candidata a presidente
+  - presidente jair
+  - novo mandato
+  - continuaremos
+  - vamos continuar
+  - seguiremos
+  - começamos a
+  - capítulo
+  - capítulos
+
+candidates:
+  lula:
+    - Pé-de-Meia
+    - Novo PAC
+    - Bolsa Família
+    - Minha Casa Minha Vida
+    - Mais Médicos
+    - Farmácia Popular
+    - Desenrola
+    - Luz para Todos
+    - Fome Zero
+    - Brasil Sem Fome
+    - Nova Indústria Brasil
+    - Gás do Povo
+    - Brasil voltou
+    - reconstrução do país
+    - desde 2023
+    - a partir de 2023
+    - recebemos o Brasil
+    - Mapa da Fome
+  flavio-bolsonaro:
+    - Auxílio Brasil
+    - Jair
+    - Rio de Janeiro
+    - senador
+    - Casa Verde e Amarela
+    - Brasil sem Medo
+  zema:
+    - Minas Gerais
+    - Minas
+    - mineiro
+    - mineiros
+    - Belo Horizonte
+    - Cidade Administrativa
+  ronaldo-caiado:
+    - Goiás
+    - Goiânia
+    - goiano
+    - goianos
+    - Gilberto Kassab
+    - Kassab
+  renan-santos:
+    - Livro Amarelo
+    - MBL
+    - Movimento Brasil Livre
+    - Arthur do Val
+    - governo da Missão
+    - propostas da Missão
+    - candidato da Missão
+    - discurso da Missão
+    - Prendeu, Matou
+    - Guerra ao Crime
+    - Missão Rondon
+  pablo-marcal:
+    - Goiânia
+    - coach
+  leonardo-avalanche:
+    - avalanche de impostos
+    - Imposto Único
+    - dezenove propostas
+    - 19 propostas
+    - IPVA de R$ 50
+  clariana-barao:
+    - Proteger Hoje, Transformar o Amanhã
+  edmilson-costa:
+    - Cleusa Santos
+    - Plataforma Anticapitalista
+    - Poder Popular
+  hertz-dias:
+    - Vanessa Portugal
+  rui-costa-pimenta:
+    - Causa Operária
+  samara-martins: []
+  wilson-grassi:
+    - Suêd Haidar
+    - Suêd
+    - Brasil em Primeiro Lugar
+    - veterinário
+    - veterinária
+  augusto-cury:
+    - Inteligência Multifocal
+    - Teoria da Inteligência Multifocal
+    - multifocal
+    - Escritor
+    - Gestão da Emoção
+    - Sociedade Está Abraçando
+    - Embaixadas Empreendedoras
+
+# Ordinary Portuguese words that are also party names or aliases. They are never masked
+# as aliases and are masked as party names only right after "partido" (corpus counts:
+# "novo" 143, "missão" 100, "cidadania" 24, "solidariedade" 10).
+mask_exempt_terms:
+  - Novo
+  - Missão
+  - Cidadania
+  - Solidariedade
+
+# Recurring section labels that act as a stylistic signature of a single plan.
+template_labels:
+  - Indicadores sugeridos
+  - Indicadores de acompanhamento
+  - Indicadores
+  - Por que
+  - Na prática
+  - Fique de olho
+  - De onde sai o dinheiro
+  - Efeito sobre
+  - O que tem por trás
+  - Meta
+  - Metas
+  - Objetivo
+  - Estratégia
