@@ -10,6 +10,8 @@ import {
 
 const API_BASE = "/api";
 const DEFAULT_TIMEOUT_MS = 15_000;
+// Must exceed the server's chat_request_budget_seconds plus one in-flight Ollama call
+// (two attempts of ollama_timeout_seconds), so the server answers before the client aborts.
 const CHAT_TIMEOUT_MS = 300_000;
 
 async function requestJson<T>(

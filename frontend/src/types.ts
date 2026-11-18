@@ -37,6 +37,13 @@ export interface SourcePayload {
   text: string;
 }
 
+export type DiscardReason =
+  | "unverified_citation"
+  | "unsupported_number"
+  | "topic_drift"
+  | "cross_attribution"
+  | "duplicate";
+
 export interface ChatResponse {
   original_question: string;
   rewritten_question: string;
@@ -44,7 +51,9 @@ export interface ChatResponse {
   abstain_reason: string | null;
   verified_statements: Statement[];
   discarded_statements_count: number;
-  discard_reasons: Record<string, number>;
+  discard_reasons: Partial<Record<DiscardReason, number>>;
+  skipped_candidates: string[];
+  notice: string | null;
   sources: SourcePayload[];
 }
 
@@ -63,6 +72,8 @@ export interface ChatMessage {
   abstain_reason?: string | null;
   verified_statements?: Statement[];
   discarded_statements_count?: number;
+  discard_reasons?: Partial<Record<DiscardReason, number>>;
+  notice?: string | null;
   sources?: SourcePayload[];
 }
 

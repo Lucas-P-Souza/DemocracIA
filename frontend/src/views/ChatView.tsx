@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect } from "react";
 import { Send, Bot, User, BookOpen, AlertCircle, Sparkles, Filter, Check, X, ChevronDown, ChevronUp } from "lucide-react";
-import { Candidate, ChatHistoryEntry, ChatMessage, Statement } from "../types";
+import { Candidate, ChatHistoryEntry, ChatMessage, DiscardReason, Statement } from "../types";
 import { sendChatMessage } from "../api";
 import { displayName } from "../candidates";
 import { StatusTag } from "../components/StatusTag";
@@ -18,6 +18,22 @@ const SAMPLE_PROMPTS = [
 
 const MAX_HISTORY_ENTRIES = 10;
 const MAX_HISTORY_ENTRY_CHARS = 2000;
+
+const DISCARD_REASON_LABELS: Record<DiscardReason, string> = {
+  unverified_citation: "citação não encontrada literalmente no plano",
+  unsupported_number: "número ausente do trecho citado",
+  topic_drift: "fora do tema da pergunta",
+  cross_attribution: "atribuída a outro candidato",
+  duplicate: "repetida",
+};
+
+function describeDiscards(count: number, reasons: Partial<Record<DiscardReason, number>> = {}): string {
+  const details = (Object.keys(DISCARD_REASON_LABELS) as DiscardReason[])
+    .filter((reason) => (reasons[reason] ?? 0) > 0)
+    .map((reason) => `${reasons[reason]} ${DISCARD_REASON_LABELS[reason]}`);
+  const suffix = details.length > 0 ? `: ${details.join("; ")}` : "";
+  return `${count} afirmação(ões) gerada(s) pelo modelo foram descartadas na verificação automática${suffix}.`;
+}
 
 function summarizeStatements(statements: Statement[]): string {
   return statements.map((stmt) => `${stmt.candidate_name}: ${stmt.text}`).join("\n");
@@ -87,6 +103,8 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
         abstain_reason: res.abstain_reason,
         verified_statements: res.verified_statements,
         discarded_statements_count: res.discarded_statements_count,
+        discard_reasons: res.discard_reasons,
+        notice: res.notice,
         sources: res.sources,
       };
       setMessages((prev) => [...prev, assistantMsg]);
@@ -109,7 +127,7 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
   };
 
   return (
-    <div className="max-w-4xl mx-auto px-4 py-6 flex flex-col h-[calc(100vh-8rem)]">
+    <div className="max-w-4xl mx-auto px-4 py-4 sm:py-6 flex flex-col h-full">
       <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-3 mb-4 shadow-sm">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-2">
@@ -253,9 +271,13 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
                       />
                     )}
 
+                    {msg.notice && (
+                      <p className="mt-3 text-[11px] font-medium text-amber-700 dark:text-amber-300">{msg.notice}</p>
+                    )}
+
                     {!!msg.discarded_statements_count && (
                       <p className="mt-3 text-[11px] text-slate-500 dark:text-slate-400">
-                        {msg.discarded_statements_count} afirmação(ões) gerada(s) pelo modelo foram descartadas na verificação automática (citação não encontrada no texto, número sem respaldo, fuga do tema, atribuição a outro candidato ou repetição).
+                        {describeDiscards(msg.discarded_statements_count, msg.discard_reasons)}
                       </p>
                     )}
 
