@@ -1,38 +1,57 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useCallback } from "react";
 import { Trophy, HelpCircle, CheckCircle, XCircle, RotateCcw, ArrowRight } from "lucide-react";
-import { Candidate, GameQuestion } from "../types";
-import { fetchGameQuestions, fetchThemes } from "../api";
+import { Candidate, GameAnswer, GameRoundQuestion } from "../types";
+import { fetchGameRound, fetchThemes, submitGameAnswer } from "../api";
 import { displayName, shuffle } from "../candidates";
 import { StatusTag } from "../components/StatusTag";
 
 const QUESTIONS_PER_GAME = 10;
-const OPTIONS_PER_QUESTION = 4;
 
 interface GameViewProps {
   candidates: Candidate[];
 }
 
 export const GameView: React.FC<GameViewProps> = ({ candidates }) => {
-  const [allQuestions, setAllQuestions] = useState<GameQuestion[]>([]);
-  const [sessionQuestions, setSessionQuestions] = useState<GameQuestion[]>([]);
+  const [sessionQuestions, setSessionQuestions] = useState<GameRoundQuestion[]>([]);
   const [currentIndex, setCurrentIndex] = useState(0);
+  const [options, setOptions] = useState<string[]>([]);
   const [selectedOption, setSelectedOption] = useState<string | null>(null);
+  const [answer, setAnswer] = useState<GameAnswer | null>(null);
+  const [answerError, setAnswerError] = useState<string | null>(null);
   const [score, setScore] = useState(0);
   const [isFinished, setIsFinished] = useState(false);
-  const [options, setOptions] = useState<string[]>([]);
   const [themeNames, setThemeNames] = useState<Record<string, string>>({});
   const [loadError, setLoadError] = useState<string | null>(null);
 
-  useEffect(() => {
-    fetchGameQuestions()
+  const showQuestion = (questions: GameRoundQuestion[], index: number) => {
+    setCurrentIndex(index);
+    setOptions(shuffle(questions[index].options));
+    setSelectedOption(null);
+    setAnswer(null);
+    setAnswerError(null);
+  };
+
+  const startNewGame = useCallback(() => {
+    setLoadError(null);
+    fetchGameRound(QUESTIONS_PER_GAME)
       .then((questions) => {
-        setAllQuestions(questions);
-        startNewGame(questions);
+        if (questions.length === 0) {
+          setLoadError("Nenhuma pergunta disponível no momento.");
+          return;
+        }
+        setSessionQuestions(questions);
+        setScore(0);
+        setIsFinished(false);
+        showQuestion(questions, 0);
       })
       .catch((err: unknown) =>
         setLoadError(err instanceof Error ? err.message : "Falha ao carregar questões do jogo")
       );
-  }, [candidates]);
+  }, []);
+
+  useEffect(() => {
+    startNewGame();
+  }, [startNewGame]);
 
   useEffect(() => {
     fetchThemes()
@@ -40,44 +59,26 @@ export const GameView: React.FC<GameViewProps> = ({ candidates }) => {
       .catch(() => setThemeNames({}));
   }, []);
 
-  const startNewGame = (questionsPool = allQuestions) => {
-    if (questionsPool.length === 0) return;
-    const shuffled = shuffle(questionsPool).slice(0, QUESTIONS_PER_GAME);
-    setSessionQuestions(shuffled);
-    setCurrentIndex(0);
-    setSelectedOption(null);
-    setScore(0);
-    setIsFinished(false);
-    generateOptions(shuffled[0]);
-  };
-
-  const generateOptions = (currentQ: GameQuestion) => {
-    if (!currentQ || candidates.length === 0) return;
-    const correct = currentQ.correct_candidate;
-    const distractors = shuffle(candidates.filter((c) => c.slug !== correct).map((c) => c.slug)).slice(
-      0,
-      OPTIONS_PER_QUESTION - 1
-    );
-    const chosen = new Set([correct, ...distractors]);
-    const alphabetical = candidates.filter((c) => chosen.has(c.slug)).map((c) => c.slug);
-    setOptions(alphabetical.includes(correct) ? alphabetical : [...alphabetical, correct]);
-  };
-
   const handleSelectOption = (slug: string) => {
     if (selectedOption !== null) return;
     setSelectedOption(slug);
-    const currentQ = sessionQuestions[currentIndex];
-    if (slug === currentQ.correct_candidate) {
-      setScore((prev) => prev + 1);
-    }
+    setAnswerError(null);
+    submitGameAnswer(sessionQuestions[currentIndex].id, slug)
+      .then((result) => {
+        setAnswer(result);
+        if (result.correct) {
+          setScore((prev) => prev + 1);
+        }
+      })
+      .catch((err: unknown) => {
+        setSelectedOption(null);
+        setAnswerError(err instanceof Error ? err.message : "Falha ao conferir a resposta");
+      });
   };
 
   const handleNext = () => {
     if (currentIndex + 1 < sessionQuestions.length) {
-      const nextIdx = currentIndex + 1;
-      setCurrentIndex(nextIdx);
-      setSelectedOption(null);
-      generateOptions(sessionQuestions[nextIdx]);
+      showQuestion(sessionQuestions, currentIndex + 1);
     } else {
       setIsFinished(true);
     }
@@ -112,8 +113,9 @@ export const GameView: React.FC<GameViewProps> = ({ candidates }) => {
           </p>
         </div>
 
+        {loadError && <p className="text-rose-600 text-sm mb-4">{loadError}</p>}
         <button
-          onClick={() => startNewGame()}
+          onClick={startNewGame}
           className="px-6 py-3 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-2xl shadow-sm transition-all flex items-center gap-2 mx-auto"
         >
           <RotateCcw className="w-4 h-4" /> Jogar Novamente
@@ -123,9 +125,8 @@ export const GameView: React.FC<GameViewProps> = ({ candidates }) => {
   }
 
   const currentQ = sessionQuestions[currentIndex];
-  const answered = selectedOption !== null;
-  const isCorrect = selectedOption === currentQ.correct_candidate;
-  const correctCandidateObj = candidates.find((c) => c.slug === currentQ.correct_candidate);
+  const answered = answer !== null;
+  const correctSlug = answer?.correct_candidate.slug;
 
   return (
     <div className="max-w-2xl mx-auto px-4 py-8">
@@ -148,7 +149,7 @@ export const GameView: React.FC<GameViewProps> = ({ candidates }) => {
           <span>Tema: {themeNames[currentQ.theme] || currentQ.theme.replace(/_/g, " ")}</span>
         </div>
 
-        <blockquote className="text-base sm:text-lg font-medium leading-relaxed text-slate-800 dark:text-slate-100 italic mb-6 border-l-4 border-emerald-500 pl-4 py-1">
+        <blockquote className="text-base sm:text-lg font-medium leading-relaxed text-slate-800 dark:text-slate-100 italic mb-6 border-l-4 border-emerald-500 pl-4 py-1 whitespace-pre-line">
           "{currentQ.masked_text}"
         </blockquote>
 
@@ -158,7 +159,7 @@ export const GameView: React.FC<GameViewProps> = ({ candidates }) => {
           {options.map((slug) => {
             const cand = candidates.find((c) => c.slug === slug);
             const isThisSelected = selectedOption === slug;
-            const isThisCorrect = slug === currentQ.correct_candidate;
+            const isThisCorrect = answered && slug === correctSlug;
 
             let buttonStyle = "bg-slate-50 dark:bg-slate-800/80 border-slate-200 dark:border-slate-700 hover:bg-slate-100 text-slate-800 dark:text-slate-200";
 
@@ -170,13 +171,15 @@ export const GameView: React.FC<GameViewProps> = ({ candidates }) => {
               } else {
                 buttonStyle = "opacity-40 border-slate-200 dark:border-slate-800";
               }
+            } else if (isThisSelected) {
+              buttonStyle = "bg-slate-100 dark:bg-slate-800 border-emerald-400 text-slate-800 dark:text-slate-200";
             }
 
             return (
               <button
                 key={slug}
                 onClick={() => handleSelectOption(slug)}
-                disabled={answered}
+                disabled={selectedOption !== null}
                 className={`p-4 rounded-2xl border text-left font-semibold text-sm transition-all flex items-center justify-between shadow-xs ${buttonStyle}`}
               >
                 <div>
@@ -184,27 +187,33 @@ export const GameView: React.FC<GameViewProps> = ({ candidates }) => {
                   <div className="text-[11px] opacity-70">{cand?.party || cand?.party_acronym}</div>
                   <StatusTag note={cand?.status_note} className="mt-1" />
                 </div>
-                {answered && isThisCorrect && <CheckCircle className="w-5 h-5 text-emerald-600 shrink-0" />}
+                {isThisCorrect && <CheckCircle className="w-5 h-5 text-emerald-600 shrink-0" />}
                 {answered && isThisSelected && !isThisCorrect && <XCircle className="w-5 h-5 text-rose-600 shrink-0" />}
               </button>
             );
           })}
         </div>
 
-        {answered && (
+        {answerError && <p className="mt-4 text-sm text-rose-600">{answerError}</p>}
+
+        {answer && (
           <div className="mt-6 pt-6 border-t border-slate-100 dark:border-slate-800 animate-fadeIn">
-            <div className={`p-4 rounded-2xl mb-4 ${isCorrect ? "bg-emerald-50 dark:bg-emerald-950/40 text-emerald-900 dark:text-emerald-200" : "bg-amber-50 dark:bg-amber-950/40 text-amber-900 dark:text-amber-200"}`}>
+            <div className={`p-4 rounded-2xl mb-4 ${answer.correct ? "bg-emerald-50 dark:bg-emerald-950/40 text-emerald-900 dark:text-emerald-200" : "bg-amber-50 dark:bg-amber-950/40 text-amber-900 dark:text-amber-200"}`}>
               <p className="font-bold text-sm mb-1 flex flex-wrap items-center gap-1.5">
                 <span>
-                  {isCorrect ? "Correto!" : "Resposta certa:"}{" "}
-                  {correctCandidateObj ? displayName(correctCandidateObj) : currentQ.correct_candidate}
-                  {correctCandidateObj ? ` (${correctCandidateObj.party_acronym})` : ""}
+                  {answer.correct ? "Correto!" : "Resposta certa:"} {answer.correct_candidate.name} ({answer.correct_candidate.party})
                 </span>
-                <StatusTag note={correctCandidateObj?.status_note} />
+                <StatusTag note={answer.correct_candidate.status_note} />
               </p>
               <p className="text-xs opacity-90">
-                Esta proposta consta na <strong>página {currentQ.source.page}</strong> do plano de governo protocolado no TSE.
+                Esta proposta consta
+                {answer.page !== null && <> na <strong>página {answer.page}</strong></>} do plano de governo protocolado no TSE
+                {answer.section && <> (seção: {answer.section})</>}.
               </p>
+              <details className="mt-3 text-xs">
+                <summary className="cursor-pointer font-semibold">Ver trecho original</summary>
+                <p className="mt-2 whitespace-pre-line opacity-90">{answer.original_text}</p>
+              </details>
             </div>
 
             <button
