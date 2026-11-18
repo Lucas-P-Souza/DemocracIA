@@ -35,15 +35,24 @@ export const CompareView: React.FC<CompareViewProps> = ({ candidates }) => {
 
   useEffect(() => {
     if (!selectedThemeId) return;
+    let stale = false;
     setLoading(true);
     setErrorMessage(null);
     fetchComparison(selectedThemeId)
-      .then((data) => setComparisonData(data))
+      .then((data) => {
+        if (!stale) setComparisonData(data);
+      })
       .catch((err: unknown) => {
+        if (stale) return;
         setComparisonData(null);
         setErrorMessage(err instanceof Error ? err.message : null);
       })
-      .finally(() => setLoading(false));
+      .finally(() => {
+        if (!stale) setLoading(false);
+      });
+    return () => {
+      stale = true;
+    };
   }, [selectedThemeId]);
 
   const toggleCandidate = (slug: string) => {
