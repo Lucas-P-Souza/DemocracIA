@@ -236,33 +236,44 @@ def build_comparisons(
     shared_reranker = reranker or Reranker(settings.rerank_model, device="cuda", fp16=True)
 
     generated_files: dict[str, Path] = {}
-    try:
-        for theme in themes:
-            tid = theme["id"]
-            target_path = target_dir / f"{tid}.json"
-            candidates = (
-                [c for c in all_candidates if c["slug"] in cells[tid]]
-                if cells is not None
-                else all_candidates
-            )
-            build_key = _build_key(theme, model_name, candidates)
-            if not force and _is_current(target_path, fingerprint, build_key):
-                logger.info("Comparison for '%s' is up to date; skipping.", tid)
-                generated_files[tid] = target_path
-                continue
+    pending: list[tuple[dict[str, Any], list[dict[str, Any]], str]] = []
+    for theme in themes:
+        tid = theme["id"]
+        candidates = (
+            [c for c in all_candidates if c["slug"] in cells[tid]]
+            if cells is not None
+            else all_candidates
+        )
+        build_key = _build_key(theme, model_name, candidates)
+        if not force and _is_current(target_dir / f"{tid}.json", fingerprint, build_key):
+            logger.info("Comparison for '%s' is up to date; skipping.", tid)
+            generated_files[tid] = target_dir / f"{tid}.json"
+            continue
+        pending.append((theme, candidates, build_key))
 
+    try:
+        # Every pool is reranked before the first LLM call and the reranker is released, so
+        # the comparator model gets the whole GPU instead of being partly offloaded to CPU.
+        pools: dict[tuple[str, str], list[RetrievedChunk]] = {}
+        for theme, candidates, _ in pending:
             queries = retrieval_queries(theme)
             query_embeddings = [shared_embedder.encode_query(q).tolist() for q in queries]
-            theme_cells: dict[str, dict[str, Any]] = {}
             for cand in candidates:
                 ballot_name = cand.get("ballot_name") or cand.get("name") or cand["slug"]
-                pool = multi_query_search(
+                pools[(theme["id"], cand["slug"])] = multi_query_search(
                     queries,
                     query_embeddings,
                     rerank_query=theme_question(theme, ballot_name),
                     candidate=cand["slug"],
                     reranker=shared_reranker,
                 )
+        shared_reranker.unload()
+
+        for theme, candidates, build_key in pending:
+            tid = theme["id"]
+            theme_cells: dict[str, dict[str, Any]] = {}
+            for cand in candidates:
+                pool = pools[(tid, cand["slug"])]
                 extraction = extract_cell(
                     theme,
                     cand,
@@ -285,6 +296,7 @@ def build_comparisons(
                 "build_key": build_key,
                 "candidates": theme_cells,
             }
+            target_path = target_dir / f"{tid}.json"
             _write_atomically(target_path, payload)
             covered = sum(cell["covered"] for cell in theme_cells.values())
             logger.info(

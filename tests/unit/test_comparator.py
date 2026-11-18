@@ -149,11 +149,16 @@ class _ConstantEmbedder:
         return None
 
 
+class _UnusedReranker:
+    def unload(self) -> None:
+        return None
+
+
 def _build(client: FakeLLMClient, force: bool = False, **kwargs: Any) -> dict[str, Path]:
     return build_comparisons(
         client=client,
         embedder=_ConstantEmbedder(),  # type: ignore[arg-type]
-        reranker=object(),  # type: ignore[arg-type]
+        reranker=_UnusedReranker(),  # type: ignore[arg-type]
         force=force,
         **kwargs,
     )
@@ -405,7 +410,7 @@ def test_build_rejects_unknown_or_excluded_theme(comparator_env: _SearchSpy) -> 
 def test_build_uses_the_comparator_model_by_default(comparator_env: _SearchSpy) -> None:
     fake = FakeLLMClient(responses=[_lula_answer()])
     with patch("democracia.comparator.build.get_llm_client", return_value=fake) as factory:
-        build_comparisons(embedder=_ConstantEmbedder(), reranker=object())  # type: ignore[arg-type]
+        build_comparisons(embedder=_ConstantEmbedder(), reranker=_UnusedReranker())  # type: ignore[arg-type]
 
     factory.assert_called_once_with(component="comparator", model=settings.comparator_model)
 
