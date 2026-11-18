@@ -8,7 +8,7 @@ import unicodedata
 from collections import Counter
 from collections.abc import Sequence
 from functools import lru_cache
-from typing import Any
+from typing import Any, Literal
 
 from pydantic import ValidationError
 
@@ -33,6 +33,8 @@ from democracia.schemas import (
 from democracia.settings import settings
 
 logger = logging.getLogger(__name__)
+
+GenerationOutcome = Literal["statements", "no_base", "invalid", "timed_out"]
 
 
 def _normalize_token(text: str) -> str:
@@ -150,12 +152,88 @@ def _detect_mentioned_candidates(
     return [slug for slug in available_candidates if slug in matched_set]
 
 
-def _abstain_code(model_outcomes: Counter[str]) -> AbstainCode:
+def abstain_code_for(model_outcomes: Counter[str]) -> AbstainCode:
     if model_outcomes["statements"]:
         return "no_verified_statements"
     if model_outcomes["invalid"]:
         return "invalid_model_output"
     return "model_found_no_basis"
+
+
+def generate_structured_answer(
+    llm: LLMClient,
+    messages: list[dict[str, str]],
+    candidate: str,
+    deadline: float | None = None,
+) -> tuple[GenerationOutcome, GeneratedAnswer | None]:
+    """Ask the model for a `GeneratedAnswer`, re-asking once when the JSON does not parse.
+
+    The second request is skipped once `deadline` (a `time.monotonic()` value) has passed.
+    """
+    for attempt in range(2):
+        if attempt > 0 and _budget_spent(deadline):
+            return "timed_out", None
+        raw = llm.generate(messages, schema=GeneratedAnswer)
+        try:
+            parsed = GeneratedAnswer.model_validate_json(raw)
+        except (ValidationError, json.JSONDecodeError) as e:
+            logger.warning(
+                "Failed to parse GeneratedAnswer JSON on attempt %d for candidate '%s': %s",
+                attempt + 1,
+                candidate,
+                e,
+            )
+            continue
+        if parsed.no_base or not parsed.statements:
+            return "no_base", parsed
+        return "statements", parsed
+    return "invalid", None
+
+
+def apply_guardrails(
+    parsed: GeneratedAnswer,
+    chunks: list[RetrievedChunk],
+    candidate: str,
+    topic_anchor: str | list[str],
+    embedder: Any,
+    candidates_metadata: list[dict[str, Any]],
+    topic_drift_threshold: float | None = None,
+) -> tuple[list[Statement], Counter[DiscardReason]]:
+    """Keep generated statements that survive every post-generation check.
+
+    Checks run in order: literal citation, supported numbers, topic drift against
+    `topic_anchor` (skipped without an embedder), attribution to another candidate and
+    duplicates. Returns the kept statements and the count of discards per reason.
+    """
+    discard_reasons: Counter[DiscardReason] = Counter()
+    verified, unverified_count = verify_answer(parsed, chunks)
+    discard_reasons["unverified_citation"] += unverified_count
+    verified, unsupported_count = filter_unsupported_numbers(verified, chunks)
+    discard_reasons["unsupported_number"] += unsupported_count
+    if embedder is not None and verified:
+        verified, drift_count = filter_topic_drift(
+            verified, topic_anchor, embedder, min_similarity=topic_drift_threshold
+        )
+        discard_reasons["topic_drift"] += drift_count
+
+    unique_verified: list[Statement] = []
+    seen_keys: set[str] = set()
+    for statement in verified:
+        if not statement.candidate:
+            statement.candidate = candidate
+        if candidates_metadata and _is_cross_candidate_attribution(
+            statement.text, candidate, candidates_metadata
+        ):
+            discard_reasons["cross_attribution"] += 1
+            continue
+        statement.text = _clean_statement_text(statement.text)
+        key = _statement_dedup_key(statement.text)
+        if key in seen_keys:
+            discard_reasons["duplicate"] += 1
+            continue
+        seen_keys.add(key)
+        unique_verified.append(statement)
+    return unique_verified, discard_reasons
 
 
 def answer(
@@ -243,60 +321,18 @@ def answer(
             history=history,
         )
 
-        parsed: GeneratedAnswer | None = None
-        timed_out = False
-        for attempt in range(2):
-            if attempt > 0 and _budget_spent(deadline):
-                timed_out = True
-                break
-            raw = llm.generate(messages, schema=GeneratedAnswer)
-            try:
-                parsed = GeneratedAnswer.model_validate_json(raw)
-                break
-            except (ValidationError, json.JSONDecodeError) as e:
-                logger.warning(
-                    "Failed to parse GeneratedAnswer JSON on attempt %d for candidate '%s': %s",
-                    attempt + 1,
-                    cand,
-                    e,
-                )
-
-        if timed_out:
+        outcome, parsed = generate_structured_answer(llm, messages, cand, deadline)
+        if outcome == "timed_out":
             skipped.append(cand)
             continue
-        if parsed is None:
-            model_outcomes["invalid"] += 1
+        model_outcomes[outcome] += 1
+        if outcome != "statements" or parsed is None:
             continue
-        if parsed.no_base or not parsed.statements:
-            model_outcomes["no_base"] += 1
-            continue
-        model_outcomes["statements"] += 1
 
-        verified, unverified_count = verify_answer(parsed, chunks)
-        discard_reasons["unverified_citation"] += unverified_count
-        verified, unsupported_count = filter_unsupported_numbers(verified, chunks)
-        discard_reasons["unsupported_number"] += unsupported_count
-        if embedder is not None and verified:
-            verified, drift_count = filter_topic_drift(verified, question, embedder)
-            discard_reasons["topic_drift"] += drift_count
-
-        unique_verified: list[Statement] = []
-        seen_cand_keys: set[str] = set()
-        for v in verified:
-            if not v.candidate:
-                v.candidate = cand
-            if cand_metadata_list and _is_cross_candidate_attribution(
-                v.text, cand, cand_metadata_list
-            ):
-                discard_reasons["cross_attribution"] += 1
-                continue
-            v.text = _clean_statement_text(v.text)
-            key = _statement_dedup_key(v.text)
-            if key in seen_cand_keys:
-                discard_reasons["duplicate"] += 1
-                continue
-            seen_cand_keys.add(key)
-            unique_verified.append(v)
+        unique_verified, cand_discards = apply_guardrails(
+            parsed, chunks, cand, question, embedder, cand_metadata_list
+        )
+        discard_reasons.update(cand_discards)
 
         if unique_verified:
             all_verified.extend(unique_verified)
@@ -318,7 +354,7 @@ def answer(
                 "As informações encontradas nos planos não foram suficientes "
                 "para sustentar afirmações verificáveis com citações literais."
             )
-            code = _abstain_code(model_outcomes)
+            code = abstain_code_for(model_outcomes)
         return Answer(
             question=question,
             abstain=True,
