@@ -2,648 +2,278 @@
   "theme": "social_assistance_poverty",
   "theme_name": "Assistência Social e Combate à Pobreza",
   "description": "Programas de transferência de renda, combate à fome, erradicação da pobreza e proteção a famílias em vulnerabilidade social.",
-  "generated_at": "2026-11-05T02:54:12.076995",
+  "generated_at": "2026-11-18T00:26:37",
   "model": "qwen2.5:7b-instruct",
-  "prompt_version": "1.0.0",
+  "prompt_version": "1.4.0",
+  "gate_threshold": 0.077,
+  "index_fingerprint": "ea37da457b96",
+  "build_key": "a59ae226a185",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
       "party": "PT",
-      "covered": true,
-      "statements": [
-        {
-          "text": "O candidato propõe fortalecer o SUAS (Sistema Único de Assistência Social) como política estratégica do desenvolvimento social brasileiro, assegurando seu fortalecimento institucional, a valorização do controle social, o aprimoramento da governança interfederativa e sua sustentabilidade como política permanente de Estado.",
-          "citations": [
-            {
-              "chunk_id": "444efe950bb9a08d_30",
-              "literal_excerpt": "o governo Lula instituiu a Política Nacional de Cuidados, que reconhece o cuidado como um direito universal (a receber cuidados, a cuidar e ao autocuidado), a ser garantido pelo Estado, por meio da corresponsabilização social e entre homens e mulheres pela sua provisão."
-            }
-          ]
-        },
-        {
-          "text": "O candidato planeja avançar ainda mais no fortalecimento da Proteção Social Básica e da Proteção Social Especial de média e alta complexidade, com mais recursos para atendimento às populações e expansão da rede de atendimento.",
-          "citations": [
-            {
-              "chunk_id": "444efe950bb9a08d_30",
-              "literal_excerpt": "No próximo mandato, avançaremos ainda mais no fortalecimento da Proteção Social Básica e da Proteção Social Especial de média e alta complexidade, seja com mais recursos para atendimento às populações, seja por meio da expansão e modernização da rede de atendimento."
-            }
-          ]
-        },
-        {
-          "text": "O candidato visa consolidar uma agenda nacional de proteção social para povos e comunidades tradicionais e integrar o SUAS à agenda de enfrentamento das mudanças climáticas e dos desastres, ampliando a capacidade de proteção do Estado.",
-          "citations": [
-            {
-              "chunk_id": "444efe950bb9a08d_30",
-              "literal_excerpt": "Buscaremos também consolidar uma agenda nacional de proteção social para povos e comunidades tradicionais e integrar o SUAS à agenda de enfrentamento das mudanças climáticas e dos desastres, para ampliar a capacidade de o Estado proteger famílias atingidas por eventos extremos."
-            }
-          ]
-        },
-        {
-          "text": "O candidato planeja implementar a Política Nacional de Cuidados, reconhecendo o cuidado como um direito universal e instituindo ações para fortalecimento e escala da política.",
-          "citations": [
-            {
-              "chunk_id": "444efe950bb9a08d_30",
-              "literal_excerpt": "Começamos a implementar as ações no âmbito desta política, que, no novo mandato, serão fortalecidas, e ganharão escala e sustentabilidade."
-            }
-          ]
-        },
-        {
-          "text": "O candidato apóia a criação de espaços de acolhida, como as Cuidotecas, para liberar o tempo das mulheres responsáveis pelo cuidado das crianças, e fomenta a construção de infraestruturas que ampliam os cuidados indiretos e comunitários.",
-          "citations": [
-            {
-              "chunk_id": "444efe950bb9a08d_30",
-              "literal_excerpt": "Apoiaremos as Cuidotecas, espaços de acolhida de crianças de 3 a 12 anos, que liberam o tempo das mulheres responsáveis pelo cuidado das crianças. Fomentaremos a construção de infraestruturas que ampliam os cuidados indiretos e comunitários, como as lavanderias públicas, as cozinhas solidárias e os restaurantes populares."
-            }
-          ]
-        },
-        {
-          "text": "O candidato planeja instituir um programa de capacitação de cuidadores com currículos inclusivos, visando atender à potencial expansão da demanda por estes trabalhadores.",
-          "citations": [
-            {
-              "chunk_id": "444efe950bb9a08d_30",
-              "literal_excerpt": "Vamos instituir um programa visando a capacitação de cuidadores com currículos inclusivos, para fazer frente à potencialmente forte expansão da demanda por estes trabalhadores."
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "f0eb4ef388cfa26d_30",
-          "page": 18,
-          "section": "Índice > **Gestão e Modernização do Estado** > **2. Combater as desigualdades**",
-          "text": "O combate às desigualdades requer justiça tributária, fortalecimento do Estado de bem-estar social, valorização do salário-mínimo, inclusão produtiva, educação, saúde, programas eficientes de transferência de renda. Por isso, devemos manter, aperfeiçoar e ampliar as políticas de proteção social para quem mais necessita.\n\n**18**\n\nEsse processo exige políticas públicas transversais e intersetoriais que enfrentem suas causas estruturais. Desde 2023, avançamos muito na reconstrução e criação de políticas para combater as desigualdades. Recriamos e expandimos o Bolsa Família. Reinstituímos a política de valorização do salário-mínimo, que assegurou ganhos reais para trabalhadores, aposentados e beneficiários do BPC. Reorganizamos o Estado para que segmentos historicamente excluídos voltassem a ter canais de interlocução. Voltamos a assegurar aos povos e comunidades tradicionais – indígenas, quilombolas e ribeirinhos – seus direitos, inclusive em relação a seus territórios. Reorganizamos as redes de proteção para enfrentar a violência contra as mulheres e de fomento à autonomia das mulheres. Aprovamos a reforma tributária do consumo e isentamos de imposto de renda todos os que ganham até R$ 5.000, compromisso assumido na campanha de 2022, marcos do início do processo de redução da regressividade do sistema tributário brasileiro."
-        },
-        {
-          "chunk_id": "a3e6b19a9025c012_23",
-          "page": 18,
-          "section": "Índice > **Gestão e Modernização do Estado** > **2. Combater as desigualdades**",
-          "text": "O combate às desigualdades requer justiça tributária, fortalecimento do Estado de bem-estar social, valorização do salário-mínimo, inclusão produtiva, educação, saúde, programas eficientes de transferência de renda. Por isso, devemos manter, aperfeiçoar e ampliar as políticas de proteção social para quem mais necessita.\n\n**18**\n\nEsse processo exige políticas públicas transversais e intersetoriais que enfrentem suas causas estruturais. Desde 2023, avançamos muito na reconstrução e criação de políticas para combater as desigualdades. Recriamos e expandimos o Bolsa Família. Reinstituímos a política de valorização do salário-mínimo, que assegurou ganhos reais para trabalhadores, aposentados e beneficiários do BPC. Reorganizamos o Estado para que segmentos historicamente excluídos voltassem a ter canais de interlocução. Voltamos a assegurar aos povos e comunidades tradicionais – indígenas, quilombolas e ribeirinhos – seus direitos, inclusive em relação a seus territórios. Reorganizamos as redes de proteção para enfrentar a violência contra as mulheres e de fomento à autonomia das mulheres. Aprovamos a reforma tributária do consumo e isentamos de imposto de renda todos os que ganham até R$ 5.000, compromisso assumido na campanha de 2022, marcos do início do processo de redução da regressividade do sistema tributário brasileiro.\n\nOs indicadores mostram que avançamos. O índice de Gini, que mede o grau de desigualdade de renda, chegou ao menor patamar histórico. O Brasil alcançou, pela primeira vez na história, o nível de muito alto desenvolvimento humano, segundo o PNUD, e saímos do Mapa da Fome, segundo a FAO. Fizemos muito, mas há muito ainda a fazer para alcançarmos um Brasil mais igualitário.\n\nManteremos o combate ao racismo no centro de nossa estratégia de desenvolvimento, pois não é possível compreender nem superar as desigualdades brasileiras sem enfrentar a questão racial como dimensão estruturante da sociedade."
-        },
-        {
-          "chunk_id": "9784058ef015f99a_70",
-          "page": 58,
-          "section": "Índice > **Micro, pequenas e médias empresas** > **9. Segurança alimentar e produção agrícola**",
-          "text": "O Brasil saiu do Mapa da Fome – cumprimos um dos mais importantes compromissos políticos assumidos na eleição de 2022. Temos, hoje, o menor percentual de pessoas em insegurança alimentar severa da história. Estas conquistas devem-se às políticas de garantia de renda e elevação do poder de compra das famílias, como o Bolsa Família e a política de valorização do saláriomínimo; às medidas para ampliar o acesso à alimentação, como a recuperação do valor do repasse para a alimentação escolar e a retomada do PAA-Programa de Aquisição de Alimentos da agricultura familiar; ao fomento à produção de alimentos e a retomada dos estoques reguladores, fundamentais para reduzir a inflação de alimentos. E foram obtidas com a participação da sociedade civil e dos movimentos sociais, uma vez que restauramos a governança e as instâncias de participação que haviam sido abolidas ou fragilizadas no mandato anterior. Para o próximo mandato, vamos continuar fortalecendo as instâncias de participação e governança na área da segurança alimentar e da produção de alimentos.\n\nEstes resultados habilitaram o Brasil a retomar seu papel de liderança internacional no tema do enfrentamento à fome. Propusemos e estamos à frente da Aliança Global contra a Fome e a Pobreza. Voltamos a atuar na cooperação técnica SulSul para fortalecer os sistemas de segurança alimentar na África e na América Latina. Daremos seguimento a estas iniciativas no âmbito internacional e, internamente, vamos avançar ainda mais na garantia de alimentação saudável\n\n**58**\n\npara nossa população. Já ampliamos para 45% o percentual da alimentação escolar a ser comprada da agricultura familiar. E elevamos para 80% a parcela da alimentação escolar composta por alimentos in natura ou minimamente processados. No próximo mandato, continuaremos apoiando estados e municípios para cumprirem estes percentuais, inclusive por meio de soluções tecnológicas, como a plataforma Contrata+Brasil. Vamos também manter regras de publicidade que evitem a indução do consumo de produtos nocivos à saúde. Ao regulamentar a reforma tributária, vamos, por meio do Imposto Seletivo, desestimular produtos nocivos à saúde."
-        },
-        {
-          "chunk_id": "1609162bfe315138_10",
-          "page": 6,
-          "section": "Índice > **COMPROMISSO COM O PROJETO DE NAÇÃO**",
-          "text": "O povo brasileiro sonha e almeja um futuro melhor. A esperança é o que nos move. Sem sonhos, criatividade, desejo de transformação, fé, esperança e trabalho, nada acontece. É com essa força coletiva que o Brasil pode seguir transformando realidades.\n\nTodas as vezes que estivemos à frente do Executivo Federal, governamos para todas as pessoas, sobretudo, para quem mais precisa, comprometidos com aqueles e aquelas cujos sonhos parecem mais distantes e cujas necessidades ainda não foram plenamente atendidas. Nosso compromisso histórico é construir um Brasil como potência criativa, sustentável, democrática e soberana, com menos desigualdades.\n\nQueremos continuar trabalhando para fortalecer uma democracia real e efetiva, capaz de assegurar que todos os brasileiros participem dos benefícios do crescimento econômico e dos frutos do progresso social. Isso exige políticas públicas orientadas pela inclusão, pela equidade, pela solidariedade e pelo interesse público.\n\nO Brasil proposto por este programa de governo não é uma utopia distante nem uma promessa vaga. É a continuidade de um projeto concreto de ampliação de direitos, reconstrução do Estado, aprofundamento da democracia e transformação estrutural do país. Todos os compromissos aqui assumidos são factíveis, necessários e possíveis, e têm como base as conquistas e entregas do atual mandato.\n\nVamos continuar fazendo as escolhas políticas necessárias à construção de um país em que o trabalho seja valorizado, os serviços públicos sejam continuamente aprimorados, a democracia seja praticada e não apenas declarada, e a soberania nacional seja efetivamente exercida.\n\n**6**\n\nRepresentamos um governo que age, executa, aprende e aperfeiçoa rumos, mantendo o foco no que realmente importa: o bem-estar dos brasileiros e brasileiras, a centralidade do interesse público e a construção de um modelo eficaz de governança democrática.\n\nO Brasil já demonstrou, em vários momentos de sua história, que é capaz de realizar transformações essenciais quando reúne liderança política, capacidade institucional e energia social. Foi assim na construção do maior sistema universal público de saúde, o SUS, no combate à fome e à pobreza, na liderança em energias renováveis e na produção de alimentos."
-        },
-        {
-          "chunk_id": "444efe950bb9a08d_30",
-          "page": 25,
-          "section": "Índice > **Gestão e Modernização do Estado** > **2. Combater as desigualdades**",
-          "text": "Desde o início do atual mandato, vimos trabalhando para consolidar o SUAS como política estratégica do desenvolvimento social brasileiro, assegurando seu fortalecimento institucional, a valorização do controle social, o aprimoramento da governança interfederativa e sua sustentabilidade como política permanente de Estado. No próximo mandato, avançaremos ainda mais no fortalecimento da Proteção Social Básica e da Proteção Social Especial de média e alta complexidade, seja com mais recursos para atendimento às populações, seja por meio da expansão e modernização da rede de atendimento. Buscaremos também consolidar uma agenda nacional de proteção social para povos e comunidades tradicionais e integrar o SUAS à agenda de enfrentamento das mudanças climáticas e dos desastres, para amplificar a capacidade de o Estado proteger famílias atingidas por eventos extremos.\n\nA estratégia dos cuidados é a nova fronteira de um Estado de Bem-estar Social para enfrentar as desigualdades e orientar o desenvolvimento. Os investimentos em cuidados são fundamentais para responder aos desafios do envelhecimento da população, às transformações do mundo do trabalho e às necessidades das famílias. Por isso, o governo Lula instituiu a Política Nacional de Cuidados, que\n\n**25**\n\nreconhece o cuidado como um direito universal (a receber cuidados, a cuidar e ao autocuidado), a ser garantido pelo Estado, por meio da corresponsabilização social e entre homens e mulheres pela sua provisão.\n\nComeçamos a implementar as ações no âmbito desta política, que, no novo mandato, serão fortalecidas, e ganharão escala e sustentabilidade. Apoiaremos as Cuidotecas, espaços de acolhida de crianças de 3 a 12 anos, que liberam o tempo das mulheres responsáveis pelo cuidado das crianças. Fomentaremos a construção de infraestruturas que ampliam os cuidados indiretos e comunitários, como as lavanderias públicas, as cozinhas solidárias e os restaurantes populares. Vamos instituir um programa visando a capacitação de cuidadores com currículos inclusivos, para fazer frente à potencialmente forte expansão da demanda por estes trabalhadores."
-        },
-        {
-          "chunk_id": "112c1092dc0bcbf3_12",
-          "page": 7,
-          "section": "Índice > **COMPROMISSO COM O PROJETO DE NAÇÃO**",
-          "text": "Representamos um governo que age, executa, aprende e aperfeiçoa rumos, mantendo o foco no que realmente importa: o bem-estar dos brasileiros e brasileiras, a centralidade do interesse público e a construção de um modelo eficaz de governança democrática.\n\nO Brasil já demonstrou, em vários momentos de sua história, que é capaz de realizar transformações essenciais quando reúne liderança política, capacidade institucional e energia social. Foi assim na construção do maior sistema universal público de saúde, o SUS, no combate à fome e à pobreza, na liderança em energias renováveis e na produção de alimentos.\n\nEste programa aposta nessa força. Aposta que uma criança nascida em qualquer região, de qualquer origem, terá mais oportunidades do que as gerações anteriores. Não porque o futuro esteja garantido, mas porque políticas públicas sérias, bem planejadas, participativas e voltadas para quem mais precisa são capazes de mudar a vida das pessoas.\n\nSomos o verdadeiro novo porque enfrentamos o velho sistema que mantém o Brasil no atraso, na desigualdade e na dependência. Queremos continuar perseguindo esses objetivos, o que exige enfrentar as forças políticas do passado, que atuam para conservar privilégios e não democratizar o uso adequado dos recursos públicos, com transparência e foco nas grandes questões nacionais.\n\nNossa tarefa é derrotar o projeto liberal-conservador para seguir construindo um Brasil popular, democrático, soberano e justo. O Brasil que sonhamos e que seja partilhado por todos e todas."
-        }
-      ]
+      "covered": false,
+      "status": "model_found_no_basis",
+      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
+      "statements": [],
+      "sources": [],
+      "discard_reasons": {}
     },
     "flavio-bolsonaro": {
       "candidate_name": "Flávio Bolsonaro",
       "party": "PL",
-      "covered": true,
-      "statements": [
-        {
-          "text": "O candidato Flávio Bolsonaro propõe manter os programas sociais existentes, com aperfeiçoamento da gestão, correção de distorções e combate às fraudes.",
-          "citations": [
-            {
-              "chunk_id": "362522b32ae94847_93",
-              "literal_excerpt": "vamos **manter os programas sociais existentes** , com aperfeiçoamento da gestão, correção de distorções e combate às fraudes."
-            },
-            {
-              "chunk_id": "e7bc56ee9d0590ac",
-              "literal_excerpt": "vamos **manter os programas sociais existentes** , com aperfeiçoamento da gestão, correção de distorções e combate às fraudes."
-            }
-          ]
-        },
-        {
-          "text": "O candidato destaca que o programa social é o começo da caminhada, não o fim, e que o foco é a superação da armadilha da pobreza, não a sua administração.",
-          "citations": [
-            {
-              "chunk_id": "362522b32ae94847_93",
-              "literal_excerpt": "_o programa social é o começo da caminhada, não o fim_"
-            },
-            {
-              "chunk_id": "89e0a02248bf72a9_94",
-              "literal_excerpt": "Nosso foco é a **superação da armadilha da pobreza, não a sua administração** ."
-            }
-          ]
-        },
-        {
-          "text": "O candidato propõe priorizar o beneficiário de programa social em todas as ações do Estado voltadas ao trabalho, incluindo programas de primeiro emprego, qualificação profissional e intermediação de mão de obra.",
-          "citations": [
-            {
-              "chunk_id": "367f099fe76c9e18",
-              "literal_excerpt": "o **beneficiário de programa social terá prioridade em todas as ações do Estado voltadas ao trabalho** : prioridade nos programas de primeiro emprego, nas ações de qualificação profissional e na intermediação de mão de obra."
-            }
-          ]
-        },
-        {
-          "text": "O candidato garante o retorno imediato e sem fila ao benefício após o seguro-desemprego, mantidas as condições de elegibilidade.",
-          "citations": [
-            {
-              "chunk_id": "367f099fe76c9e18",
-              "literal_excerpt": "garantiremos o **retorno imediato e sem fila ao benefício após o seguro-desemprego** , mantidas as condições de elegibilidade, para que ninguém tenha medo de tentar um emprego e acabar desamparado se não der certo."
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "9abebe2cf89b1efb_33",
-          "page": 9,
-          "section": "**APRESENTAÇÃO** > **Nossos valores**",
-          "text": "Nossa forma de governar permanece fiel a valores que consideramos inegociáveis e que sustentam a sociedade brasileira: o respeito à liberdade, à família, à vida desde a concepção, à propriedade privada, à democracia, à liberdade de expressão e à liberdade religiosa.\n\nO papel do Estado não é tornar as pessoas dependentes do governo, mas criar as condições para que as famílias conquistem autonomia, prosperidade e liberdade. Manteremos e aperfeiçoaremos os programas sociais, porque nenhum brasileiro pode ficar para trás, mas a proteção não é o fim da linha: é o começo de uma trilha que leva à qualificação, ao trabalho, ao crédito e ao patrimônio. Apenas administrar carências é comodismo. Nossa missão é apoiar cada brasileiro na construção do próprio futuro, e acompanhar cada família em todas as etapas da vida, inclusive no cuidado com quem envelhece.\n\nEssa forma de governar já demonstrou sua capacidade de produzir resultados concretos. Foi com esses princípios que o governo do Presidente Jair Bolsonaro enfrentou um dos períodos mais desafiadores da história recente, preservando a responsabilidade fiscal, fortalecendo a proteção às famílias mais vulneráveis, realizando reformas estruturantes e modernizando o Estado, mesmo diante da pandemia e dos impactos da guerra no cenário internacional."
-        },
-        {
-          "chunk_id": "367f099fe76c9e18",
-          "page": 43,
-          "section": "**BRASIL QUE PROSPERA** > **Da proteção à autonomia**",
-          "text": "Por isso, o **beneficiário de programa social terá prioridade em todas as ações do Estado voltadas ao trabalho** : prioridade nos programas de primeiro emprego, nas ações de qualificação profissional e na intermediação de mão de obra. Criaremos uma **trilha de qualificação e intermediação** desenhada especialmente para quem recebe o benefício, para que a saída não seja um salto no escuro, mas um caminho com apoio em cada passo. E garantiremos\n\no **retorno imediato e sem fila ao benefício após o seguro-desemprego** , mantidas as condições de elegibilidade, para que ninguém tenha medo de tentar um emprego e acabar desamparado se não der certo.\n\nNosso foco é a **superação da armadilha da pobreza, não a sua administração** . Toda política deste governo será desenhada com uma pergunta em mente: isso ajuda a pessoa a depender menos do Estado amanhã do que ela depende hoje? Porque o objetivo de um bom governo não é ter mais gente na fila do auxílio. É ter cada vez mais brasileiros que conquistaram a própria autonomia e não precisam mais dele."
-        },
-        {
-          "chunk_id": "362522b32ae94847_93",
-          "page": 42,
-          "section": "**BRASIL QUE PROSPERA** > **Da proteção à autonomia**",
-          "text": "_o programa social é o começo da caminhada, não o fim_\n\nExiste uma mentira que a esquerda repete há vinte anos: a de que só ela cuida dos pobres. Os números dizem o contrário. Em 2020, no auge da maior pandemia em cem anos, a extrema pobreza no Brasil caiu para a menor marca da história — apenas 1,95% da população, graças ao Auxílio Emergencial. Não foi discurso: foi a proteção chegando a quem mais precisava, no pior momento possível. E não paramos aí: criamos o Auxílio Brasil, que triplicou o valor pago às famílias. \" _Nenhum brasileiro fica para trás\"_ não é uma frase de campanha para nós; é o que já fizemos quando o mundo desabou.\n\nPor isso, o compromisso é claro e vem em primeiro lugar: vamos **manter os programas sociais existentes** , com aperfeiçoamento da gestão, correção de distorções e combate às fraudes. Quem depende hoje da ajuda do Estado para pôr comida na mesa não vai ter essa ajuda tirada. Ponto.\n\nMas manter não basta, e é aqui que nos separamos da esquerda. Para eles, o programa social é destino: quanto mais gente dependente, melhor, porque dependência vira voto. Para nós, o programa social é ponto de partida. Ele é a rede que segura a queda e, ao mesmo tempo, o primeiro degrau de uma escada que precisa levar a algum lugar.\n\nPor isso, o **beneficiário de programa social terá prioridade em todas as ações do Estado voltadas ao trabalho** : prioridade nos programas de primeiro emprego, nas ações de qualificação profissional e na intermediação de mão de obra. Criaremos uma **trilha de qualificação e intermediação** desenhada especialmente para quem recebe o benefício, para que a saída não seja um salto no escuro, mas um caminho com apoio em cada passo. E garantiremos\n\no **retorno imediato e sem fila ao benefício após o seguro-desemprego** , mantidas as condições de elegibilidade, para que ninguém tenha medo de tentar um emprego e acabar desamparado se não der certo."
-        },
-        {
-          "chunk_id": "e7bc56ee9d0590ac",
-          "page": 42,
-          "section": "**BRASIL QUE PROSPERA** > **Da proteção à autonomia**",
-          "text": "_o programa social é o começo da caminhada, não o fim_\n\nExiste uma mentira que a esquerda repete há vinte anos: a de que só ela cuida dos pobres. Os números dizem o contrário. Em 2020, no auge da maior pandemia em cem anos, a extrema pobreza no Brasil caiu para a menor marca da história — apenas 1,95% da população, graças ao Auxílio Emergencial. Não foi discurso: foi a proteção chegando a quem mais precisava, no pior momento possível. E não paramos aí: criamos o Auxílio Brasil, que triplicou o valor pago às famílias. \" _Nenhum brasileiro fica para trás\"_ não é uma frase de campanha para nós; é o que já fizemos quando o mundo desabou.\n\nPor isso, o compromisso é claro e vem em primeiro lugar: vamos **manter os programas sociais existentes** , com aperfeiçoamento da gestão, correção de distorções e combate às fraudes. Quem depende hoje da ajuda do Estado para pôr comida na mesa não vai ter essa ajuda tirada. Ponto.\n\nMas manter não basta, e é aqui que nos separamos da esquerda. Para eles, o programa social é destino: quanto mais gente dependente, melhor, porque dependência vira voto. Para nós, o programa social é ponto de partida. Ele é a rede que segura a queda e, ao mesmo tempo, o primeiro degrau de uma escada que precisa levar a algum lugar."
-        },
-        {
-          "chunk_id": "89e0a02248bf72a9_94",
-          "page": 43,
-          "section": "**BRASIL QUE PROSPERA** > **Da proteção à autonomia**",
-          "text": "Nosso foco é a **superação da armadilha da pobreza, não a sua administração** . Toda política deste governo será desenhada com uma pergunta em mente: isso ajuda a pessoa a depender menos do Estado amanhã do que ela depende hoje? Porque o objetivo de um bom governo não é ter mais gente na fila do auxílio. É ter cada vez mais brasileiros que conquistaram a própria autonomia e não precisam mais dele."
-        },
-        {
-          "chunk_id": "440ae06ce1de161a",
-          "page": 33,
-          "section": "**BRASIL MAIS BARATO** > **Crédito que não afunda a família**",
-          "text": "Vamos também atacar o que empurra a família para a dívida. As apostas online consomem o dinheiro do mês antes mesmo de ele chegar em casa, corroendo a renda da população mais vulnerável. Vamos **proibir o uso dos recursos dos programas sociais para apostas** , porque dinheiro destinado a pôr comida na mesa não pode escoar para a casa de apostas, e promover **campanhas educativas e de conscientização** sobre os riscos do endividamento com jogos. E vamos ampliar a **orientação financeira, pela rede da CAIXA** , para que o brasileiro aprenda a sair do vermelho, organizar o orçamento e começar a poupar.\n\nO objetivo é simples e concreto: que o dinheiro que hoje escapa da família volte para dentro de casa.\n\nMenos imposto no preço, conta de luz mais simples, comida mais estável e juros menores somam uma coisa só: **o mesmo salário comprando mais** . Para o aposentado, que vive de renda fixa e é o primeiro a sentir a alta de preços, isso é a diferença entre chegar ao fim do mês com o remédio comprado ou ter de escolher entre o remédio e o mercado.\n\nNada disso é abstração de economista. Poder de compra são as famílias que conseguem comprar o material escolar do filho. São os lares que põem carne no prato na todos os dias, e não só no domingo. É a família que, pela primeira vez em muito tempo, termina o mês com algum dinheiro sobrando — e é dali que começa a casa própria, o negócio próprio e o futuro que este Plano promete."
-        }
-      ]
+      "covered": false,
+      "status": "model_found_no_basis",
+      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
+      "statements": [],
+      "sources": [],
+      "discard_reasons": {}
     },
     "zema": {
       "candidate_name": "Romeu Zema",
       "party": "NOVO",
       "covered": true,
+      "status": "covered",
+      "status_message": null,
       "statements": [
         {
-          "text": "O candidato propõe criar o programa Casas da Cidadania, que visa reestruturar os esforços do governo na superação da pobreza, oferecendo a cada família em situação de vulnerabilidade um programa de apoio baseado em um Plano de Desenvolvimento Social familiar. Este programa inclui ações de capacitação, inclusão no mercado de trabalho, incremento de renda, acesso à moradia e acesso a outros serviços e programas sociais, tudo baseado em diagnósticos individualizados que considerem as competências, interesses e trajetórias de cada pessoa.",
+          "candidate": "zema",
+          "text": "Romeu Zema propõe unificar os critérios de pobreza no Brasil.",
           "citations": [
             {
-              "chunk_id": "f835a5fd3236d15a",
-              "literal_excerpt": "Reestruturar os esforços do governo na superação da pobreza, oferecendo a cada família em situação de vulnerabilidade um programa de apoio baseado em um Plano de Desenvolvimento Social familiar integrando ações de capacitação, inclusão no mercado de trabalho, incremento de renda, acesso à moradia e acesso a outros serviços e programas sociais a partir de diagnósticos individualizados que considerem as competências, interesses e trajetórias de cada pessoa."
+              "chunk_id": "f96e54885d178e90",
+              "literal_excerpt": "Unificar os critérios de pobreza no Brasil"
             }
           ]
         },
         {
-          "text": "O candidato também propõe unificar os critérios de pobreza no Brasil adotados nas políticas públicas de assistência social, definindo com clareza quem é o público-alvo dos programas sociais e garantindo que os esforços do Estado sejam voltados para retirar essas pessoas da pobreza de forma definitiva.",
+          "candidate": "zema",
+          "text": "Romeu Zema propõe concentrar recursos de transferências de renda no Bolsa Família.",
           "citations": [
             {
-              "chunk_id": "f586f848707e9d84_231",
-              "literal_excerpt": "Unificar os critérios de pobreza no Brasil adotados nas políticas públicas de assistência social, definindo com clareza quem é o público-alvo dos programas sociais e garantindo que os esforços do Estado sejam voltados para retirar essas pessoas da pobreza de forma definitiva."
+              "chunk_id": "f96e54885d178e90",
+              "literal_excerpt": "Concentrar recursos de transferências de renda no Bolsa Família"
             }
           ]
         },
         {
-          "text": "Além disso, o candidato pretende unificar programas de transferência de renda e aumentar a qualidade do CadÚnico, integrando fontes alternativas de informação para evitar fraudes e duplicidade de benefícios, de modo que os esforços do governo sejam voltados para tirar as pessoas da pobreza de forma definitiva.",
+          "candidate": "zema",
+          "text": "Romeu Zema propõe criar o programa Casas da Cidadania para oferecer apoio social a famílias em situação de vulnerabilidade.",
           "citations": [
             {
-              "chunk_id": "9eeb29608ca3f5db_42",
-              "literal_excerpt": "Unificar programas de transferência de renda e aumentar a qualidade do CadÚnico, integrando fontes alternativas de informação para evitar fraudes e duplicidade de benefícios, de modo que os esforços do governo sejam voltados para tirar as pessoas da pobreza de forma definitiva."
-            },
-            {
-              "chunk_id": "9eeb29608ca3f5db",
-              "literal_excerpt": "Unificar programas de transferência de renda e aumentar a qualidade do CadÚnico, integrando fontes alternativas de informação para evitar fraudes e duplicidade de benefícios, de modo que os esforços do governo sejam voltados para tirar as pessoas da pobreza de forma definitiva."
+              "chunk_id": "ce5926460fdf60d3",
+              "literal_excerpt": "Criar o programa Casas da Cidadania"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "f835a5fd3236d15a_228",
+          "chunk_id": "f96e54885d178e90",
           "page": 63,
-          "section": "**_ROMEU ZEMA_** > COMBATER AS INTERFERÊNCIAS EXCESSIVAS SOBRE O SETOR DA SAÚDE > DESENVOLVIMENTO SOCIAL > OFERECER UMA PORTA DE SAÍDA PARA OS PROGRAMAS SOCIAIS POR MEIO DO TRABALHO > **Criar o programa Casas da Cidadania:**",
-          "text": "Reestruturar os esforços do governo na superação da pobreza, oferecendo a cada família em situação de vulnerabilidade um programa de apoio baseado em um Plano de Desenvolvimento Social familiar integrando ações de capacitação, inclusão no mercado de trabalho, incremento de renda, acesso à moradia e acesso a outros serviços e programas sociais a partir de diagnósticos individualizados que considerem as competências, interesses e trajetórias de cada pessoa."
+          "end_page": 63,
+          "section": "**_ROMEU ZEMA_** > DESENVOLVIMENTO SOCIAL > **Criar o programa Casas da Cidadania:** > COMBATER FRAUDES E MELHORAR O FUNCIONAMENTO DOS PROGRAMAS SOCIAIS",
+          "text": "COMBATER FRAUDES E MELHORAR O FUNCIONAMENTO DOS PROGRAMAS SOCIAIS\n**Unificar os critérios de pobreza no Brasil:**\n\nUnificar os critérios de pobreza no Brasil adotados nas políticas públicas de assistência social, definindo com clareza quem é o público-alvo dos programas sociais e garantindo que os esforços do Estado sejam voltados para retirar essas pessoas da pobreza de forma definitiva.\n\n**Concentrar recursos de transferências de renda no Bolsa Família:**\n\nUnificar os programas federais que atendem os mesmos públicos no Bolsa Família, aprimorando a focalização do gasto nas famílias que mais precisam e reduzindo fraudes e custos administrativos desnecessários."
         },
         {
-          "chunk_id": "f835a5fd3236d15a",
+          "chunk_id": "ce5926460fdf60d3",
           "page": 63,
-          "section": "**_ROMEU ZEMA_** > COMBATER AS INTERFERÊNCIAS EXCESSIVAS SOBRE O SETOR DA SAÚDE > DESENVOLVIMENTO SOCIAL > OFERECER UMA PORTA DE SAÍDA PARA OS PROGRAMAS SOCIAIS POR MEIO DO TRABALHO > **Criar o programa Casas da Cidadania:**",
-          "text": "Reestruturar os esforços do governo na superação da pobreza, oferecendo a cada família em situação de vulnerabilidade um programa de apoio baseado em um Plano de Desenvolvimento Social familiar integrando ações de capacitação, inclusão no mercado de trabalho, incremento de renda, acesso à moradia e acesso a outros serviços e programas sociais a partir de diagnósticos individualizados que considerem as competências, interesses e trajetórias de cada pessoa."
-        },
-        {
-          "chunk_id": "cff6c8a3f5525a39_227",
-          "page": 62,
-          "section": "**_ROMEU ZEMA_** > COMBATER AS INTERFERÊNCIAS EXCESSIVAS SOBRE O SETOR DA SAÚDE > DESENVOLVIMENTO SOCIAL",
-          "text": "Nenhum brasileiro deveria ficar preso à pobreza por falta de oportunidade ou depender de benefícios sociais para sempre. O Brasil tem cerca de 60 milhões de pessoas vivendo em situação de pobreza e mais de 9 milhões em extrema pobreza. Ao mesmo tempo, cerca de 40% das famílias permanecem no Bolsa Família por mais de sete anos, e o número de beneficiários já supera o de trabalhadores formais em 12 estados. Esse cenário deixa claro que a saída da pobreza e a conquista da própria autonomia por todos os cidadãos só tem um caminho: a renda do trabalho.\n\nPor isso, sem descuidar de quem está em situação de vulnerabilidade, é preciso criar uma porta de saída estruturada, que conecte os beneficiários dos programas sociais a oportunidades de capacitação e trabalho para superarmos a pobreza no Brasil.\n\nO país também observa o crescimento rápido da população em situação de rua, que já passa de 388 mil brasileiros. Essas pessoas, que tiveram suas vidas destruídas por questões como ruptura familiar, dependência química, falta de moradia e de desenvolvimento econômico, precisam ser tratadas com dignidade, mas o poder público também não pode aceitar a desordem e a insegurança nas cidades.\n\nAlém disso, o Brasil convive com um déficit de 5,9 milhões de moradias, e programas como o Minha Casa, Minha Vida não se preocuparam na última década com a qualidade e localização dos imóveis, afastando famílias de empregos e serviços públicos.\n\nPor fim, o Brasil ainda falha em proteger quem está mais exposto ao risco. Crianças, idosos e pessoas com deficiência dependem de uma rede de amparo que, na prática, muitas vezes não garante segurança e dignidade. A violência doméstica e o feminicídio seguem em patamares inaceitáveis.\n\nEnfrentar esse conjunto de problemas exige uma agenda que conecte proteção social, inclusão produtiva e moradia digna, além de serviços públicos capazes de proteger os mais vulneráveis. O assistencialismo sem uma porta de saída não resolve os problemas do país. O Brasil precisa de políticas que ofereçam uma oportunidade de autonomia, geração de renda e superação da pobreza. Por isso, para acabar com a pobreza no Brasil de forma definitiva, apresentamos soluções em cinco eixos centrais:"
-        },
-        {
-          "chunk_id": "9eeb29608ca3f5db_42",
-          "page": 15,
-          "section": "**_ROMEU ZEMA_** > REALIZAR UM CHOQUE FISCAL NOS GASTOS DO GOVERNO > **Eliminar fraudes e ineficiências nos programas sociais para que o dinheiro chegue a quem mais precisa:**",
-          "text": "Unificar programas de transferência de renda e aumentar a qualidade do CadÚnico, integrando fontes alternativas de informação para evitar fraudes e duplicidade de benefícios, de modo que os esforços do governo sejam voltados para tirar as pessoas da pobreza de forma definitiva."
-        },
-        {
-          "chunk_id": "9eeb29608ca3f5db",
-          "page": 15,
-          "section": "**_ROMEU ZEMA_** > REALIZAR UM CHOQUE FISCAL NOS GASTOS DO GOVERNO > **Eliminar fraudes e ineficiências nos programas sociais para que o dinheiro chegue a quem mais precisa:**",
-          "text": "Unificar programas de transferência de renda e aumentar a qualidade do CadÚnico, integrando fontes alternativas de informação para evitar fraudes e duplicidade de benefícios, de modo que os esforços do governo sejam voltados para tirar as pessoas da pobreza de forma definitiva."
-        },
-        {
-          "chunk_id": "f586f848707e9d84_231",
-          "page": 63,
-          "section": "**_ROMEU ZEMA_** > COMBATER FRAUDES E MELHORAR O FUNCIONAMENTO DOS PROGRAMAS SOCIAIS > **Unificar os critérios de pobreza no Brasil:**",
-          "text": "Unificar os critérios de pobreza no Brasil adotados nas políticas públicas de assistência social, definindo com clareza quem é o público-alvo dos programas sociais e garantindo que os esforços do Estado sejam voltados para retirar essas pessoas da pobreza de forma definitiva."
+          "end_page": 63,
+          "section": "**_ROMEU ZEMA_** > DESENVOLVIMENTO SOCIAL > **Criar o programa Casas da Cidadania:**",
+          "text": "**Criar o programa Casas da Cidadania:**\nReestruturar os esforços do governo na superação da pobreza, oferecendo a cada família em situação de vulnerabilidade um programa de apoio baseado em um Plano de Desenvolvimento Social familiar integrando ações de capacitação, inclusão no mercado de trabalho, incremento de renda, acesso à moradia e acesso a outros serviços e programas sociais a partir de diagnósticos individualizados que considerem as competências, interesses e trajetórias de cada pessoa.\n\n**Impedir que adultos saudáveis permaneçam no Bolsa Família se recusarem trabalho ou não estiverem cursando EJA ou cursos profissionalizantes:**\n\nPermitir que adultos saudáveis e aptos ao trabalho permaneçam no Bolsa Família apenas enquanto estiverem buscando emprego, estudando ou se qualificando profissionalmente, com possibilidade de suspensão do benefício para quem, sem justificativa, recusar ofertas formais de trabalho intermediadas pelo poder público, exceto os brasileiros responsáveis pelos cuidados de crianças pequenas, idosos e pessoas com deficiência em situação de dependência.\n\n**Premiar as famílias que conseguirem deixar a dependência dos programas sociais:**\n\nConceder um prêmio de R$5 mil às famílias que deixarem o Bolsa Família após superar o limite de renda, premiando quem aceita uma oportunidade, entra na formalidade, começa a empreender e conquista sua própria autonomia."
         }
-      ]
+      ],
+      "discard_reasons": {
+        "unverified_citation": 0,
+        "unsupported_number": 0,
+        "topic_drift": 0
+      }
     },
     "ronaldo-caiado": {
       "candidate_name": "Ronaldo Caiado",
       "party": "PSD",
       "covered": true,
+      "status": "covered",
+      "status_message": null,
       "statements": [
         {
-          "text": "O candidato propõe preservar os programas de transferência de renda, atualizando cadastros e combatendo a fraude sem constranger os beneficiários. Além disso, a proposta inclui a criação de uma regra de transição para aqueles que ingressam no trabalho formal ou aumentam sua renda, reduzindo gradualmente o benefício e conectando-o a ações de qualificação, creche e intermediação de emprego.",
+          "candidate": "ronaldo-caiado",
+          "text": "Ronaldo Caiado propõe integrar programas de transferência de renda com educação, saúde e trabalho.",
           "citations": [
             {
-              "chunk_id": "6b739c372cc1c0d7_536",
-              "literal_excerpt": "Preservar os programas de transferência de renda, atualizar cadastros e combater fraude sem constranger beneficiários. Criar regra de transição para quem ingressa no trabalho formal ou amplia renda, reduzindo benefício gradualmente e conectando a qualificação, creche e intermediação."
+              "chunk_id": "ccb8762ed825e54b",
+              "literal_excerpt": "Integrar Cadastro Único, SUAS, saúde, educação, trabalho e habitação"
+            }
+          ]
+        },
+        {
+          "candidate": "ronaldo-caiado",
+          "text": "Ronaldo Caiado defende a preservação dos programas de transferência de renda com regras de transição para quem ingressa no trabalho formal.",
+          "citations": [
+            {
+              "chunk_id": "ccb8762ed825e54b",
+              "literal_excerpt": "Preservar os programas de transferência de renda, atualizar cadastros e combater fraude"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "16b73708f70d7ca5_748",
-          "page": 84,
-          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > A política deverá prever estratégias específicas para",
-          "text": "- populações em situação de maior vulnerabilidade social."
-        },
-        {
-          "chunk_id": "474f2b97c495283e_534",
+          "chunk_id": "ccb8762ed825e54b",
           "page": 61,
-          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Diagnóstico**",
-          "text": "A pobreza brasileira é multidimensional. Renda insuficiente se combina a moradia precária, insegurança alimentar, baixa aprendizagem, violência, falta de saneamento, cuidado e acesso ao trabalho. Famílias precisam procurar diferentes órgãos, repetir documentos e cumprir exigências desconectadas. Programas federais, estaduais e municipais nem sempre compartilham diagnóstico, plano ou acompanhamento.\n\nTransferências de renda reduziram privações e devem ser preservadas, mas a porta de saída permanece frágil. Qualificação muitas vezes não corresponde às vagas, mães não dispõem de creche, pessoas com deficiência enfrentam barreiras, jovens não encontram primeira experiência e pequenos empreendedores carecem de capital, mercado e acompanhamento. Benefícios podem ser perdidos de forma abrupta quando a renda melhora, desestimulando formalização.\n\nCrianças e adolescentes representam parcela expressiva da população e sofrem de forma desproporcional com pobreza, violência sexual, homicídio, evasão e insegurança alimentar. O artigo 227 da Constituição determina prioridade absoluta, mas orçamento, coordenação e execução ainda não refletem plenamente esse comando. Primeira infância, convivência familiar, acolhimento, orfandade, proteção digital e sistema socioeducativo exigem ação integrada.\n\nO envelhecimento aumenta demanda por cuidado de longa duração, prevenção de dependência, renda e combate à violência patrimonial. Pessoas com deficiência ainda enfrentam barreiras de acessibilidade, educação, transporte e trabalho. População em situação de rua precisa de abordagem que combine moradia, saúde mental, dependência, documentação e reinserção, e não apenas ações episódicas."
-        },
-        {
-          "chunk_id": "6b739c372cc1c0d7_536",
-          "page": 61,
-          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Propostas para 2027–2030** > **2. Transferência de renda com segurança e porta de saída**",
-          "text": "Preservar os programas de transferência de renda, atualizar cadastros e combater fraude sem constranger beneficiários. Criar regra de transição para quem ingressa no trabalho formal ou amplia renda, reduzindo benefício gradualmente e conectando a qualificação, creche e intermediação."
-        },
-        {
-          "chunk_id": "ab04e0563cd7a135_552",
-          "page": 63,
-          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Indicadores de acompanhamento**",
-          "text": "- Pobreza monetária e multidimensional, insegurança alimentar e cobertura do SUAS."
-        },
-        {
-          "chunk_id": "60183fd856163e09_540",
-          "page": 62,
-          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Propostas para 2027–2030** > **6. Enfrentamento à fome e alimentação saudável**",
-          "text": "Fortalecer merenda, compras da agricultura familiar, bancos de alimentos, restaurantes populares, cozinhas comunitárias e suplementação quando necessária. A política combaterá simultaneamente desnutrição, insegurança alimentar e obesidade, com foco em qualidade e educação alimentar."
-        },
-        {
-          "chunk_id": "ca7c7ec350d7cf84_547",
-          "page": 62,
-          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Propostas para 2027–2030** > **13. Inclusão das pessoas com deficiência**",
-          "text": "Assegurar acessibilidade universal, tecnologia assistiva, educação inclusiva com apoio especializado, reabilitação, transporte e trabalho. Simplificar avaliação biopsicossocial, reduzir espera e apoiar famílias cuidadoras, preservando autonomia e escolha."
+          "end_page": 61,
+          "section": "**TEMA 20 · POLÍTICA E PROTEÇÃO SOCIAL** > **Propostas para 2027–2030**",
+          "text": "**Propostas para 2027–2030**\n**1. Sistema Nacional de Gestão Social Integrada**\n\nIntegrar Cadastro Único, SUAS, saúde, educação, trabalho e habitação com governança, consentimento e proteção de dados. Cada família em alta vulnerabilidade terá diagnóstico, plano de acompanhamento e equipe de referência, evitando duplicidade, lacunas e peregrinação.\n\n**2. Transferência de renda com segurança e porta de saída**\n\nPreservar os programas de transferência de renda, atualizar cadastros e combater fraude sem constranger beneficiários. Criar regra de transição para quem ingressa no trabalho formal ou amplia renda, reduzindo benefício gradualmente e conectando a qualificação, creche e intermediação."
         }
-      ]
+      ],
+      "discard_reasons": {
+        "unverified_citation": 0,
+        "unsupported_number": 0,
+        "topic_drift": 0
+      }
     },
     "renan-santos": {
       "candidate_name": "Renan Santos",
       "party": "MISSÃO",
       "covered": false,
+      "status": "model_found_no_basis",
+      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
       "statements": [],
-      "sources": []
+      "sources": [],
+      "discard_reasons": {}
     },
     "pablo-marcal": {
       "candidate_name": "Pablo Marçal",
       "party": "PRTB",
-      "covered": true,
-      "statements": [
-        {
-          "text": "O candidato propõe combater a pobreza por meio da emancipação econômica, não da dependência permanente.",
-          "citations": [
-            {
-              "chunk_id": "8675b0d03bc68d21_27",
-              "literal_excerpt": "Combate à pobreza por meio da emancipação econômica e não da dependência permanente;"
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "8675b0d03bc68d21_27",
-          "page": 12,
-          "section": "**MARÇAL PRESIDENTE** > **DIREITOS E GARANTIAS. COMPROMISSO COM A VIDA** > **COMPROMISSO COM A DIGNIDADE, A CIDADANIA E OS DIREITOS CONSTITUCIONAIS.**",
-          "text": "- Combate à pobreza por meio da emancipação econômica e não da dependência permanente;"
-        },
-        {
-          "chunk_id": "17cbe82a2ec1b417_43",
-          "page": 17,
-          "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES** > **MISSÃO 1:** Libertar o potencial do povo brasileiro",
-          "text": "|**Família**|**Saúde**|**Educação**|**Educação**|\n|---|---|---|---|\n|Universalização de creches para<br>famílias vulneráveis<br>Monitoramento nacional do<br>desenvolvimento infantil|<br>Polos Tecnológicos de Saúde - PTS:<br>Promoveremos a criação de polos<br>tecnológicos de saúde com|salario, segurança e capacitação<br>Alfabetização Precoce: Programa<br>que visa estimular o<br>|Virtualização da interface<br>cidadão-Estado<br>Empresarização da periferia|\n|<br>Expandir visitação domiciliar na<br>primeira infância|infraestrutura para o atendimento<br>aos usuários|desenvolvimento cognitivo da<br>criança|Lançar programas comunitários<br>de mudança de mentalidade|"
-        },
-        {
-          "chunk_id": "0a14811809a847ef_42",
-          "page": 17,
-          "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES** > **MISSÃO 1:** Libertar o potencial do povo brasileiro",
-          "text": "|**Família**|**Saúde**|**Educação**|**Educação**|\n|---|---|---|---|\n|Fortalecer a família como núcleo<br>central da sociedade|Reduzir filas e ampliar acesso à<br>atenção básica|Implantar educação sobre a vida,<br>trabalho e empreendedorismo|Crédito Mirim: Criação de<br>programa de bonificação para<br>|\n|Lançar o Programa Nacional de|Garantir prontuário único nacional|Letrar empreendedorismo e|alunos da rede publica|\n|Fortalecimento da Família|ldii il id|educação financeira desde o|Universidade Federal Digital|\n|Lançar o Programa Nacional de<br>Combate à Violência Domestica<br>Ampliar a mediação familiar pré-<br>judicial|Teemecna nacona ntegraa<br>ao SUS<br>Lançar o Programa Nacional de<br>Saúde Mental<br>Programa para prevenção de<br>|ensino fundamental<br>Alphabyte: Fortalecer ensino de<br>computação e IA nas escolas<br>Garantir a alfabetização plena até<br>o 2o ano|(UFD)<br>Graduação, Virtualização e<br>Empresarização (GVE)<br>Incentivo à troca de<br>conhecimento e experiências|\n|Inaugurar o Programa Nacional de<br>Paternidade Responsável|doenças, mediante o incentivo da<br>prática de hábitos saudáveis|Bolsa de estudo para engenharia,<br>ciências, matemática e TIC|<br>entre empresas e academia|\n|**Primeira infância**|Pró-Saúde: Programa destinado a<br>conferir maior eficiência à rede de<br>saúde pública e atendimento|ForSuper: Programa de formação<br>para superdotados<br>|**Tríade V.E.M.**|\n||respeitoso aos usuários|Valorização dos professores:||"
-        },
-        {
-          "chunk_id": "8e157da3693c5472_25",
-          "page": 12,
-          "section": "**MARÇAL PRESIDENTE** > **DIREITOS E GARANTIAS. COMPROMISSO COM A VIDA** > **COMPROMISSO COM A DIGNIDADE, A CIDADANIA E OS DIREITOS CONSTITUCIONAIS.**",
-          "text": "- Ampliação das oportunidades de educação, qualificação profissional e geração de renda para populações vulneráveis;"
-        },
-        {
-          "chunk_id": "a686cf8a07ba3b36_85",
-          "page": 25,
-          "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES** > **MISSÃO 6:** Garantir paz, harmonia e convívio social > **MBVES**",
-          "text": "**Combate à Corrupção** Ampliar comunidades terapêuticas **Policia** Mapa Brasileiro das Reinserção produtiva pósVulnerabilidades Estruturais, Transparência total dos gastos tratamento Sociais e Criminais Integração nacional de inteligência públicos Atendimento integrado saúdeUtilização de IA para identificar assistência-social"
-        },
-        {
-          "chunk_id": "796acae768301548_41",
-          "page": 17,
-          "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES** > **MISSÃO 1:** Libertar o potencial do povo brasileiro",
-          "text": "**Objetivo:** Transformar dependência em autonomia individual **Estratégia:** Fortalecer a família, desenvolver talentos, ampliar oportunidades e promover autonomia econômica e social"
-        }
-      ]
+      "covered": false,
+      "status": "model_found_no_basis",
+      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
+      "statements": [],
+      "sources": [],
+      "discard_reasons": {}
     },
     "leonardo-avalanche": {
       "candidate_name": "Leonardo Avalanche",
       "party": "PRTB",
       "covered": false,
+      "status": "model_found_no_basis",
+      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
       "statements": [],
-      "sources": []
+      "sources": [],
+      "discard_reasons": {}
     },
     "clariana-barao": {
       "candidate_name": "Clariana Barão",
       "party": "CIDADANIA",
       "covered": false,
+      "status": "model_found_no_basis",
+      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
       "statements": [],
-      "sources": []
+      "sources": [],
+      "discard_reasons": {}
     },
     "edmilson-costa": {
       "candidate_name": "Edmilson Costa",
       "party": "PCB",
       "covered": true,
+      "status": "covered",
+      "status_message": null,
       "statements": [
         {
-          "text": "Recuperação gradual do poder de compra dos salários, especialmente do salário-mínimo, visando alcançar o piso do salário-mínimo do Dieese.",
+          "candidate": "edmilson-costa",
+          "text": "Edmilson Costa propõe a criação de uma rede de restaurantes e mercados populares nos municípios.",
           "citations": [
             {
-              "chunk_id": "827b8a4afa24ef4b_32",
-              "literal_excerpt": "Recuperação gradual do poder de compra dos salários, especialmente do salário-mínimo, visando alcançar o piso do salário-mínimo do Dieese."
+              "chunk_id": "897034042bb72c53",
+              "literal_excerpt": "Criação de uma rede de restaurantes e mercados populares nos municípios"
             }
           ]
         },
         {
-          "text": "Garantia do direito ao trabalho para todos, com redução da jornada de trabalho para 30 horas sem redução de salário e o fim da escala 6x1.",
+          "candidate": "edmilson-costa",
+          "text": "Edmilson Costa defende a ampliação dos estoques reguladores através da Conab e em parceria com movimentos populares e agricultura familiar.",
           "citations": [
             {
-              "chunk_id": "827b8a4afa24ef4b_32",
-              "literal_excerpt": "Garantia do direito ao trabalho para todos, com redução da jornada de trabalho para 30 horas sem redução de salário e o fim da escala 6x1."
+              "chunk_id": "897034042bb72c53",
+              "literal_excerpt": "Fortalecimento e ampliação dos estoques reguladores através da Conab"
             }
           ]
         },
         {
-          "text": "Expansão da previdência pública para a universalidade, com a garantia da cobertura de aposentadorias, pensões e benefícios para todos e todas.",
+          "candidate": "edmilson-costa",
+          "text": "Edmilson Costa propõe a criação em massa de empregos, controle de preços dos itens da cesta básica e recomposição dos estoques reguladores.",
           "citations": [
             {
-              "chunk_id": "827b8a4afa24ef4b_32",
-              "literal_excerpt": "Expansão da previdência pública para a universalidade, com a garantia da cobertura de aposentadorias, pensões e benefícios para todos e todas."
-            }
-          ]
-        },
-        {
-          "text": "Ampliação dos serviços de assistência para a infância, com o fortalecimento e a expansão dos conselhos tutelares, creches e orfanatos, o incentivo à adoção e o combate à exploração do trabalho infantil.",
-          "citations": [
-            {
-              "chunk_id": "827b8a4afa24ef4b_32",
-              "literal_excerpt": "Ampliação dos serviços de assistência para a infância, com o fortalecimento e a expansão dos conselhos tutelares, creches e orfanatos, o incentivo à adoção e o combate à exploração do trabalho infantil."
-            }
-          ]
-        },
-        {
-          "text": "Maior atenção aos adolescentes e adultos, com o fortalecimento e a expansão dos Caps e dos abrigos para pessoas em condição de rua, para mulheres vítimas de violência, além de abrigos e de serviço de acompanhamento para idosos e idosas.",
-          "citations": [
-            {
-              "chunk_id": "827b8a4afa24ef4b_32",
-              "literal_excerpt": "Maior atenção aos adolescentes e adultos, com o fortalecimento e a expansão dos Caps e dos abrigos para pessoas em condição de rua, para mulheres vítimas de violência, além de abrigos e de serviço de acompanhamento para idosos e idosas."
-            }
-          ]
-        },
-        {
-          "text": "Reforçado e ampliado o seguro-desemprego e garantido o provimento de auxílios emergenciais e outras formas de cobertura para situações de vulnerabilidade.",
-          "citations": [
-            {
-              "chunk_id": "827b8a4afa24ef4b_32",
-              "literal_excerpt": "Reforçado e ampliado o seguro-desemprego e garantido o provimento de auxílios emergenciais e outras formas de cobertura para situações de vulnerabilidade."
+              "chunk_id": "897034042bb72c53",
+              "literal_excerpt": "Criação em massa de empregos, controle de preços dos itens da cesta básica, recomposição completa dos estoques reguladores"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "9559e8888e828a10_17",
+          "chunk_id": "897034042bb72c53",
           "page": 9,
+          "end_page": 9,
           "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **2 – Combate à fome e política de pleno emprego**",
-          "text": "Criação de uma rede de restaurantes e mercados populares nos municípios, começando pelas áreas mais pobres do país, como forma de reduzir emergencialmente a fome e o preço dos alimentos, devendo o governo suprir essas instituições mediante a aquisição de grãos, verduras e legumes diretamente do produtor. Fortalecimento e ampliação dos estoques reguladores através da Conab (Companhia Nacional de Abastecimento) e em parceria com os movimentos populares e a agricultura familiar. Criação em massa de empregos, controle de preços dos itens da cesta básica, recomposição completa dos estoques reguladores, restaurantes populares, dentre outros, visando a eliminação da fome e a resolução do problema das pessoas em situação de rua. Organização das frentes de trabalho urbanas e rurais nos bairros mais pobres, associadas a funções de zeladoria, obras de saneamento, habitação, de reforma de escolas e hospitais, privilegiando os desempregados e setores mais precários da classe trabalhadora, como as famílias inscritas no CadÚnico."
-        },
-        {
-          "chunk_id": "827b8a4afa24ef4b_32",
-          "page": 14,
-          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **<mark>17 – Direitos Sociais e Trabalhistas, Previdência e Assistência Social</mark>**",
-          "text": "<mark>Recuperação gradual do poder de compra dos salários, especialmente do salário-mínimo, visando alcançar o piso do salário-mínimo do Dieese. Garantia do direito ao trabalho para todos, com redução da jornada de trabalho para 30 horas sem redução de salário e o fim da escala 6x1. Expansão da previdência pública para a universalidade, com a garantia da cobertura de aposentadorias, pensões e benefícios para todos e todas. Ampliação dos serviços de assistência para a infância, com o fortalecimento e a expansão dos conselhos tutelares, creches e orfanatos, o incentivo à adoção e o combate à exploração do trabalho infantil. Maior atenção aos adolescentes e adultos, com o fortalecimento e a expansão dos Caps e dos abrigos para pessoas em condição de rua, para mulheres vítimas de violência, além de abrigos e de serviço de acompanhamento para idosos e idosas. Será reforçado e ampliado o seguro-desemprego e garantido o provimento de auxílios emergenciais e outras formas de cobertura para situações de vulnerabilidade.</mark>"
-        },
-        {
-          "chunk_id": "fe93f5220649dcec_11",
-          "page": 6,
-          "section": "**2. NA ECONOMIA:** > **4. NOS SERVIÇOS PÚBLICOS E NO MEIO AMBIENTE:**",
-          "text": "A quarta das grandes transformações do governo do poder popular universaliza os direitos essenciais e busca garantir serviços públicos de qualidade para o povo trabalhador. **_Na saúde_** o governo do poder popular tornará público todo o sistema de saúde, integrado com assistência (hospitais, serviços ambulatoriais, de apoio diagnóstico e terapêutico), pesquisa, produção de medicamentos, vacinas e equipamentos, com fortalecimento da atenção básica em todos os bairros, visando garantir atendimento à saúde a todas as pessoas o mais próximo possível de seus locais de moradia ou trabalho.\n\nUsaremos o BNDES e demais ferramentas públicas de financiamento para ampliação dos investimentos no Complexo Econômico-Industrial da Saúde (CEIS), vetor importante para a criação de empregos qualificados, para a produção de medicamentos, insumos, material médico-hospitalar e equipamentos, contribuindo para o desenvolvimento de ciência e tecnologia públicas e soberanas. Um SUS forte, público, gratuito e de qualidade só será possível com um CEIS planejado, forte e soberano. A integração do SUS se dará a partir da atenção primária à saúde, evoluindo até os níveis de maior complexidade, processo que deverá ser conjugado com ações de promoção, prevenção, cura e reabilitação dos pacientes. Criaremos os Conselhos Populares de Saúde, eleitos pelos trabalhadores, para o controle do sistema de saúde em todos os níveis. Serão reforçados os programas de distribuição de medicamentos pelo SUS, com a ampliação da diversificação dos medicamentos oferecidos. Será criado um programa\n\nde contratação de médicos e pessoal de saúde para as regiões menos assistidas do país e para as regiões periféricas aos grandes centros urbanos.\n\n**_Na educação_** , implantaremos o ensino 100% público e gratuito, das creches à pósgraduação, com a estatização do sistema privado de ensino. Os Institutos Federais e as Escolas Técnicas serão ampliados para o interior do Brasil, haverá um amplo programa de valorização dos profissionais da educação e cada estudante terá acesso a um computador em todos os níveis. Promoveremos o fim do vestibular nas universidades federais e a ampliação das cotas (54% para a população negra, refletindo o censo do IBGE e estabelecendo 70 ou 80% de cota para estudantes das escolas públicas). Universalização das cotas para a população trans."
-        },
-        {
-          "chunk_id": "2f742d50281f6a3e_20",
-          "page": 10,
-          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **5 – Saúde 100% pública**",
-          "text": "Expansão do sistema público de saúde, com a reversão das privatizações e revogação dos contratos de todas as OSs no setor, bem como estatização de todo o setor privado de saúde. Proibição das comunidades terapêuticas e fortalecimento do SUS na perspectiva da luta antimanicomial; expansão da Fiocruz e do Instituto Butantã para outros estados, com ampliação dos investimentos públicos; investimento de 10% do PIB na saúde pública. Ampliação dos investimentos no Complexo Econômico-Industrial da Saúde (CEIS), para garantir um SUS totalmente público, gratuito e de qualidade. Integração do SUS a partir da atenção primária à saúde, evoluindo até os níveis de maior complexidade. Criação dos Conselhos Populares de Saúde, eleitos pelos trabalhadores, para o controle do sistema de saúde em todos os níveis."
-        },
-        {
-          "chunk_id": "8aae53c521541578_4",
-          "page": 3,
-          "section": "**Construir o Poder Popular, rumo ao Socialismo** > **Introdução**",
-          "text": "Acreditamos plenamente que as propostas que integram o Programa Político do PCB são viáveis porque o Brasil está maduro para o Socialismo. Todas as transformações revolucionárias realizadas no Século XX se deram em países agrárias, partindo de um patamar de baixo desenvolvimento das forças produtivas, o que dificultou acentuadamente o processo de mudanças. O Brasil pelo contrário, é uma nação industrializada, com terra e água em abundância, força de trabalho jovem, matériasprimas e terra raras necessárias para o desenvolvimento econômico e social calcado no atendimento às necessidades da população e não nos interesses e lucros da burguesia interna e do imperialismo."
-        },
-        {
-          "chunk_id": "2d211800137b06e7_10",
-          "page": 6,
-          "section": "**2. NA ECONOMIA:** > **3. NA ÁREA SOCIAL E NO MUNDO DO TRABALHO:**",
-          "text": "No campo, realizaremos a reforma agrária popular, e todos os latifúndios improdutivos, áreas de trabalho escravo ou as fazendas que não cumpram sua função social serão desapropriados sem indenização. Nossa proposta de reforma agrária também será para as periferias das cidades, com transferência de títulos da terra em pequenos lotes sem direito de revenda, fomento à organização de cooperativas com apoio de políticas públicas para a produção agroecológica, armazenamento e escoamento de gêneros para alimentação; implementação de políticas públicas de compras para fornecimento às redes escolares, hospitalares, restaurantes populares e outras redes semelhantes. Nas cidades, imóveis ociosos serão reformados e destinados à moradia popular, para ocupação imediata das famílias sem teto e vivendo de aluguel, processo que se complementará com a realização de um amplo programa de habitações populares até acabar com o déficit habitacional existente no Brasil.\n\nO governo do Poder Popular agirá com rigor no combate ao genocídio da população negra, pondo fim à política de “guerra às drogas”, para o que se faz necessária a completa desmilitarização da segurança pública, com unificação das polícias e instituição do ciclo completo junto com a desvinculação das forças de segurança do exército, sob bases curriculares e formativas completamente reestruturadas numa lógica democrática. Será desenvolvida uma **política de segurança dos direitos humanos** , no lugar da segurança pública baseada na repressão à classe trabalhadora, à população pobre e aos moradores das periferias, com a criação de um ministério voltado à aplicação das medidas necessárias à garantia desses direitos e a revogação completa da lei antiterrorismo (12.850/2013). Serão adotadas políticas públicas de combate radical ao machismo, à misoginia, ao racismo, à lgbtfobia, ao capacitismo, em defesa dos direitos das mulheres, da juventude, do povo negro, dos povos originários, quilombolas e das pessoas com deficiência."
+          "text": "**2 – Combate à fome e política de pleno emprego**\nCriação de uma rede de restaurantes e mercados populares nos municípios, começando pelas áreas mais pobres do país, como forma de reduzir emergencialmente a fome e o preço dos alimentos, devendo o governo suprir essas instituições mediante a aquisição de grãos, verduras e legumes diretamente do produtor. Fortalecimento e ampliação dos estoques reguladores através da Conab (Companhia Nacional de Abastecimento) e em parceria com os movimentos populares e a agricultura familiar. Criação em massa de empregos, controle de preços dos itens da cesta básica, recomposição completa dos estoques reguladores, restaurantes populares, dentre outros, visando a eliminação da fome e a resolução do problema das pessoas em situação de rua. Organização das frentes de trabalho urbanas e rurais nos bairros mais pobres, associadas a funções de zeladoria, obras de saneamento, habitação, de reforma de escolas e hospitais, privilegiando os desempregados e setores mais precários da classe trabalhadora, como as famílias inscritas no CadÚnico."
         }
-      ]
+      ],
+      "discard_reasons": {
+        "unverified_citation": 0,
+        "unsupported_number": 0,
+        "topic_drift": 0
+      }
     },
     "hertz-dias": {
       "candidate_name": "Hertz Dias",
       "party": "PSTU",
       "covered": false,
+      "status": "model_found_no_basis",
+      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
       "statements": [],
-      "sources": []
+      "sources": [],
+      "discard_reasons": {}
     },
     "rui-costa-pimenta": {
       "candidate_name": "Rui Costa Pimenta",
       "party": "PCO",
-      "covered": true,
-      "statements": [
-        {
-          "text": "O candidato propõe um auxílio emergencial de verdade e um Bolsa Família de pelo menos um salário mínimo durante a situação de caos atual.",
-          "citations": [
-            {
-              "chunk_id": "383de217ecccd9e7_7",
-              "literal_excerpt": "Auxílio emergencial de verdade, Bolsa Família de pelo menos um salário mínimo, enquanto durar a situação de caos atual"
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "383de217ecccd9e7_7",
-          "page": 2,
-          "section": "**01 Parar o roubo dos salários** <mark>LI</mark>",
-          "text": "- Auxílio emergencial de verdade, Bolsa Família de pelo menos um salário mínimo, enquanto durar a situação de caos atual"
-        },
-        {
-          "chunk_id": "28fa537be0bbf878_36",
-          "page": 4,
-          "section": "**04 Cancelar as privatizações e a destruição da economia nacional** <mark>LI</mark> > **05 Fim da destruição dos serviços públicos e dos ataques ao funcionalismo**",
-          "text": "- Mais verbas para a saúde e educação e demais serviços essenciais"
-        },
-        {
-          "chunk_id": "2aa92d3f6e9bc356_50",
-          "page": 4,
-          "section": "**04 Cancelar as privatizações e a destruição da economia nacional** <mark>LI</mark> > **07 Fim da especulação, moradia para todos**",
-          "text": "- Elaboração de um plano nacional de construção de milhões de moradias populares, para garantir habitação digna para a população e gerar milhões de empregos, sob o controle dos trabalhadores."
-        },
-        {
-          "chunk_id": "cb3b6bf1237cf2e4_15",
-          "page": 3,
-          "section": "**02 Reduzir a jornada e acabar com o desemprego** <mark>LI</mark>",
-          "text": "Pc<br><!-- End of picture text -->"
-        },
-        {
-          "chunk_id": "43d098bf4561c998_23",
-          "page": 3,
-          "section": "**03 Revogar todas as \"reformas\" do golpe de 2016** <mark>LI</mark>",
-          "text": "- Reajuste das aposentadorias e pensões, com reposição de 100% das perdas"
-        },
-        {
-          "chunk_id": "37ee1a048792cfdc_13",
-          "page": 2,
-          "section": "**02 Reduzir a jornada e acabar com o desemprego** <mark>LI</mark>",
-          "text": "- Proibição de despejos e cortes de serviços essenciais (como água, luz, gás etc.) para todos os desempregados"
-        }
-      ]
+      "covered": false,
+      "status": "model_found_no_basis",
+      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
+      "statements": [],
+      "sources": [],
+      "discard_reasons": {}
     },
     "samara-martins": {
       "candidate_name": "Samara Martins",
       "party": "UP",
       "covered": false,
+      "status": "model_found_no_basis",
+      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
       "statements": [],
-      "sources": []
+      "sources": [],
+      "discard_reasons": {}
     },
     "wilson-grassi": {
       "candidate_name": "Veterinário Wilson Grassi",
       "party": "DEMOCRATA",
       "covered": false,
+      "status": "model_found_no_basis",
+      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
       "statements": [],
-      "sources": []
+      "sources": [],
+      "discard_reasons": {}
     },
     "augusto-cury": {
       "candidate_name": "Escritor Augusto Cury",
       "party": "SOLIDARIEDADE",
-      "covered": true,
-      "statements": [
-        {
-          "text": "O candidato propõe destinar 80% dos recursos do fundo ao combate imediato à fome, por meio de ações como distribuição de alimentos, programas de nutrição infantil, alimentação escolar, ações emergenciais e formação de estoques estratégicos.",
-          "citations": [
-            {
-              "chunk_id": "ed7b81ca873ae893_986",
-              "literal_excerpt": "80% destinados ao combate imediato à fome, por meio da distribuição de alimentos, programas de nutrição infantil, alimentação escolar, ações emergenciais e formação de estoques estratégicos."
-            }
-          ]
-        },
-        {
-          "text": "O candidato acredita que programas sociais devem ser mais do que transferência de renda, mas também transferência de dignidade, capacitação, pertencimento e protagonismo, visando a reconstrução de autonomia, autoestima e esperança.",
-          "citations": [
-            {
-              "chunk_id": "0dcfcda60e1ab17d_27",
-              "literal_excerpt": "A ferramenta central aqui é transformar o cidadão em autor da própria história. Proteger os vulneráveis não deve significar aprisioná-los na dependência, mas ajudá-los a reconstruir autonomia, autoestima e esperança."
-            }
-          ]
-        },
-        {
-          "text": "O candidato propõe a criação de um Fundo Internacional de Erradicação da Fome, destinando 0,5% do comércio global e 2% da indústria mundial de armamentos, o que resultaria em recursos entre US$ 177 bilhões e US$ 342 bilhões por ano.",
-          "citations": [
-            {
-              "chunk_id": "78a7bce7fbf75f5b_984",
-              "literal_excerpt": "Destinar **0,5% do comércio global** e **2% da indústria mundial de armamentos** para a criação de um Fundo Internacional de Erradicação da Fome."
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "ed7b81ca873ae893_986",
-          "page": 158,
-          "section": "Por isso, os recursos do fundo seriam distribuídos em três grandes eixos",
-          "text": "- **80%** destinados ao combate imediato à fome, por meio da distribuição de alimentos, programas de nutrição infantil, alimentação escolar, ações emergenciais e formação de estoques estratégicos."
-        },
-        {
-          "chunk_id": "76690604536017de_614",
-          "page": 123,
-          "section": "O Projeto BEE contribuirá para",
-          "text": "- Reduzir a pobreza;"
-        },
-        {
-          "chunk_id": "b5b5e18eebde5be5_159",
-          "page": 62,
-          "section": "E > **PRINCIPAIS TESES PARA CONSTRUIR O BRASIL DOS NOSSOS SONHOS** > **f) Inclusão produtiva e combate à pobreza**",
-          "text": "Programas de inclusão produtiva serão ampliados para garantir que famílias em situação de vulnerabilidade tenham acesso a renda, capacitação e oportunidades reais de ascensão social."
-        },
-        {
-          "chunk_id": "0dcfcda60e1ab17d_27",
-          "page": 14,
-          "section": "**CULTURA DA PAZ EM UMA SOCIEDADE POLARIZADA E ADOECIDA** > **INTRODUÇÃO** > **A DOR SOCIAL E OS DIREITOS HUMANOS: AS TESES DA ESQUERDA**",
-          "text": "A Gestão da Emoção propõe que programas sociais não sejam apenas transferência de renda, mas também transferência de dignidade, capacitação, pertencimento e protagonismo. A ferramenta central aqui é transformar o cidadão em autor da própria história. Proteger os vulneráveis não deve significar aprisioná-los na dependência, mas ajudá-los a reconstruir autonomia, autoestima e esperança."
-        },
-        {
-          "chunk_id": "9b0ff7b11681e6aa_985",
-          "page": 157,
-          "section": "**PROJETO 12 - PLANO DE COMBATE MUNDIAL DA FOME** > **3. COMBATER A FOME E CONSTRUIR AUTONOMIA**",
-          "text": "O combate à fome não pode limitar-se à distribuição de alimentos. É preciso enfrentar suas causas estruturais."
-        },
-        {
-          "chunk_id": "78a7bce7fbf75f5b_984",
-          "page": 157,
-          "section": "**PROJETO 12 - PLANO DE COMBATE MUNDIAL DA FOME** > **2. UM FUNDO GLOBAL PARA ALIMENTAR A HUMANIDADE**",
-          "text": "Nossa proposta é simples e possível.\n\nDestinar **0,5% do comércio global** e **2% da indústria mundial de armamentos** para a criação de um Fundo Internacional de Erradicação da Fome.\n\nUma contribuição mínima da riqueza já produzida pela humanidade seria suficiente para mobilizar entre **US$ 177 bilhões e US$ 342 bilhões por ano** , recursos capazes de transformar definitivamente o combate à fome no planeta."
-        }
-      ]
+      "covered": false,
+      "status": "model_found_no_basis",
+      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
+      "statements": [],
+      "sources": [],
+      "discard_reasons": {}
     }
   }
 }

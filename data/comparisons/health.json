@@ -2,1130 +2,690 @@
   "theme": "health",
   "theme_name": "Saúde",
   "description": "Políticas públicas de saúde, Sistema Único de Saúde (SUS), hospitais, atenção primária, vacinação e profissionais de saúde.",
-  "generated_at": "2026-11-05T01:19:37.360562",
+  "generated_at": "2026-11-17T23:23:35",
   "model": "qwen2.5:7b-instruct",
-  "prompt_version": "1.0.0",
+  "prompt_version": "1.4.0",
+  "gate_threshold": 0.077,
+  "index_fingerprint": "ea37da457b96",
+  "build_key": "fbd1c4ad9241",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
       "party": "PT",
       "covered": true,
+      "status": "covered",
+      "status_message": null,
       "statements": [
         {
-          "text": "Apoiamos a construção de 2.734 unidades básicas de saúde e adquirimos e distribuímos 10 mil combos com equipamentos.",
+          "candidate": "lula",
+          "text": "Lula propõe ampliar a atenção básica do SUS.",
           "citations": [
             {
-              "chunk_id": "a33d1795585add8d_56",
-              "literal_excerpt": "Com Lula, o SUS voltou a estar ao lado do povo brasileiro. A atenção básica, como eixo estruturante do sistema, foi apoiada na expansão de serviços e na modernização e ampliação da infraestrutura. Na atenção especializada, começamos a enfrentar o desafio da redução do tempo de espera por consultas e tratamentos. Buscamos ampliar e democratizar o acesso a medicamentos e incorporar novas tecnologias ao sistema. Combatemos o negacionismo, defendendo a ciência e a vida, recuperando as coberturas vacinais."
-            },
-            {
-              "chunk_id": "8c1755bf2d5da529_41",
-              "literal_excerpt": "Com Lula, o SUS voltou a estar ao lado do povo brasileiro. A atenção básica, como eixo estruturante do sistema, foi apoiada na expansão de serviços e na modernização e ampliação da infraestrutura. Na atenção especializada, começamos a enfrentar o desafio da redução do tempo de espera por consultas e tratamentos. Buscamos ampliar e democratizar o acesso a medicamentos e incorporar novas tecnologias ao sistema. Combatemos o negacionismo, defendendo a ciência e a vida, recuperando as coberturas vacinais."
+              "chunk_id": "c18b94a7ef703e6f",
+              "literal_excerpt": "apoiamos a construção de 2.734 unidades básicas de saúde"
             }
           ]
         },
         {
-          "text": "Renovamos e ampliamos a frota do SAMU, doando 2.994 ambulâncias para estados e municípios.",
+          "candidate": "lula",
+          "text": "Lula propõe fortalecer a atenção especializada do SUS.",
           "citations": [
             {
-              "chunk_id": "a33d1795585add8d_56",
-              "literal_excerpt": "Renovamos e ampliamos a frota do SAMU, doando 2.994 ambulâncias para estados e municípios."
-            },
-            {
-              "chunk_id": "8c1755bf2d5da529_41",
-              "literal_excerpt": "Renovamos e ampliamos a frota do SAMU, doando 2.994 ambulâncias para estados e municípios."
-            }
-          ]
-        },
-        {
-          "text": "Continuaremos aperfeiçoando os instrumentos das PDPs para ampliar a absorção tecnológica, a inovação e o fortalecimento da indústria nacional.",
-          "citations": [
-            {
-              "chunk_id": "23c1b018f5d5810b_47",
-              "literal_excerpt": "Aprovamos a lei que institui a Estratégia Nacional de Saúde do Complexo Econômico-Industrial da Saúde. E, no próximo mandato, seguiremos mobilizando instituições públicas de saúde em articulação com empresas nacionais comprometidas com a inovação e com universidades e institutos de pesquisa. Continuaremos aperfeiçoando os instrumentos das PDPs para ampliar a absorção tecnológica, a inovação e o fortalecimento da indústria nacional."
-            }
-          ]
-        },
-        {
-          "text": "Fortaleceremos a pesquisa e o desenvolvimento de insumos farmacêuticos ativos (IFAS) a partir da biodiversidade brasileira, com destaque para o potencial da Amazônia.",
-          "citations": [
-            {
-              "chunk_id": "23c1b018f5d5810b_47",
-              "literal_excerpt": "Aprovamos a lei que institui a Estratégia Nacional de Saúde do Complexo Econômico-Industrial da Saúde. E, no próximo mandato, seguiremos mobilizando instituições públicas de saúde em articulação com empresas nacionais comprometidas com a inovação e com universidades e institutos de pesquisa. Continuaremos aperfeiçoando os instrumentos das PDPs para ampliar a absorção tecnológica, a inovação e o fortalecimento da indústria nacional. Fortaleceremos a pesquisa e o desenvolvimento de insumos farmacêuticos ativos (IFAS) a partir da biodiversidade brasileira, com destaque para o potencial da Amazônia, e ampliaremos o sequenciamento genômico voltado ao estudo de variantes associadas à resistência ou à susceptibilidade a doenças infecciosas e crônicas."
-            }
-          ]
-        },
-        {
-          "text": "Fortaleceremos o Programa Dignidade Menstrual, com acesso aos insumos essenciais para a saúde menstrual – absorventes e medicamentos.",
-          "citations": [
-            {
-              "chunk_id": "8f365ef371436484_63",
-              "literal_excerpt": "Permaneceremos comprometidos com a saúde integral das mulheres em todas as fases da vida. Continuaremos reforçando a cobertura de exames e tratamento, incluindo o diagnóstico precoce dos cânceres de mama e do colo do útero, bem como os cuidados para mulheres que sofrem de endometriose e outras condições ginecológicas crônicas. Fortaleceremos o planejamento reprodutivo ampliando o acesso a métodos contraceptivos modernos e de longa duração, a serem distribuídos gratuitamente no SUS, como fizemos com o Implanom. Fortaleceremos, também, o Programa Dignidade Menstrual, com acesso aos insumos essenciais para a saúde menstrual – absorventes e medicamentos."
-            }
-          ]
-        },
-        {
-          "text": "A maternidade segura continuará sendo um compromisso central do SUS, com intensificação da redução da mortalidade materna e atenção específica para mulheres negras, que seguem as mais afetadas por óbitos evitáveis.",
-          "citations": [
-            {
-              "chunk_id": "8f365ef371436484_63",
-              "literal_excerpt": "Permaneceremos comprometidos com a saúde integral das mulheres em todas as fases da vida. Continuaremos reforçando a cobertura de exames e tratamento, incluindo o diagnóstico precoce dos cânceres de mama e do colo do útero, bem como os cuidados para mulheres que sofrem de endometriose e outras condições ginecológicas crônicas. Fortaleceremos o planejamento reprodutivo ampliando o acesso a métodos contraceptivos modernos e de longa duração, a serem distribuídos gratuitamente no SUS, como fizemos com o Implanom. Fortaleceremos, também, o Programa Dignidade Menstrual, com acesso aos insumos essenciais para a saúde menstrual – absorventes e medicamentos. A maternidade segura continuará sendo um compromisso central do SUS, com intensificação da redução da mortalidade materna e atenção específica para mulheres negras, que seguem as mais afetadas por óbitos evitáveis."
-            }
-          ]
-        },
-        {
-          "text": "Fortaleceremos o Samu para atuação integrada com a Rede Alyne, as casas de gestantes próximas às maternidades, ambulância perinatal e enfermeiras obstétricas na Amazônia Legal.",
-          "citations": [
-            {
-              "chunk_id": "8f365ef371436484_63",
-              "literal_excerpt": "A maternidade segura continuará sendo um compromisso central do SUS, com intensificação da redução da mortalidade materna e atenção específica para mulheres negras, que seguem as mais afetadas por óbitos evitáveis. O acesso oportuno ao parto, especialmente para mulheres de áreas rurais, do campo, da floresta e das águas também será fortalecido. Fortaleceremos o Samu para atuação integrada com a Rede Alyne, as casas de gestantes próximas às maternidades, ambulância perinatal e enfermeiras obstétricas na Amazônia Legal."
+              "chunk_id": "54a0c748d8d30ed9",
+              "literal_excerpt": "A expansão do terceiro turno nos serviços de saúde"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "a33d1795585add8d_56",
+          "chunk_id": "c18b94a7ef703e6f",
           "page": 34,
-          "section": "Índice > **Gestão e Modernização do Estado** > **5. Fortalecer a saúde com equidade, inovação e soberania**",
-          "text": "Com Lula, o SUS voltou a estar ao lado do povo brasileiro. A atenção básica, como eixo estruturante do sistema, foi apoiada na expansão de serviços e na modernização e ampliação da infraestrutura. Na atenção especializada, começamos a enfrentar o desafio da redução do tempo de espera por consultas e tratamentos. Buscamos ampliar e democratizar o acesso a medicamentos e incorporar novas tecnologias ao sistema. Combatemos o negacionismo, defendendo a ciência e a vida, recuperando as coberturas vacinais.\n\nAvançamos muito, mas o SUS é um sistema que requer contínua evolução para assegurar, de fato, o direito universal à saúde. Este compromisso orientará as políticas a serem implementadas no novo mandato.\n\nNa atenção básica, com o Novo PAC, apoiamos a construção de 2.734 unidades básicas de saúde e adquirimos e distribuímos 10 mil combos com equipamentos. Renovamos e ampliamos a frota do SAMU, doando 2.994 ambulâncias para estados e municípios.\n\nSeguiremos mantendo o apoio à expansão e qualificação das equipes de saúde\n\n**34**\n\nda família, em especial as equipes multiprofissionais, que serão peça central no cuidado à uma população que envelhece com velocidade. Fortaleceremos instrumentos de indução e de financiamento para adoção de parâmetros de qualidade no atendimento, em especial em territórios de maior vulnerabilidade social."
+          "end_page": 35,
+          "section": "**Gestão e Modernização do Estado** > **5. Fortalecer a saúde com equidade, inovação e soberania**",
+          "text": "**5. Fortalecer a saúde com equidade, inovação e soberania**\nCom Lula, o SUS voltou a estar ao lado do povo brasileiro. A atenção básica, como eixo estruturante do sistema, foi apoiada na expansão de serviços e na modernização e ampliação da infraestrutura. Na atenção especializada, começamos a enfrentar o desafio da redução do tempo de espera por consultas e tratamentos. Buscamos ampliar e democratizar o acesso a medicamentos e incorporar novas tecnologias ao sistema. Combatemos o negacionismo, defendendo a ciência e a vida, recuperando as coberturas vacinais.\n\nAvançamos muito, mas o SUS é um sistema que requer contínua evolução para assegurar, de fato, o direito universal à saúde. Este compromisso orientará as políticas a serem implementadas no novo mandato.\n\nNa atenção básica, com o Novo PAC, apoiamos a construção de 2.734 unidades básicas de saúde e adquirimos e distribuímos 10 mil combos com equipamentos. Renovamos e ampliamos a frota do SAMU, doando 2.994 ambulâncias para estados e municípios.\n\nSeguiremos mantendo o apoio à expansão e qualificação das equipes de saúde\n\nda família, em especial as equipes multiprofissionais, que serão peça central no cuidado à uma população que envelhece com velocidade. Fortaleceremos instrumentos de indução e de financiamento para adoção de parâmetros de qualidade no atendimento, em especial em territórios de maior vulnerabilidade social.\n\nAvançamos na modernização, com a entrega de 5.257 kits de equipamentos para implantar teleconsultas. Vamos intensificar o apoio ao uso de ferramentas de saúde digital, como teleconsultas, teleorientação e teleacolhimento na rede básica de saúde. E vamos continuar investindo no aumento de oferta de exames e recursos diagnósticos, para aumentar a capacidade resolutiva das equipes e evitar encaminhamentos desnecessários à atenção especializada."
         },
         {
-          "chunk_id": "8c1755bf2d5da529_41",
-          "page": 34,
-          "section": "Índice > **Gestão e Modernização do Estado** > **5. Fortalecer a saúde com equidade, inovação e soberania**",
-          "text": "Com Lula, o SUS voltou a estar ao lado do povo brasileiro. A atenção básica, como eixo estruturante do sistema, foi apoiada na expansão de serviços e na modernização e ampliação da infraestrutura. Na atenção especializada, começamos a enfrentar o desafio da redução do tempo de espera por consultas e tratamentos. Buscamos ampliar e democratizar o acesso a medicamentos e incorporar novas tecnologias ao sistema. Combatemos o negacionismo, defendendo a ciência e a vida, recuperando as coberturas vacinais.\n\nAvançamos muito, mas o SUS é um sistema que requer contínua evolução para assegurar, de fato, o direito universal à saúde. Este compromisso orientará as políticas a serem implementadas no novo mandato.\n\nNa atenção básica, com o Novo PAC, apoiamos a construção de 2.734 unidades básicas de saúde e adquirimos e distribuímos 10 mil combos com equipamentos. Renovamos e ampliamos a frota do SAMU, doando 2.994 ambulâncias para estados e municípios.\n\nSeguiremos mantendo o apoio à expansão e qualificação das equipes de saúde\n\n**34**\n\nda família, em especial as equipes multiprofissionais, que serão peça central no cuidado à uma população que envelhece com velocidade. Fortaleceremos instrumentos de indução e de financiamento para adoção de parâmetros de qualidade no atendimento, em especial em territórios de maior vulnerabilidade social.\n\nAvançamos na modernização, com a entrega de 5.257 kits de equipamentos para implantar teleconsultas. Vamos intensificar o apoio ao uso de ferramentas de saúde digital, como teleconsultas, teleorientação e teleacolhimento na rede básica de saúde. E vamos continuar investindo no aumento de oferta de exames e recursos diagnósticos, para aumentar a capacidade resolutiva das equipes e evitar encaminhamentos desnecessários à atenção especializada."
-        },
-        {
-          "chunk_id": "237e111ed267192a_45",
-          "page": 38,
-          "section": "Índice > **Gestão e Modernização do Estado** > **5. Fortalecer a saúde com equidade, inovação e soberania**",
-          "text": "Aprimoraremos ainda mais a regulação do acesso à atenção especializada, garantindo maior transparência das filas e utilizando inteligência artificial, com fila única digital e ordenada pelo risco clínico, com transporte sanitário em todas as regiões de saúde.\n\nVamos consolidar, em todo o Brasil, a maior rede pública de cuidado ao câncer do mundo, com prevenção, diagnóstico e tratamento ao câncer com equipamentos e tratamentos modernos e atualização de novos medicamentos quimioterápicos e imunoterápicos. Consolidaremos o Supercentro Brasil de telediagnóstico do câncer, reduzindo o tempo para realização de diagnóstico das biopsias nas regiões remotas ou com déficit de profissionais. Ampliaremos os Centros Especializados de diagnóstico e tratamento do câncer (UNACONS e CACONS), com expansão de centros de radioterapia e cirurgias.\n\nCom o Novo PAC, apoiamos a construção de 39 maternidades e 27 Centros de Parto Normal para dar maior segurança às gestantes. A Farmácia Popular passou a distribuir absorventes, garantindo a dignidade menstrual de 3,3 milhões de meninas e mulheres. Avançamos na oferta de anticoncepcionais no SUS com a disponibilidade do Implanom, que já disponibilizou 1,4 milhão de unidades.\n\nPermaneceremos comprometidos com a saúde integral das mulheres em todas as fases da vida. Continuaremos reforçando a cobertura de exames e tratamento, incluindo o diagnóstico precoce dos cânceres de mama e do colo do útero, bem como os cuidados para mulheres que sofrem de endometriose e outras condições ginecológicas crônicas. Fortaleceremos o planejamento reprodutivo ampliando o acesso a métodos contraceptivos modernos e de longa duração, a serem distribuídos gratuitamente no SUS, como fizemos com o Implanom. Fortaleceremos, também, o Programa Dignidade Menstrual, com acesso aos insumos essenciais para a saúde menstrual – absorventes e medicamentos. A maternidade segura continuará sendo um compromisso central do SUS, com\n\n**38**"
-        },
-        {
-          "chunk_id": "ba23b6b0688caffe_44",
+          "chunk_id": "54a0c748d8d30ed9",
           "page": 37,
-          "section": "Índice > **Gestão e Modernização do Estado** > **5. Fortalecer a saúde com equidade, inovação e soberania**",
-          "text": "Começamos a enfrentar, no atual mandato, com o Agora tem Especialistas, um dos maiores desafios da saúde pública brasileira – garantir o acesso à atenção especializada, com qualidade e agilidade. Começamos a atuar de forma firme na integração entre serviços, na regulação do sistema, na ampliação da rede hospitalar e de equipamentos para reduzir filas para exames e tratamentos especializados.\n\nOs resultados do Agora tem Especialistas mostram que o caminho está correto. Em 2025, foram 15 milhões de cirurgias, maior volume na história do SUS; 31,4 milhões de consultas e 45 milhões de exames, 141% e 40% a mais que em 2022, respectivamente. Em 52 municípios de 21 estados, as filas de espera foram zeradas para procedimentos de saúde da mulher, exames de imagem e oftalmologia.\n\nCom o Novo PAC, fizemos um investimento inédito na infraestrutura e equipamentos do SUS: 15 hospitais regionais e 13 universitários, 101 policlínicas, 60 máquinas de diagnóstico por imagem (ressonância magnética e tomografia), 146 kits de cirurgia geral e oftalmológica, 70 equipamentos para radioterapia e 3.300 veículos para transporte sanitária, mais uma novidade desse mandato.\n\nAs ações do Agora Tem Especialistas serão ainda mais impulsionadas. A expansão do terceiro turno nos serviços de saúde, o reforço das Carretas da Saúde e dos mutirões de atendimento seguirão como estratégias centrais para ampliar a oferta de consultas, exames e cirurgias em todo o país. Daremos continuidade à parceria com hospitais privados para assegurar, em troca de créditos financeiros ou de dívidas, a oferta de exames e cirurgias para o SUS.\n\nContinuaremos investindo para garantir à rede pública equipamentos modernos e em número suficiente para atender a população. Será nossa diretriz continuar ampliando e modernizando equipamentos de hemodinâmica, tomografia,\n\n**37**\n\nressonância magnética, radioterapia, PET-CT e salas completas de cirurgias, policlínicas e hospitais, investimentos já iniciados pelo Novo PAC. A modernização tecnológica iniciada no atual governo terá continuidade, com mais salas telessaúde, telecirurgia, cirurgia robótica e serviços e hospitais inteligentes."
-        },
-        {
-          "chunk_id": "8f365ef371436484_63",
-          "page": 38,
-          "section": "Índice > **Gestão e Modernização do Estado** > **5. Fortalecer a saúde com equidade, inovação e soberania**",
-          "text": "Permaneceremos comprometidos com a saúde integral das mulheres em todas as fases da vida. Continuaremos reforçando a cobertura de exames e tratamento, incluindo o diagnóstico precoce dos cânceres de mama e do colo do útero, bem como os cuidados para mulheres que sofrem de endometriose e outras condições ginecológicas crônicas. Fortaleceremos o planejamento reprodutivo ampliando o acesso a métodos contraceptivos modernos e de longa duração, a serem distribuídos gratuitamente no SUS, como fizemos com o Implanom. Fortaleceremos, também, o Programa Dignidade Menstrual, com acesso aos insumos essenciais para a saúde menstrual – absorventes e medicamentos. A maternidade segura continuará sendo um compromisso central do SUS, com\n\n**38**\n\nintensificação da redução da mortalidade materna e atenção específica para mulheres negras, que seguem as mais afetadas por óbitos evitáveis. O acesso oportuno ao parto, especialmente para mulheres de áreas rurais, do campo, da floresta e das águas também será fortalecido. Fortaleceremos o Samu para atuação integrada com a Rede Alyne, as casas de gestantes próximas às maternidades, ambulância perinatal e enfermeiras obstétricas na Amazônia Legal."
-        },
-        {
-          "chunk_id": "23c1b018f5d5810b_47",
-          "page": 39,
-          "section": "Índice > **Gestão e Modernização do Estado** > **5. Fortalecer a saúde com equidade, inovação e soberania**",
-          "text": "Aprovamos a lei que institui a Estratégia Nacional de Saúde do Complexo Econômico-Industrial da Saúde. E, no próximo mandato, seguiremos mobilizando instituições públicas de saúde em articulação com empresas nacionais comprometidas com a inovação e com universidades e institutos de pesquisa. Continuaremos aperfeiçoando os instrumentos das PDPs para ampliar a absorção tecnológica, a inovação e o fortalecimento da indústria nacional. Fortaleceremos a pesquisa e o desenvolvimento de insumos farmacêuticos ativos (IFAS) a partir da biodiversidade brasileira, com destaque para o potencial da Amazônia, e ampliaremos o sequenciamento genômico voltado ao estudo de variantes associadas à resistência ou à susceptibilidade a doenças infecciosas e crônicas.\n\n**39**\n\nA saúde é um direito de todos os brasileiros e brasileiras e um investimento estratégico para um Brasil soberano. Nosso compromisso com o fortalecimento do SUS público e universal é inalienável."
+          "end_page": 38,
+          "section": "**Gestão e Modernização do Estado** > **5. Fortalecer a saúde com equidade, inovação e soberania**",
+          "text": "Começamos a enfrentar, no atual mandato, com o Agora tem Especialistas, um dos maiores desafios da saúde pública brasileira – garantir o acesso à atenção especializada, com qualidade e agilidade. Começamos a atuar de forma firme na integração entre serviços, na regulação do sistema, na ampliação da rede hospitalar e de equipamentos para reduzir filas para exames e tratamentos especializados.\n\nOs resultados do Agora tem Especialistas mostram que o caminho está correto. Em 2025, foram 15 milhões de cirurgias, maior volume na história do SUS; 31,4 milhões de consultas e 45 milhões de exames, 141% e 40% a mais que em 2022, respectivamente. Em 52 municípios de 21 estados, as filas de espera foram zeradas para procedimentos de saúde da mulher, exames de imagem e oftalmologia.\n\nCom o Novo PAC, fizemos um investimento inédito na infraestrutura e equipamentos do SUS: 15 hospitais regionais e 13 universitários, 101 policlínicas, 60 máquinas de diagnóstico por imagem (ressonância magnética e tomografia), 146 kits de cirurgia geral e oftalmológica, 70 equipamentos para radioterapia e 3.300 veículos para transporte sanitária, mais uma novidade desse mandato.\n\nAs ações do Agora Tem Especialistas serão ainda mais impulsionadas. A expansão do terceiro turno nos serviços de saúde, o reforço das Carretas da Saúde e dos mutirões de atendimento seguirão como estratégias centrais para ampliar a oferta de consultas, exames e cirurgias em todo o país. Daremos continuidade à parceria com hospitais privados para assegurar, em troca de créditos financeiros ou de dívidas, a oferta de exames e cirurgias para o SUS.\n\nContinuaremos investindo para garantir à rede pública equipamentos modernos e em número suficiente para atender a população. Será nossa diretriz continuar ampliando e modernizando equipamentos de hemodinâmica, tomografia,\n\nressonância magnética, radioterapia, PET-CT e salas completas de cirurgias, policlínicas e hospitais, investimentos já iniciados pelo Novo PAC. A modernização tecnológica iniciada no atual governo terá continuidade, com mais salas telessaúde, telecirurgia, cirurgia robótica e serviços e hospitais inteligentes."
         }
-      ]
+      ],
+      "discard_reasons": {
+        "unverified_citation": 0,
+        "unsupported_number": 0,
+        "topic_drift": 1
+      }
     },
     "flavio-bolsonaro": {
       "candidate_name": "Flávio Bolsonaro",
       "party": "PL",
       "covered": true,
+      "status": "covered",
+      "status_message": null,
       "statements": [
         {
-          "text": "O candidato propõe a correção efetiva da tabela SUS, garantindo uma remuneração que cubra o custo real do atendimento.",
+          "candidate": "flavio-bolsonaro",
+          "text": "Flávio Bolsonaro propõe garantir a correção efetiva da tabela SUS.",
           "citations": [
             {
-              "chunk_id": "1051e90a6db41d41_85",
+              "chunk_id": "82cbb5c97deec42f",
               "literal_excerpt": "garantir as condições para que seja possível a correção efetiva da tabela SUS"
             }
           ]
         },
         {
-          "text": "A proposta inclui a ampliação da Estratégia Saúde da Família e a criação do Programa de Atendimento aos Idosos.",
+          "candidate": "flavio-bolsonaro",
+          "text": "Flávio Bolsonaro defende ampliar a Estratégia Saúde da Família.",
           "citations": [
             {
-              "chunk_id": "1051e90a6db41d41_85",
-              "literal_excerpt": "ampliar a Estratégia Saúde da Família, levando o cuidado para perto de casa, e criar o Programa de Atendimento aos Idosos"
+              "chunk_id": "82cbb5c97deec42f",
+              "literal_excerpt": "ampliar a Estratégia Saúde da Família , levando o cuidado para perto de casa"
             }
           ]
         },
         {
-          "text": "O candidato defende a ampliação do acesso a exames preventivos e a manutenção da imunização e do incentivo à produção nacional de vacinas.",
+          "candidate": "flavio-bolsonaro",
+          "text": "Flávio Bolsonaro propõe criar o Programa de Atendimento aos Idosos.",
           "citations": [
             {
-              "chunk_id": "1051e90a6db41d41_85",
-              "literal_excerpt": "ampliar o acesso a exames preventivos e manter a imunização e o incentivo à produção nacional de vacinas"
-            }
-          ]
-        },
-        {
-          "text": "A proposta envolve a contratação de serviços e exames na rede privada nos horários ociosos para ampliar o atendimento.",
-          "citations": [
-            {
-              "chunk_id": "1051e90a6db41d41_85",
-              "literal_excerpt": "contratar serviços e exames na rede privada nos horários ociosos"
-            }
-          ]
-        },
-        {
-          "text": "O candidato também planeja fortalecer a Rede Nacional de Hospitais Inteligentes (EBSERH), modernizando os hospitais universitários federais.",
-          "citations": [
-            {
-              "chunk_id": "1051e90a6db41d41_85",
-              "literal_excerpt": "fortalecer a Rede Nacional de Hospitais Inteligentes (EBSERH), modernizando os hospitais universitários federais"
+              "chunk_id": "82cbb5c97deec42f",
+              "literal_excerpt": "criar o Programa de Atendimento aos Idosos , com atendimento facilitado e adequado a quem envelhece"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "1051e90a6db41d41_85",
+          "chunk_id": "82cbb5c97deec42f",
           "page": 37,
+          "end_page": 38,
           "section": "**BRASIL QUE PREPARA** > **Saúde que cuida antes de a doença chegar**",
-          "text": "_prevenir custa pouco; tratar tarde custa caro, e às vezes custa a vida_\n\nA saúde é a base de tudo o que este capítulo promete: criança doente não aprende, adulto doente não trabalha, e uma família com um enfermo grave vê o orçamento e os planos ruírem juntos. O Brasil sem Fila já trata de acabar com a espera e digitalizar o atendimento. Aqui, o compromisso é complementar: garantir que o brasileiro chegue ao médico e, mais do que isso, que cuide da saúde antes de adoecer.\n\nVamos garantir as condições para que seja possível a **correção efetiva da tabela SUS** . A lei de reajuste já existe, mas, presa ao orçamento, não enfrentou a defasagem que asfixia hospitais, santas casas e clínicas, sobretudo no interior. Vamos assegurar uma remuneração que cubra o custo real do atendimento, para que o dinheiro público seja justo com quem atende e o cidadão tenha atendimento até onde hoje falta. Vamos **ampliar a Estratégia Saúde da Família** , levando o cuidado para perto de casa, e criar o **Programa de Atendimento aos Idosos** , com atendimento facilitado e adequado a quem envelhece, para que o idoso não enfrente o mesmo percurso cansativo de sempre para se cuidar. Vamos ainda **ampliar o acesso a exames preventivos** e manter a **imunização e o incentivo à produção nacional de vacinas** , porque prevenir é sempre mais barato e mais humano do que tratar tarde.\n\nPara usar bem o que já existe, vamos **contratar serviços e exames na rede privada nos horários ociosos** : há aparelho parado enquanto gente espera meses pelo mesmo exame, e aproveitar essa capacidade é atender mais sem\n\nconstruir do zero. Vamos também fortalecer a **Rede Nacional de Hospitais Inteligentes (EBSERH)** , modernizando os hospitais universitários federais."
-        },
-        {
-          "chunk_id": "35a439e02f688520",
-          "page": 37,
-          "section": "**BRASIL QUE PREPARA** > **Saúde que cuida antes de a doença chegar**",
-          "text": "_prevenir custa pouco; tratar tarde custa caro, e às vezes custa a vida_\n\nA saúde é a base de tudo o que este capítulo promete: criança doente não aprende, adulto doente não trabalha, e uma família com um enfermo grave vê o orçamento e os planos ruírem juntos. O Brasil sem Fila já trata de acabar com a espera e digitalizar o atendimento. Aqui, o compromisso é complementar: garantir que o brasileiro chegue ao médico e, mais do que isso, que cuide da saúde antes de adoecer.\n\nVamos garantir as condições para que seja possível a **correção efetiva da tabela SUS** . A lei de reajuste já existe, mas, presa ao orçamento, não enfrentou a defasagem que asfixia hospitais, santas casas e clínicas, sobretudo no interior. Vamos assegurar uma remuneração que cubra o custo real do atendimento, para que o dinheiro público seja justo com quem atende e o cidadão tenha atendimento até onde hoje falta. Vamos **ampliar a Estratégia Saúde da Família** , levando o cuidado para perto de casa, e criar o **Programa de Atendimento aos Idosos** , com atendimento facilitado e adequado a quem envelhece, para que o idoso não enfrente o mesmo percurso cansativo de sempre para se cuidar. Vamos ainda **ampliar o acesso a exames preventivos** e manter a **imunização e o incentivo à produção nacional de vacinas** , porque prevenir é sempre mais barato e mais humano do que tratar tarde."
-        },
-        {
-          "chunk_id": "76860be896a26d67_69",
-          "page": 25,
-          "section": "**BRASIL SEM FILA** > **Saúde digital e prontuário eletrônico único**",
-          "text": "_seu histórico de saúde vai com você_\n\nTodos os anos, milhares de brasileiros morrem de doenças que poderiam ter sido tratadas a tempo, porque a informação sobre a própria saúde está\n\nespalhada em papéis, sistemas e unidades que não conversam entre si. O médico que atende hoje não sabe o que outro médico já descobriu. Esse trabalho foi iniciado no Governo Bolsonaro: criamos o Conecte SUS e a rede nacional que deu ao cidadão acesso ao seu histórico e começou a conectar os sistemas de saúde do país. Agora vamos concluí-lo.\n\nVamos implantar o **prontuário eletrônico único** , vinculado ao CPF e integrado ao Gov.br, **interoperável entre as redes pública e privada** , com histórico completo de consultas, exames, vacinas e prescrições, sempre observados o consentimento do paciente, a LGPD, o sigilo médico e os protocolos de segurança\n\nO ganho é direto e pode salvar a sua vida. O médico do pronto-socorro saberá na hora quais remédios você toma e a que você é alérgico. O especialista não vai pedir de novo o exame que você fez no mês passado, nem fazer você esperar mais um mês pelo resultado. Um problema detectado no posto de saúde não se perde no caminho até o hospital. Você deixa de carregar pastas de papel e de repetir a mesma história em cada atendimento, e passa a ser tratado por quem já conhece o seu caso.\n\nJunto disso, vamos completar a digitalização do SUS e usar inteligência artificial para agilizar o agendamento de consultas e exames, ajudando a encaixar o paciente na primeira vaga disponível, para que ninguém mais fique meses aguardando uma marcação que poderia ser resolvida em muito menos tempo."
-        },
-        {
-          "chunk_id": "bc8c08866dbfeab0",
-          "page": 25,
-          "section": "**BRASIL SEM FILA** > **Saúde digital e prontuário eletrônico único**",
-          "text": "_seu histórico de saúde vai com você_\n\nTodos os anos, milhares de brasileiros morrem de doenças que poderiam ter sido tratadas a tempo, porque a informação sobre a própria saúde está\n\nespalhada em papéis, sistemas e unidades que não conversam entre si. O médico que atende hoje não sabe o que outro médico já descobriu. Esse trabalho foi iniciado no Governo Bolsonaro: criamos o Conecte SUS e a rede nacional que deu ao cidadão acesso ao seu histórico e começou a conectar os sistemas de saúde do país. Agora vamos concluí-lo.\n\nVamos implantar o **prontuário eletrônico único** , vinculado ao CPF e integrado ao Gov.br, **interoperável entre as redes pública e privada** , com histórico completo de consultas, exames, vacinas e prescrições, sempre observados o consentimento do paciente, a LGPD, o sigilo médico e os protocolos de segurança\n\nO ganho é direto e pode salvar a sua vida. O médico do pronto-socorro saberá na hora quais remédios você toma e a que você é alérgico. O especialista não vai pedir de novo o exame que você fez no mês passado, nem fazer você esperar mais um mês pelo resultado. Um problema detectado no posto de saúde não se perde no caminho até o hospital. Você deixa de carregar pastas de papel e de repetir a mesma história em cada atendimento, e passa a ser tratado por quem já conhece o seu caso."
-        },
-        {
-          "chunk_id": "a6670b9837f19c72_142",
-          "page": 68,
-          "section": "**BRASIL QUE NÃO VOLTA ATRÁS** > **Mais Brasil e menos Brasília**",
-          "text": "\"Mais Brasil, menos Brasília\" não é uma frase nova para nós: é um jeito de governar que já praticamos. No nosso governo, o município deixou de ser um subordinado que pede favor em Brasília e passou a ser tratado como **parceiro** , com mais autonomia e mais protagonismo para o prefeito resolver a vida da sua cidade. E quando a pandemia ameaçou quebrar estados e municípios, foi o governo Bolsonaro que garantiu o **socorro federativo** , entregue diretamente ao poder local para manter a saúde, o funcionalismo e os serviços de pé, no momento mais difícil. Enquanto uns falam em federalismo, nós o praticamos.\n\nVamos retomar e aprofundar esse caminho. Promoveremos a **revisão do pacto federativo** e a **redefinição das regras e dos processos orçamentários** , e revisar a legislação para **agilizar a aprovação, a liberação dos recursos e a prestação de contas** . Hoje o dinheiro existe, mas emperra no caminho: o gestor local recebe o recurso e não consegue executá-lo, travado por exigências que consomem meses. Destravar isso é fazer a escola ser reformada mais rápido, o posto de saúde funcionar antes e o dinheiro do cidadão render mais perto de casa.\n\nNo mesmo esforço de organizar melhor o orçamento, daremos **mais transparência, controle e rastreabilidade às emendas parlamentares** , priorizando sua alocação em políticas públicas prioritárias do Plano Plurianual, aprovado pelo parlamento."
-        },
-        {
-          "chunk_id": "047439ffd7ce11fc_97",
-          "page": 44,
-          "section": "**BRASIL QUE PROSPERA** > **O trabalhador em primeiro lugar, não o sindicato**",
-          "text": "proteger quem trabalha, não quem vive da estrutura sindical\n\n**O país precisa se posicionar contra a República Sindical** , em que os interesses de dirigentes das entidades se sobrepõem ao interesse dos trabalhadores. É público e notório que, após a modernização trabalhista de 2017, tais agentes se mobilizaram para reverter as perdas advindas do fim do imposto sindical.\n\nO princípio da unicidade sindical garante monopólios a esses representantes. Por conta disso, se organizam para reproduzir seus espaços de poder, vilanizando todas as propostas que de fato colocam o trabalhador em primeiro lugar.\n\nÉ o que aconteceu nos últimos três anos, no debate a respeito do trabalho por aplicativos. O governo enviou proposta que não avançou no Congresso, justamente por colocar à frente do processo o interesse de sindicalistas.\n\nDa mesma maneira, insistem em projetos em que os sindicatos de servidores públicos são colocados à frente de associações mais representativas, tradicionais e, muitas vezes, as únicas existentes no interesse dos servidores. Nessas proposições, o governo tem a audácia de propor que os sindicalistas sejam parte da formulação de políticas públicas, mesmo não tendo sido eleitos para tanto.\n\nÉ mais do mesmo: insegurança jurídica e retrocesso. Situações que se repetem na discussão de jornada – onde o governo deseja ignorar a prevalência do negociado sobre o legislado – ou na discussão de situações já pacificadas pela reforma trabalhista, aprovada há quase dez anos.\n\nNosso projeto garante a manutenção das oportunidades de renda e de trabalho trazidas pelo trabalho por aplicativos. Nada pode estar à frente dos interesses de quem trabalha, dos usuários e da efetiva proteção social e previdenciária a eles assegurada. Esses trabalhadores serão protegidos, sem os interesses de **dirigentes sindicais** a frente do processo."
+          "text": "**Saúde que cuida antes de a doença chegar**\n_prevenir custa pouco; tratar tarde custa caro, e às vezes custa a vida_\n\nA saúde é a base de tudo o que este capítulo promete: criança doente não aprende, adulto doente não trabalha, e uma família com um enfermo grave vê o orçamento e os planos ruírem juntos. O Brasil sem Fila já trata de acabar com a espera e digitalizar o atendimento. Aqui, o compromisso é complementar: garantir que o brasileiro chegue ao médico e, mais do que isso, que cuide da saúde antes de adoecer.\n\nVamos garantir as condições para que seja possível a **correção efetiva da tabela SUS** . A lei de reajuste já existe, mas, presa ao orçamento, não enfrentou a defasagem que asfixia hospitais, santas casas e clínicas, sobretudo no interior. Vamos assegurar uma remuneração que cubra o custo real do atendimento, para que o dinheiro público seja justo com quem atende e o cidadão tenha atendimento até onde hoje falta. Vamos **ampliar a Estratégia Saúde da Família** , levando o cuidado para perto de casa, e criar o **Programa de Atendimento aos Idosos** , com atendimento facilitado e adequado a quem envelhece, para que o idoso não enfrente o mesmo percurso cansativo de sempre para se cuidar. Vamos ainda **ampliar o acesso a exames preventivos** e manter a **imunização e o incentivo à produção nacional de vacinas** , porque prevenir é sempre mais barato e mais humano do que tratar tarde.\n\nPara usar bem o que já existe, vamos **contratar serviços e exames na rede privada nos horários ociosos** : há aparelho parado enquanto gente espera meses pelo mesmo exame, e aproveitar essa capacidade é atender mais sem\n\nconstruir do zero. Vamos também fortalecer a **Rede Nacional de Hospitais Inteligentes (EBSERH)** , modernizando os hospitais universitários federais."
         }
-      ]
+      ],
+      "discard_reasons": {
+        "unverified_citation": 0,
+        "unsupported_number": 0,
+        "topic_drift": 0
+      }
     },
     "zema": {
       "candidate_name": "Romeu Zema",
       "party": "NOVO",
       "covered": true,
+      "status": "covered",
+      "status_message": null,
       "statements": [
         {
-          "text": "Reduzir as filas e o tempo de espera no SUS por meio de parcerias com clínicas e hospitais privados para realização de consultas, exames e cirurgias, com metas claras de atendimentos e qualidade dos serviços, aproveitando a capacidade ociosa dessas unidades de saúde privadas.",
+          "candidate": "zema",
+          "text": "Romeu Zema propõe ampliar a cobertura da atenção primária por meio da Estratégia de Saúde da Família.",
           "citations": [
             {
-              "chunk_id": "56860efad7c8a0ce_220",
-              "literal_excerpt": "Reduzir as filas e o tempo de espera no SUS por meio de parcerias com clínicas e hospitais privados para realização de consultas, exames e cirurgias, com metas claras de atendimentos e qualidade dos serviços, aproveitando a capacidade ociosa dessas unidades de saúde privadas."
+              "chunk_id": "f6755587dd1af6c2",
+              "literal_excerpt": "Fortalecer a Estratégia de Saúde da Família, de forma conectada à saúde digital, como porta de entrada do sistema de saúde, ampliando sua cobertura para que mais brasileiros tenham atendimento perto de casa"
             }
           ]
         },
         {
-          "text": "Fortalecer a Estratégia de Saúde da Família, de forma conectada à saúde digital, como porta de entrada do sistema de saúde, ampliando sua cobertura para que mais brasileiros tenham atendimento perto de casa e garantindo que os programas de vacinação alcancem todo o território nacional.",
+          "candidate": "zema",
+          "text": "Romeu Zema propõe garantir a interoperabilidade dos dados de saúde entre os sistemas público e privado.",
           "citations": [
             {
-              "chunk_id": "13aac86fb44510ec_210",
-              "literal_excerpt": "Fortalecer a Estratégia de Saúde da Família, de forma conectada à saúde digital, como porta de entrada do sistema de saúde, ampliando sua cobertura para que mais brasileiros tenham atendimento perto de casa e garantindo que os programas de vacinação alcancem todo o território nacional."
+              "chunk_id": "42da040044834c3b",
+              "literal_excerpt": "Fazer com que os sistemas de saúde públicos e privados se comuniquem e alimentem o registro nacional, permitindo que médicos e unidades acessem o histórico completo do paciente independentemente de onde ele tenha sido atendido"
             }
           ]
         },
         {
-          "text": "Promover hábitos saudáveis, como atividade física, alimentação equilibrada, cuidado com a saúde mental e redução do consumo de álcool e tabaco, por meio de campanhas de conscientização e da integração entre as políticas de saúde, educação e assistência social, reduzindo o custo do sistema público no longo prazo.",
+          "candidate": "zema",
+          "text": "Romeu Zema propõe melhorar a coordenação e integração entre as unidades de urgência, clínicas especializadas e hospitais de diferentes municípios.",
           "citations": [
             {
-              "chunk_id": "d3d876adab75fae2_214",
-              "literal_excerpt": "Fortalecer a promoção de hábitos saudáveis, como atividade física, alimentação equilibrada, cuidado com a saúde mental e redução do consumo de álcool e tabaco, por meio de campanhas de conscientização e da integração entre as políticas de saúde, educação e assistência social, reduzindo o custo do sistema público no longo prazo."
-            },
-            {
-              "chunk_id": "d3d876adab75fae2",
-              "literal_excerpt": "Fortalecer a promoção de hábitos saudáveis, como atividade física, alimentação equilibrada, cuidado com a saúde mental e redução do consumo de álcool e tabaco, por meio de campanhas de conscientização e da integração entre as políticas de saúde, educação e assistência social, reduzindo o custo do sistema público no longo prazo."
-            }
-          ]
-        },
-        {
-          "text": "Organizar a rede de saúde de forma regionalizada, integrando unidades de urgência, clínicas especializadas e hospitais de diferentes municípios, com apoio de sistemas de inteligência artificial para otimizar a gestão das filas e direcionar cada paciente ao serviço mais adequado às suas necessidades.",
-          "citations": [
-            {
-              "chunk_id": "aab06e702417b2b7_217",
-              "literal_excerpt": "Organizar a rede de saúde de forma regionalizada, integrando unidades de urgência, clínicas especializadas e hospitais de diferentes municípios, com apoio de sistemas de inteligência artificial para otimizar a gestão das filas e direcionar cada paciente ao serviço mais adequado às suas necessidades."
+              "chunk_id": "f1202127b11b65c5",
+              "literal_excerpt": "Organizar a rede de saúde de forma regionalizada, integrando unidades de urgência, clínicas especializadas e hospitais de diferentes municípios, com apoio de sistemas de inteligência artificial"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "56860efad7c8a0ce_220",
-          "page": 60,
-          "section": "**_ROMEU ZEMA_** > GARANTIR ATENDIMENTO RÁPIDO E HUMANIZADO EM CLÍNICAS E HOSPITAIS PÚBLICOS > **Reduzir o tempo das filas dos atendimentos por meio de integração com clínicas e hospitais privados:**",
-          "text": "Reduzir as filas e o tempo de espera no SUS por meio de parcerias com clínicas e hospitais privados para realização de consultas, exames e cirurgias, com metas claras de atendimentos e qualidade dos serviços, aproveitando a capacidade ociosa dessas unidades de saúde privadas."
-        },
-        {
-          "chunk_id": "d0b56d5252eed026_179",
-          "page": 51,
-          "section": "**_ROMEU ZEMA_** > OFERECER A MELHOR PRIMEIRA INFÂNCIA A TODAS AS CRIANÇAS > **Integrar as políticas de primeira infância de diferentes setores de forma coordenada e eficiente:**",
-          "text": "Coordenar uma estratégia nacional de integração da educação, saúde, assistência social e segurança pública pela primeira infância, apoiando estados e municípios com metas compartilhadas, integração de dados e acompanhamento permanente dos resultados."
-        },
-        {
-          "chunk_id": "13aac86fb44510ec_210",
+          "chunk_id": "f6755587dd1af6c2",
           "page": 58,
-          "section": "**_ROMEU ZEMA_** > CUIDAR DO BRASILEIRO ANTES DE A DOENÇA CHEGAR > **Ampliar a cobertura da atenção primária por meio da Estratégia de Saúde da Família e de programas de vacinação:**",
-          "text": "Fortalecer a Estratégia de Saúde da Família, de forma conectada à saúde digital, como porta de entrada do sistema de saúde, ampliando sua cobertura para que mais brasileiros tenham atendimento perto de casa e garantindo que os programas de vacinação alcancem todo o território nacional."
+          "end_page": 59,
+          "section": "**_ROMEU ZEMA_** > SAÚDE > CUIDAR DO BRASILEIRO ANTES DE A DOENÇA CHEGAR",
+          "text": "CUIDAR DO BRASILEIRO ANTES DE A DOENÇA CHEGAR\n**Ampliar a cobertura da atenção primária por meio da Estratégia de Saúde da Família e de programas de vacinação:**\n\nFortalecer a Estratégia de Saúde da Família, de forma conectada à saúde digital, como porta de entrada do sistema de saúde, ampliando sua cobertura para que mais brasileiros tenham atendimento perto de casa e garantindo que os programas de vacinação alcancem todo o território nacional.\n\n**Garantir acompanhamento a pessoas com doenças crônicas:**\n\nAprimorar os incentivos por resultados no financiamento da atenção primária a estados e municípios, priorizando a redução efetiva de doenças crônicas, como diabetes, hipertensão e doenças cardiovasculares.\n\n**Garantir acompanhamento pré-natal de qualidade para todas as gestantes do Brasil:**\n\nAssegurar que todas as gestantes, independentemente de onde vivam, realizem o conjunto completo de consultas e exames do pré-natal, reduzindo riscos para a mãe e para a criança e prevenindo complicações evitáveis no parto e nos primeiros anos de vida.\n\n**Aprimorar os serviços de saúde indígena para antecipar doenças e garantir atendimento:**\n\nFortalecer a atenção à saúde indígena, capacitando os profissionais para lidar com as especificidades dessa população, com respeito à sua língua e cultura, assegurando infraestrutura mínima e conectividade que viabilizem ações de telemedicina e organizando a logística de distribuição de medicamentos e de transporte ágil de pacientes para centros de média e alta complexidade, quando houver necessidade.\n\n**Promover hábitos saudáveis entre a população para reduzir doenças:**\n\nFortalecer a promoção de hábitos saudáveis, como atividade física, alimentação equilibrada, cuidado com a saúde mental e redução do consumo de álcool e tabaco, por meio de campanhas de conscientização e da integração entre as políticas de saúde, educação e assistência social, reduzindo o custo do sistema público no longo prazo.\n\n**Desenvolver políticas de promoção à saúde e bem-estar entre idosos:**\n\nApoiar estados e municípios na implementação de políticas voltadas à saúde na terceira idade, diante da tendência de envelhecimento da população, promovendo atividades físicas e de socialização para prevenir ou retardar problemas de saúde física e mental entre idosos."
         },
         {
-          "chunk_id": "d3d876adab75fae2_214",
-          "page": 59,
-          "section": "**_ROMEU ZEMA_** > CUIDAR DO BRASILEIRO ANTES DE A DOENÇA CHEGAR > **Promover hábitos saudáveis entre a população para reduzir doenças:**",
-          "text": "Fortalecer a promoção de hábitos saudáveis, como atividade física, alimentação equilibrada, cuidado com a saúde mental e redução do consumo de álcool e tabaco, por meio de campanhas de conscientização e da integração entre as políticas de saúde, educação e assistência social, reduzindo o custo do sistema público no longo prazo."
+          "chunk_id": "42da040044834c3b",
+          "page": 58,
+          "end_page": 58,
+          "section": "**_ROMEU ZEMA_** > SAÚDE",
+          "text": "Construir um registro nacional de saúde unificado e sob controle do cidadão por meio do prontuário eletrônico, centralizando o histórico clínico do paciente, garantindo a continuidade do cuidado em qualquer unidade de atendimento e garantindo a privacidade dos dados, com o Governo Federal liderando essa infraestrutura.\n\n**Garantir a interoperabilidade dos dados de saúde entre os sistemas público e privado:**\n\nFazer com que os sistemas de saúde públicos e privados se comuniquem e alimentem o registro nacional, permitindo que médicos e unidades acessem o histórico completo do paciente independentemente de onde ele tenha sido atendido, mediante autorização do cidadão.\n\n**Melhorar a conectividade nas unidades de saúde de todo o Brasil:**\n\nGarantir acesso a internet de qualidade em todas as unidades públicas de saúde do país, para que o prontuário eletrônico, a telemedicina e os sistemas de gestão funcionem de forma efetiva."
         },
         {
-          "chunk_id": "d3d876adab75fae2",
+          "chunk_id": "f1202127b11b65c5",
           "page": 59,
-          "section": "**_ROMEU ZEMA_** > CUIDAR DO BRASILEIRO ANTES DE A DOENÇA CHEGAR > **Promover hábitos saudáveis entre a população para reduzir doenças:**",
-          "text": "Fortalecer a promoção de hábitos saudáveis, como atividade física, alimentação equilibrada, cuidado com a saúde mental e redução do consumo de álcool e tabaco, por meio de campanhas de conscientização e da integração entre as políticas de saúde, educação e assistência social, reduzindo o custo do sistema público no longo prazo."
-        },
-        {
-          "chunk_id": "aab06e702417b2b7_217",
-          "page": 59,
-          "section": "**_ROMEU ZEMA_** > GARANTIR ATENDIMENTO RÁPIDO E HUMANIZADO EM CLÍNICAS E HOSPITAIS PÚBLICOS > **Melhorar a coordenação e integração entre as unidades de urgência, clínicas especializadas e hospitais de diferentes municípios:**",
-          "text": "Organizar a rede de saúde de forma regionalizada, integrando unidades de urgência, clínicas especializadas e hospitais de diferentes municípios, com apoio de sistemas de inteligência artificial para otimizar a gestão das filas e direcionar cada paciente ao serviço mais adequado às suas necessidades."
+          "end_page": 60,
+          "section": "**_ROMEU ZEMA_** > SAÚDE > GARANTIR ATENDIMENTO RÁPIDO E HUMANIZADO EM CLÍNICAS E HOSPITAIS PÚBLICOS",
+          "text": "GARANTIR ATENDIMENTO RÁPIDO E HUMANIZADO EM CLÍNICAS E HOSPITAIS PÚBLICOS\n**Melhorar a coordenação e integração entre as unidades de urgência, clínicas especializadas e hospitais de diferentes municípios:**\n\nOrganizar a rede de saúde de forma regionalizada, integrando unidades de urgência, clínicas especializadas e hospitais de diferentes municípios, com apoio de sistemas de inteligência artificial para otimizar a gestão das filas e direcionar cada paciente ao serviço mais adequado às suas necessidades.\n\n**Ampliar a oferta de residências médicas para suprir a carência de especialistas em regiões desassistidas:**\n\nAmpliar as vagas em programas de residência médica, aproveitando a capacidade operacional já existente nos hospitais brasileiros.\n\n**Ampliar cuidados paliativos e um fim de vida humanizado a quem precisa:**\n\nAssegurar que todo brasileiro, no fim da vida, tenha acesso a cuidados paliativos de qualidade, com alívio da dor, suporte emocional e a presença da família."
         }
-      ]
+      ],
+      "discard_reasons": {
+        "unverified_citation": 0,
+        "unsupported_number": 0,
+        "topic_drift": 0
+      }
     },
     "ronaldo-caiado": {
       "candidate_name": "Ronaldo Caiado",
       "party": "PSD",
       "covered": true,
+      "status": "covered",
+      "status_message": null,
       "statements": [
         {
-          "text": "A proposta inclui a implementação de um histórico clínico digital interoperável para 100% dos cidadãos até 2030, além da integração de 100% dos hospitais estratégicos do SUS a sistemas digitais de gestão, segurança e avaliação de desempenho.",
+          "candidate": "ronaldo-caiado",
+          "text": "Ronaldo Caiado propõe fortalecer o SUS e reduzir desigualdades.",
           "citations": [
             {
-              "chunk_id": "1595601cfb919ff2_794",
-              "literal_excerpt": "Até 2030, 100% dos cidadãos com acesso progressivo a histórico clínico digital interoperável<br>essencial e 100% dos hospitais estratégicos do SUS integrados a sistemas digitais de gestão,<br>segurança e avaliação de desempenho."
+              "chunk_id": "a41020c5f9d4bcab",
+              "literal_excerpt": "Programa Nacional de Saúde 2027–2030: fortalecer o SUS, reduzir desigualdades, organizar o acesso, prevenir antes de tratar, incorporar ciência e tecnologia e construir autonomia estratégica em saúde"
             }
           ]
         },
         {
-          "text": "O candidato busca reduzir a dependência externa e ampliar a participação brasileira nas tecnologias que pressionarão o SUS nas próximas décadas, através da criação de uma carteira nacional de produtos estratégicos com metas de nacionalização.",
+          "candidate": "ronaldo-caiado",
+          "text": "Ronaldo Caiado propõe ampliar a produção nacional de medicamentos, vacinas e imunobiológicos.",
           "citations": [
             {
-              "chunk_id": "6c0171c74808aeae_822",
-              "literal_excerpt": "Reduzir dependência externa e ampliar a participação brasileira nas tecnologias que mais<br>pressionarão o SUS nas próximas décadas."
-            }
-          ]
-        },
-        {
-          "text": "A proposta inclui a criação de pelo menos uma rede pública nacional operacional para terapias celulares/gênicas, além da ampliação da produção nacional de vacinas, imunobiológicos, biossimilares e medicamentos de alto custo.",
-          "citations": [
-            {
-              "chunk_id": "6c0171c74808aeae_822",
-              "literal_excerpt": "carteira nacional de produtos estratégicos com metas de nacionalização; pelo menos uma<br>rede pública nacional operacional para terapias celulares/gênicas; ampliação mensurável da<br>produção nacional de vacinas, imunobiológicos, biossimilares e medicamentos de alto custo"
-            }
-          ]
-        },
-        {
-          "text": "O candidato propõe reduzir desigualdades evitáveis entre a população indígena e a população geral, garantindo a continuidade do cuidado.",
-          "citations": [
-            {
-              "chunk_id": "23f68e74c22195d7_769",
-              "literal_excerpt": "Reduzir desigualdades evitáveis entre população indígena e população geral e garantir<br>continuidade do cuidado."
-            }
-          ]
-        },
-        {
-          "text": "A proposta inclui a garantia de que 100% dos DSEIs tenham plano assistencial e logístico atualizado, conectividade mínima nos pontos estratégicos e referência formal para média/alta complexidade, além do desenvolvimento de um painel nacional com metas territoriais anualmente.",
-          "citations": [
-            {
-              "chunk_id": "23f68e74c22195d7_769",
-              "literal_excerpt": "Até 2030, 100% dos DSEIs com plano assistencial e logístico atualizado, conectividade mínima nos<br>pontos estratégicos e referência formal para média/alta complexidade; painel nacional de acesso,<br>vacinação, saúde materno-infantil e principais desfechos indígenas com metas territoriais anuais."
-            }
-          ]
-        },
-        {
-          "text": "O candidato busca organizar filas por prioridade clínica, fortalecer a Atenção Primária, estruturar redes para câncer, doenças cardiovasculares, acidente vascular cerebral, saúde mental, infância, envelhecimento, saúde da mulher, população indígena e paciente crítico, integrar dados, modernizar hospitais, valorizar profissionais e usar o poder do Estado para fortalecer ciência, produção e soberania sanitária.",
-          "citations": [
-            {
-              "chunk_id": "54234a04bb83887c_660",
-              "literal_excerpt": "A diretriz central é simples: cuidar melhor, mais cedo e com maior eficiência. Isso significa organizar filas por prioridade clínica; fortalecer a Atenção Primária; estruturar redes para câncer, doenças cardiovasculares, acidente vascular cerebral, saúde mental, infância, envelhecimento, saúde da mulher, população indígena e paciente crítico; integrar dados; modernizar hospitais; valorizar profissionais; e usar o poder do Estado para fortalecer ciência, produção e soberania sanitária."
-            }
-          ]
-        },
-        {
-          "text": "A proposta inclui a estruturação de atenção primária fluvial e itinerante, telemedicina, transporte sanitário aéreo e fluvial, diagnóstico remoto, redes de referência e provimento de profissionais, além da integração de saúde indígena e ribeirinha, vigilância epidemiológica e cuidado relacionado a doenças tropicais, contaminação da água, fumaça, mineração e eventos climáticos.",
-          "citations": [
-            {
-              "chunk_id": "81cc6f1a1e3c5fca_618",
-              "literal_excerpt": "Estruturar atenção primária fluvial e itinerante, telemedicina, transporte sanitário aéreo e fluvial, diagnóstico remoto, redes de referência e provimento de profissionais."
+              "chunk_id": "0c2207e34b94a710",
+              "literal_excerpt": "ampliação mensurável da produção nacional de vacinas, imunobiológicos, biossimilares e medicamentos de alto custo"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "1595601cfb919ff2_794",
-          "page": 89,
-          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > Na saúde, a prioridade será > _Hospitais públicos inteligentes_",
-          "text": "|**PROPOSTA**|Fazer a informação clínica acompanhar o cidadão e transformar tecnologia em acesso e eficiência.|\n|---|---|\n|**META 2030**|Até 2030, 100% dos cidadãos com acesso progressivo a histórico clínico digital interoperável<br>essencial e 100% dos hospitais estratégicos do SUS integrados a sistemas digitais de gestão,<br>segurança e avaliação de desempenho.|"
-        },
-        {
-          "chunk_id": "6c0171c74808aeae_822",
+          "chunk_id": "0c2207e34b94a710",
           "page": 91,
-          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > Na saúde, a prioridade será > _Nova relação com a indústria: parceria com interesse público_",
+          "end_page": 91,
+          "section": "**TEMA 25 · SAÚDE** > **Propostas para 2027–2030** > **Todas as ações a seguir propostas demandam articulação e coordenação entre União, Estados e Municípios.** > _Hospitais públicos inteligentes_",
           "text": "|**PROPOSTA**|Reduzir dependência externa e ampliar a participação brasileira nas tecnologias que mais<br>pressionarão o SUS nas próximas décadas.|\n|---|---|\n|**META 2030**|Até 2030: carteira nacional de produtos estratégicos com metas de nacionalização; pelo menos uma<br>rede pública nacional operacional para terapias celulares/gênicas; ampliação mensurável da<br>produção nacional de vacinas, imunobiológicos, biossimilares e medicamentos de alto custo; 100%<br>das novas incorporações de altíssimo impacto avaliadas quanto à possibilidade de negociação por<br>risco, desfecho ou transferência tecnológica.|"
         },
         {
-          "chunk_id": "c921843b0f1157dc_857",
-          "page": 96,
-          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Compromisso final**",
-          "text": "- Pactuar com estados e municípios as metas nacionais de saúde da mulher, saúde indígena, infância, vacinação, saúde mental, longevidade, urgência e paciente crítico."
-        },
-        {
-          "chunk_id": "23f68e74c22195d7_769",
-          "page": 86,
-          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > Na saúde, a prioridade será > _Participação e governança_",
-          "text": "|**PROPOSTA**|Reduzir desigualdades evitáveis entre população indígena e população geral e garantir<br>continuidade do cuidado.|\n|---|---|\n|**META 2030**|Até 2030, 100% dos DSEIs com plano assistencial e logístico atualizado, conectividade mínima nos<br>pontos estratégicos e referência formal para média/alta complexidade; painel nacional de acesso,<br>vacinação, saúde materno-infantil e principais desfechos indígenas com metas territoriais anuais.|"
-        },
-        {
-          "chunk_id": "54234a04bb83887c_660",
-          "page": 76,
-          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Uma nova agenda para a saúde do Brasil**",
-          "text": "A diretriz central é simples: cuidar melhor, mais cedo e com maior eficiência. Isso significa organizar filas por prioridade clínica; fortalecer a Atenção Primária; estruturar redes para câncer, doenças cardiovasculares, acidente vascular cerebral, saúde mental, infância, envelhecimento, saúde da mulher, população indígena e paciente crítico; integrar dados; modernizar hospitais; valorizar profissionais; e usar o poder do Estado para fortalecer ciência, produção e soberania sanitária."
-        },
-        {
-          "chunk_id": "81cc6f1a1e3c5fca_618",
-          "page": 71,
-          "section": "**TEMA 14 · INDÚSTRIA: O BRASIL QUE PRODUZ, INOVA E GERA EMPREGOS** > **Propostas para 2027–2030** > **9. Organizar uma Estratégia de Saúde Amazônica no SUS**",
-          "text": "Estruturar atenção primária fluvial e itinerante, telemedicina, transporte sanitário aéreo e fluvial, diagnóstico remoto, redes de referência e provimento de profissionais.\n\nIntegrar saúde indígena e ribeirinha, vigilância epidemiológica e cuidado relacionado a doenças tropicais, contaminação da água, fumaça, mineração e eventos climáticos.\n\nAmpliar a cooperação logística com as Forças Armadas, universidades, estados e municípios para alcançar comunidades isoladas, sob coordenação do SUS e sem substituir a estrutura civil permanente."
+          "chunk_id": "a41020c5f9d4bcab",
+          "page": 75,
+          "end_page": 75,
+          "section": "**TEMA 25 · SAÚDE** > **Sumário executivo**",
+          "text": "**TEMA 25 · SAÚDE**\n**Sumário executivo**\nPrograma Nacional de Saúde 2027–2030: fortalecer o SUS, reduzir desigualdades, organizar o acesso, prevenir antes de tratar, incorporar ciência e tecnologia e construir autonomia estratégica em saúde.\n\nO SUS será preservado como sistema universal e transformado em uma rede mais preventiva, integrada, digital e orientada por resultados. O cidadão deve saber qual equipe o acompanha, qual é sua prioridade, quanto tempo esperará e qual serviço é responsável por cada etapa. A saúde será organizada por regiões, com atenção primária resolutiva, acesso regulado por risco clínico, especialistas conectados, hospitais avaliados por qualidade e profissionais valorizados. A agenda atuará por missões: reduzir filas evitáveis; prevenir e controlar doenças crônicas; organizar redes de infarto, AVC, câncer, saúde da mulher, infância, longevidade, saúde mental, saúde indígena, urgência, trauma e paciente crítico; recuperar a vacinação; integrar dados; modernizar hospitais; estruturar o cuidado das doenças raras; e fortalecer a produção nacional de medicamentos, vacinas, imunobiológicos e terapias avançadas. Inovação será instrumento de acesso, eficiência, equidade e soberania sanitária."
         }
-      ]
+      ],
+      "discard_reasons": {
+        "unverified_citation": 1,
+        "unsupported_number": 0,
+        "topic_drift": 0
+      }
     },
     "renan-santos": {
       "candidate_name": "Renan Santos",
       "party": "MISSÃO",
       "covered": true,
+      "status": "covered",
+      "status_message": null,
       "statements": [
         {
-          "text": "O candidato destaca que o Sistema Único de Saúde (SUS) é um sistema que conjuga universalidade e gratuidade, mas que enfrenta graves problemas, como a morosidade das filas de regulação.",
+          "candidate": "renan-santos",
+          "text": "Renan Santos propõe a criação da ENER, um sistema de fila viva com critérios de prioridade objetiva.",
           "citations": [
             {
-              "chunk_id": "c798641756a510e7_104",
-              "literal_excerpt": "morosidade das filas de regulação"
+              "chunk_id": "2a90438cf272f717",
+              "literal_excerpt": "criar a ENER, um sistema de fila viva, que não fique engessado na ordem cronológica, mas atenda critérios objetivos de prioridade"
+            }
+          ]
+        },
+        {
+          "candidate": "renan-santos",
+          "text": "Renan Santos propõe a criação do PRONTO, um prontuário eletrônico nacional interoperável que conectará diferentes serviços de saúde.",
+          "citations": [
+            {
+              "chunk_id": "68fc7e3b14939fd1",
+              "literal_excerpt": "Criação do PRONTO (Prontuário Eletrônico Nacional Interoperável)"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "ae09f7fdfa6e3866_103",
+          "chunk_id": "2a90438cf272f717",
           "page": 25,
-          "section": "**REFORMAS DE BASE** > Nesse sentido, propomos seis diretrizes principais > **SUS FILA ZERO**",
-          "text": "_Saúde_"
+          "end_page": 26,
+          "section": "**REFORMAS DE BASE** > **PROPOSTAS E SOLUÇÕES DA MISSÃO**",
+          "text": "**PROPOSTAS E SOLUÇÕES DA MISSÃO**\nA orientação principal deste capítulo é enfrentar dois problemas conexos: a dificuldade de acesso, que em todas as pesquisas é indicada pela população como o maior problema da saúde, e a elevada onerosidade do sistema. A ideia central de nossa proposta é criar a ENER, um sistema de fila viva, que não fique engessado na ordem cronológica, mas atenda critérios objetivos de prioridade relativos ao estado do paciente. Com isso, devemos estabelecer uma fila a partir do grau de risco, não mais da simples prioridade cronológica, fundada nos seguintes critérios: (i) gravidade clínica atual; (ii) risco de progressão em curto e médio prazo; (iii) impacto funcional (a ameaça de perda da capacidade laboral e autonomia do paciente); (iv) vulnerabilidade social associada; (v) tempo acumulado de espera.\n\nAlém deste objetivo, temos um programa de integração entre saúde e tecnologia, inspirado parcialmente no que foi operacionalizado em El Salvador, por meio do DoctorSV. O sistema deverá oferecer integração entre laboratórios, farmácias e centros de imagem com triagens. Inicialmente, será adotado um piloto que poderá funcionar em algumas cidades cobertas pelo SUS e depois será implementado em âmbito nacional.\n\nO sistema deve conduzir à criação de uma vigilância epidemiológica preditiva e em tempo real. Outra ideia que buscaremos implementar, uma das mais arrojadas deste livro, é a integração do Programa Genomas Brasil ao Prontuário Eletrônico do SUS, cujo novo formato também delineamos aqui. Miramos alcançar uma posição de liderança global em genômica aplicada a populações miscigenadas. Tencionamos atingir uma média de 80% de resolução na atenção primária.\n\nCom uma abordagem interconectada, avançamos algumas propostas, como as seguintes:\n\n- **1** Criação de um sistema digital de saúde _, que combine telemedicina, diagnósticos por IA, monitoramento clínico e histórico permanente, inspirado no_ DoctorSV, de El Salvador."
         },
         {
-          "chunk_id": "c798641756a510e7_104",
-          "page": 25,
-          "section": "**REFORMAS DE BASE** > Nesse sentido, propomos seis diretrizes principais > **O PROBLEMA**",
-          "text": "Sistema Único de Saúde (SUS) é um sistema que conjuga universalidade e gratuidade. Cerca de 75% da população não tem plano de saúde privado (ANS), embora praticamente 100% da população O use o SUS em algum nível (vacinação, vigilância, alta complexidade, transplantes). Como um dos pilares do direito à saúde no Brasil, este sistema, entretanto, padece de graves problemas, como a ausência de médicos em regiões de difícil acesso, a morosidade das filas de regulação e o ônus excessivo decorrente da judicialização da saúde e do desperdício estrutural de recursos.\n\nPesquisas sobre acesso à saúde indicam que grande parte dos brasileiros já relatou enfrentar alguma barreira de acesso ao atendimento. Em enquetes sobre os principais problemas do país, saúde é um dos problemas campeões, especialmente entre as mulheres."
-        },
-        {
-          "chunk_id": "88981f7acb7fcdc6_62",
-          "page": 18,
-          "section": "**ESTADO NOVO** > D > **PROPOSTAS E SOLUÇÕES DA MISSÃO**",
-          "text": "- Marco Gerencial Nacional: Instituição de um sistema de metas baseado em três famílias de indicadores: resultados setoriais (IDEB, cobertura vacinal, saneamento, crescimento econômico), integridade de gestão e eficiência fiscal. O sistema permitirá intervenções graduais do poder federal nos municípios que não cumprirem essas metas, evitando o colapso administrativo."
-        },
-        {
-          "chunk_id": "34b82af708fef7f7_4",
-          "page": 2,
-          "section": "|**PARTE II REFORMAS DE BASE**|",
-          "text": "|**V PRODUTIVIDADE PELA CIDADANIA**ECONOMIA E ASSISTENCIALISMO..........................................................**20**|\n|**VI MISSÃO RONDON**INFRAESTRUTURA..........................................................................................................**23**|\n|**VII SUS FILA ZERO**SAÚDE...............................................................................................................................**25**|\n|**VIII CHEGA DE SAUDADE**CULTURA.................................................................................................................**27**|\n|**IX FORMAR ELITES, CULTIVAR O POVO**EDUCAÇÃO...................................................................................**30**|"
-        },
-        {
-          "chunk_id": "3d54b69aac702c07_67",
-          "page": 19,
-          "section": "**REFORMAS DE BASE** > **V PRODUTIVIDADE PELA CIDADANIA** ECONOMIA E ASSISTENCIALISMO",
-          "text": "**VI MISSÃO RONDON** INFRAESTRUTURA **VII SUS FILA ZERO** SAÚDE **VIII CHEGA DE SAUDADE** CULTURA **IX FORMAR ELITES, CULTIVAR O POVO** EDUCAÇÃO"
-        },
-        {
-          "chunk_id": "1960dfec20c1ed09_220",
-          "page": 40,
-          "section": "**REFORMAS DE BASE** > As propostas para esses níveis incluem",
-          "text": "No plano financeiro e institucional, o documento propõe uma arquitetura de financiamento inovadora e um cronograma de implementação com fases claramente demarcadas. As propostas-chave incluem:"
+          "chunk_id": "68fc7e3b14939fd1",
+          "page": 26,
+          "end_page": 26,
+          "section": "**REFORMAS DE BASE** > **PROPOSTAS E SOLUÇÕES DA MISSÃO**",
+          "text": "- **2** Expansão do modelo de digitalização da saúde, indicado no ponto anterior, com a inclusão de vigilância epidemiológica preditiva em tempo real, telemedicina, plataforma de mRNA para vacinas e terapias e criação do maior banco de dados genômicos da América Latina a partir do projeto Genomas Brasil.\n\n- **3** Mitigação do problema do acesso à saúde por meio da substituição da abordagem episódica pela processual, que consiste em adotar a ENER (Escala Nacional de Estratificação de Risco).\n\n- **4** Criação do PRONTO (Prontuário Eletrônico Nacional Interoperável) que irá conectar a atenção primária, os serviços especializados, os hospitais públicos e privados, laboratórios e farmácias, servindo de repositório para todas as informações do paciente acessíveis a qualquer tempo. Integração do PRONTO ao sistema digital de saúde.\n\n- **5** Adoção do modelo _Hub-and-Spoke_ com o objetivo de dirimir a descoordenação na atuação dos municípios, concentrando demandas mais complexas nos centros regionais de referência, impedindo que sejam utilizados para demandas difusas e primárias.\n\n- **6** Criação do FNMA (Fundo Nacional de Modernização do Acesso) com repasses aos municípios condicionados ao desempenho.\n\n- **7** Elaboração de um plano de isenções fiscais com atividades esportivas."
         }
-      ]
+      ],
+      "discard_reasons": {
+        "unverified_citation": 0,
+        "unsupported_number": 0,
+        "topic_drift": 0
+      }
     },
     "pablo-marcal": {
       "candidate_name": "Pablo Marçal",
       "party": "PRTB",
-      "covered": false,
-      "statements": [],
-      "sources": []
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "pablo-marcal",
+          "text": "Pablo Marçal propõe a criação de polos tecnológicos de saúde.",
+          "citations": [
+            {
+              "chunk_id": "0241d0b0a9ee52ec",
+              "literal_excerpt": "Polos Tecnológicos de Saúde - PTS: Promoveremos a criação de polos tecnológicos de saúde com"
+            }
+          ]
+        },
+        {
+          "candidate": "pablo-marcal",
+          "text": "Pablo Marçal defende a ampliação da infraestrutura para o atendimento aos usuários do SUS.",
+          "citations": [
+            {
+              "chunk_id": "c50cb02578852124",
+              "literal_excerpt": "Reduzir filas e ampliar acesso à atenção básica"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "0241d0b0a9ee52ec",
+          "page": 17,
+          "end_page": 17,
+          "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES**",
+          "text": "|**Família**|**Saúde**|**Educação**|**Educação**|\n|---|---|---|---|\n|Universalização de creches para<br>famílias vulneráveis<br>Monitoramento nacional do<br>desenvolvimento infantil|<br>Polos Tecnológicos de Saúde - PTS:<br>Promoveremos a criação de polos<br>tecnológicos de saúde com|salario, segurança e capacitação<br>Alfabetização Precoce: Programa<br>que visa estimular o<br>|Virtualização da interface<br>cidadão-Estado<br>Empresarização da periferia|\n|<br>Expandir visitação domiciliar na<br>primeira infância|infraestrutura para o atendimento<br>aos usuários|desenvolvimento cognitivo da<br>criança|Lançar programas comunitários<br>de mudança de mentalidade|"
+        },
+        {
+          "chunk_id": "c50cb02578852124",
+          "page": 17,
+          "end_page": 17,
+          "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES**",
+          "text": "|**Família**|**Saúde**|**Educação**|**Educação**|\n|---|---|---|---|\n|Fortalecer a família como núcleo<br>central da sociedade|Reduzir filas e ampliar acesso à<br>atenção básica|Implantar educação sobre a vida,<br>trabalho e empreendedorismo|Crédito Mirim: Criação de<br>programa de bonificação para<br>|\n|Lançar o Programa Nacional de|Garantir prontuário único nacional|Letrar empreendedorismo e|alunos da rede publica|\n|Fortalecimento da Família|ldii il id|educação financeira desde o|Universidade Federal Digital|\n|Lançar o Programa Nacional de<br>Combate à Violência Domestica<br>Ampliar a mediação familiar pré-<br>judicial|Teemecna nacona ntegraa<br>ao SUS<br>Lançar o Programa Nacional de<br>Saúde Mental<br>Programa para prevenção de<br>|ensino fundamental<br>Alphabyte: Fortalecer ensino de<br>computação e IA nas escolas<br>Garantir a alfabetização plena até<br>o 2o ano|(UFD)<br>Graduação, Virtualização e<br>Empresarização (GVE)<br>Incentivo à troca de<br>conhecimento e experiências|\n|Inaugurar o Programa Nacional de<br>Paternidade Responsável|doenças, mediante o incentivo da<br>prática de hábitos saudáveis|Bolsa de estudo para engenharia,<br>ciências, matemática e TIC|<br>entre empresas e academia|\n|**Primeira infância**|Pró-Saúde: Programa destinado a<br>conferir maior eficiência à rede de<br>saúde pública e atendimento|ForSuper: Programa de formação<br>para superdotados<br>|**Tríade V.E.M.**|\n||respeitoso aos usuários|Valorização dos professores:||"
+        }
+      ],
+      "discard_reasons": {
+        "unverified_citation": 0,
+        "unsupported_number": 0,
+        "topic_drift": 0
+      }
     },
     "leonardo-avalanche": {
       "candidate_name": "Leonardo Avalanche",
       "party": "PRTB",
       "covered": true,
+      "status": "covered",
+      "status_message": null,
       "statements": [
         {
-          "text": "O candidato propõe a criação de um programa nacional de acompanhamento para mulheres em todas as fases da vida, incluindo o climatério e a menopausa, com suporte psicológico contínuo e acesso a medicamentos modernos.",
+          "candidate": "leonardo-avalanche",
+          "text": "Leonardo Avalanche propõe modernizar os medicamentos disponíveis no SUS.",
           "citations": [
             {
-              "chunk_id": "83ed4df68b206100_18",
-              "literal_excerpt": "vamos criar um programa nacional de acompanhamento para a mulher desde o climatério até depois da menopausa — com suporte psicológico contínuo e acesso aos melhores medicamentos, incluindo injetáveis modernos."
-            }
-          ]
-        },
-        {
-          "text": "O candidato defende a ampliação do acesso a géis e cremes hormonais de absorção transdérmica e à suplementação de vitaminas essenciais para mulheres na menopausa.",
-          "citations": [
-            {
-              "chunk_id": "83ed4df68b206100_18",
-              "literal_excerpt": "vamos também estudar a ampliação do acesso a géis e cremes hormonais de absorção transdérmica — uma via moderna que, em muitos casos, é absorvida pelo corpo de forma ainda mais eficiente que o comprimido tradicional — e à suplementação de vitaminas essenciais (D3, K2, B12) e magnésio, fundamentais pro equilíbrio metabólico e ósseo da mulher nessa fase da vida."
-            }
-          ]
-        },
-        {
-          "text": "O candidato promete combater a corrupção e a má gestão no setor de saúde para garantir que o dinheiro público chegue efetivamente aos pacientes.",
-          "citations": [
-            {
-              "chunk_id": "8bc96d03717c1b49_20",
-              "literal_excerpt": "o problema é que boa parte desse dinheiro se perde no caminho por corrupção: contrato superfaturado, licitação fraudada e desvio de verba pública tiram do paciente o remédio e a cirurgia que já deveriam ser dele por direito."
-            }
-          ]
-        },
-        {
-          "text": "O candidato planeja implementar um sistema de inteligência artificial para monitorar em tempo real o estoque de medicamentos em hospitais, postos de saúde e UBS, garantindo que remédios não fiquem em falta.",
-          "citations": [
-            {
-              "chunk_id": "b9cf3dcdd0f7bdfb_17",
-              "literal_excerpt": "vamos instalar um sistema de inteligência artificial que monitora em tempo real o estoque de medicamentos em hospitais, postos de saúde e UBS de todo o país, avisando com antecedência quando um remédio está acabando — antes que falte na mão do paciente."
+              "chunk_id": "ad2befa69f7f37ec",
+              "literal_excerpt": "modernizar os medicamentos disponíveis no SUS, trocando fórmulas antigas e ultrapassadas por versões mais modernas"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "b9cf3dcdd0f7bdfb_17",
+          "chunk_id": "ad2befa69f7f37ec",
           "page": 9,
+          "end_page": 9,
           "section": "**Zerar a Fila do SUS**",
-          "text": "_Remédio que nunca vai faltar é um novo olhar pra saúde da mulher e do idoso_\n\n**A fila do SUS vai zerar. Tecnologia vigiando o estoque em tempo real pra remédio nunca mais faltar, e um novo olhar pra saúde da mulher e do idoso.**\n\nQuem nunca esperou meses — às vezes anos — por uma cirurgia, um exame ou uma consulta com especialista pelo SUS (Sistema Único de Saúde)? **Muita gente morre esperando.** Essa é uma das dores mais sentidas por quem depende do SUS, sem plano de saúde particular, contando exclusivamente com o sistema público. Por isso, **nosso governo vai ter como meta prioritária zerar a fila do SUS.**\n\n**Na prática:** mutirões nacionais de atendimento, parceria com hospitais privados ociosos para absorver demanda reprimida, telemedicina para triagem rápida e gestão por resultado nas secretarias de saúde.\n\n**Tecnologia para nunca mais faltar remédio:** vamos instalar um **sistema de inteligência artificial** que monitora em tempo real o estoque de medicamentos em hospitais, postos de saúde e UBS de todo o país, avisando com antecedência quando um remédio está acabando — antes que falte na mão do paciente. **No nosso governo, remédio não vai faltar.** E mais: vamos modernizar os medicamentos disponíveis no SUS, trocando fórmulas antigas e ultrapassadas por versões mais modernas, incluindo injetáveis, com a mesma qualidade que hoje só quem tem plano particular consegue acessar."
-        },
-        {
-          "chunk_id": "83ed4df68b206100_18",
-          "page": 9,
-          "section": "**Zerar a Fila do SUS**",
-          "text": "**Saúde da mulher, do climatério à menopausa:** vamos criar um programa nacional de acompanhamento para a mulher desde o climatério até depois da menopausa — com suporte psicológico contínuo e acesso aos melhores medicamentos, incluindo injetáveis modernos. Hoje os remédios do SUS pra essa fase são defasados, causam mais efeitos colaterais na mulher do que em outros tratamentos, e isso faz com que ela adoeça e saia do mercado de trabalho mais cedo, muitas vezes enfrentando a depressão sozinha. Segundo o IBGE, o Brasil tem **cerca de 29 milhões de mulheres** vivenciando o climatério ou a menopausa neste momento — quase 8% da população brasileira —, e a grande maioria dependendo exclusivamente do SUS. Além dos injetáveis, vamos também estudar a ampliação do acesso a **géis e cremes hormonais de absorção transdérmica** — uma via moderna que, em muitos casos, é absorvida pelo corpo de forma ainda mais eficiente que o comprimido tradicional — e à suplementação de vitaminas essenciais (D3, K2, B12) e magnésio, fundamentais pro equilíbrio metabólico e ósseo da mulher nessa fase da vida. Nosso governo vai olhar pra essa mulher com a atenção que ela merece, garantindo o mesmo direito à saúde e ao trabalho que todo cidadão tem — **reconhecendo a mulher madura como pilar produtivo, social e econômico do país.**\n\n**Prevenção também começa cedo: cuidado com as jovens brasileiras:** nosso governo vai criar programas de **prevenção de doenças** voltados às jovens, incluindo orientação pra **evitar gravidez precoce** , ampliação do acesso a **ginecologistas mulheres** pra realização de exames preventivos regulares, e garantia de que não falte o **anticoncepcional mais adequado ao perfil de cada mulher** — hoje, muitas unidades de saúde oferecem só uma ou duas opções padronizadas, sem considerar que cada corpo reage de um jeito diferente. Cuidar da saúde da mulher é acompanhar ela em todas as fases da vida, não só quando o problema já apareceu."
-        },
-        {
-          "chunk_id": "8bc96d03717c1b49_20",
-          "page": 10,
-          "section": "**Zerar a Fila do SUS**",
-          "text": "**De onde sai o dinheiro: combater a corrupção, pois já temos dinheiro suficiente:** o Ministério da Saúde já tem um dos maiores orçamentos do governo federal — R$ 271,3 bilhões previstos para 2026, o **segundo maior orçamento entre todos os ministérios** , atrás só da Previdência Social. O brasileiro já contribui o suficiente pra ter a melhor saúde do mundo. O problema é que boa parte desse dinheiro se perde no caminho por corrupção: contrato superfaturado, licitação fraudada e desvio de verba pública tiram do paciente o remédio e a cirurgia que já deveriam ser dele por direito. E, além da corrupção, ainda tem a má gestão dos próprios remédios — estudos mostram que **entre 10% e 20% de todos os medicamentos comprados por instituições públicas no Brasil são desperdiçados** , jogados fora por vencimento ou compra malfeita. Não existe nada mais desumano do que roubar ou desperdiçar dinheiro que deveria virar remédio, cirurgia e atendimento — quem faz isso está, na prática, tirando anos de vida do brasileiro que depende do SUS. Por isso, **nosso governo vai combater a corrupção na saúde com todo o rigor** e acabar com a má gestão que desperdiça remédio — o dinheiro já está lá, falta só parar de roubar e de desperdiçar ele.\n\n**Por que funciona: o problema do SUS nunca foi falta de dinheiro** — o Brasil arrecada o suficiente. O problema é contrato superfaturado e licitação fraudada, dinheiro público desviado enquanto gente morre esperando na fila. Isso vai acabar nessa gestão: quem rouba dinheiro da saúde pública está tirando o remédio e a vaga de cirurgia de alguém que precisa. Com gestão séria, tecnologia de ponta e fim da corrupção nos contratos, o dinheiro que já existe passa a chegar de verdade no hospital, no posto de saúde e no paciente. **O SUS é uma conquista incrível do povo brasileiro, mas pra ser incrível de verdade ele precisa funcionar** — e é isso que nosso governo vai fazer acontecer, unindo tecnologia de controle de estoque de remédios e gestão eficiente de cirurgias, pra que fila, falta de remédio e descaso deixem de fazer parte da vida de quem mais precisa do sistema público de saúde. **Nosso governo não vai fechar os olhos pra quem mais precisa.**"
-        },
-        {
-          "chunk_id": "464edd444148d13d_2",
-          "page": 2,
-          "section": "**APRESENTAÇÃO** > **Um Compromisso com o Brasil**",
-          "text": "O Brasil atravessa um momento decisivo de sua história. País de dimensão continental, de riqueza natural extraordinária e de um povo reconhecido mundialmente pela capacidade de trabalho e superação, o Brasil segue, ainda assim, aquém do que sua grandeza permite. Falta ao país aquilo que nenhuma nação verdadeiramente desenvolvida abre mão: **planejamento sério, execução responsável e compromisso genuíno** com quem trabalha, produz e sustenta a nação todos os dias.\n\nEste Plano de Governo nasce do reconhecimento da distância entre o potencial brasileiro e a realidade vivida por milhões de famílias. Cada proposta aqui reunida faz parte de um mesmo projeto de reconstrução nacional, que trata com a mesma seriedade a segurança pública, a economia, a educação, a saúde, a proteção à mulher e à criança, a defesa nacional e o meio ambiente.\n\nAs dezenove propostas reunidas neste documento foram construídas a partir de estudo técnico, de experiência internacional já comprovada e da escuta direta das principais demandas da sociedade brasileira. Cada uma delas representa um compromisso concreto: **transformar diagnóstico em ação, e ação em resultado mensurável** para o povo brasileiro.\n\nGovernar o Brasil exige mais do que boa intenção — exige método, disciplina, coragem institucional e, acima de tudo, responsabilidade com o mandato que se pretende exercer. É esse o espírito que orienta cada página deste documento, construído e assumido em conjunto com o Partido Renovador Trabalhista Brasileiro (PRTB).\n\nEsse compromisso se sustenta sobre três pilares que atravessam a história do nosso povo e continuam vivos em cada família brasileira: **Deus, pátria e família** . É a fé que sustenta o brasileiro nos momentos mais difíceis, é o amor à pátria que nos une diante das diferenças, e é a família que forma o caráter de cada geração. Nenhum projeto de governo é sério se não parte desses valores.\n\nO Brasil é diverso em região, em crença, em opinião — mas somos, antes de tudo, um só povo e uma só nação. É esse espírito de unidade, acima de qualquer divisão, que este plano de governo busca representar: um Brasil que se reconstrói junto, sem deixar ninguém pra trás."
-        },
-        {
-          "chunk_id": "34445d36d572892f_19",
-          "page": 9,
-          "section": "**Zerar a Fila do SUS**",
-          "text": "**Cuidado e respeito com quem já construiu o Brasil: a saúde do idoso:** o Brasil envelhece rápido: já são **35,2 milhões de idosos** , quase 17% da população, e esse número só cresce. Mesmo assim, o país tem hoje pouco mais de 3 mil geriatras — uma média de apenas **1 especialista pra cada 10 mil idosos** , muito abaixo do que organismos internacionais recomendam. O resultado é um idoso que passa a vida\n\ninteira contribuindo com o país e, na hora de precisar de um cuidado de saúde mais atento à sua fase de vida, encontra fila, falta de especialista e atendimento genérico que não considera as particularidades de quem envelhece. Nosso governo vai investir na formação e contratação de mais geriatras pro SUS, garantir **prioridade de verdade — não só no papel** — pro idoso nas filas de cirurgia e consulta, e ampliar o acesso a acompanhamento contínuo de doenças crônicas como diabetes e hipertensão, que são as que mais afetam essa fase da vida. **Quem já deu décadas de trabalho e contribuição pro Brasil merece ser enxergado, não empurrado pro fim da fila.**"
-        },
-        {
-          "chunk_id": "ce2f29680e2bb080_85",
-          "page": 42,
-          "section": "**IPVA de R$ 50 por Mês** > **Juventude**",
-          "text": "_Saúde mental, emprego, proteção digital e liberdade de escolha educacional_\n\n**Nosso governo vai dar ao jovem brasileiro o que os países mais desenvolvidos já dão aos deles: cuidado real com a saúde mental, oportunidade de primeiro emprego, proteção digital de verdade e liberdade de escolha na educação.**\n\nO jovem brasileiro enfrenta hoje uma combinação de dificuldades que nenhuma geração anterior enfrentou na mesma escala: desemprego mais que o dobro da média nacional, sofrimento mental generalizado, e um ambiente digital que molda a cabeça dele sem nenhuma transparência sobre como isso acontece. **Nosso governo trata juventude como prioridade de Estado** , não como pauta secundária — porque o jovem de hoje é quem vai sustentar o Brasil de amanhã."
+          "text": "**Zerar a Fila do SUS**\n_Remédio que nunca vai faltar é um novo olhar pra saúde da mulher e do idoso_\n\n**A fila do SUS vai zerar. Tecnologia vigiando o estoque em tempo real pra remédio nunca mais faltar, e um novo olhar pra saúde da mulher e do idoso.**\n\nQuem nunca esperou meses — às vezes anos — por uma cirurgia, um exame ou uma consulta com especialista pelo SUS (Sistema Único de Saúde)? **Muita gente morre esperando.** Essa é uma das dores mais sentidas por quem depende do SUS, sem plano de saúde particular, contando exclusivamente com o sistema público. Por isso, **nosso governo vai ter como meta prioritária zerar a fila do SUS.**\n\n**Na prática:** mutirões nacionais de atendimento, parceria com hospitais privados ociosos para absorver demanda reprimida, telemedicina para triagem rápida e gestão por resultado nas secretarias de saúde.\n\n**Tecnologia para nunca mais faltar remédio:** vamos instalar um **sistema de inteligência artificial** que monitora em tempo real o estoque de medicamentos em hospitais, postos de saúde e UBS de todo o país, avisando com antecedência quando um remédio está acabando — antes que falte na mão do paciente. **No nosso governo, remédio não vai faltar.** E mais: vamos modernizar os medicamentos disponíveis no SUS, trocando fórmulas antigas e ultrapassadas por versões mais modernas, incluindo injetáveis, com a mesma qualidade que hoje só quem tem plano particular consegue acessar."
         }
-      ]
+      ],
+      "discard_reasons": {
+        "unverified_citation": 1,
+        "unsupported_number": 0,
+        "topic_drift": 0
+      }
     },
     "clariana-barao": {
       "candidate_name": "Clariana Barão",
       "party": "CIDADANIA",
       "covered": true,
+      "status": "covered",
+      "status_message": null,
       "statements": [
         {
-          "text": "O candidato Clariana Barão propõe ações voltadas para a prevenção e diagnóstico precoce na área de saúde, com a definição de indicadores específicos.",
+          "candidate": "clariana-barao",
+          "text": "Clariana Barão propõe equipes completas e acesso territorial para a atenção primária resolutiva.",
           "citations": [
             {
-              "chunk_id": "dc804f92d8c1982c_89",
-              "literal_excerpt": "Indicadores sugeridos: cobertura vacinal; rastreamento adequado; mortalidade materna/infantil; fatores de risco populacionais."
+              "chunk_id": "bb99771e80d3d66b",
+              "literal_excerpt": "Equipes completas e acesso territorial"
+            }
+          ]
+        },
+        {
+          "candidate": "clariana-barao",
+          "text": "Clariana Barão defende a coordenação do cuidado e prontuário interoperável na atenção primária resolutiva.",
+          "citations": [
+            {
+              "chunk_id": "bb99771e80d3d66b",
+              "literal_excerpt": "Coordenação do cuidado e prontuário interoperável"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "32f602c71c0e52c0_39",
-          "page": 6,
-          "section": "**PLANO DE GOVERNO** > **2. Economia - prosperidade que protege** > **2.5 Responsabilidade fiscal com foco em resultado**",
-          "text": "- Planejamento plurianual orientado a metas"
-        },
-        {
-          "chunk_id": "f1b2a2bb2ef00628_121",
-          "page": 14,
-          "section": "**PLANO DE GOVERNO** > **6. Estado que funciona** > **6.5 Federalismo de resultados**",
-          "text": "Indicadores sugeridos: adesão federativa; metas compartilhadas; custo por serviço; redução de desigualdades regionais."
-        },
-        {
-          "chunk_id": "8c03e7738abb9c6c_3",
-          "page": 3,
-          "section": "**PLANO DE GOVERNO** > **1. Mulheres e crianças em primeiro lugar** > **1.1 Rede nacional de proteção e resposta à violência**",
-          "text": "- Integração entre saúde, assistência, segurança e justiça"
-        },
-        {
-          "chunk_id": "9150f615ff28b64b_21",
-          "page": 4,
-          "section": "**PLANO DE GOVERNO** > **1. Mulheres e crianças em primeiro lugar** > **1.5 Governança transversal de proteção**",
-          "text": "Indicadores sugeridos: execução orçamentária; indicadores publicados no prazo; políticas avaliadas; metas interministeriais cumpridas."
-        },
-        {
-          "chunk_id": "dc804f92d8c1982c_89",
+          "chunk_id": "bb99771e80d3d66b",
           "page": 11,
-          "section": "**PLANO DE GOVERNO** > **5. Saúde - cuidar antes da doença** > **5.2 Prevenção e diagnóstico precoce**",
-          "text": "Indicadores sugeridos: cobertura vacinal; rastreamento adequado; mortalidade materna/infantil; fatores de risco populacionais."
-        },
-        {
-          "chunk_id": "7de17f614097fb20_9",
-          "page": 3,
-          "section": "**PLANO DE GOVERNO** > **1. Mulheres e crianças em primeiro lugar** > **1.2 Primeira infância como prioridade nacional**",
-          "text": "Indicadores sugeridos: cobertura pré-natal; vacinação; déficit de vagas em creche; indicadores de desenvolvimento infantil."
+          "end_page": 11,
+          "section": "**PLANO DE GOVERNO** > **5. Saúde - cuidar antes da doença** > **5.1 Atenção primária resolutiva**",
+          "text": "**5. Saúde - cuidar antes da doença**\n**5.1 Atenção primária resolutiva**\n- Equipes completas e acesso territorial\n\n- Coordenação do cuidado e prontuário interoperável\n\n- Metas de acompanhamento de condições crônicas\n\nIndicadores sugeridos: cobertura efetiva; internações evitáveis; controle de hipertensão/diabetes; continuidade do cuidado."
         }
-      ]
+      ],
+      "discard_reasons": {
+        "unverified_citation": 0,
+        "unsupported_number": 0,
+        "topic_drift": 0
+      }
     },
     "edmilson-costa": {
       "candidate_name": "Edmilson Costa",
       "party": "PCB",
       "covered": true,
+      "status": "covered",
+      "status_message": null,
       "statements": [
         {
-          "text": "O governo do candidato propõe a universalização do sistema público de saúde, incluindo a reversão das privatizações e a estatização do setor privado de saúde.",
+          "candidate": "edmilson-costa",
+          "text": "Edmilson Costa propõe universalizar a atenção básica em todos os bairros.",
           "citations": [
             {
-              "chunk_id": "2f742d50281f6a3e_20",
-              "literal_excerpt": "Expansão do sistema público de saúde, com a reversão das privatizações e revogação dos contratos de todas as OSs no setor, bem como estatização de todo o setor privado de saúde."
+              "chunk_id": "53773c37601bbcda",
+              "literal_excerpt": "fortalecimento da atenção básica em todos os bairros"
             }
           ]
         },
         {
-          "text": "A proposta inclui a criação do Complexo Econômico-Industrial da Saúde (CEIS) para a produção de medicamentos, insumos e equipamentos, contribuindo para a soberania tecnológica.",
+          "candidate": "edmilson-costa",
+          "text": "Edmilson Costa propõe criar Conselhos Populares de Saúde eleitos pelos trabalhadores.",
           "citations": [
             {
-              "chunk_id": "fe93f5220649dcec_11",
-              "literal_excerpt": "Usaremos o BNDES e demais ferramentas públicas de financiamento para ampliação dos investimentos no Complexo Econômico-Industrial da Saúde (CEIS), vetor importante para a criação de empregos qualificados, para a produção de medicamentos, insumos, material médico-hospitalar e equipamentos, contribuindo para o desenvolvimento de ciência e tecnologia públicas e soberanas."
+              "chunk_id": "b71bdf979ab9592e",
+              "literal_excerpt": "Criação dos Conselhos Populares de Saúde, eleitos pelos trabalhadores"
             }
           ]
         },
         {
-          "text": "O SUS será fortalecido através da integração do sistema a partir da atenção primária à saúde, evoluindo até os níveis de maior complexidade.",
+          "candidate": "edmilson-costa",
+          "text": "Edmilson Costa propõe criar um programa de contratação de médicos e pessoal de saúde para regiões menos assistidas.",
           "citations": [
             {
-              "chunk_id": "fe93f5220649dcec_11",
-              "literal_excerpt": "A integração do SUS se dará a partir da atenção primária à saúde, evoluindo até os níveis de maior complexidade, processo que deverá ser conjugado com ações de promoção, prevenção, cura e reabilitação dos pacientes."
-            }
-          ]
-        },
-        {
-          "text": "Serão criados Conselhos Populares de Saúde, eleitos pelos trabalhadores, para o controle do sistema de saúde em todos os níveis.",
-          "citations": [
-            {
-              "chunk_id": "fe93f5220649dcec_11",
-              "literal_excerpt": "Serão reforçados os programas de distribuição de medicamentos pelo SUS, com a ampliação da diversificação dos medicamentos oferecidos. Será criado um programa de contratação de médicos e pessoal de saúde para as regiões menos assistidas do país e para as regiões periféricas aos grandes centros urbanos."
+              "chunk_id": "53773c37601bbcda",
+              "literal_excerpt": "Será criado um programa de contratação de médicos e pessoal de saúde para as regiões menos assistidas do país e para as regiões periféricas aos grandes centros urbanos"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "fe93f5220649dcec_11",
+          "chunk_id": "53773c37601bbcda",
           "page": 6,
+          "end_page": 7,
           "section": "**2. NA ECONOMIA:** > **4. NOS SERVIÇOS PÚBLICOS E NO MEIO AMBIENTE:**",
-          "text": "A quarta das grandes transformações do governo do poder popular universaliza os direitos essenciais e busca garantir serviços públicos de qualidade para o povo trabalhador. **_Na saúde_** o governo do poder popular tornará público todo o sistema de saúde, integrado com assistência (hospitais, serviços ambulatoriais, de apoio diagnóstico e terapêutico), pesquisa, produção de medicamentos, vacinas e equipamentos, com fortalecimento da atenção básica em todos os bairros, visando garantir atendimento à saúde a todas as pessoas o mais próximo possível de seus locais de moradia ou trabalho.\n\nUsaremos o BNDES e demais ferramentas públicas de financiamento para ampliação dos investimentos no Complexo Econômico-Industrial da Saúde (CEIS), vetor importante para a criação de empregos qualificados, para a produção de medicamentos, insumos, material médico-hospitalar e equipamentos, contribuindo para o desenvolvimento de ciência e tecnologia públicas e soberanas. Um SUS forte, público, gratuito e de qualidade só será possível com um CEIS planejado, forte e soberano. A integração do SUS se dará a partir da atenção primária à saúde, evoluindo até os níveis de maior complexidade, processo que deverá ser conjugado com ações de promoção, prevenção, cura e reabilitação dos pacientes. Criaremos os Conselhos Populares de Saúde, eleitos pelos trabalhadores, para o controle do sistema de saúde em todos os níveis. Serão reforçados os programas de distribuição de medicamentos pelo SUS, com a ampliação da diversificação dos medicamentos oferecidos. Será criado um programa\n\nde contratação de médicos e pessoal de saúde para as regiões menos assistidas do país e para as regiões periféricas aos grandes centros urbanos.\n\n**_Na educação_** , implantaremos o ensino 100% público e gratuito, das creches à pósgraduação, com a estatização do sistema privado de ensino. Os Institutos Federais e as Escolas Técnicas serão ampliados para o interior do Brasil, haverá um amplo programa de valorização dos profissionais da educação e cada estudante terá acesso a um computador em todos os níveis. Promoveremos o fim do vestibular nas universidades federais e a ampliação das cotas (54% para a população negra, refletindo o censo do IBGE e estabelecendo 70 ou 80% de cota para estudantes das escolas públicas). Universalização das cotas para a população trans."
+          "text": "**4. NOS SERVIÇOS PÚBLICOS E NO MEIO AMBIENTE:**\nA quarta das grandes transformações do governo do poder popular universaliza os direitos essenciais e busca garantir serviços públicos de qualidade para o povo trabalhador. **_Na saúde_** o governo do poder popular tornará público todo o sistema de saúde, integrado com assistência (hospitais, serviços ambulatoriais, de apoio diagnóstico e terapêutico), pesquisa, produção de medicamentos, vacinas e equipamentos, com fortalecimento da atenção básica em todos os bairros, visando garantir atendimento à saúde a todas as pessoas o mais próximo possível de seus locais de moradia ou trabalho.\n\nUsaremos o BNDES e demais ferramentas públicas de financiamento para ampliação dos investimentos no Complexo Econômico-Industrial da Saúde (CEIS), vetor importante para a criação de empregos qualificados, para a produção de medicamentos, insumos, material médico-hospitalar e equipamentos, contribuindo para o desenvolvimento de ciência e tecnologia públicas e soberanas. Um SUS forte, público, gratuito e de qualidade só será possível com um CEIS planejado, forte e soberano. A integração do SUS se dará a partir da atenção primária à saúde, evoluindo até os níveis de maior complexidade, processo que deverá ser conjugado com ações de promoção, prevenção, cura e reabilitação dos pacientes. Criaremos os Conselhos Populares de Saúde, eleitos pelos trabalhadores, para o controle do sistema de saúde em todos os níveis. Serão reforçados os programas de distribuição de medicamentos pelo SUS, com a ampliação da diversificação dos medicamentos oferecidos. Será criado um programa\n\nde contratação de médicos e pessoal de saúde para as regiões menos assistidas do país e para as regiões periféricas aos grandes centros urbanos."
         },
         {
-          "chunk_id": "2f742d50281f6a3e_20",
+          "chunk_id": "b71bdf979ab9592e",
           "page": 10,
+          "end_page": 10,
           "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **5 – Saúde 100% pública**",
-          "text": "Expansão do sistema público de saúde, com a reversão das privatizações e revogação dos contratos de todas as OSs no setor, bem como estatização de todo o setor privado de saúde. Proibição das comunidades terapêuticas e fortalecimento do SUS na perspectiva da luta antimanicomial; expansão da Fiocruz e do Instituto Butantã para outros estados, com ampliação dos investimentos públicos; investimento de 10% do PIB na saúde pública. Ampliação dos investimentos no Complexo Econômico-Industrial da Saúde (CEIS), para garantir um SUS totalmente público, gratuito e de qualidade. Integração do SUS a partir da atenção primária à saúde, evoluindo até os níveis de maior complexidade. Criação dos Conselhos Populares de Saúde, eleitos pelos trabalhadores, para o controle do sistema de saúde em todos os níveis."
-        },
-        {
-          "chunk_id": "4982dae8c62f0f1c_27",
-          "page": 12,
-          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **12 – Garantia plena dos direitos às pessoas com deficiência**",
-          "text": "Campanhas amplas contra o capacitismo, acessíveis e com forte divulgação nos meios de comunicação de massa. Garantia de ledores, intérpretes de Libras e mediadores concursados em todas as escolas e universidades, com a implementação de aulas de Libras Língua Brasileira de Sinais e Libras táteis como disciplina obrigatória nas escolas. Acessibilidade arquitetônica e comunicacional em escolas, universidades, hospitais, centros de lazer e cultura, segundo os princípios do desenho universal. Construção de uma política pública do cuidado, com a garantia de profissionais de apoio para acompanhamento diário, no próprio domicílio, de idosos e pessoas com deficiência com alto nível de dependência. Fornecimento, de forma gratuita, de equipamentos de tecnologia assistiva para todas as pessoas com deficiência. Campanhas de saúde acessíveis, com audiodescrição, intérprete de Libras e linguagem simples. Criação do Programa Nacional do cão-guia, com a construção de centros de treinamento e garantia ao usuário da manutenção da saúde e bem-estar destes animais."
-        },
-        {
-          "chunk_id": "827b8a4afa24ef4b_32",
-          "page": 14,
-          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **<mark>17 – Direitos Sociais e Trabalhistas, Previdência e Assistência Social</mark>**",
-          "text": "<mark>Recuperação gradual do poder de compra dos salários, especialmente do salário-mínimo, visando alcançar o piso do salário-mínimo do Dieese. Garantia do direito ao trabalho para todos, com redução da jornada de trabalho para 30 horas sem redução de salário e o fim da escala 6x1. Expansão da previdência pública para a universalidade, com a garantia da cobertura de aposentadorias, pensões e benefícios para todos e todas. Ampliação dos serviços de assistência para a infância, com o fortalecimento e a expansão dos conselhos tutelares, creches e orfanatos, o incentivo à adoção e o combate à exploração do trabalho infantil. Maior atenção aos adolescentes e adultos, com o fortalecimento e a expansão dos Caps e dos abrigos para pessoas em condição de rua, para mulheres vítimas de violência, além de abrigos e de serviço de acompanhamento para idosos e idosas. Será reforçado e ampliado o seguro-desemprego e garantido o provimento de auxílios emergenciais e outras formas de cobertura para situações de vulnerabilidade.</mark>"
-        },
-        {
-          "chunk_id": "412f58e968cfd938_31",
-          "page": 13,
-          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **16 – Uma política econômica anticapitalista**",
-          "text": "**Revogação de todas as contrarreformas neoliberais** , como a previdenciária e a trabalhista e do Arcabouço Fiscal, bem como da autonomia do Banco Central. Fim das terceirizações, das privatizações e de todas as flexibilizações legais e tributárias em favor dos grandes capitalistas. Revogação de todos os cortes orçamentários nos setores de interesse social. **Criação da Lei de Responsabilidade Social** , que assegure recursos para educação, saúde, saneamento, programas sociais e investimentos públicos. Revogação da Lei de Responsabilidade Fiscal. Restrição dos privilégios e vencimentos dos altos mandatários dos poderes civis e militares. Reestatização das empresas estratégicas, com a adoção de uma política de massivos investimentos públicos e ensino técnico de qualidade, visando a ampliação dos setores de tecnologia/informática e telecomunicações, com vistas à criação de empregos. Reestruturação da dívida interna a partir da criação de uma Comissão Especial para analisar todo o processo de constituição da dívida, bem como suspensão do pagamento dos juros pelo período em estiver sendo realizada a investigação. Recuperar as prerrogativas do BNDES como\n\ninstrumento financiador do governo e supridor das necessidades de liquidez da economia. **Reforma tributária** : redução da tributação sobre o consumo, com cobrança progressiva de impostos, de acordo com o rendimento de cada contribuinte, além da criação de um imposto especial sobre lucros e dividendos, grandes fortunas, transações financeiras e heranças."
-        },
-        {
-          "chunk_id": "03bcecd170cbb281_21",
-          "page": 10,
-          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **6 – Educação pública de qualidade para toda a população**",
-          "text": "Educação 100% pública e gratuita, com a estatização do sistema privado de ensino. Ampliação dos Institutos Federais e as Escolas Técnicas. Programa de valorização dos profissionais da educação. Fim do vestibular e ampliação das cotas. Piso Salarial Profissional Nacional como vencimento básico do primeiro nível da carreira de professores e professoras da educação básica. Fim das escolas cívico-militares. Defesa de uma educação laica e socialmente referenciada e de políticas de ciência e tecnologia em prol de um projeto popular de soberania nacional. Aumento da dotação orçamentária para a promoção do desenvolvimento científico e tecnológico realizado a partir das universidades, instituições públicas e empresas estatais. Expansão dos programas de bolsas de mestrado e doutorado e de apoio à pesquisa, para o atendimento prioritário das demandas da classe trabalhadora, como meio ambiente, desenvolvimento urbano, tecnologias de saúde e produção de medicamentos, estudos sociais, artes, formação de professores/as e outros. Investimentos robustos no CEITEC (Centro Nacional de Tecnologia Eletrônica Avançada), única fábrica de chips semicondutores da América Latina. O Conselho Administrativo do CEITEC terá representação majoritária dos trabalhadores em geral e dos trabalhadores da empresa. Política de reindustrialização e criação de Big Techs públicas e nacionais, articulada com o monopólio estatal e soberano das terras raras e minerais críticos."
+          "text": "**5 – Saúde 100% pública**\nExpansão do sistema público de saúde, com a reversão das privatizações e revogação dos contratos de todas as OSs no setor, bem como estatização de todo o setor privado de saúde. Proibição das comunidades terapêuticas e fortalecimento do SUS na perspectiva da luta antimanicomial; expansão da Fiocruz e do Instituto Butantã para outros estados, com ampliação dos investimentos públicos; investimento de 10% do PIB na saúde pública. Ampliação dos investimentos no Complexo Econômico-Industrial da Saúde (CEIS), para garantir um SUS totalmente público, gratuito e de qualidade. Integração do SUS a partir da atenção primária à saúde, evoluindo até os níveis de maior complexidade. Criação dos Conselhos Populares de Saúde, eleitos pelos trabalhadores, para o controle do sistema de saúde em todos os níveis."
         }
-      ]
+      ],
+      "discard_reasons": {
+        "unverified_citation": 0,
+        "unsupported_number": 0,
+        "topic_drift": 0
+      }
     },
     "hertz-dias": {
       "candidate_name": "Hertz Dias",
       "party": "PSTU",
       "covered": true,
+      "status": "covered",
+      "status_message": null,
       "statements": [
         {
-          "text": "Defesa do SUS público, universal, gratuito e 100% estatal.",
+          "candidate": "hertz-dias",
+          "text": "Hertz Dias propõe ampliação do investimento público em saúde, com prioridade para a atenção básica.",
           "citations": [
             {
-              "chunk_id": "9e5c1d8286ca2285_19",
-              "literal_excerpt": "Defesa do sus público, universal, gratuito e 100% estatal"
-            }
-          ]
-        },
-        {
-          "text": "Fim da privatização e da gestão privada da saúde, incluindo a proibição da transferência de leitos públicos para planos privados.",
-          "citations": [
-            {
-              "chunk_id": "9e5c1d8286ca2285_19",
-              "literal_excerpt": "Fim da privatização e da gestão privada da saúde (OS, Fundações e PPP)"
-            },
-            {
-              "chunk_id": "9e5c1d8286ca2285_19",
-              "literal_excerpt": "Proibição da transferência de leitos públicos para planos privados"
-            }
-          ]
-        },
-        {
-          "text": "Ampliação do investimento público em saúde, com prioridade para a atenção básica.",
-          "citations": [
-            {
-              "chunk_id": "9e5c1d8286ca2285_19",
+              "chunk_id": "bb4aabf5d1056998",
               "literal_excerpt": "Ampliação do investimento público em saúde, com prioridade para a atenção básica"
             }
           ]
         },
         {
-          "text": "Investimento público em Centros de Atenção Psicossocial (Caps), Serviço de Residências Terapêuticas e Centros de Convivência, sem investimento público em Comunidades Terapêuticas.",
+          "candidate": "hertz-dias",
+          "text": "Hertz Dias defende a contratação via concurso público e valorização dos trabalhadores da saúde.",
           "citations": [
             {
-              "chunk_id": "9e5c1d8286ca2285_19",
-              "literal_excerpt": "Cuidado com a saúde mental: ampliação do investimento público nos Centros de Atenção Psicossocial (Caps), no Serviço de Residências Terapêuticas e Centros de Convivência. Nenhum investimento público em Comunidades Terapêuticas!"
-            }
-          ]
-        },
-        {
-          "text": "Contratação via concurso público e valorização dos trabalhadores da saúde.",
-          "citations": [
-            {
-              "chunk_id": "9e5c1d8286ca2285_19",
+              "chunk_id": "bb4aabf5d1056998",
               "literal_excerpt": "Contratação via concurso público e valorização dos trabalhadores da saúde"
-            }
-          ]
-        },
-        {
-          "text": "Produção pública de medicamentos e insumos estratégicos.",
-          "citations": [
-            {
-              "chunk_id": "9e5c1d8286ca2285_19",
-              "literal_excerpt": "Produção pública de medicamentos e insumos estratégicos"
-            }
-          ]
-        },
-        {
-          "text": "Expansão da rede pública de hospitais, UPAs e Unidades Básicas de Saúde (UBS).",
-          "citations": [
-            {
-              "chunk_id": "9e5c1d8286ca2285_19",
-              "literal_excerpt": "Expansão da rede pública de hospitais, upas e Unidades Básicas de Saúde (UBS)"
-            }
-          ]
-        },
-        {
-          "text": "Integração entre saúde e saneamento, enfrentando doenças relacionadas à falta de infraestrutura.",
-          "citations": [
-            {
-              "chunk_id": "9e5c1d8286ca2285_19",
-              "literal_excerpt": "Integração entre saúde e saneamento, enfrentando doenças relacionadas à falta de infraestrutura."
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "9e5c1d8286ca2285_19",
+          "chunk_id": "bb4aabf5d1056998",
           "page": 11,
+          "end_page": 11,
           "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Direitos, serviços públicos e melhores condições de vida > SAÚDE",
-          "text": "A crise do SUS expressa diretamente esse conflito: garantir saúde pública universal implica enfrentar os mecanismos que drenam recursos e subordinam o sistema à lógica privada.\n\nDefesa do sus público, universal, gratuito e 100% estatal\n\nFim da privatização e da gestão privada da saúde (OS, Fundações e PPP)\n\nProibição da transferência de leitos públicos para planos privados\n\nAmpliação do investimento público em saúde, com prioridade para a atenção básica\n\nCuidado com a saúde mental: ampliação do investimento público nos Centros de Atenção Psicossocial (Caps), no Serviço de Residências Terapêuticas e Centros de Convivência. Nenhum investimento público em Comunidades Terapêuticas!\n\nContratação via concurso público e valorização dos trabalhadores da saúde\n\nProdução pública de medicamentos e insumos estratégicos\n\nExpansão da rede pública de hospitais, upas e Unidades Básicas de Saúde (UBS)\n\nIntegração entre saúde e saneamento, enfrentando doenças relacionadas à falta de infraestrutura."
-        },
-        {
-          "chunk_id": "091a44e57c54f4e6_12",
-          "page": 7,
-          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Romper as engrenagens do sistema",
-          "text": "Para mudar as condições de vida da classe trabalhadora e da grande maioria da população, é necessário estancar e reverter o processo de degradação econômica e social, a brutal desigualdade social, os baixos salários, a precarização e a exploração crescentes, acabar com a escala 6×1 que rouba o tempo de vida de grande parte dos trabalhadores; ter saúde, educação e serviços públicos de qualidade, é necessário romper com as engrenagens de um sistema de exploração e opressão. Uma engrenagem que funciona para manter as riquezas de 0,1% de bilionários aqui às custas do empobrecimento do restante da população, do retrocesso semicolonial do país e da destruição do meio ambiente, tendo como pano de fundo o aprofundamento da submissão do país às potências capitalistas.\n\nO programa da candidatura Hertz Dias e Vanessa Portugal, neste quadro, não é um conjunto de promessas eleitorais. É, antes de tudo, um chamado à ação em torno a medidas para mudar as condições de vida da classe trabalhadora e do povo pobre, garantir soberania e libertar as amarras do Brasil das correntes que nos mantém submissos ao imperialismo e presos a um ciclo de dominação que impossibilita qualquer tipo de desenvolvimento nacional.\n\nNão se trata de medidas isoladas, mas das reivindicações mais sentidas pela classe trabalhadora, que, para serem atendidas, precisam avançar por medidas que questionem a grande propriedade e o próprio sistema.\n\n**06**"
-        },
-        {
-          "chunk_id": "102a5c1204dea28f_40",
-          "page": 23,
-          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Combate às opressões: abaixo o racismo, o machismo, a lgbtfobia, a xenofobia. Defesa dos povos indígenas! > CHEGA DE DUPLA JORNADA! PELA SOCIALIZAÇÃO DO TRABALHO DOMÉSTICO!",
-          "text": "Creches e escolas públicas, gratuitas e em tempo integral para todas as crianças, como condição para a independência das mulheres\n\nRestaurantes populares e lavanderias públicas em todos os bairros\n\nAmpliação dos serviços públicos de cuidado (idosos, pessoas com necessidades especiais) retirando das mulheres essa sobrecarga.\n\nRedução da jornada de trabalho sem redução salarial como medida para enfrentar a dupla jornada e garantir qualidade de vida."
-        },
-        {
-          "chunk_id": "1f21b1398f4eedbc_54",
-          "page": 30,
-          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Por um governo socialista da classe trabalhadora e dos povos originários, quilombolas, mulheres e juventude pobre e negra, sem capitalistas",
-          "text": "Quando ocorre o contrário, como ocorre hoje, quando a luta passa a servir à governabilidade, à eleição de parlamentares, ao parlamento e à administração do Estado burguês, a mobilização é contida, a ação direta é desorganizada e as organizações da classe são adaptadas à ordem existente.\n\n**29**\n\nFoi esse o caminho seguido pelo PT e que está sendo seguido pelo PSOL. O PT surgiu apoiado nas grandes greves operárias e mobilizações que enfrentaram a ditadura militar e colocaram milhões de trabalhadores em cena. Mesmo sem uma estratégia revolucionária consequente, expressava, de maneira contraditória, a entrada da classe trabalhadora como sujeito político nacional. Não por acaso, nas greves do abc ecoava a palavra de ordem: “Lutar, vencer, operários no poder!”.\n\nMas, ao adotar a colaboração de classes e a administração do capitalismo brasileiro em acordo com a burguesia nacional e os imperialismos, o PT transformou-se de possível ponte para o avanço da mobilização em barreira contra esse caminho. Subordinou a ação direta à governabilidade e aos acordos parlamentares, integrou organizações dos trabalhadores ao Estado e administrou os limites impostos pelos bancos, pelo agronegócio, pelos monopólios e pelo imperialismo.\n\nJunho de 2013 mostrou esse impasse de forma explosiva. Milhões foram às ruas contra a precarização da vida, os serviços públicos degradados, os gastos bilionários com a Copa, a violência policial e a crise de representação política.\n\nUm governo apoiado na mobilização poderia ter atuado contra a ordem, a institucionalidade e o sistema, impulsionado assembleias populares, fortalecido a organização nos bairros, locais de trabalho e estudo, apoiado a entrada organizada da classe trabalhadora nas ruas, defendido transporte público de qualidade, saúde e educação “padrão Fifa”, suspendido o pagamento da dívida pública e utilizado as riquezas do país para garantir direitos sociais à população.\n\nMas isso exigiria enfrentar bancos, empreiteiras, monopólios, Congresso, Judiciário, grandes meios de comunicação e aparatos repressivos. O caminho escolhido foi outro: conter, reprimir e reconduzir a crise para os limites da institucionalidade burguesa e das eleições."
-        },
-        {
-          "chunk_id": "e1aee8d4f7ade114_1",
-          "page": 2,
-          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > POR UM BRASIL SOBERANO E SOCIALISTA",
-          "text": "O Brasil é um país rico, figurando entre as dez maiores economias do mundo segundo o Fundo Monetário Internacional (FMI). Ao mesmo tempo, é um dos países mais desiguais do planeta, com mais de dois terços da população recebendo até dois salários mínimos segundo o IBGE. A vida real da classe trabalhadora e do povo pobre, assim, não reflete os dados oficiais e o discurso do governo, de um suposto aumento da renda e baixa na inflação. Ao contrário, o custo de vida só aumenta a cada dia. A inflação, principalmente dos produtos mais básicos como os alimentos, corroi o poder de compra das famílias, assim como o elevado preço dos aluguéis, inflacionado pela especulação imobiliária, ou a alta na conta de luz, no esteio da privatização do setor elétrico no país.\n\nEssa grande maioria da população, que custa a fazer com que os salários cheguem até o final do mês, dependem de serviços públicos cada vez mais precários. Na Saúde, o SUS, uma conquista da classe trabalhadora, sofre um verdadeiro processo de destruição. Filas extensas, exames e agendamento com especialistas são hoje um verdadeiro calvário para a grande maioria da população. O ensino público segue pelo mesmo caminho, da educação básica às universidades públicas.\n\nComo se não bastasse, a violência urbana vem se transformando num dos principais problemas das famílias. Nas periferias e nos grandes centros urbanos, a violência policial por meio, principalmente, da Polícia Militar, submete toda uma população a um estado de exceção permanente, com execuções sumárias, chacinas e o encarceramento em massa, sob a justificativa da “guerra às drogas”. Essa mesma população, muitas vezes, sobrevive sob o domínio do crime organizado, transfigurado hoje em verdadeiras empresas capitalistas que exploram e oprimem populações inteiras. No dia a dia, o trabalhador sai de casa sem saber se vai voltar devido à criminalidade urbana.\n\nMas por que num país tão rico a imensa maioria do povo ganha tão pouco e vive cada vez pior?"
-        },
-        {
-          "chunk_id": "26579669c9ebbae2_41",
-          "page": 23,
-          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Combate às opressões: abaixo o racismo, o machismo, a lgbtfobia, a xenofobia. Defesa dos povos indígenas! > PELO DIREITO AO CORPO E À MATERNIDADE LIVRE!",
-          "text": "Educação sexual para decidir, contraceptivo para não engravidar, aborto legal e seguro para não morrer.\n\nAborto legal, seguro e gratuito pelo sus, contra qualquer interferência de igrejas e setores reacionários\n\nLicença parental de um ano, compartilhada entre responsáveis.\n\nMaternidade como direito, e não como obrigação\n\nGarantia de condições materiais para quem deseja maternar.\n\nFim de toda forma de controle sobre o corpo das mulheres."
+          "text": "SAÚDE\nA crise do SUS expressa diretamente esse conflito: garantir saúde pública universal implica enfrentar os mecanismos que drenam recursos e subordinam o sistema à lógica privada.\n\nDefesa do sus público, universal, gratuito e 100% estatal\n\nFim da privatização e da gestão privada da saúde (OS, Fundações e PPP)\n\nProibição da transferência de leitos públicos para planos privados\n\nAmpliação do investimento público em saúde, com prioridade para a atenção básica\n\nCuidado com a saúde mental: ampliação do investimento público nos Centros de Atenção Psicossocial (Caps), no Serviço de Residências Terapêuticas e Centros de Convivência. Nenhum investimento público em Comunidades Terapêuticas!\n\nContratação via concurso público e valorização dos trabalhadores da saúde\n\nProdução pública de medicamentos e insumos estratégicos\n\nExpansão da rede pública de hospitais, upas e Unidades Básicas de Saúde (UBS)\n\nIntegração entre saúde e saneamento, enfrentando doenças relacionadas à falta de infraestrutura."
         }
-      ]
+      ],
+      "discard_reasons": {
+        "unverified_citation": 0,
+        "unsupported_number": 0,
+        "topic_drift": 0
+      }
     },
     "rui-costa-pimenta": {
       "candidate_name": "Rui Costa Pimenta",
       "party": "PCO",
       "covered": true,
+      "status": "covered",
+      "status_message": null,
       "statements": [
         {
-          "text": "O candidato propõe mais verbas para a saúde, com a abertura imediata de centenas de cursos de medicina, enfermagem etc. nas universidades públicas, para suprir a falta de profissionais.",
+          "candidate": "rui-costa-pimenta",
+          "text": "Rui Costa Pimenta propõe mais verbas para a saúde pública.",
           "citations": [
             {
-              "chunk_id": "9a4a8cce1fae4132_65",
-              "literal_excerpt": "Abertura imediata de centenas de cursos de medicina, enfermagem etc. com livre acesso (sem vestibular!) nas universidades públicas, para suprir a falta de profissionais"
-            }
-          ]
-        },
-        {
-          "text": "O candidato defende a construção de hospitais e postos de saúde em todo o País, como parte de um plano de emergência para a saúde pública.",
-          "citations": [
-            {
-              "chunk_id": "dde4eaf26ac025fe_63",
-              "literal_excerpt": "Plano de emergência para construção de hospitais e postos de saúde em todo o País"
-            }
-          ]
-        },
-        {
-          "text": "O candidato também propõe um piso salarial de R$8 mil para os profissionais da saúde.",
-          "citations": [
-            {
-              "chunk_id": "e8a7c578b65f5788_66",
-              "literal_excerpt": "Piso salarial de R$8 mil para os profissionais da saúde."
-            }
-          ]
-        },
-        {
-          "text": "Além disso, o candidato garante mais verbas para a saúde pública, sem limites nos gastos para salvar a vida do povo.",
-          "citations": [
-            {
-              "chunk_id": "d6de61720c205894_62",
+              "chunk_id": "c87e3b75d926cb4e",
               "literal_excerpt": "Mais verbas para a saúde pública. Não pode haver limite nos gastos para salvar a vida do povo"
+            }
+          ]
+        },
+        {
+          "candidate": "rui-costa-pimenta",
+          "text": "Rui Costa Pimenta defende a construção de hospitais e postos de saúde em todo o País.",
+          "citations": [
+            {
+              "chunk_id": "c87e3b75d926cb4e",
+              "literal_excerpt": "Plano de emergência para construção de hospitais e postos de saúde em todo o País"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "28fa537be0bbf878_36",
-          "page": 4,
-          "section": "**04 Cancelar as privatizações e a destruição da economia nacional** <mark>LI</mark> > **05 Fim da destruição dos serviços públicos e dos ataques ao funcionalismo**",
-          "text": "- Mais verbas para a saúde e educação e demais serviços essenciais"
-        },
-        {
-          "chunk_id": "9a4a8cce1fae4132_65",
+          "chunk_id": "c87e3b75d926cb4e",
           "page": 5,
-          "section": "**04 Cancelar as privatizações e a destruição da economia nacional** <mark>LI</mark> > **Fim do lucro com a doença: saúde pública e gratuita, sob o controle dos 09 trabalhadores**",
-          "text": "- Abertura imediata de centenas de cursos de medicina, enfermagem etc. com livre acesso (sem vestibular!) nas universidades públicas, para suprir a falta de profissionais"
-        },
-        {
-          "chunk_id": "d6de61720c205894_62",
-          "page": 5,
-          "section": "**04 Cancelar as privatizações e a destruição da economia nacional** <mark>LI</mark> > **Fim do lucro com a doença: saúde pública e gratuita, sob o controle dos 09 trabalhadores**",
-          "text": "- Mais verbas para a saúde pública. Não pode haver limite nos gastos para salvar a vida do povo"
-        },
-        {
-          "chunk_id": "dde4eaf26ac025fe_63",
-          "page": 5,
-          "section": "**04 Cancelar as privatizações e a destruição da economia nacional** <mark>LI</mark> > **Fim do lucro com a doença: saúde pública e gratuita, sob o controle dos 09 trabalhadores**",
-          "text": "- Plano de emergência para construção de hospitais e postos de saúde em todo o País"
-        },
-        {
-          "chunk_id": "85cce4a37a7a9c40_102",
-          "page": 7,
-          "section": "**15 Abaixo a política de conciliação. Por um governo dos trabalhadores** <mark>LI</mark>",
-          "text": "São Paulo, agosto de 2026"
-        },
-        {
-          "chunk_id": "e8a7c578b65f5788_66",
-          "page": 5,
-          "section": "**04 Cancelar as privatizações e a destruição da economia nacional** <mark>LI</mark> > **Fim do lucro com a doença: saúde pública e gratuita, sob o controle dos 09 trabalhadores**",
-          "text": "- Piso salarial de R$8 mil para os profissionais da saúde."
+          "end_page": 5,
+          "section": "**Por salário, trabalho e terra** > **Fim do lucro com a doença: saúde pública e gratuita, sob o controle dos 09 trabalhadores**",
+          "text": "**Fim do lucro com a doença: saúde pública e gratuita, sob o controle dos 09 trabalhadores**\nA destruição sistemática do SUS e o avanço da privatização da saúde aumentam o sofrimento e as mortes, enquanto geram gigantescos lucros dos mercadores dos planos de saúde, hospitais e empresas. É preciso lutar pelo fim da política de destruição da saúde pública pelos mercadores da doença e seus governos.\n\n- Mais verbas para a saúde pública. Não pode haver limite nos gastos para salvar a vida do povo\n\n- Plano de emergência para construção de hospitais e postos de saúde em todo o País\n\n- Volta do programa Mais Médicos e validação imediata de todos os diplomas de médicos brasileiros e estrangeiros residentes no País\n\n- Abertura imediata de centenas de cursos de medicina, enfermagem etc. com livre acesso (sem vestibular!) nas universidades públicas, para suprir a falta de profissionais\n\n- Piso salarial de R$8 mil para os profissionais da saúde."
         }
-      ]
+      ],
+      "discard_reasons": {
+        "unverified_citation": 0,
+        "unsupported_number": 0,
+        "topic_drift": 0
+      }
     },
     "samara-martins": {
       "candidate_name": "Samara Martins",
       "party": "UP",
       "covered": true,
+      "status": "covered",
+      "status_message": null,
       "statements": [
         {
-          "text": "Fortalecimento e unificação do SUS 100% estatal: fim da entrega da gestão hospitalar a Organizações Sociais (OSs), fundações privadas e cooperativas empresariais. Toda a rede sanitária deve ser de gestão direta e pública.",
+          "candidate": "samara-martins",
+          "text": "Samara Martins propõe garantir a saúde pública gratuita para todos.",
           "citations": [
             {
-              "chunk_id": "d4b59c1aafcd0cd3_29",
-              "literal_excerpt": "Fortalecimento e Unificação do SUS 100% Estatal: Fim da entrega da gestão hospitalar a Organizações Sociais (OSs), fundações privadas e cooperativas empresariais. Toda a rede sanitária deve ser de gestão direta e pública."
+              "chunk_id": "2ad15499a7578090",
+              "literal_excerpt": "GARANTIA DE SAÚDE PÚBLICA E GRATUITA PARA TODOS; FIM DA EXPLORAÇÃO DOS PLANOS DE SAÚDE PRIVADOS"
             }
           ]
         },
         {
-          "text": "Soberania farmacêutica e produção nacional de remédios: fortalecimento dos laboratórios oficiais do Estado para a fabricação massiva de medicamentos, vacinas, equipamentos e insumos, para serem distribuídos gratuitamente à população.",
+          "candidate": "samara-martins",
+          "text": "Samara Martins defende o fim da exploração dos planos de saúde privados.",
           "citations": [
             {
-              "chunk_id": "d4b59c1aafcd0cd3_29",
-              "literal_excerpt": "Soberania Farmacêutica e Produção Nacional de Remédios: Fortalecimento dos laboratórios oficiais do Estado para a fabricação massiva de medicamentos, vacinas, equipamentos e insumos, para serem distribuídos gratuitamente à população."
-            }
-          ]
-        },
-        {
-          "text": "Valorização dos trabalhadores da saúde: concursos públicos com regime estatutário, fim da precarização e aplicação integral dos pisos salariais nacionais das categorias.",
-          "citations": [
-            {
-              "chunk_id": "d4b59c1aafcd0cd3_29",
-              "literal_excerpt": "Valorização dos Trabalhadores da Saúde: Concursos públicos com regime estatutário, fim da precarização e aplicação integral dos pisos salariais nacionais das categorias."
-            }
-          ]
-        },
-        {
-          "text": "Obrigatoriedade de uso do SUS e da educação pública por agentes políticos: determinação legal para que o Presidente, governadores, prefeitos, deputados, senadores e juízes utilizem exclusivamente o Sistema Único de Saúde (SUS) para seus atendimentos e de seus dependentes.",
-          "citations": [
-            {
-              "chunk_id": "13ceced989977b68_20",
-              "literal_excerpt": "Obrigatoriedade de uso do SUS e da educação pública por Agentes Políticos: Determinação legal para que o Presidente, governadores, prefeitos, deputados, senadores e juízes utilizem exclusivamente o Sistema Único de Saúde (SUS) para seus atendimentos e de seus dependentes."
-            }
-          ]
-        },
-        {
-          "text": "Garantia de saúde pública e gratuita para todos; fim da exploração dos planos de saúde privados.",
-          "citations": [
-            {
-              "chunk_id": "b50bd79b2bee019d_27",
-              "literal_excerpt": "Garantia de SAÚDE PÚBLICA E GRATUITA PARA TODOS; FIM DA EXPLORAÇÃO DOS PLANOS DE SAÚDE PRIVADOS"
+              "chunk_id": "2ad15499a7578090",
+              "literal_excerpt": "GARANTIA DE SAÚDE PÚBLICA E GRATUITA PARA TODOS; FIM DA EXPLORAÇÃO DOS PLANOS DE SAÚDE PRIVADOS"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "d4b59c1aafcd0cd3_29",
-          "page": 20,
-          "section": "NACIONALIZAÇÃO DO SISTEMA BANCÁRIO E CONTROLE POPULAR DO SISTEMA FINANCEIRO; > **SAÚDE PÚBLICA E VALORIZAÇÃO DO SUS**",
-          "text": "**De acordo com o Conselho Nacional de Saúde, o total de hospitais privados atingiu 4.466, tornando o Brasil o segundo maior mercado de planos privados de saúde do mundo. Defender o SUS é defender a vida, a ciência e a soberania nacional. Nenhuma pessoa deve ser privada de atendimento por sua renda ou pelo lugar onde vive. A saúde deve estar a serviço do povo, e não do lucro. Por isso defendemos: • Fortalecimento e Unificação do SUS 100% Estatal: Fim da entrega da gestão hospitalar a Organizações Sociais (OSs), fundações privadas e cooperativas empresariais. Toda a rede sanitária deve ser de gestão direta e pública. Fim da exploração dos planos de saúde privados.**\n\n**• Soberania Farmacêutica e Produção Nacional de Remédios: Fortalecimento dos laboratórios oficiais do Estado para a fabricação massiva de medicamentos, vacinas, equipamentos e insumos, para serem distribuídos gratuitamente à população.**\n\n**• Valorização dos Trabalhadores da Saúde: Concursos públicos com regime estatutário, fim da precarização e aplicação integral dos pisos salariais nacionais das categorias.**"
-        },
-        {
-          "chunk_id": "13ceced989977b68_20",
-          "page": 13,
-          "section": ". ‘ . **EMPREGO, RENDA E TRABALHO** > REVOGAR AS REFORMAS TRABALHISTA E PREVIDENCIÁRIA, A TERCEIRIZAÇÃO IRRESTRITA E O ARCABOUÇO FISCAL",
-          "text": "**• Obrigatoriedade de uso do SUS e da Educação Pública por Agentes Políticos: Determinação legal para que o Presidente, governadores, prefeitos, deputados, senadores e juízes utilizem exclusivamente o Sistema Único de Saúde (SUS) para seus atendimentos e de seus dependentes.**"
-        },
-        {
-          "chunk_id": "b50bd79b2bee019d_27",
+          "chunk_id": "2ad15499a7578090",
           "page": 19,
-          "section": "NACIONALIZAÇÃO DO SISTEMA BANCÁRIO E CONTROLE POPULAR DO SISTEMA FINANCEIRO; > **SAÚDE PÚBLICA E VALORIZAÇÃO DO SUS**",
-          "text": "GARANTIA DE SAÚDE PÚBLICA E GRATUITA PARA TODOS; FIM DA EXPLORAÇÃO DOS PLANOS DE SAÚDE PRIVADOS\n\n**Antes do SUS, a assistência à saúde hospitalar era restrita a quem tivesse emprego com carteira assinada (contribuintes da previdência social) e a assistência primária (postos de saúde) não existia. Os desempregados e autônomos precisavam recorrer às filantropias para conseguir atendimento médico.**\n\n**O Sistema Único de Saúde é uma das maiores conquistas sociais do povo brasileiro. Fruto de uma grandiosa luta da classe trabalhadora e inspirado nos modelos de saúde pública da Inglaterra e Cuba, o Sistema Único de Saúde (SUS) foi criado na Constituição Federal de 1988 e efetivado em 1990, por meio da Lei no 8.080/1990.**\n\n**O SUS possibilitou o atendimento universal a toda a população. Ainda hoje, mais de 70% dos brasileiros e brasileiras dependem exclusivamente do SUS para ter acesso à saúde, já que a classe trabalhadora em sua maioria não consegue pagar os exorbitantes preços dos planos de saúde.**\n\n**Mesmo aqueles que pagam pontualmente seu plano ou seguro de**\n\n**saúde precisam recorrer ao SUS para ter acesso a alguns procedimentos. Isso porque, como visam ao lucro, os donos dos planos de saúde e hospitais privados vivem negando procedimentos mais onerosos aos seus usuários, que precisam recorrer à justiça ou buscar amparo no serviço público para conseguir atendimento.**\n\n**Ainda assim, os donos dos planos de saúde seguem lucrando enormes quantias: apenas entre janeiro e setembro de 2025, as operadoras de planos de saúde tiveram um lucro líquido de R$ 17,9 bilhões (ANS, 11/12/2025).**"
-        },
-        {
-          "chunk_id": "3a87eba500142595_18",
-          "page": 13,
-          "section": ". ‘ . **EMPREGO, RENDA E TRABALHO** > REVOGAR AS REFORMAS TRABALHISTA E PREVIDENCIÁRIA, A TERCEIRIZAÇÃO IRRESTRITA E O ARCABOUÇO FISCAL",
-          "text": "**Em 2026, por exemplo, deputados federais e senadores recebem R$ 46.366,19 mensais, valor que também corresponde ao atual teto constitucional do funcionalismo e ao subsídio dos ministros do STF.**\n\n**No Judiciário, o problema é agravado pelos chamados “supersalários” e penduricalhos. Levantamento divulgado em 2026, com dados referentes a 2025, apontou que 91,6% dos magistrados analisados receberam acima do teto constitucional e que os gastos extrateto examinados cresceram de R$ 5,5 bilhões em 2022 para R$ 17,5 bilhões em 2025. a 2025, apontou que 91,6% dos**\n\n**magistrados analisados receberam acima do teto constitucional e que os gastos extrateto examinados cresceram de R$5,5 bilhões em 2022 para R$17,5 bilhões em 2025.**\n\n**Reduzir os altos salários dos cargos políticos e da alta magistratura é, portanto, uma medida de combate aos privilégios e à enorme distância existente entre os representantes do Estado e a população trabalhadora.**\n\n**Da mesma forma, defendemos que governantes e legisladores utilizem a educação e a saúde pública. Quem governa e decide quanto será investido no SUS e nas escolas públicas deve conhecer diretamente esses serviços e ter interesse concreto em garantir que funcionem com qualidade.**\n\n**É absurdo que os governantes sigam usufruindo de serviços inacessíveis à maioria. Os políticos eleitos devem estar submetidos à mesma realidade e aos mesmos serviços que eles administram e destinam ao povo brasileiro.**\n\n**São nossas propostas:**"
-        },
-        {
-          "chunk_id": "a7b33af71e6ca2b1_28",
-          "page": 20,
-          "section": "NACIONALIZAÇÃO DO SISTEMA BANCÁRIO E CONTROLE POPULAR DO SISTEMA FINANCEIRO; > **SAÚDE PÚBLICA E VALORIZAÇÃO DO SUS**",
-          "text": "**Mas, além de lucrarem diretamente com seus hospitais privados, os empresários da saúde têm ampliado uma ofensiva contra o SUS, por meio do crescente “desfinanciamento da saúde pública” orquestrado em conjunto com o Congresso Nacional e o governo. Dessa forma, em nome do arcabouço fiscal (Teto de Gastos), se retira os recursos da saúde e educação para o pagamento da dívida pública: entre os anos de 2013 e 2023, o país investiu 64% menos em saúde, com uma redução de R$ 10 bilhões nos investimentos do SUS, segundo o Instituto de Estudos para Políticas de Saúde (IEPS).**\n\n**A consequência disso é que o povo sofre com as enormes filas para consultas e cirurgias, superlotação nos hospitais e falta de materiais e medicamentos básicos.**\n\n**Até os governos da chamada socialdemocracia têm aprofundado o sucateamento e privatização da saúde pública para assegurar privilégios para o capital financeiro e o agronegócio. O governo de Dilma Rousseff (PT), em 2011, criou a Empresa Brasileira de Serviços Hospitalares (Ebserh), representando a privatização da maior parte dos hospitais universitários**\n\n**das instituições federais do país.**\n\n**Agora, o processo de privatização da saúde avança para a atenção básica (postos de saúde), com estudos de viabilidade organizados pelo BNDES.**\n\n**Com efeito, inúmeras empresas privadas denominadas de Organizações Sociais de Saúde (OSS) administram grande parte dos serviços públicos de saúde visando obter lucros à custa da precarização da saúde pública.**"
-        },
-        {
-          "chunk_id": "03f303cad063d37e_50",
-          "page": 28,
-          "section": "JULGAMENTO, PRISÃO E CONFISCO DOS BENS DE TODOS OS CORRUPTOS > **EMANCIPAÇÃO DAS MULHERES TRABALHADORAS**",
-          "text": "**• Combater discriminação e assédio no trabalho e priorizar mulheres em programas de emprego, crédito público, habitação e economia solidária;**\n\n**• Rede pública de cuidados: Universalização do acesso a creches e pré-escolas públicas e em tempo integral, lavanderias comunitárias e restaurantes populares para retirar das costas das mulheres o fardo do trabalho doméstico não pago.**\n\n**• Campanhas nacionais permanentes de conscientização ev formação anti-machista nas escolas, bairros e locais de trabalho;**\n\n**• Direitos reprodutivos e saúde da mulher: Garantia de atenção integral à saúde sexual e reprodutiva. Descriminalização e legalização do aborto, primando pela vida das**"
+          "end_page": 20,
+          "section": "**SAÚDE PÚBLICA E VALORIZAÇÃO DO SUS** > GARANTIA DE SAÚDE PÚBLICA E GRATUITA PARA TODOS; FIM DA EXPLORAÇÃO DOS PLANOS DE SAÚDE PRIVADOS",
+          "text": "**SAÚDE PÚBLICA E VALORIZAÇÃO DO SUS**\nGARANTIA DE SAÚDE PÚBLICA E GRATUITA PARA TODOS; FIM DA EXPLORAÇÃO DOS PLANOS DE SAÚDE PRIVADOS\n**Antes do SUS, a assistência à saúde hospitalar era restrita a quem tivesse emprego com carteira assinada (contribuintes da previdência social) e a assistência primária (postos de saúde) não existia. Os desempregados e autônomos precisavam recorrer às filantropias para conseguir atendimento médico.**\n\n**O Sistema Único de Saúde é uma das maiores conquistas sociais do povo brasileiro. Fruto de uma grandiosa luta da classe trabalhadora e inspirado nos modelos de saúde pública da Inglaterra e Cuba, o Sistema Único de Saúde (SUS) foi criado na Constituição Federal de 1988 e efetivado em 1990, por meio da Lei no 8.080/1990.**\n\n**O SUS possibilitou o atendimento universal a toda a população. Ainda hoje, mais de 70% dos brasileiros e brasileiras dependem exclusivamente do SUS para ter acesso à saúde, já que a classe trabalhadora em sua maioria não consegue pagar os exorbitantes preços dos planos de saúde.**\n\n**Mesmo aqueles que pagam pontualmente seu plano ou seguro de**\n\n**saúde precisam recorrer ao SUS para ter acesso a alguns procedimentos. Isso porque, como visam ao lucro, os donos dos planos de saúde e hospitais privados vivem negando procedimentos mais onerosos aos seus usuários, que precisam recorrer à justiça ou buscar amparo no serviço público para conseguir atendimento.**\n\n**Ainda assim, os donos dos planos de saúde seguem lucrando enormes quantias: apenas entre janeiro e setembro de 2025, as operadoras de planos de saúde tiveram um lucro líquido de R$ 17,9 bilhões (ANS, 11/12/2025).**"
         }
-      ]
+      ],
+      "discard_reasons": {
+        "unverified_citation": 0,
+        "unsupported_number": 0,
+        "topic_drift": 0
+      }
     },
     "wilson-grassi": {
       "candidate_name": "Veterinário Wilson Grassi",
       "party": "DEMOCRATA",
       "covered": true,
+      "status": "covered",
+      "status_message": null,
       "statements": [
         {
-          "text": "O candidato propõe expandir a cobertura de equipes de saúde da família com meta por município e cofinanciamento federal estável, previsível e fora da barganha política.",
+          "candidate": "wilson-grassi",
+          "text": "Veterinário Wilson Grassi propõe expandir a cobertura de equipes de saúde da família com meta por município e cofinanciamento federal estável.",
           "citations": [
             {
-              "chunk_id": "6aa4c00c6d040591_225",
-              "literal_excerpt": "Expandir a cobertura de equipes de saúde da família com meta por município e cofinanciamento federal estável, previsível e fora da barganha política."
+              "chunk_id": "9db90c437788786a",
+              "literal_excerpt": "Expandir a cobertura de equipes de saúde da família com meta por município e cofinanciamento federal estável, previsível e fora da barganha política"
             }
           ]
         },
         {
-          "text": "O candidato defende a implantação de um programa federal com cofinanciamento, lei orçamentária e contratualização por resultado para a garantia de medicamentos e insumos.",
+          "candidate": "wilson-grassi",
+          "text": "Veterinário Wilson Grassi defende a integração do prontuário eletrônico entre os níveis de atenção, permitindo que o dado acompanhe o paciente.",
           "citations": [
             {
-              "chunk_id": "a8b4ad8c61c626a8_235",
-              "literal_excerpt": "Portaria e programa federal com cofinanciamento; lei orçamentária;contratualização por resultado."
-            }
-          ]
-        },
-        {
-          "text": "O candidato estabelece como meta a universalização do saneamento, acompanhada de indicadores específicos e transparência sobre o cumprimento das metas.",
-          "citations": [
-            {
-              "chunk_id": "ff8de3892e056bb7_329",
-              "literal_excerpt": "Saneamento: cobrança da meta de universalização já fixada pelo marco legal de 2020, acompanhada indicador a indicador e por prestador, com transparência sobre quem vai descumprir antes de o prazo vencer."
-            }
-          ]
-        },
-        {
-          "text": "O candidato planeja a implementação de programas estruturados no primeiro ano para a saúde, com metas de cobertura ao longo do mandato.",
-          "citations": [
-            {
-              "chunk_id": "66121af1cda5832f_181",
-              "literal_excerpt": "Programas estruturados no primeiro ano; metas de cobertura ao longo do mandato."
+              "chunk_id": "9db90c437788786a",
+              "literal_excerpt": "Integrar o prontuário eletrônico entre os níveis de atenção, de modo que o dado acompanhe o paciente e não o estabelecimento"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "a8b4ad8c61c626a8_235",
-          "page": 35,
-          "section": "WILSON GRASSI > **PRAZO** > **Eixo 7 — Saúde: atenção primária e o fim da fila** > **7.3 Medicamento e insumo**",
-          "text": "|**INSTRUMENTO**|Portaria e programa federal com cofinanciamento; lei orçamentária;<br>contratualização por resultado.|\n|---|---|\n|**COMO MEDIR**|Cobertura de atenção primária; tempo mediano de espera por procedimento<br>eletivo; internações por condições sensíveis à atenção primária.|\n|**PRAZO**|Fila pública nacional no primeiro ano; metas de cobertura ao longo do<br>mandato.|"
-        },
-        {
-          "chunk_id": "6aa4c00c6d040591_225",
+          "chunk_id": "9db90c437788786a",
           "page": 34,
-          "section": "WILSON GRASSI > **PRAZO** > **Eixo 7 — Saúde: atenção primária e o fim da fila** > **7.1 Atenção primária como prioridade orçamentária declarada**",
-          "text": "- Expandir a cobertura de equipes de saúde da família com meta por município e cofinanciamento federal estável, previsível e fora da barganha política."
-        },
-        {
-          "chunk_id": "ff8de3892e056bb7_329",
-          "page": 46,
-          "section": "WILSON GRASSI > **PRAZO** > **Eixo 12 — Infraestrutura, energia e meio ambiente** > **12.1 Logística: o Brasil nos trilhos**",
-          "text": "- Saneamento: cobrança da meta de universalização já fixada pelo marco legal de 2020, acompanhada indicador a indicador e por prestador, com transparência sobre quem vai descumprir antes de o prazo vencer. Esgoto tratado é a política de saúde com melhor relação custo-benefício disponível."
-        },
-        {
-          "chunk_id": "66121af1cda5832f_181",
-          "page": 28,
-          "section": "WILSON GRASSI > **PRAZO** > **Eixo 4 — Saúde Única** > **4.4 Preparo para emergência sanitária**",
-          "text": "> **PRAZO** Programas estruturados no primeiro ano; metas de cobertura ao longo do mandato."
-        },
-        {
-          "chunk_id": "b64faf99522afb53_3",
-          "page": 2,
-          "section": "WILSON GRASSI > SUED HAIDAR",
-          "text": "|**Sumário**|\n|---|\n|Carta ao eleitor........................................................................................................................**3**|\n|1. Como este plano está organizado.......................................................................................**4**|\n|2. Diagnóstico: as cinco travas................................................................................................**5**|\n|3. Método D35.........................................................................................................................**7**|\n|Eixo 1 — Reforma tributária: o Imposto Único Federal...........................................................**8**|\n|Eixo 2 — Trabalho, emprego e renda....................................................................................**19**|\n|Eixo 3 — Segurança pública..................................................................................................**21**|\n|Eixo 4 — Saúde Única...........................................................................................................**26**|\n|Eixo 5 — Proteção e direitos animais....................................................................................**29**|\n|Eixo 6 — Agropecuária, sanidade e comércio exterior..........................................................**31**|\n|Eixo 7 — Saúde: atenção primária e o fim da fila..................................................................**33**|\n|Eixo 8 — Educação e formação............................................................................................**35**|\n|Eixo 9 — Esporte: formar atleta, não só premiar medalha....................................................**37**|\n|Eixo 10 — Habitação: casa própria onde a pessoa escolhe morar.......................................**40**|\n|Eixo 11 — Estado digital, desburocratização e transparência...............................................**42**|\n|Eixo 12 — Infraestrutura, energia e meio ambiente..............................................................**44**|\n|Eixo 13 — Defesa nacional e guerra ao crime organizado....................................................**47**|\n|Eixo 14 — Pacto institucional e superação da polarização...................................................**51**|\n|15. Os primeiros cem dias.....................................................................................................**52**|\n|16. Painel de indicadores.......................................................................................................**54**|\n|17. Compromissos de transparência.....................................................................................**56**|"
-        },
-        {
-          "chunk_id": "21d0927509731e0c_205",
-          "page": 32,
-          "section": "WILSON GRASSI > **PRAZO** > **Eixo 6 — Agropecuária, sanidade e comércio exterior** > **6.1 Defesa sanitária como política de Estado**",
-          "text": "- Manter e ampliar os status sanitários internacionais já conquistados, com vigilância permanente para febre aftosa, influenza aviária e peste suína clássica."
+          "end_page": 34,
+          "section": "**Eixo 7 — Saúde: atenção primária e o fim da fila**",
+          "text": "**Eixo 7 — Saúde: atenção primária e o fim da fila**\nO SUS não precisa ser reinventado. Precisa funcionar na ponta, onde é barato, em vez de funcionar só no hospital, onde é caro e quase sempre tarde.\n\n**7.1 Atenção primária como prioridade orçamentária declarada**\n\n- Expandir a cobertura de equipes de saúde da família com meta por município e cofinanciamento federal estável, previsível e fora da barganha política.\n\n- Levar profissional para região de difícil fixação com carreira, e não com contrato precário renovado a cada crise.\n\n- Integrar o prontuário eletrônico entre os níveis de atenção, de modo que o dado acompanhe o paciente e não o estabelecimento."
         }
-      ]
+      ],
+      "discard_reasons": {
+        "unverified_citation": 0,
+        "unsupported_number": 0,
+        "topic_drift": 0
+      }
     },
     "augusto-cury": {
       "candidate_name": "Escritor Augusto Cury",
       "party": "SOLIDARIEDADE",
       "covered": true,
+      "status": "covered",
+      "status_message": null,
       "statements": [
         {
-          "text": "O candidato propõe investir na atenção básica como principal eixo do Sistema Único de Saúde, com foco na prevenção de doenças, acompanhamento das famílias e ampliação das equipes multiprofissionais, visando reduzir internações evitáveis e melhorar a qualidade de vida da população.",
+          "candidate": "augusto-cury",
+          "text": "Escritor Augusto Cury propõe fortalecer a atenção primária do SUS.",
           "citations": [
             {
-              "chunk_id": "c7ab386cd2e4e4b3_87",
-              "literal_excerpt": "Investiremos na prevenção de doenças, no acompanhamento das famílias e na ampliação das equipes multiprofissionais, reduzindo internações evitáveis e melhorando a qualidade de vida da população."
+              "chunk_id": "dbddc21ae0d7494c",
+              "literal_excerpt": "A atenção básica continuará sendo o principal eixo do Sistema Único de Saúde"
             }
           ]
         },
         {
-          "text": "O candidato destaca a modernização do SUS, incluindo a digitalização dos prontuários, integração dos sistemas, redução das filas, melhoria da eficiência administrativa e utilização de indicadores de desempenho para aprimorar continuamente os serviços prestados.",
+          "candidate": "augusto-cury",
+          "text": "Escritor Augusto Cury propõe modernizar o SUS por meio da digitalização dos prontuários.",
           "citations": [
             {
-              "chunk_id": "b9f3ff22b8fe21a4_88",
-              "literal_excerpt": "Nossa prioridade será fortalecer sua gestão por meio da digitalização dos prontuários, integração dos sistemas, redução das filas, melhoria da eficiência administrativa e utilização de indicadores de desempenho para aprimorar continuamente os serviços prestados."
-            }
-          ]
-        },
-        {
-          "text": "O candidato planeja que as feiras de saúde terão foco na área de saúde, sugerindo que elas possam funcionar em unidades básicas de saúde.",
-          "citations": [
-            {
-              "chunk_id": "2918fa6934439d02_1029",
-              "literal_excerpt": "Unidades básicas de saúde;"
+              "chunk_id": "686c3bd328fbf46a",
+              "literal_excerpt": "O SUS é uma das maiores conquistas sociais do Brasil"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "11bca4fc6f4264e9_866",
-          "page": 148,
-          "section": "Essas feiras terão foco em",
-          "text": "- Saúde;"
-        },
-        {
-          "chunk_id": "c7ab386cd2e4e4b3_87",
+          "chunk_id": "dbddc21ae0d7494c",
           "page": 44,
-          "section": "E > **PRINCIPAIS TESES PARA CONSTRUIR O BRASIL DOS NOSSOS SONHOS** > **a) Fortalecimento da atenção primária**",
-          "text": "A atenção básica continuará sendo o principal eixo do Sistema Único de Saúde. Investiremos na prevenção de doenças, no acompanhamento das famílias e na ampliação das equipes multiprofissionais, reduzindo internações evitáveis e melhorando a qualidade de vida da população."
+          "end_page": 44,
+          "section": "**INTRODUÇÃO** > **6. SAÚDE INTEGRAL** **a) Fortalecimento da atenção primária**",
+          "text": "**6. SAÚDE INTEGRAL** **a) Fortalecimento da atenção primária**\nA atenção básica continuará sendo o principal eixo do Sistema Único de Saúde. Investiremos na prevenção de doenças, no acompanhamento das famílias e na ampliação das equipes multiprofissionais, reduzindo internações evitáveis e melhorando a qualidade de vida da população."
         },
         {
-          "chunk_id": "b9f3ff22b8fe21a4_88",
+          "chunk_id": "686c3bd328fbf46a",
           "page": 44,
-          "section": "E > **PRINCIPAIS TESES PARA CONSTRUIR O BRASIL DOS NOSSOS SONHOS** > **b) Modernização do SUS**",
-          "text": "O SUS é uma das maiores conquistas sociais do Brasil. Nossa prioridade será fortalecer sua gestão por meio da digitalização dos prontuários, integração dos sistemas, redução das filas, melhoria da eficiência administrativa e utilização de indicadores de desempenho para aprimorar continuamente os serviços prestados."
-        },
-        {
-          "chunk_id": "2918fa6934439d02_1029",
-          "page": 163,
-          "section": "Esses espaços poderão funcionar em",
-          "text": "- Unidades básicas de saúde;"
-        },
-        {
-          "chunk_id": "1a2e6b1eefc34c4d_241",
-          "page": 84,
-          "section": "NEUROINCLUSIVO > **6. MAPA NACIONAL DA NEURODIVERSIDADE**",
-          "text": "O Governo Federal, em parceria com IBGE, MEC e Ministério da Saúde, deverá aperfeiçoar os levantamentos nacionais sobre:"
-        },
-        {
-          "chunk_id": "91c67a6ac8f06d4e_1134",
-          "page": 172,
-          "section": "Principais atribuições",
-          "text": "- Desenvolver campanhas permanentes de prevenção voltadas à população e à Atenção Primária à Saúde;"
+          "end_page": 44,
+          "section": "**INTRODUÇÃO** > **b) Modernização do SUS**",
+          "text": "**b) Modernização do SUS**\nO SUS é uma das maiores conquistas sociais do Brasil. Nossa prioridade será fortalecer sua gestão por meio da digitalização dos prontuários, integração dos sistemas, redução das filas, melhoria da eficiência administrativa e utilização de indicadores de desempenho para aprimorar continuamente os serviços prestados."
         }
-      ]
+      ],
+      "discard_reasons": {
+        "unverified_citation": 0,
+        "unsupported_number": 0,
+        "topic_drift": 1
+      }
     }
   }
 }
