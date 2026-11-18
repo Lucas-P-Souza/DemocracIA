@@ -267,7 +267,7 @@ def test_uncovered_cells_store_retrieval_and_attempt_diagnostics(
     assert first["discard_reasons"] == {"unverified_citation": 1}
     assert len(first["chunk_ids"]) == settings.comparator_context_k
     assert second == {
-        "chunk_ids": ["chunk_lula_vacina", "lula_fiscal_5"],
+        "chunk_ids": ["chunk_lula_vacina", "lula_fiscal_3", "lula_fiscal_4", "lula_fiscal_5"],
         "outcome": "no_base",
         "discard_reasons": {},
     }
@@ -372,7 +372,7 @@ def test_build_skips_current_files_and_rebuilds_stale_ones(comparator_env: _Sear
     ("target", "attribute", "value"),
     [
         ("democracia.comparator.build.settings", "comparator_context_k", 8),
-        ("democracia.comparator.build.settings", "comparator_retry_context_k", 4),
+        ("democracia.comparator.build.settings", "comparator_retry_context_k", 6),
         ("democracia.comparator.build.settings", "comparator_gate_threshold", 0.05),
         ("democracia.comparator.build.settings", "comparator_topic_drift_threshold", 0.35),
         ("democracia.comparator.build", "COMPARATOR_PROMPT_VERSION", "9.9.9"),

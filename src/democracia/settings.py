@@ -25,8 +25,8 @@ class Settings(BaseSettings):
     rrf_k: int = 60
     gate_threshold: float = 0.077
     topic_drift_threshold: float = 0.42
-    comparator_context_k: int = 6
-    comparator_retry_context_k: int = 8
+    comparator_context_k: int = 4
+    comparator_retry_context_k: int = 4
     # None sends every cell to the model: the chat gate was calibrated on short questions and
     # blocks short bulleted plans; no_base plus literal verification decide instead.
     comparator_gate_threshold: float | None = None
