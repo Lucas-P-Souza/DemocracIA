@@ -169,6 +169,28 @@ def score(
     }
 
 
+def check_all_statements(
+    comparisons_dir: Path, candidates: dict[str, dict[str, Any]], chunks: dict[str, Chunk]
+) -> dict[str, Any]:
+    """Faithfulness checks over every stored statement of every comparison file."""
+    failures: Counter[str] = Counter()
+    flagged: list[dict[str, Any]] = []
+    checked = 0
+    for path in sorted(comparisons_dir.glob("*.json")):
+        data = json.loads(path.read_text(encoding="utf-8"))
+        for slug, cell in data.get("candidates", {}).items():
+            for statement in cell.get("statements", []):
+                checked += 1
+                found = check_statement(statement, candidates[slug], chunks)
+                failures.update(found)
+                if found:
+                    flagged.append(
+                        {"theme": path.stem, "candidate": slug, "statement": statement["text"]}
+                        | {"failures": found}
+                    )
+    return {"statements_checked": checked, "check_failures": dict(failures), "flagged": flagged}
+
+
 def render_report(metrics: dict[str, Any], run: dict[str, object]) -> str:
     lines = ["# Comparator Regression Evaluation", "", format_run_metadata(run)]
     lines += ["| Metric | Value | Target |", "|---|---|---|"]
@@ -232,6 +254,11 @@ def main() -> None:
         help="Where to build the cells (default: a temporary directory).",
     )
     parser.add_argument("--theme", action="append", help="Restrict to these themes.")
+    parser.add_argument(
+        "--check-all",
+        action="store_true",
+        help="Also run the faithfulness checks on every statement in the comparison files.",
+    )
     parser.add_argument("--report", type=Path, help="Write the Markdown report here.")
     parser.add_argument("--details", type=Path, help="Write per-cell JSON details here.")
     args = parser.parse_args()
@@ -264,9 +291,22 @@ def main() -> None:
             )
         cells = load_cells(comparisons_dir, themes)
         candidates = {c["slug"]: c for c in load_candidates()}
-        metrics = score(rows, cells, candidates, load_chunks())
+        chunks = load_chunks()
+        metrics = score(rows, cells, candidates, chunks)
+        all_checks = (
+            check_all_statements(comparisons_dir, candidates, chunks) if args.check_all else None
+        )
 
     report = render_report(metrics, run)
+    if all_checks is not None:
+        metrics["all_statements"] = all_checks
+        report += (
+            f"\n## All statements\n\nChecked {all_checks['statements_checked']}; failures: "
+            f"{all_checks['check_failures'] or 'none'}.\n"
+        )
+        for item in all_checks["flagged"]:
+            report += f"- {item['theme']} / {item['candidate']} {item['failures']}: "
+            report += f"{item['statement']}\n"
     print(report)
     if args.report:
         args.report.write_text(report, encoding="utf-8")
