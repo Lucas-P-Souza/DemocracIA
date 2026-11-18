@@ -11,14 +11,10 @@ from democracia.app.helpers import (
 from democracia.generation.llm_client import LLMUnavailableError, get_llm_client
 from democracia.generation.pipeline import answer
 from democracia.generation.query_rewrite import rewrite_query
+from democracia.generation.reporting import describe_llm_error
 from democracia.indexing.embed import Embedder
 from democracia.retrieval.rerank import Reranker
 from democracia.settings import settings
-
-LLM_UNAVAILABLE_MESSAGE = (
-    "O modelo de linguagem está indisponível no momento. "
-    "Verifique se o Ollama está em execução e tente novamente."
-)
 
 
 @st.cache_resource
@@ -95,8 +91,8 @@ def main() -> None:
         llm_client = get_llm_client(component="chatbot")
         try:
             rewritten_query = rewrite_query(user_query, chat_history, client=llm_client)
-        except LLMUnavailableError:
-            st.error(LLM_UNAVAILABLE_MESSAGE)
+        except LLMUnavailableError as exc:
+            st.error(describe_llm_error(exc))
             return
 
         if rewritten_query != user_query:
@@ -117,8 +113,8 @@ def main() -> None:
                         embedder=embedder,
                         reranker=reranker,
                     )
-                except LLMUnavailableError:
-                    st.error(LLM_UNAVAILABLE_MESSAGE)
+                except LLMUnavailableError as exc:
+                    st.error(describe_llm_error(exc))
                     return
 
                 formatted_text = format_answer_markdown(result, candidates_by_slug)

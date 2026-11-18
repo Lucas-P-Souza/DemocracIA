@@ -3,23 +3,15 @@ from __future__ import annotations
 from collections.abc import Mapping
 
 from democracia.candidates import load_candidates
-from democracia.schemas import Answer, Candidate, DiscardReason
+from democracia.generation.reporting import describe_discards, describe_skipped_candidates
+from democracia.schemas import Answer, Candidate
 
 __all__ = [
     "answer_history_summary",
     "candidate_label",
-    "describe_discards",
     "format_answer_markdown",
     "load_candidates",
 ]
-
-DISCARD_REASON_LABELS: dict[DiscardReason, str] = {
-    "unverified_citation": "citação não encontrada literalmente no plano",
-    "unsupported_number": "número ausente do trecho citado",
-    "topic_drift": "fora do tema da pergunta",
-    "cross_attribution": "atribuída a outro candidato",
-    "duplicate": "repetida",
-}
 
 
 def candidate_label(candidate: Candidate) -> str:
@@ -29,25 +21,8 @@ def candidate_label(candidate: Candidate) -> str:
     return label
 
 
-def describe_discards(answer: Answer) -> str:
-    count = answer.discarded_statements_count
-    if count <= 0:
-        return ""
-    reasons = [
-        f"{n} {DISCARD_REASON_LABELS[reason]}"
-        for reason, n in answer.discard_reasons.items()
-        if n > 0 and reason in DISCARD_REASON_LABELS
-    ]
-    detail = (
-        "; ".join(reasons)
-        if reasons
-        else "citação não encontrada no texto, número sem respaldo, fuga do tema, "
-        "atribuição a outro candidato ou repetição"
-    )
-    return (
-        f"*(Nota: {count} afirmação(ões) gerada(s) pelo modelo foram descartadas na "
-        f"verificação automática: {detail}.)*"
-    )
+def _note(text: str) -> str:
+    return f"*(Nota: {text})*" if text else ""
 
 
 def _citation_badges(citation_ids: list[str], index_map: dict[str, int]) -> str:
@@ -63,7 +38,7 @@ def format_answer_markdown(
     answer: Answer, candidates: Mapping[str, Candidate] | None = None
 ) -> str:
     """Format an Answer as Markdown, grouping statements by candidate with citation badges."""
-    discard_note = describe_discards(answer)
+    discard_note = _note(describe_discards(answer))
     if answer.abstain:
         reason = (
             answer.abstain_reason
@@ -74,6 +49,11 @@ def format_answer_markdown(
 
     if candidates is None:
         candidates = {c.slug: c for c in load_candidates()}
+    skipped_names = [
+        (meta.ballot_name or meta.name) if (meta := candidates.get(slug)) else slug
+        for slug in answer.skipped_candidates
+    ]
+    skipped_note = _note(describe_skipped_candidates(skipped_names))
     chunk_candidate_map = {s.chunk.chunk_id: s.chunk.candidate for s in answer.sources}
     chunk_index_map: dict[str, int] = {}
 
@@ -111,8 +91,9 @@ def format_answer_markdown(
             badges = _citation_badges([c.chunk_id for c in stmt.citations], chunk_index_map)
             lines.append(f"• {stmt.text} {badges}".strip())
 
-    if discard_note:
-        lines.append(f"\n\n{discard_note}")
+    for note in (skipped_note, discard_note):
+        if note:
+            lines.append(f"\n\n{note}")
 
     return "\n\n".join(lines).strip()
 
