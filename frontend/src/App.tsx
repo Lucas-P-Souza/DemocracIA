@@ -25,13 +25,13 @@ export const App: React.FC = () => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-slate-50 dark:bg-slate-950 flex flex-col font-sans transition-colors">
-      <div className="sticky top-0 z-50">
+    <div className="h-[100dvh] bg-slate-50 dark:bg-slate-950 flex flex-col font-sans transition-colors">
+      <div className="shrink-0 z-50">
         <Navbar activeTab={activeTab} onSelectTab={setActiveTab} />
         <Disclaimer />
       </div>
 
-      <main className="flex-1">
+      <main className="flex-1 min-h-0 overflow-y-auto">
         {loading ? (
           <div className="flex flex-col items-center justify-center py-32 text-slate-500">
             <div className="w-8 h-8 border-3 border-emerald-600 border-t-transparent rounded-full animate-spin mb-3" />
@@ -49,11 +49,13 @@ export const App: React.FC = () => {
             {activeTab === "about" && <AboutView candidates={candidates} />}
           </>
         )}
-      </main>
 
-      <footer className="border-t border-slate-200 dark:border-slate-800 py-4 text-center text-xs text-slate-500 dark:text-slate-400 bg-white dark:bg-slate-900 transition-colors">
-        DemocracIA — projeto independente de código aberto, sem vínculo com o TSE, partidos ou candidaturas.
-      </footer>
+        {activeTab !== "chat" && (
+          <footer className="border-t border-slate-200 dark:border-slate-800 py-4 text-center text-xs text-slate-500 dark:text-slate-400 bg-white dark:bg-slate-900 transition-colors">
+            DemocracIA — projeto independente de código aberto, sem vínculo com o TSE, partidos ou candidaturas.
+          </footer>
+        )}
+      </main>
     </div>
   );
 };
