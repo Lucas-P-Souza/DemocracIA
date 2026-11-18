@@ -59,7 +59,7 @@ Para eliminar alucinações políticas em respostas geradas, as chamadas a LLMs 
 ## 4. Benchmark e Resultados Empíricos
 
 ### 4.1 Desempenho de Recuperação e Calibração do Gate
-No benchmark sobre o Golden Set de avaliação (36 perguntas com resposta e 12 perguntas-armadilha de temas não abordados):
+No benchmark sobre a primeira versão do Golden Set (36 perguntas com resposta e 12 perguntas-armadilha de temas não abordados, cobrindo 3 candidatos). Essa versão foi substituída por `eval/golden_set_v2.jsonl` (56 perguntas com resposta, 28 armadilhas plausíveis e 10 perguntas comparativas, cobrindo os 14 candidatos); os números abaixo ainda não foram medidos novamente sobre ela:
 
 | Configuração | Recall@3 | Recall@5 | Recall@10 | MRR |
 |:---|---:|---:|---:|---:|

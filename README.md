@@ -81,7 +81,7 @@ flowchart TD
 
 ### 1. Retrieval & Ablation Study
 
-Evaluated on the benchmark Golden Set (36 answerable policy questions and 12 out-of-scope trap questions):
+Measured on the first golden set (36 answerable policy questions and 12 out-of-scope trap questions covering 3 candidates). That set was replaced by `eval/golden_set_v2.jsonl` (56 answerable, 28 not-addressed and 10 comparative questions across all 14 candidates); these figures have not yet been re-measured on it:
 
 | Retrieval Configuration | Recall@3 | Recall@5 | Recall@10 | MRR |
 |:---|---:|---:|---:|---:|
@@ -135,7 +135,8 @@ DemocracIA/
 │   ├── metodologia.md           # Formal evaluation methodology and mathematical formulation
 │   └── roteiro_video.md         # Video demonstration pitch script for LinkedIn
 ├── eval/
-│   ├── golden_set.jsonl         # Curated evaluation dataset (answers + traps)
+│   ├── golden_set_v2.jsonl      # Reviewed dataset: answerable, not-addressed, comparative
+│   ├── validate_golden_set.py   # Checks excerpts, pages and trap keywords against the plans
 │   ├── run_retrieval_eval.py    # Automated retrieval ablation benchmark
 │   ├── run_generation_eval.py   # Guardrail and generation verification benchmark
 │   ├── run_classifier_eval.py   # PyTorch classifier benchmark
