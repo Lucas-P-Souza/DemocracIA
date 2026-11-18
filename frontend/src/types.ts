@@ -42,7 +42,8 @@ export type DiscardReason =
   | "unsupported_number"
   | "topic_drift"
   | "cross_attribution"
-  | "duplicate";
+  | "duplicate"
+  | "statement_form";
 
 export interface ChatResponse {
   original_question: string;

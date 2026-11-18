@@ -11,6 +11,7 @@ DISCARD_REASON_LABELS: dict[DiscardReason, str] = {
     "topic_drift": "fora do tema da pergunta",
     "cross_attribution": "atribuída a outro candidato",
     "duplicate": "repetida",
+    "statement_form": "fora do formato neutro de proposta",
 }
 
 

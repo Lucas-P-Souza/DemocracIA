@@ -2,12 +2,13 @@ from __future__ import annotations
 
 import re
 import unicodedata
+from collections.abc import Iterable, Sequence
 from decimal import Decimal, InvalidOperation
 from typing import Any
 
 import numpy as np
 
-from democracia.generation.prompts import unpack_markdown_tables
+from democracia.generation.prompts import STATEMENT_VERBS, unpack_markdown_tables
 from democracia.schemas import Chunk, Citation, GeneratedAnswer, RetrievedChunk, Statement
 from democracia.settings import settings
 from democracia.textutils import (
@@ -274,23 +275,27 @@ def filter_unsupported_numbers(
 
 def filter_topic_drift(
     statements: list[Statement],
-    question: str,
+    question: str | Sequence[str],
     embedder: Any,
     min_similarity: float | None = None,
 ) -> tuple[list[Statement], int]:
-    """Filter out statements that drift away from the question's semantic topic."""
+    """Filter out statements that drift away from the question's semantic topic.
+
+    With several anchor texts, a statement is compared against the closest one.
+    """
     threshold = min_similarity if min_similarity is not None else settings.topic_drift_threshold
     if not statements or embedder is None:
         return statements, 0
 
-    q_emb = embedder.encode_query(question)
+    anchors = [question] if isinstance(question, str) else list(question)
+    anchor_embs = [embedder.encode_query(anchor) for anchor in anchors]
     texts = [s.text for s in statements]
     s_embs = embedder.encode_documents(texts)
 
     kept: list[Statement] = []
     discarded = 0
     for s, s_emb in zip(statements, s_embs, strict=False):
-        q_sim = float(np.dot(q_emb, s_emb))
+        q_sim = max(float(np.dot(anchor_emb, s_emb)) for anchor_emb in anchor_embs)
         best_sim = q_sim
 
         if s.citations:
@@ -307,4 +312,58 @@ def filter_topic_drift(
         else:
             discarded += 1
 
+    return kept, discarded
+
+
+def _fold(word: str) -> str:
+    decomposed = unicodedata.normalize("NFKD", word)
+    return "".join(c for c in decomposed if not unicodedata.combining(c)).lower().rstrip(",:;")
+
+
+def normalize_statement_form(
+    text: str, ballot_name: str, name_variants: Iterable[str]
+) -> str | None:
+    """Rewrite a statement to open with `ballot_name` and a verb from `STATEMENT_VERBS`.
+
+    The opening may use any of the candidate's name variants and an unaccented or
+    capitalized verb ("Marçal propoe"); both are replaced by their canonical forms. Returns
+    None when the statement does not open with a known name followed by a listed verb, or
+    has nothing after the verb.
+    """
+    words = text.split()
+    folded = [_fold(w) for w in words]
+    variants = sorted(
+        {v for v in (ballot_name, *name_variants) if v and v.strip()},
+        key=lambda v: len(v.split()),
+        reverse=True,
+    )
+    for variant in variants:
+        name_words = [_fold(w) for w in variant.split()]
+        n = len(name_words)
+        if folded[:n] != name_words:
+            continue
+        for verb in STATEMENT_VERBS:
+            verb_words = verb.split()
+            end = n + len(verb_words)
+            if folded[n:end] != [_fold(w) for w in verb_words] or len(words) <= end:
+                continue
+            opening = verb_words[:-1] + [words[end - 1]] if len(verb_words) > 1 else verb_words
+            return " ".join([ballot_name, *opening, *words[end:]])
+    return None
+
+
+def enforce_statement_form(
+    statements: list[Statement], ballot_name: str, name_variants: Iterable[str]
+) -> tuple[list[Statement], int]:
+    """Keep statements in the neutral "<candidate> <proposal verb> ..." form, normalized."""
+    variants = list(name_variants)
+    kept: list[Statement] = []
+    discarded = 0
+    for statement in statements:
+        normalized = normalize_statement_form(statement.text, ballot_name, variants)
+        if normalized is None:
+            discarded += 1
+            continue
+        statement.text = normalized
+        kept.append(statement)
     return kept, discarded

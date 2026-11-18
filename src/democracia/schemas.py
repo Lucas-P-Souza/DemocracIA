@@ -10,7 +10,12 @@ AbstainCode = Literal[
     "time_budget_exceeded",
 ]
 DiscardReason = Literal[
-    "unverified_citation", "unsupported_number", "topic_drift", "cross_attribution", "duplicate"
+    "unverified_citation",
+    "unsupported_number",
+    "topic_drift",
+    "cross_attribution",
+    "duplicate",
+    "statement_form",
 ]
 CandidateStatus = Literal["registered", "rejected", "withdrawn"]
 
