@@ -1,238 +1,266 @@
-# DemocracIA — Advanced RAG & Civic Tech Electoral Engine (2026)
+# DemocracIA
 
-[![Python 3.12](https://img.shields.io/badge/Python-3.12+-blue.svg)](https://www.python.org/)
-[![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-EE4C2C.svg)](https://pytorch.org/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-1.40+-FF4B4B.svg)](https://streamlit.io/)
-[![ChromaDB](https://img.shields.io/badge/ChromaDB-Vector_Store-green.svg)](https://www.trychroma.com/)
-[![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
-[![Checked with mypy](https://www.mypy-lang.org/static/mypy_badge.svg)](https://mypy-lang.org/)
-[![Tests](https://img.shields.io/badge/pytest-65_passed-success.svg)](tests/)
+Question answering over the government plans of the 14 candidates in the 2026 Brazilian
+presidential election, with literal citations checked against the source text.
 
-An enterprise-grade, verifiable Retrieval-Augmented Generation (RAG) platform that indexes, retrieves, compares, and audits official presidential government plans protocolled at the Superior Electoral Court (TSE) for the 2026 Brazilian elections.
+DemocracIA indexes the plans the candidates filed with the Superior Electoral Court (TSE) and
+offers three tools, with a Portuguese interface:
 
-Designed with a **Zero-Hallucination Guardrail Architecture**: no claim is presented to the user without literal string verification against the underlying document page.
+- **Chat:** ask a question about one, several or all candidates. Every statement in the answer
+  cites an excerpt that is verified to exist, word for word, in the candidate's plan, and is
+  shown with its page and section. When nothing verifiable is found, the system abstains and
+  says why.
+- **Comparator:** proposals side by side for 15 policy themes, precomputed offline through the
+  same answer pipeline as the chat.
+- **Game ("De quem é essa proposta?"):** guess the author of a proposal excerpt from which every
+  name, party, ballot number and other identifying reference has been filtered out.
 
----
+Everything runs locally: retrieval models through PyTorch and generation through Ollama. This is
+a personal portfolio project; it is not deployed as a public service.
 
-## Key Features
-
-1. **Verifiable Conversational Chatbot (`1_Chatbot`):**
-   - Synthesizes answers strictly bounded by retrieved excerpts.
-   - Programmatic post-generation citation verification (`verify_answer`): validates literal substrings and fuzzy string alignment (`rapidfuzz >= 92.0`).
-   - Relevancy gate powered by cross-encoder reranking: automatically abstains when queries ask about unaddressed or non-existent topics.
-   - Conversational query rewriting for multi-turn dialogues with technical inspection drawer.
-
-2. **Thematic Multi-Candidate Comparator (`2_Comparador`):**
-   - Side-by-side proposal matrices across 16 public policy axes (Health, Education, Security, Fiscal Policy, Infrastructure).
-   - Offline precomputation pipeline with cached topic statements and source links.
-   - Instantaneous page loads with zero runtime LLM timeouts or token overhead.
-
-3. **"De quem é essa proposta?" Civic Game (`3_Jogo`):**
-   - Interactive civic engagement game with 10 rounds per match.
-   - Zero real-time LLM inference: proposals are extracted, pre-approved, and masked offline.
-   - Deterministic entity masking (`[CANDIDATO]`, `[PARTIDO]`, `[NÚMERO]`) with heuristic rejection for identity leaks.
-   - Immediate feedback revealing candidate identity, document page, section path, and TSE link.
-
----
-
-## System Architecture
+## Architecture
 
 ```mermaid
 flowchart TD
-    subgraph Ingestion ["1. Document Ingestion"]
-        PDF["Official PDF Plans (TSE)"] --> LayoutExtract["PyMuPDF4LLM (Layout-Aware)"]
-        LayoutExtract --> OCR["OCR Fallback (Tesseract)"]
-        OCR --> Struct["Structural Chunker (Markdown Headings)"]
+    subgraph Offline["Offline build"]
+        PDF["Plans filed with the TSE (PDF)"] --> Extract["pymupdf4llm + Portuguese OCR<br/>Tesseract fallback on sparse pages"]
+        Extract --> Clean["Cleaning and structural blocks"]
+        Clean --> Chunk["Section-level chunks (~500 tokens)"]
+        Chunk --> Dense[("ChromaDB<br/>bge-m3 embeddings")]
+        Chunk --> Sparse[("BM25 index<br/>per candidate")]
+        Chunk --> Game[("Game question bank")]
     end
 
-    subgraph Indexing ["2. Hybrid Indexing"]
-        Struct --> Dense["Dense Embeddings (BAAI/bge-m3)"]
-        Struct --> Sparse["Sparse Lexical Index (BM25Okapi)"]
-        Dense --> ChromaDB[("ChromaDB Vector Store")]
-        Sparse --> BM25Index[("BM25 Pickle Index")]
+    subgraph Answer["Answer pipeline (per candidate)"]
+        Q["Question"] --> Hybrid["Dense top 15 + BM25 top 15<br/>Reciprocal Rank Fusion"]
+        Dense --> Hybrid
+        Sparse --> Hybrid
+        Hybrid --> Rerank["bge-reranker-v2-m3<br/>top 4"]
+        Rerank --> Gate{"Score >= 0.077?"}
+        Gate -- no --> Abstain["Abstain with reason code"]
+        Gate -- yes --> LLM["Local LLM via Ollama<br/>JSON statements + citations"]
+        LLM --> Verify["Literal citation verification<br/>number, topic, attribution, duplicate filters"]
+        Verify -- nothing left --> Abstain
+        Verify --> Out["Verified statements<br/>with source spans"]
     end
 
-    subgraph Retrieval ["3. Per-Candidate Hybrid Retrieval"]
-        Query["User Query"] --> SearchDense["ChromaDB Top-30 per Candidate"]
-        Query --> SearchBM25["BM25 Top-30 per Candidate"]
-        SearchDense & SearchBM25 --> RRF["Reciprocal Rank Fusion (RRF-60)"]
-        RRF --> Rerank["Cross-Encoder Reranker (BAAI/bge-reranker-v2-m3)"]
-        Rerank --> Gate{"Relevance Gate (Score ≥ 0.05)"}
-    end
-
-    subgraph Generation ["4. Guarded Synthesis"]
-        Gate -- No --> Abstain["Programmatic Abstention (Zero LLM Call)"]
-        Gate -- Yes --> LLM["Structured LLM Call (Pydantic Schema)"]
-        LLM --> Verify{"Citation Verification Guardrail"}
-        Verify -- Unbacked Claims Pruned --> VerifiedAnswer["Verified Statements with Badges"]
-        Verify -- All Claims Discarded --> Abstain
-    end
-
-    subgraph UI ["5. Streamlit Multipage Application"]
-        VerifiedAnswer --> ChatPage["1_Chatbot"]
-        PrecomputedData[("data/comparisons/*.json")] --> CompPage["2_Comparador"]
-        PrecomputedGame[("data/game/questions.json")] --> GamePage["3_Jogo"]
-    end
+    Out --> API["FastAPI + React UI / Streamlit / CLI"]
+    Answer -. "theme questions, qwen2.5:7b-instruct" .-> Comparisons[("Precomputed comparisons")]
+    Comparisons --> API
+    Game --> API
 ```
 
----
+| Stage | Implementation |
+|---|---|
+| Extraction | `pymupdf4llm` with Portuguese OCR at 300 dpi; full-page Tesseract OCR for pages under 200 characters |
+| Chunking | Paragraphs and lists of one section grouped up to 500 tokens (600 max); tables split by rows with the header repeated |
+| Retrieval | Per candidate: `BAAI/bge-m3` in ChromaDB and BM25, top 15 each, Reciprocal Rank Fusion (k = 60) |
+| Reranking | `BAAI/bge-reranker-v2-m3` cross-encoder, top 4 chunks per candidate |
+| Relevance gate | Cross-encoder score >= 0.077, calibrated by balanced accuracy |
+| Generation | Ollama, `qwen2.5:3b-instruct` for the chat and `qwen2.5:7b-instruct` for the offline comparator; JSON schema output, temperature 0 |
+| Verification | Exact normalized substring match on word boundaries, plus number, topic-drift, attribution and duplicate filters |
+| Interfaces | FastAPI backend with a React/TypeScript frontend, a Streamlit app and a Typer CLI |
 
-## Empirical Benchmark Results
+The index currently holds 1,686 chunks for the 14 plans (ingestion pipeline 1.2.0). Details
+are in [`docs/methodology.md`](docs/methodology.md) and the design rationale in
+[`docs/decisions.md`](docs/decisions.md).
 
-### 1. Retrieval & Ablation Study
+## How answers are verified
 
-Measured on the first golden set (36 answerable policy questions and 12 out-of-scope trap questions covering 3 candidates). That set was replaced by `eval/golden_set_v2.jsonl` (56 answerable, 28 not-addressed and 10 comparative questions across all 14 candidates); these figures have not yet been re-measured on it:
+1. Retrieval runs separately for each candidate, so longer plans do not crowd out shorter ones.
+2. Chunks scoring below the relevance gate are not sent to the model. If no chunk of any
+   candidate passes, the system abstains without calling the LLM.
+3. The model must return JSON statements, each citing a chunk ID and an excerpt copied from it.
+4. A citation is accepted only if the excerpt, after normalizing case, accents, punctuation
+   variants, spacing and markup, is an exact substring of the cited chunk that starts and ends
+   on word boundaries and has at least 20 characters. There is no fuzzy matching.
+5. The displayed excerpt is the matching span of the plan text, not the model's copy.
+6. Statements are then dropped if they state numbers or numbered identifiers absent from the
+   cited chunks, drift from the question, attribute the content to another candidate, or repeat
+   an earlier statement. The interface lists how many statements were dropped and why.
+7. If nothing survives, the answer abstains with a reason: below the relevance gate, no basis
+   found by the model, invalid model output, no verified statements, or time budget exceeded
+   (each chat request has a 150-second budget).
 
-| Retrieval Configuration | Recall@3 | Recall@5 | Recall@10 | MRR |
-|:---|---:|---:|---:|---:|
-| Lexical BM25 (Normalized PT-BR) | 0.944 | 0.972 | 0.972 | 0.872 |
-| Dense Embedding (`bge-m3`) | 0.944 | 0.944 | 0.944 | 0.884 |
-| Hybrid RRF-60 | 0.972 | 0.972 | 0.972 | 0.916 |
-| **Hybrid RRF-60 + Cross-Encoder Rerank** | **0.944** | **0.972** | **0.972** | **0.918** |
+**Limits.** Verification proves that the quoted excerpt exists in the plan at the page shown.
+It does not prove that the model's statement is entailed by the excerpt: there is no natural
+language inference check, so a statement can overstate or generalize a correctly quoted
+excerpt. The number filter covers only invented or altered figures. Answers come from a small
+local model and can be incomplete; the interface asks users to check the cited source.
 
-- **Optimal Gate Threshold:** `0.05` (Cross-encoder score)
-- **Gate F1 Score on Traps vs Answers:** `0.986`
+## Quickstart
 
-### 2. Guardrail & Generation Evaluation (`qwen2.5:7b-instruct`)
+### Requirements
 
-| Guardrail Metric | Engineering Target | Empirical Result | Status |
-|:---|:---:|:---:|:---:|
-| **Valid Citation Rate** | $\ge 85.0\%$ | **100.0%** | **PASS** |
-| **Correct Abstention on Traps** | $\ge 80.0\%$ | **91.7%** | **PASS** |
-| **False Abstention on Valid Queries** | $\le 15.0\%$ | **2.8%** | **PASS** |
-| **Trap Hallucination Rate** | $\le 20.0\%$ | **8.3%** | **PASS** |
-| **Average Query Latency** | - | **0.86s** | - |
+- Linux or macOS, Python 3.12 and [uv](https://docs.astral.sh/uv/).
+- [Ollama](https://ollama.com/) running locally.
+- Tesseract with Portuguese language data, for OCR of image-based pages
+  (`sudo apt install tesseract-ocr tesseract-ocr-por` on Debian/Ubuntu).
+- Node.js and npm, for the React frontend.
+- An NVIDIA GPU is optional. Embedding the corpus and reranking are much faster on CUDA, and
+  the code falls back to the CPU when no GPU or not enough memory is available.
 
----
+### Setup
 
-## Tech Stack
+```bash
+uv sync
+ollama pull qwen2.5:3b-instruct   # chat
+ollama pull qwen2.5:7b-instruct   # offline comparator
+```
 
-- **Core & RAG Engine:** Python 3.12+, PyTorch, Pydantic v2, `pymupdf4llm`.
-- **Embeddings & Reranking:** `BAAI/bge-m3` (1024-d, fp16/CUDA), `BAAI/bge-reranker-v2-m3`.
-- **Vector & Lexical Storage:** ChromaDB (persistent local instance), `rank-bm25`.
-- **LLM Abstraction Layer:** Native `LLMClient` protocol supporting local Ollama (`qwen2.5:7b-instruct`, `llama3.1:8b`) and Google GenAI Gemini with persistent disk caching.
-- **Frontend & CLI:** Streamlit Multipage, Typer, Rich Console.
-- **Tooling & Code Quality:** `uv` package manager, `ruff` (linter & formatter), `mypy` (strict typing), `pytest`.
+The plans are not versioned. Download each candidate's plan from
+[DivulgaCandContas](https://divulgacandcontas.tse.jus.br) and save it in `data/raw/` with the
+`pdf_filename` given in `config/candidates.yaml`. Settings can be overridden with environment
+variables or a `.env` file; see [`.env.example`](.env.example).
 
----
+### Build the data
 
-## Project Structure
+```bash
+uv run democracia ingest              # PDF -> cleaned pages and structural blocks
+uv run democracia index               # chunks, ChromaDB embeddings and BM25 indexes
+uv run democracia build-comparisons   # comparator cells (qwen2.5:7b-instruct)
+uv run democracia build-game          # game question bank
+```
+
+Each command accepts `--help`. `ingest` and `index` take `--slug` to process one candidate;
+ingestion skips plans whose PDF and pipeline version did not change, and comparison files are
+rebuilt only when the index or the generation settings changed. The comparisons in
+`data/comparisons/` and the game bank in `data/game/questions.json` are versioned, so the
+comparator and the game work without the last two steps; the chat needs the index.
+
+### Run
+
+```bash
+make build-front   # build the React app into frontend/dist
+make web           # FastAPI on port 8000, serving the API and the built frontend
+```
+
+Open `http://localhost:8000`. For frontend development, run `npm run dev` in `frontend/`
+(port 3000, proxying `/api` to port 8000). `make web` binds to `0.0.0.0`; it is meant for a
+local network, with no authentication.
+
+The Streamlit app offers the same three tools:
+
+```bash
+make app           # http://localhost:8501
+```
+
+From the terminal:
+
+```bash
+uv run democracia ask "Quais as propostas para a saúde pública?" --candidate lula
+uv run democracia search "saneamento básico" --candidate zema
+```
+
+## Project structure
 
 ```text
 DemocracIA/
 ├── config/
-│   ├── candidates.yaml          # Candidate metadata, aliases, ballot numbers
-│   └── themes.yaml              # Public policy taxonomy with PT-BR domain keywords
-├── data/
-│   ├── raw/                     # Original TSE candidate PDF files (git-ignored)
-│   ├── processed/               # Extracted Markdown and block structures
-│   ├── index/                   # ChromaDB vector store and BM25 serialized indexes
-│   ├── models/                  # PyTorch heads and label mappings
-│   ├── comparisons/             # Precomputed thematic comparison JSON files
-│   └── game/                    # Precomputed, approved guessing game questions
+│   ├── candidates.yaml        # Candidates, parties, ballot numbers, aliases, registration status
+│   ├── themes.yaml            # Policy themes with PT-BR names, descriptions and keywords
+│   └── game_denylist.yaml     # Terms that reveal the author of a game excerpt
+├── data/                      # Raw PDFs, processed pages and indexes are git-ignored
+│   ├── comparisons/           # Precomputed comparator cells, one file per theme
+│   └── game/questions.json    # Game question bank
 ├── docs/
-│   ├── decisions.md             # Architecture Decision Records (ADR-001 to ADR-006)
-│   ├── metodologia.md           # Formal evaluation methodology and mathematical formulation
-│   └── roteiro_video.md         # Video demonstration pitch script for LinkedIn
+│   ├── methodology.md         # Pipeline, verification and evaluation methods
+│   └── decisions.md           # Architecture decision records
 ├── eval/
-│   ├── golden_set_v2.jsonl      # Reviewed dataset: answerable, not-addressed, comparative
-│   ├── validate_golden_set.py   # Checks excerpts, pages and trap keywords against the plans
-│   ├── run_retrieval_eval.py    # Automated retrieval ablation benchmark
-│   ├── run_generation_eval.py   # Guardrail and generation verification benchmark
-│   ├── run_classifier_eval.py   # PyTorch classifier benchmark
-│   └── reports/                 # Benchmark output markdown summaries
+│   ├── golden_set_v2.jsonl    # 94 questions: answerable, not addressed, comparative
+│   ├── validate_golden_set.py # Checks the golden set against the PDFs and the index
+│   ├── run_retrieval_eval.py  # Retrieval ablation and gate calibration
+│   ├── run_generation_eval.py # Citation, abstention and comparative coverage metrics
+│   ├── run_classifier_eval.py # Evaluation of the experimental classifier heads
+│   └── reports/               # Generated reports
+├── frontend/                  # React + TypeScript + Tailwind (Vite)
+├── scripts/                   # Smoke test, ingestion QA report, chunk labeling export
 ├── src/democracia/
-│   ├── app/                     # Streamlit application
-│   │   ├── Home.py              # Main landing page with neutrality disclaimer
-│   │   ├── helpers.py           # Answer markdown formatting and candidate labels
-│   │   └── pages/
-│   │       ├── 1_Chatbot.py     # Interactive verifiable chat page
-│   │       ├── 2_Comparador.py  # Side-by-side thematic comparator page
-│   │       └── 3_Jogo.py        # Proposal guessing game page
-│   ├── classify/                # PyTorch classifier heads and dataset pipeline
-│   ├── comparator/              # Offline thematic comparison builder
-│   ├── game/                    # Entity masking, leakage filter and game engine
-│   ├── generation/              # LLM clients, prompts, query rewriting and citation verification
-│   ├── indexing/                # Chunking, embedder and Chroma/BM25 storage
-│   ├── ingestion/               # PDF extraction, cleaning and block parser
-│   ├── retrieval/               # Hybrid RRF search, cross-encoder reranker and gate
-│   ├── cli.py                   # Typer CLI application
-│   ├── schemas.py               # Pydantic domain models
-│   ├── settings.py              # Central environment configuration
-│   └── textutils.py             # Linguistic normalization (NFKC, dehyphenation)
-└── tests/
-    └── unit/                    # 65 automated unit tests across all modules
+│   ├── api/                   # FastAPI app: chat, candidates, comparisons, game, stats
+│   ├── app/                   # Streamlit app
+│   ├── classify/              # Experimental classifier heads, not used by any pipeline
+│   ├── comparator/            # Offline comparator build
+│   ├── evaluation/            # Golden set schema, validation and metrics
+│   ├── game/                  # Excerpt selection, masking, denylist and game engine
+│   ├── generation/            # LLM clients, prompts, query rewriting, verification, pipeline
+│   ├── indexing/              # Chunking, embeddings, ChromaDB and BM25
+│   ├── ingestion/             # PDF extraction, cleaning and block structure
+│   ├── retrieval/             # Hybrid search, reranker and relevance gate
+│   ├── candidates.py          # Candidate loading and display order
+│   ├── cli.py                 # Typer CLI
+│   ├── schemas.py             # Pydantic models
+│   ├── settings.py            # Configuration (pydantic-settings)
+│   └── textutils.py           # Normalization for matching and literal verification
+└── tests/unit/                # Unit tests with mocked models and LLM
 ```
 
----
+`src/democracia/classify` holds PyTorch heads for theme and proposal classification. With no
+labeled data available they were trained on synthetic data, and their output is not used by
+retrieval, the comparator or the game.
 
-## Quickstart & Installation
+## Testing and quality checks
 
-### 1. Prerequisites
-- Linux / macOS (tested on Ubuntu 24.04).
-- Python 3.12+ and [uv](https://github.com/astral-sh/uv).
-- (Optional) NVIDIA GPU with CUDA for accelerated embeddings.
-- (Optional) [Ollama](https://ollama.com/) running locally for live LLM generation:
-  ```bash
-  ollama run qwen2.5:7b-instruct
-  ```
-
-### 2. Setup Environment
 ```bash
-git clone https://github.com/Lucas-P-Souza/DemocracIA.git
-cd DemocracIA
-uv sync
-```
-
-### 3. Run Pipeline via CLI
-```bash
-# 1. Ingest PDF plans into structured markdown
-uv run python -m democracia.cli ingest
-
-# 2. Build structural chunks, vector store and BM25 index
-uv run python -m democracia.cli index
-
-# 3. Classify chunks into policy themes and proposals (PyTorch)
-uv run python -m democracia.cli classify
-
-# 4. Precompute thematic comparisons
-uv run python -m democracia.cli build-comparisons
-
-# 5. Build proposal guessing game database
-uv run python -m democracia.cli build-game
-
-# 6. Ask questions via terminal
-uv run python -m democracia.cli ask "Quais as propostas para a saúde pública?"
-```
-
-### 4. Launch Web Application
-```bash
-uv run streamlit run src/democracia/app/Home.py
-```
-Access `http://localhost:8501` to use the Chatbot, Comparator, and Game.
-
----
-
-## Testing & Quality Gates
-
-Run full test suite and static analysis:
-```bash
-# Code style and formatting
 uv run ruff check .
 uv run ruff format --check .
-
-# Static type checking
 uv run mypy src/
-
-# Test suite (65 tests)
-uv run pytest -v
+uv run pytest
 ```
 
----
+`make lint` and `make test` run the same commands. The tests replace the embedding model, the
+reranker and the LLM with fakes, so they run without a GPU or Ollama; the chunking tests load
+the `bge-m3` tokenizer, which is downloaded from Hugging Face on first use. There is no CI; the
+checks are run locally, and the pre-commit hooks run Ruff.
 
-## Neutrality & Civic Tech Disclaimer
+## Evaluation
 
-DemocracIA is an independent, open-source educational civic technology project.
-- **Source of Truth:** All content is grounded strictly in the official government plans submitted by candidates to the Brazilian Superior Electoral Court (TSE).
-- **No Political Alignment:** The system does not endorse candidates, rank political parties, or emit value judgments on political ideologies.
-- **Auditable Provenance:** Every statement generated provides exact page numbers and verifiable quotes pointing to official documents.
+The golden set (`eval/golden_set_v2.jsonl`) has 94 questions written from the PDFs and covering
+all 14 candidates:
+
+- 56 answerable questions (4 per candidate), each with the expected page range and a key excerpt;
+- 28 `not_addressed` traps (2 per candidate) on topics absent from that plan but present in
+  other plans;
+- 10 comparative questions, each listing the plans that address the topic.
+
+`eval/validate_golden_set.py` checks every key excerpt against the PDF pages and the index, and
+verifies trap absence and comparative coverage by keyword matching.
+
+```bash
+uv run python eval/validate_golden_set.py
+uv run python eval/run_retrieval_eval.py                             # make eval
+uv run python eval/run_generation_eval.py                            # chat model
+uv run python eval/run_generation_eval.py --model qwen2.5:7b-instruct
+```
+
+- **Retrieval:** Recall@3/5/10 (share of answerable questions with a hit in the top k, where a
+  hit overlaps the expected pages or contains the key excerpt) and MRR, for dense, BM25,
+  hybrid and hybrid with reranking, plus gate calibration by balanced accuracy.
+- **Generation:** valid citation rate over generated statements, correct abstention on traps,
+  false abstention on answerable questions, discards by reason, comparative coverage and
+  latency.
+
+Reports are written to `eval/reports/` with the date, commit and configuration of the run.
+
+Known limitations of the evaluation:
+
+- The golden set is small (four answerable questions and two traps per candidate), so
+  per-candidate rates move in steps of 25 to 50 points.
+- The gate threshold is calibrated on the same questions used to report gate performance.
+- Trap absence and comparative expectations come from keyword matching, not from a full manual
+  reading of every plan.
+- The valid citation rate measures whether excerpts exist in the plan, not whether statements
+  are faithful to them.
+
+## Neutrality and legal notes
+
+- DemocracIA is an independent, educational project. It is not affiliated with the TSE, any
+  party or any campaign.
+- It does not rank candidates or proposals and does not recommend a vote.
+- The only sources are the government plans filed by the candidates with the TSE and published
+  on DivulgaCandContas. Answers are generated by a language model and can contain errors; each
+  statement links to the page and excerpt it relies on.
+- Retrieval gives every candidate the same number of chunks, and candidates are listed in
+  alphabetical order of ballot name.
+- Candidate status: Pablo Marçal's registration was rejected by the TSE on 11/09/2026, and
+  Leonardo Avalanche withdrew on 30/09/2026. Their plans remain in the corpus because they were
+  filed with the TSE, and the interfaces show their status next to their content.

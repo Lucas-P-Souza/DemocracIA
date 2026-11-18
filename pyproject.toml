@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Verifiable RAG engine over 2026 Brazilian presidential government plans"
 readme = "README.md"
 authors = [
-    { name = "Lucas Souza", email = "lucas@example.com" }
+    { name = "Lucas Souza", email = "lucassouzavga@gmail.com" }
 ]
 requires-python = ">=3.12"
 dependencies = [
