@@ -1,25 +1,15 @@
 from __future__ import annotations
 
 import streamlit as st
-import yaml
 
+from democracia.app.helpers import candidate_label, load_candidates
 from democracia.comparator.build import load_themes
 from democracia.game.build_questions import load_game_questions
 from democracia.game.engine import GameQuestion, GameState, select_game_questions
-from democracia.settings import PROJECT_ROOT
 
 
 def load_candidate_options() -> dict[str, str]:
-    config_file = PROJECT_ROOT / "config" / "candidates.yaml"
-    if not config_file.exists():
-        return {}
-    with open(config_file, encoding="utf-8") as f:
-        data = yaml.safe_load(f) or {}
-    options: dict[str, str] = {}
-    for c in data.get("candidates", []):
-        display = f"{c.get('ballot_name', c.get('name'))} ({c.get('party_acronym')})"
-        options[c["slug"]] = display
-    return options
+    return {candidate.slug: candidate_label(candidate) for candidate in load_candidates()}
 
 
 def init_game_state(questions: list[GameQuestion]) -> None:
@@ -37,10 +27,10 @@ def main() -> None:
 
     st.title("Jogo: De quem é essa proposta?")
     st.caption(
-        "Teste sua percepção sobre os planos de governo oficiais de 2026. "
-        "As propostas foram extraídas dos documentos protocolados no TSE; trechos que citam "
-        "nomes, partidos ou marcas de campanha foram descartados. Zero alucinação: todos os "
-        "textos são literais."
+        "Teste sua percepção sobre os planos de governo de 2026 protocolados no TSE. "
+        "Os trechos são citações literais dos planos; trechos que revelam nomes, partidos ou "
+        "marcas de campanha foram mascarados ou descartados. Ferramenta independente e "
+        "educacional, sem vínculo com o TSE. Não recomenda voto."
     )
 
     try:
@@ -140,10 +130,10 @@ def main() -> None:
             )
             st.error(
                 f"**Errou!** Você escolheu **{chosen_cand_name}**, "
-                f"mas a proposta oficial é de **{correct_cand_name}**."
+                f"mas a proposta é de **{correct_cand_name}**."
             )
 
-        with st.expander("Ver trecho original e fonte oficial no PDF", expanded=True):
+        with st.expander("Ver trecho original e fonte no plano de governo", expanded=True):
             st.markdown(f"**Texto Original:**\n\n> {current_q.original_text}")
             src = current_q.source
             st.markdown(
