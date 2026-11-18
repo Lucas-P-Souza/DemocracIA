@@ -4,6 +4,8 @@ import pytest
 
 from democracia.retrieval.gate import calibrate_gate, evaluate_gate, passes_gate
 from democracia.retrieval.hybrid import retrieve
+from democracia.retrieval.search import fuse_query_results, multi_query_search
+from democracia.schemas import Chunk, RetrievedChunk
 from democracia.settings import settings
 
 
@@ -344,3 +346,76 @@ def test_table_of_contents_filter_detects_entries_inside_table_rows() -> None:
     )
 
     assert _is_table_of_contents(chunk)
+
+
+def _hit(
+    chunk_id: str, rrf: float, text: str = "Ampliar a rede de UBS no interior."
+) -> RetrievedChunk:
+    chunk = Chunk(
+        chunk_id=chunk_id,
+        candidate="cand_a",
+        party="Party Alpha",
+        start_page=3,
+        end_page=3,
+        section_path="Saúde",
+        chunk_type="text",
+        text=text,
+        token_count=12,
+    )
+    return RetrievedChunk(chunk=chunk, rrf_score=rrf, bm25_score=rrf * 100)
+
+
+def test_fuse_query_results_sums_rrf_over_queries() -> None:
+    by_name = [_hit("ubs", 0.016), _hit("hospital", 0.015)]
+    by_keywords = [_hit("vacina", 0.0163), _hit("ubs", 0.0161)]
+
+    fused = fuse_query_results([by_name, by_keywords])
+
+    assert [item.chunk.chunk_id for item in fused] == ["ubs", "vacina", "hospital"]
+    assert fused[0].rrf_score == pytest.approx(0.0321)
+    assert fused[0].bm25_score == pytest.approx(1.61)
+    assert by_name[0].rrf_score == 0.016
+
+
+class _RecordingReranker:
+    def __init__(self) -> None:
+        self.calls: list[tuple[str, list[str], int]] = []
+
+    def rerank(
+        self, query: str, items: list[RetrievedChunk], top_k: int = 5
+    ) -> list[RetrievedChunk]:
+        self.calls.append((query, [item.chunk.chunk_id for item in items], top_k))
+        for position, item in enumerate(items):
+            item.rerank_score = 1.0 - position / 10
+        return items[:top_k]
+
+
+def test_multi_query_search_reranks_the_whole_union_without_tables_of_contents() -> None:
+    toc = _hit("sumario", 0.02, "Saúde ........ 12\nEducação ........ 18")
+    results = {
+        "Saúde": {"cand_a": [_hit("ubs", 0.016), toc]},
+        "sus hospital vacina": {"cand_a": [_hit("vacina", 0.016), _hit("ubs", 0.015)]},
+    }
+    reranker = _RecordingReranker()
+
+    with patch(
+        "democracia.retrieval.search.retrieve",
+        side_effect=lambda query_text, **_: results[query_text],
+    ) as mock_retrieve:
+        pool = multi_query_search(
+            ["Saúde", "sus hospital vacina"],
+            [[0.1, 0.2], [0.3, 0.4]],
+            rerank_query="Quais são as propostas de Lula para Saúde?",
+            candidate="cand_a",
+            reranker=reranker,  # type: ignore[arg-type]
+        )
+
+    assert mock_retrieve.call_args_list[1].kwargs["query_embedding"] == [0.3, 0.4]
+    assert reranker.calls == [("Quais são as propostas de Lula para Saúde?", ["ubs", "vacina"], 2)]
+    assert [item.chunk.chunk_id for item in pool] == ["ubs", "vacina"]
+
+
+def test_multi_query_search_requires_one_embedding_per_query() -> None:
+    reranker = _RecordingReranker()
+    with pytest.raises(ValueError):
+        multi_query_search(["Saúde", "sus"], [[0.1]], "pergunta", "cand_a", reranker)  # type: ignore[arg-type]
