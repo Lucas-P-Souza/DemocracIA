@@ -1,7 +1,6 @@
 import argparse
-import json
 from collections import defaultdict
-from collections.abc import Iterator
+from collections.abc import Iterator, Sequence
 from contextlib import contextmanager
 from pathlib import Path
 
@@ -9,15 +8,19 @@ import pandas as pd
 from run_metadata import format_run_metadata
 from tqdm import tqdm
 
+from democracia.evaluation.golden_set import GoldenItem, load_golden_set
+from democracia.evaluation.metrics import mean_by_group, rank_metrics
 from democracia.indexing.embed import Embedder
 from democracia.indexing.pipeline import run_indexing
 from democracia.retrieval.gate import calibrate_gate, evaluate_gate
 from democracia.retrieval.rerank import Reranker
 from democracia.retrieval.search import search
+from democracia.schemas import RetrievedChunk
 from democracia.settings import PROJECT_ROOT, settings
-from democracia.textutils import normalize
 
-EVALUATED_TYPES = ("resposta", "nao_aborda")
+DEFAULT_GOLDEN_SET = PROJECT_ROOT / "eval" / "golden_set_v2.jsonl"
+EVALUATED_TYPES = ("answerable", "not_addressed")
+RANK_METRICS = ("recall@3", "recall@5", "recall@10", "mrr")
 REPORT_GATE_GRID = (0.001, 0.002, 0.005, 0.01, 0.02, 0.05, 0.1, 0.2, 0.3, 0.5)
 MODES = (
     {"name": "dense", "use_dense": True, "use_bm25": False, "use_rerank": False},
@@ -33,40 +36,11 @@ SCORE_FIELD_BY_MODE = {
 }
 
 
-def load_golden_set() -> list[dict]:
-    golden_file = PROJECT_ROOT / "eval" / "golden_set.jsonl"
-    with open(golden_file, encoding="utf-8") as f:
-        rows = [json.loads(line) for line in f if line.strip()]
-    return [row for row in rows if row["tipo"] in EVALUATED_TYPES]
-
-
-def evaluate_query(query_data: dict, results: list, k_list: tuple[int, ...] = (3, 5, 10)) -> dict:
-    metrics = {f"recall@{k}": 0.0 for k in k_list}
-    metrics["mrr"] = 0.0
+def evaluate_query(item: GoldenItem, results: Sequence[RetrievedChunk]) -> dict[str, float]:
+    metrics = rank_metrics(item, [res.chunk for res in results])
     metrics["best_rerank_score"] = max(
-        [c.rerank_score for c in results if c.rerank_score is not None] + [0.0]
+        [res.rerank_score for res in results if res.rerank_score is not None] + [0.0]
     )
-
-    if query_data["tipo"] == "nao_aborda":
-        return metrics
-
-    expected_pages = set(query_data.get("paginas_esperadas", []))
-    expected_text = normalize(query_data.get("trecho_chave", ""))
-
-    for rank, res in enumerate(results, start=1):
-        chunk = res.chunk
-        is_hit = (
-            chunk.start_page in expected_pages
-            or chunk.end_page in expected_pages
-            or (len(expected_text) > 10 and expected_text in normalize(chunk.text))
-        )
-        if is_hit:
-            metrics["mrr"] = 1.0 / rank
-            for k in k_list:
-                if rank <= k:
-                    metrics[f"recall@{k}"] = 1.0
-            break
-
     return metrics
 
 
@@ -88,19 +62,20 @@ def isolated_index(chunk_tokens: int) -> Iterator[None]:
 
 
 def evaluate_modes(
-    golden_set: list[dict], embedder: Embedder, reranker: Reranker, label: int
-) -> tuple[list[dict], list[dict]]:
+    golden_set: list[GoldenItem], embedder: Embedder, reranker: Reranker, label: int
+) -> tuple[list[dict], list[dict], list[dict]]:
     records: list[dict] = []
     gate_rows: list[dict] = []
+    query_rows: list[dict] = []
 
     for mode in MODES:
         mode_metrics: dict[str, list[float]] = defaultdict(list)
         score_field = SCORE_FIELD_BY_MODE[str(mode["name"])]
 
-        for query in tqdm(golden_set, desc=f"{label}tok/{mode['name']}"):
+        for item in tqdm(golden_set, desc=f"{label}tok/{mode['name']}"):
             res_dict = search(
-                query=query["pergunta"],
-                candidates=[query["candidato"]],
+                query=item.question,
+                candidates=[item.candidate] if item.candidate else None,
                 top_k_per_candidate=10,
                 use_dense=bool(mode["use_dense"]),
                 use_bm25=bool(mode["use_bm25"]),
@@ -110,17 +85,28 @@ def evaluate_modes(
             )
             flat_results = [chunk for chunks in res_dict.values() for chunk in chunks]
             flat_results.sort(key=lambda x: getattr(x, score_field) or 0.0, reverse=True)
-            metrics = evaluate_query(query, flat_results)
+            metrics = evaluate_query(item, flat_results)
 
-            if query["tipo"] == "resposta":
-                for key in ("recall@3", "recall@5", "recall@10", "mrr"):
+            if item.type == "answerable":
+                for key in RANK_METRICS:
                     mode_metrics[key].append(metrics[key])
 
+            query_rows.append(
+                {
+                    "Tokens": label,
+                    "Mode": mode["name"],
+                    "id": item.id,
+                    "candidate": item.candidate,
+                    "type": item.type,
+                    **metrics,
+                }
+            )
             if mode["use_rerank"]:
                 gate_rows.append(
                     {
-                        "id": query["id"],
-                        "tipo": query["tipo"],
+                        "id": item.id,
+                        "candidate": item.candidate,
+                        "type": item.type,
                         "best_rerank_score": metrics["best_rerank_score"],
                     }
                 )
@@ -137,12 +123,12 @@ def evaluate_modes(
             }
         )
 
-    return records, gate_rows
+    return records, gate_rows, query_rows
 
 
 def build_gate_section(gate_rows: list[dict]) -> str:
-    answerable = [r["best_rerank_score"] for r in gate_rows if r["tipo"] == "resposta"]
-    traps = [r["best_rerank_score"] for r in gate_rows if r["tipo"] == "nao_aborda"]
+    answerable = [r["best_rerank_score"] for r in gate_rows if r["type"] == "answerable"]
+    traps = [r["best_rerank_score"] for r in gate_rows if r["type"] == "not_addressed"]
     best = calibrate_gate(answerable, traps)
     current = evaluate_gate(answerable, traps, settings.gate_threshold)
 
@@ -177,28 +163,69 @@ def build_gate_section(gate_rows: list[dict]) -> str:
     )
 
 
-def run_evaluation(chunk_sizes: list[int] | None, report_file: Path) -> None:
-    golden_set = load_golden_set()
-    candidates = sorted({q["candidato"] for q in golden_set})
+def build_candidate_section(query_rows: list[dict], tokens: int, mode: str) -> str:
+    """Per-candidate ranking metrics for ``mode``; trap scores always come from the reranker."""
+    sized = [r for r in query_rows if r["Tokens"] == tokens]
+    answerable = {
+        r["candidate"]: r
+        for r in mean_by_group(
+            (r for r in sized if r["Mode"] == mode and r["type"] == "answerable"),
+            "candidate",
+            RANK_METRICS,
+        )
+    }
+    traps = {
+        r["candidate"]: r
+        for r in mean_by_group(
+            (r for r in sized if r["Mode"] == "hybrid+rerank" and r["type"] == "not_addressed"),
+            "candidate",
+            ("best_rerank_score",),
+        )
+    }
+    table = pd.DataFrame(
+        [
+            {
+                "Candidate": candidate,
+                "Answerable": answerable.get(candidate, {}).get("count", 0),
+                "Recall@3": answerable.get(candidate, {}).get("recall@3"),
+                "Recall@5": answerable.get(candidate, {}).get("recall@5"),
+                "Recall@10": answerable.get(candidate, {}).get("recall@10"),
+                "MRR": answerable.get(candidate, {}).get("mrr"),
+                "Traps": traps.get(candidate, {}).get("count", 0),
+                "Mean trap rerank score": traps.get(candidate, {}).get("best_rerank_score"),
+            }
+            for candidate in sorted({*answerable, *traps})
+        ]
+    )
+    return f"{table.to_markdown(index=False, floatfmt='.3f')}\n"
+
+
+def run_evaluation(chunk_sizes: list[int] | None, golden_file: Path, report_file: Path) -> None:
+    golden_set = load_golden_set(golden_file, types=EVALUATED_TYPES)
+    candidates = sorted({item.candidate for item in golden_set if item.candidate})
 
     embedder = Embedder(settings.embed_model, fp16=True)
     reranker = Reranker(settings.rerank_model, fp16=True)
 
     records: list[dict] = []
+    query_rows: list[dict] = []
     gate_rows_by_size: dict[int, list[dict]] = {}
     try:
-        if chunk_sizes:
-            for tokens in chunk_sizes:
+        sizes = chunk_sizes or [settings.chunk_target_tokens]
+        for tokens in sizes:
+            if chunk_sizes:
                 with isolated_index(tokens):
                     for cand in candidates:
                         run_indexing(cand, rebuild=True, embedder=embedder)
-                    size_records, gate_rows = evaluate_modes(golden_set, embedder, reranker, tokens)
-                records.extend(size_records)
-                gate_rows_by_size[tokens] = gate_rows
-        else:
-            tokens = settings.chunk_target_tokens
-            size_records, gate_rows = evaluate_modes(golden_set, embedder, reranker, tokens)
+                    size_records, gate_rows, size_rows = evaluate_modes(
+                        golden_set, embedder, reranker, tokens
+                    )
+            else:
+                size_records, gate_rows, size_rows = evaluate_modes(
+                    golden_set, embedder, reranker, tokens
+                )
             records.extend(size_records)
+            query_rows.extend(size_rows)
             gate_rows_by_size[tokens] = gate_rows
     finally:
         embedder.unload()
@@ -207,10 +234,12 @@ def run_evaluation(chunk_sizes: list[int] | None, report_file: Path) -> None:
     df = pd.DataFrame(records)
     best_config = df.sort_values(by=["Recall@5", "MRR"], ascending=False).iloc[0]
     best_tokens = int(best_config["Tokens"])
+    best_mode = str(best_config["Mode"])
 
     metadata = format_run_metadata(
         {
             "Index": "isolated rebuild per chunk size" if chunk_sizes else "production",
+            "Golden set": golden_file.name,
             "Candidates": ", ".join(candidates),
             "Embedding model": f"{settings.embed_model} ({embedder.device})",
             "Reranker model": f"{settings.rerank_model} ({reranker.device})",
@@ -223,8 +252,10 @@ def run_evaluation(chunk_sizes: list[int] | None, report_file: Path) -> None:
         f"{metadata}\n"
         "## Performance Metrics\n\n"
         f"{df.to_markdown(index=False, floatfmt='.3f')}\n\n"
-        f"**Best configuration:** {best_config['Mode']} with {best_tokens} tokens "
+        f"**Best configuration:** {best_mode} with {best_tokens} tokens "
         f"(Recall@5: {best_config['Recall@5']:.3f}, MRR: {best_config['MRR']:.3f})\n\n"
+        f"## Per-Candidate Breakdown ({best_mode}, {best_tokens} tokens)\n\n"
+        f"{build_candidate_section(query_rows, best_tokens, best_mode)}\n"
         f"## Gate Calibration (hybrid+rerank, {best_tokens} tokens)\n\n"
         f"{build_gate_section(gate_rows_by_size[best_tokens])}"
     )
@@ -242,13 +273,14 @@ def main() -> None:
         nargs="+",
         help="Rebuild isolated indexes with these chunk sizes. Defaults to the production index.",
     )
+    parser.add_argument("--golden-set", type=Path, default=DEFAULT_GOLDEN_SET)
     parser.add_argument(
         "--output",
         type=Path,
         default=PROJECT_ROOT / "eval" / "reports" / "retrieval_evaluation.md",
     )
     args = parser.parse_args()
-    run_evaluation(args.chunk_sizes, args.output)
+    run_evaluation(args.chunk_sizes, args.golden_set, args.output)
 
 
 if __name__ == "__main__":
