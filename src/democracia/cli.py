@@ -39,7 +39,7 @@ def index(
     slug: str | None = typer.Option(None, help="Slug do candidato"),
     rebuild: bool = False,
 ) -> None:
-    """Gera chunks, embeddings e insere no VectorDB."""
+    """Chunk, embed and store the plans in the vector database."""
     from democracia.indexing.pipeline import run_indexing
 
     for target_slug in _resolve_slugs(slug):
@@ -57,7 +57,7 @@ def search(
     no_rerank: bool = False,
     dense_only: bool = False,
 ) -> None:
-    """Realiza busca no VectorDB e exibe os resultados."""
+    """Search one candidate plan and print the ranked chunks."""
     from democracia.retrieval.search import search as run_search
 
     results = run_search(
@@ -160,7 +160,7 @@ def ask(
 def classify(
     slug: str | None = typer.Option(None, help="Slug do candidato (opcional)"),
 ) -> None:
-    """Aplica o classificador de tema e propostas a todos os chunks."""
+    """Apply the experimental theme and proposal classifier to all chunks."""
     from democracia.classify.apply import apply_classification
 
     console.print("[bold blue]Executando classificação temática e de propostas...[/bold blue]")
