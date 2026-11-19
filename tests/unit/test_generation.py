@@ -478,7 +478,7 @@ def test_answer_pipeline_successful_generation() -> None:
     from democracia.generation.pipeline import answer
 
     chunk_text = "Construiremos vinte novas Unidades Básicas de Saúde integradas na região."
-    fake_retrieved = [_make_retrieved_chunk("chunk_saude_01", chunk_text)]
+    fake_retrieved = [_make_retrieved_chunk("chunk_saude_01", chunk_text, candidate="lula")]
     fake_retrieved[0].rerank_score = 0.85
 
     valid_generated = GeneratedAnswer(
@@ -512,7 +512,7 @@ def test_build_generation_messages_prompt_version_and_guidelines() -> None:
     assert "letra por letra" in SYSTEM_PROMPT
 
     chunk_text = "Construiremos vinte novas Unidades Básicas de Saúde integradas na região."
-    fake_retrieved = [_make_retrieved_chunk("chunk_saude_01", chunk_text)]
+    fake_retrieved = [_make_retrieved_chunk("chunk_saude_01", chunk_text, candidate="lula")]
     messages = build_generation_messages("Quais as propostas de saúde?", fake_retrieved)
 
     assert len(messages) == 2
