@@ -1,4 +1,6 @@
-from democracia.textutils import normalize, normalize_with_offsets
+import time
+
+from democracia.textutils import block_starts, normalize, normalize_with_offsets
 
 
 def test_normalize_basic_whitespace() -> None:
@@ -62,3 +64,25 @@ def test_normalize_with_offsets_drops_invisible_and_intraword_markup() -> None:
     assert normalize_with_offsets(text)[0] == (
         "a desmilitarizacao e o fim do subfinanciamento do sus."
     )
+
+
+def test_block_starts_is_linear_on_a_heading_marker_followed_by_blank_space() -> None:
+    started = time.perf_counter()
+    block_starts("# " + " " * 80_000)
+    block_starts("#" + " \t" * 40_000 + "\n")
+
+    assert time.perf_counter() - started < 1.0
+
+
+def test_normalize_with_offsets_is_linear_on_unclosed_html_comments() -> None:
+    started = time.perf_counter()
+    normalize_with_offsets("<!-- " * 16_000)
+
+    assert time.perf_counter() - started < 1.0
+
+
+def test_html_comments_are_blanked_and_headings_still_open_a_block() -> None:
+    text = "Saúde<!-- image -->pública\n## Educação\nAmpliar o ensino integral."
+
+    assert normalize_with_offsets(text)[0] == "saude publica educacao ampliar o ensino integral."
+    assert block_starts(text) == [text.index("Ampliar")]
