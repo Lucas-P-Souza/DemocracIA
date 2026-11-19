@@ -11,7 +11,7 @@ def test_pipeline_integration(monkeypatch) -> None:
     with TemporaryDirectory() as tmpdir:
         tmp_path = Path(tmpdir)
 
-        pdf_file = tmp_path / "dummy.pdf"
+        pdf_file = tmp_path / "plano_governo_silva.pdf"
         doc = pymupdf.open()
         page = doc.new_page()
         page.insert_text(pymupdf.Point(50, 50), "GOVERNMENT PLAN")
@@ -21,7 +21,7 @@ def test_pipeline_integration(monkeypatch) -> None:
         doc.close()
 
         def mock_get_candidate_info(slug: str) -> dict[str, str]:
-            return {"slug": "dummy", "pdf_filename": "dummy.pdf"}
+            return {"slug": "silva-2026", "pdf_filename": "plano_governo_silva.pdf"}
 
         monkeypatch.setattr(
             "democracia.ingestion.pipeline.get_candidate_info", mock_get_candidate_info
@@ -30,11 +30,11 @@ def test_pipeline_integration(monkeypatch) -> None:
 
         (tmp_path / "data" / "raw").mkdir(parents=True)
         (tmp_path / "data" / "processed").mkdir(parents=True)
-        (tmp_path / "data" / "raw" / "dummy.pdf").write_bytes(pdf_file.read_bytes())
+        (tmp_path / "data" / "raw" / "plano_governo_silva.pdf").write_bytes(pdf_file.read_bytes())
 
-        run_ingestion("dummy", force=True)
+        run_ingestion("silva-2026", force=True)
 
-        processed_dir = tmp_path / "data" / "processed" / "dummy"
+        processed_dir = tmp_path / "data" / "processed" / "silva-2026"
         assert processed_dir.exists()
 
         meta_file = processed_dir / "meta.json"
