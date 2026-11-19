@@ -146,9 +146,18 @@ make web           # FastAPI on port 8000, serving the API and the built fronten
 ```
 
 Open `http://localhost:8000`. For frontend development, run `npm run dev` in `frontend/`
-(port 3000, proxying `/api` to port 8000). `make web` binds to `127.0.0.1`; CORS origins and the per-client rate limit are set through
-`API_CORS_ORIGINS` and `API_RATE_LIMIT_REQUESTS`. Exposing it to a
-network requires changing the host explicitly; there is no authentication.
+(port 3000, proxying `/api` to port 8000). `make web` binds to `127.0.0.1`; exposing it
+to a network requires changing the host explicitly, and there is no authentication.
+
+API settings (environment variables or `.env`):
+
+- `API_CORS_ORIGINS`: allowed origins, as a comma-separated list
+  (`https://a.example,https://b.example`) or a JSON array. Wildcards are rejected.
+- `API_RATE_LIMIT_REQUESTS` and `API_RATE_LIMIT_WINDOW_SECONDS`: per-client limit on the
+  endpoints that cost LLM calls or reveal game answers (default 30 per 60 seconds, `0`
+  disables it). Exceeding it returns HTTP 429.
+- `API_TRUST_FORWARDED_FOR`: set to `true` only behind a reverse proxy that appends the peer
+  address to `X-Forwarded-For`, so each user gets their own bucket (default `false`).
 
 The Streamlit app offers the same three tools:
 
