@@ -38,6 +38,9 @@ class Settings(BaseSettings):
     # or reveal game answers.
     api_rate_limit_requests: int = 30
     api_rate_limit_window_seconds: float = 60.0
+    # Only enable behind a reverse proxy that appends the peer address to X-Forwarded-For;
+    # otherwise any client could pick its own bucket by sending the header.
+    api_trust_forwarded_for: bool = False
 
     device_policy: Literal["sequential", "cpu_retrieval"] = "sequential"
     llm_provider_by_component: dict[str, str] = {}

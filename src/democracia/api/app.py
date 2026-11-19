@@ -68,10 +68,18 @@ class SlidingWindowRateLimiter:
     def __init__(self) -> None:
         self._hits: defaultdict[str, deque[float]] = defaultdict(deque)
         self._lock = threading.Lock()
+        self._last_sweep = time.monotonic()
+
+    @property
+    def tracked_clients(self) -> int:
+        with self._lock:
+            return len(self._hits)
 
     def allow(self, client_id: str, limit: int, window_seconds: float) -> bool:
         now = time.monotonic()
         with self._lock:
+            if now - self._last_sweep >= window_seconds:
+                self._evict_idle(now, window_seconds)
             hits = self._hits[client_id]
             while hits and now - hits[0] >= window_seconds:
                 hits.popleft()
@@ -79,6 +87,12 @@ class SlidingWindowRateLimiter:
                 return False
             hits.append(now)
             return True
+
+    def _evict_idle(self, now: float, window_seconds: float) -> None:
+        idle = [key for key, hits in self._hits.items() if now - hits[-1] >= window_seconds]
+        for key in idle:
+            del self._hits[key]
+        self._last_sweep = now
 
     def reset(self) -> None:
         with self._lock:
@@ -88,11 +102,21 @@ class SlidingWindowRateLimiter:
 rate_limiter = SlidingWindowRateLimiter()
 
 
+def _client_id(request: Request) -> str:
+    if settings.api_trust_forwarded_for:
+        forwarded = request.headers.get("x-forwarded-for", "")
+        # The rightmost entry is the one appended by our own proxy; earlier ones are
+        # client-supplied.
+        if address := forwarded.rsplit(",", 1)[-1].strip():
+            return address
+    return request.client.host if request.client else "unknown"
+
+
 def enforce_rate_limit(request: Request) -> None:
     limit = settings.api_rate_limit_requests
     if limit <= 0:
         return
-    client_id = request.client.host if request.client else "unknown"
+    client_id = _client_id(request)
     if not rate_limiter.allow(client_id, limit, settings.api_rate_limit_window_seconds):
         raise HTTPException(
             status_code=429,

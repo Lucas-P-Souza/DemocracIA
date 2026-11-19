@@ -515,6 +515,40 @@ def test_rate_limit_window_expires() -> None:
     assert limiter.allow("10.0.0.1", 1, 0.05)
 
 
+def test_rate_limiter_evicts_idle_clients() -> None:
+    limiter = api_module.SlidingWindowRateLimiter()
+    for i in range(5):
+        assert limiter.allow(f"10.0.0.{i}", 1, 0.05)
+    assert limiter.tracked_clients == 5
+    time.sleep(0.06)
+    assert limiter.allow("10.0.1.1", 1, 0.05)
+    assert limiter.tracked_clients == 1
+
+
+def _rate_limited_request(client: TestClient, forwarded_for: str) -> int:
+    return client.get(
+        "/api/comparisons/health", headers={"X-Forwarded-For": forwarded_for}
+    ).status_code
+
+
+def test_forwarded_for_is_ignored_by_default(
+    client: TestClient, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.setattr(api_module.settings, "api_rate_limit_requests", 1)
+    _rate_limited_request(client, "203.0.113.7")
+    assert _rate_limited_request(client, "198.51.100.9") == 429
+
+
+def test_forwarded_for_separates_clients_when_trusted(
+    client: TestClient, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.setattr(api_module.settings, "api_rate_limit_requests", 1)
+    monkeypatch.setattr(api_module.settings, "api_trust_forwarded_for", True)
+    _rate_limited_request(client, "10.1.1.1, 203.0.113.7")
+    assert _rate_limited_request(client, "10.1.1.1, 198.51.100.9") != 429
+    assert _rate_limited_request(client, "10.1.1.1, 203.0.113.7") == 429
+
+
 def test_cors_allows_only_configured_origins(client: TestClient) -> None:
     allowed = client.get("/api/candidates", headers={"Origin": "http://localhost:3000"})
     assert allowed.headers["access-control-allow-origin"] == "http://localhost:3000"
