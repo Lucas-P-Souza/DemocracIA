@@ -33,6 +33,7 @@ from democracia.schemas import (
     Statement,
 )
 from democracia.settings import settings
+from democracia.textutils import normalize_with_offsets
 
 logger = logging.getLogger(__name__)
 
@@ -69,21 +70,59 @@ def _clean_statement_text(text: str) -> str:
 
 
 _ATTRIBUTION_VERBS = (
-    "propoe|propoem|defende|defendem|pretende|preve|se compromete|promete|afirma|diz|declara"
-    "|apoia|rejeita|quer|planeja|sugere"
+    "propoe|propoem|propos|propuseram|defende|defendem|defendeu|defenderam|pretende|pretendia"
+    "|preve|previu|se compromete|se comprometeu|promete|prometeu|prometeram|afirma|afirmou|diz"
+    "|disse|declara|declarou|apoia|apoiou|rejeita|rejeitou|quer|queria|planeja|planejou|sugere"
+    "|sugeriu"
 )
 _ATTRIBUTION_LEADS = (
-    "segundo|conforme|de acordo com|na visao de|nas palavras de|proposta de|plano de"
-    "|como (?:defende|propoe|pretende)"
+    "segundo|conforme|de acordo com|na visao de|nas palavras de|assim como|tal como|tal qual"
+    "|a exemplo de|(?:proposta|plano|ideia|promessa|programa) d[eoa]s?"
+    "|(?:defendid|propost|prometid|sugerid)[oa]s? por|como (?:defende|propoe|pretende)"
 )
-_TITLES = "(?:o |a )?(?:candidato |candidata |presidente |senador |governador )?"
+_TITLES = (
+    "(?:o |a )?(?:candidato |candidata |presidente |ex-presidente |senador |governador |partido )?"
+)
+_OPENING_NAME_RE = re.compile(rf"^[\W\d_]*{_TITLES}$")
+_LEAD_BEFORE_NAME_RE = re.compile(
+    rf"(?:\b(?:{_ATTRIBUTION_LEADS})\s+|(?:^|[.;:!?]\s*)para\s+){_TITLES}$"
+)
+_VERB_AFTER_NAME_RE = re.compile(
+    rf"\W{{0,3}}(?:\([^)]{{0,40}}\)\W{{0,3}}|,[^,]{{1,40}},\s*)?"
+    rf"(?:(?:ja|tambem|sempre|ainda)\s+)?(?:{_ATTRIBUTION_VERBS})\b"
+)
+_NEXT_WORD_RE = re.compile(r"\s+([a-z]+)")
 
 
-def _name_forms(candidate: dict[str, Any]) -> list[str]:
+def _name_words(candidate: dict[str, Any]) -> set[str]:
+    names = (candidate.get("name") or "", candidate.get("ballot_name") or "")
+    return {word for name in names for word in normalize_with_offsets(name)[0].split()}
+
+
+def _name_forms(candidate: dict[str, Any]) -> list[tuple[str, bool]]:
+    """Normalized name forms, longest first, each with whether it is a common word that only
+    names the candidate when capitalized (a party alias such as "Missão")."""
     names = [candidate.get("name", ""), candidate.get("ballot_name", "")]
     names += list(candidate.get("aliases", []))
-    forms = {_normalize_token(name) for name in names if name}
-    return sorted((form for form in forms if len(form) >= 3), key=len, reverse=True)
+    name_words = _name_words(candidate)
+    forms = {normalize_with_offsets(name)[0] for name in names if name}
+    return sorted(
+        ((form, " " not in form and form not in name_words) for form in forms if len(form) >= 3),
+        key=lambda item: len(item[0]),
+        reverse=True,
+    )
+
+
+def _names_someone_else(
+    norm: str, offsets: list[int], text: str, end: int, forms: Sequence[str]
+) -> bool:
+    """True when the name runs on into another capitalized name ("Flávio Dino", "Renan
+    Calheiros"), so it is a different person who shares a first name or alias."""
+    following = _NEXT_WORD_RE.match(norm, end)
+    if following is None or not text[offsets[following.start(1)]].isupper():
+        return False
+    extended = f"{norm[norm.rfind(' ', 0, end - 1) + 1 : end]} {following.group(1)}"
+    return not any(extended in form for form in forms)
 
 
 def _is_cross_candidate_attribution(
@@ -92,27 +131,38 @@ def _is_cross_candidate_attribution(
     """True when the statement names another candidate as the source of the proposal.
 
     The name counts when it opens the statement ("Lula: propõe", "**Lula** propõe"), is
-    followed by a proposal verb anywhere ("como Bolsonaro defende") or follows an attribution
-    lead ("Segundo Lula,"). A name mentioned in passing ("no governo Lula") does not count.
+    followed by a proposal verb anywhere ("como Bolsonaro defende", "que Zema já propôs") or
+    follows an attribution lead ("Segundo Lula,", "assim como Caiado", "Para Zema,"). A name
+    mentioned in passing ("no governo Lula") does not count, nor does a common-word alias in
+    lowercase ("missão diplomática") or a name running into another person's ("Flávio Dino").
+    Look-alike letters and invisible characters are normalized first.
     """
-    norm_text = " ".join(re.sub(r"[*_#`~>|]", " ", _normalize_token(text)).split())
+    norm, offsets = normalize_with_offsets(text)
+    norm = re.sub(r"[>|]", " ", norm)
     for candidate in all_meta:
         if candidate.get("slug") == current_slug:
-            for form in _name_forms(candidate):
-                norm_text = re.sub(rf"\b{re.escape(form)}\b", " ", norm_text)
+            for form, _ in _name_forms(candidate):
+                norm = re.sub(rf"\b{re.escape(form)}\b", lambda m: " " * len(m.group()), norm)
     for other in all_meta:
         other_slug = other.get("slug")
         if not other_slug or other_slug == current_slug:
             continue
-        for form in _name_forms(other):
-            name = re.escape(form)
-            patterns = (
-                rf"^[\W\d_]*{_TITLES}{name}\b",
-                rf"\b{name}\b\W{{0,3}}(?:\([^)]{{0,40}}\)\W{{0,3}})?(?:{_ATTRIBUTION_VERBS})\b",
-                rf"\b(?:{_ATTRIBUTION_LEADS})\s+{_TITLES}{name}\b",
-            )
-            if any(re.search(pattern, norm_text) for pattern in patterns):
-                return True
+        forms = _name_forms(other)
+        form_names = [form for form, _ in forms]
+        for form, needs_capital in forms:
+            for match in re.finditer(rf"\b{re.escape(form)}\b", norm):
+                start, end = match.span()
+                if needs_capital and not text[offsets[start]].isupper():
+                    continue
+                if _names_someone_else(norm, offsets, text, end, form_names):
+                    continue
+                before = norm[:start]
+                if (
+                    _OPENING_NAME_RE.search(before)
+                    or _LEAD_BEFORE_NAME_RE.search(before)
+                    or _VERB_AFTER_NAME_RE.match(norm, end)
+                ):
+                    return True
     return False
 
 

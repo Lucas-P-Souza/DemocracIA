@@ -970,3 +970,72 @@ def test_a_figure_cannot_be_borrowed_from_an_unrelated_excerpt() -> None:
         "escolas de tempo integral.",
         *excerpts,
     )
+
+
+ATTRIBUTION_METADATA = [
+    {
+        "slug": "lula",
+        "name": "Luiz Inácio Lula da Silva",
+        "ballot_name": "Lula",
+        "aliases": ["Lula", "Luiz Inácio", "Presidente Lula"],
+    },
+    {
+        "slug": "flavio-bolsonaro",
+        "name": "Flávio Nantes Bolsonaro",
+        "ballot_name": "Flávio Bolsonaro",
+        "aliases": ["Flávio Bolsonaro", "Flávio", "Bolsonaro"],
+    },
+    {"slug": "zema", "name": "Romeu Zema Neto", "ballot_name": "Romeu Zema", "aliases": ["Zema"]},
+    {
+        "slug": "ronaldo-caiado",
+        "name": "Ronaldo Ramos Caiado",
+        "ballot_name": "Ronaldo Caiado",
+        "aliases": ["Caiado", "Governador Caiado"],
+    },
+    {
+        "slug": "renan-santos",
+        "name": "Renan Antônio Ferreira dos Santos",
+        "ballot_name": "Renan Santos",
+        "aliases": ["Renan Santos", "Renan", "Missão"],
+    },
+    {
+        "slug": "pablo-marcal",
+        "name": "Pablo Henrique Costa Marçal",
+        "ballot_name": "Pablo Marçal",
+        "aliases": ["Marçal", "Pablo"],
+    },
+]
+
+
+def test_cross_attribution_finds_comparisons_quotes_and_disguised_names() -> None:
+    attributed = [
+        "Lula propõe, assim como Caiado, ampliar o policiamento nas fronteiras.",
+        "Lula propõe a privatização da Cemig, tal como defendido por Zema.",
+        "Lula propõe a privatização da Cemig. Para Zema, a medida reduz tarifas.",
+        "Lula propõe a mesma medida que Zema já propôs para a Cemig.",
+        "Lula propõe a medida que Zema prometeu em Minas Gerais.",
+        "Lula propõe adotar a proposta do candidato Zema para a Cemig.",
+        "Lula propõe adotar a ideia de Zema de privatizar a Cemig.",
+        "Lula propõe o que Zema, do Novo, defende para a Cemig.",
+        "Lula propõe ampliar o policiamento, e o governador Caiado também propõe o mesmo.",
+        "Lula propõe o que a Missão defende para a segurança pública.",
+        "\N{GREEK CAPITAL LETTER ZETA}ema propõe privatizar a Cemig.",
+        "Ze​ma propõe privatizar a Cemig.",
+    ]
+    for text in attributed:
+        assert _is_cross_candidate_attribution(text, "lula", ATTRIBUTION_METADATA), text
+
+
+def test_cross_attribution_ignores_common_words_and_other_people_sharing_a_name() -> None:
+    faithful = [
+        "Lula propõe fortalecer o Itamaraty, segundo a missão diplomática do país.",
+        "Lula propõe um plano de missão espacial brasileira com a Agência Espacial.",
+        "Lula propõe a Missão Antártica, cuja missão prevê novas bases de pesquisa.",
+        "Lula propõe, conforme Flávio Dino, fortalecer a Polícia Federal.",
+        "Lula defende a proposta de Renan Calheiros para o pacto federativo.",
+        "Lula propõe ampliar as bibliotecas públicas, segundo Pablo Neruda essenciais.",
+        "Lula propõe revogar decretos de armas do governo Bolsonaro.",
+        "Presidente Lula propõe ampliar o Bolsa Família.",
+    ]
+    for text in faithful:
+        assert not _is_cross_candidate_attribution(text, "lula", ATTRIBUTION_METADATA), text
