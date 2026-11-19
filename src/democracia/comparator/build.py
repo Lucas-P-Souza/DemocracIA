@@ -27,8 +27,8 @@ from democracia.comparator.extraction import (
     topic_anchors,
 )
 from democracia.generation.llm_client import LLMClient, get_llm_client
+from democracia.generation.past_actions import PAST_ACTION_VERBS
 from democracia.generation.prompts import COMPARATOR_PROMPT_VERSION, STATEMENT_VERBS
-from democracia.generation.verify import PAST_ACTION_OPENERS
 from democracia.indexing.embed import Embedder
 from democracia.retrieval.rerank import Reranker
 from democracia.retrieval.search import multi_query_search
@@ -173,7 +173,7 @@ def _build_key(
         "model": model,
         "prompt_version": COMPARATOR_PROMPT_VERSION,
         "statement_verbs": list(STATEMENT_VERBS),
-        "past_action_openers": sorted(PAST_ACTION_OPENERS),
+        "past_action_verbs": sorted(PAST_ACTION_VERBS),
         "gate_threshold": settings.comparator_gate_threshold,
         "topic_drift_threshold": settings.comparator_topic_drift_threshold,
         "context_k": settings.comparator_context_k,

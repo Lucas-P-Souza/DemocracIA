@@ -114,7 +114,7 @@ def test_verify_answer_ignores_markup_and_returns_source_span() -> None:
 
     assert len(verified) == 1
     assert verified[0].citations[0].literal_excerpt == (
-        "Programa Escola nas Férias , oferecendo esporte, arte"
+        "Programa Escola nas Férias, oferecendo esporte, arte"
     )
 
 
@@ -879,15 +879,14 @@ def test_filter_unsupported_numbers() -> None:
     from democracia.generation.verify import filter_unsupported_numbers
 
     chunk_text = "Elevar o investimento em saneamento para 1,5% do PIB e construir vinte estações."
-    retrieved = [_make_retrieved_chunk("chunk_san_01", chunk_text, theme="saneamento")]
-    citation = Citation(chunk_id="chunk_san_01", literal_excerpt="investimento em saneamento")
+    citation = Citation(chunk_id="chunk_san_01", literal_excerpt=chunk_text)
     statements = [
         Statement(text="Investimento de 1,5% do PIB em saneamento.", citations=[citation]),
         Statement(text="Construção de 20 estações de tratamento.", citations=[citation]),
         Statement(text="Investimento de 1,17% do PIB em saneamento.", citations=[citation]),
     ]
 
-    kept, discarded = filter_unsupported_numbers(statements, retrieved)
+    kept, discarded = filter_unsupported_numbers(statements)
 
     assert [s.text for s in kept] == [
         "Investimento de 1,5% do PIB em saneamento.",
@@ -934,7 +933,7 @@ def test_verify_answer_rejects_excerpt_joining_table_rows() -> None:
     assert len(verified) == 1
 
 
-def test_verify_answer_accepts_superscript_ordinals_and_list_items() -> None:
+def test_verify_answer_accepts_superscript_ordinals_and_single_list_items() -> None:
     chunk_text = (
         "O Brasil ocupa a 3<sup>a</sup> posição no ranking.\n"
         "- Ampliar creches\n- Reformar escolas\n"
@@ -946,8 +945,8 @@ def test_verify_answer_accepts_superscript_ordinals_and_list_items() -> None:
         return bool(verify_answer(_single_citation_answer("chunk_edu_03", excerpt), retrieved)[0])
 
     assert accepted("O Brasil ocupa a 3ª posição no ranking")
-    assert accepted("Ampliar creches - Reformar escolas")
-    assert accepted("- Ampliar creches • Reformar escolas")
+    assert accepted("- Combater o desmatamento")
+    assert not accepted("Ampliar creches - Reformar escolas")
     assert not accepted("Ampliar creches Reformar escolas")
     assert not accepted("Combater o desmatamento ilegal ocupação de terras")
 
@@ -959,12 +958,11 @@ def test_filter_unsupported_numbers_distinguishes_decimals_and_scales() -> None:
         "Destinar 1,5% do PIB ao saneamento, criar 10 mil vagas, construir vinte "
         "estações e pagar R$ 1,50 por litro."
     )
-    retrieved = [_make_retrieved_chunk("chunk_san_02", chunk_text, theme="saneamento")]
-    citation = Citation(chunk_id="chunk_san_02", literal_excerpt="Destinar 1,5% do PIB")
+    citation = Citation(chunk_id="chunk_san_02", literal_excerpt=chunk_text)
 
     def kept(text: str) -> bool:
         statement = Statement(text=text, citations=[citation])
-        return bool(filter_unsupported_numbers([statement], retrieved)[0])
+        return bool(filter_unsupported_numbers([statement])[0])
 
     assert kept("Destinar 1,5% do PIB ao saneamento.")
     assert kept("Criar 10.000 vagas.")
@@ -1000,12 +998,11 @@ def test_filter_unsupported_numbers_checks_numbered_identifiers() -> None:
     from democracia.generation.verify import filter_unsupported_numbers
 
     chunk_text = "Duplicar a BR-163, acabar com a escala 6x1 e reforçar a vigilância da Covid."
-    retrieved = [_make_retrieved_chunk("chunk_inf_01", chunk_text, theme="infraestrutura")]
-    citation = Citation(chunk_id="chunk_inf_01", literal_excerpt="Duplicar a BR-163")
+    citation = Citation(chunk_id="chunk_inf_01", literal_excerpt=chunk_text)
 
     def kept(text: str) -> bool:
         statement = Statement(text=text, citations=[citation])
-        return bool(filter_unsupported_numbers([statement], retrieved)[0])
+        return bool(filter_unsupported_numbers([statement])[0])
 
     assert kept("Duplicação da BR-163.")
     assert kept("Fim da escala 6x1.")

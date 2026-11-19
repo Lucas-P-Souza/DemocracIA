@@ -8,6 +8,7 @@ from democracia.schemas import Answer, DiscardReason
 DISCARD_REASON_LABELS: dict[DiscardReason, str] = {
     "unverified_citation": "citação não encontrada literalmente no plano",
     "unsupported_number": "número ausente do trecho citado",
+    "unsupported_statement": "afirmação não sustentada pelo trecho citado",
     "topic_drift": "fora do tema da pergunta",
     "cross_attribution": "atribuída a outro candidato",
     "duplicate": "repetida",
@@ -29,8 +30,8 @@ def describe_discards(answer: Answer) -> str:
     detail = (
         "; ".join(reasons)
         if reasons
-        else "citação não encontrada no texto, número sem respaldo, fuga do tema, "
-        "atribuição a outro candidato ou repetição"
+        else "citação não encontrada no texto, número ou afirmação sem respaldo, fuga do "
+        "tema, atribuição a outro candidato ou repetição"
     )
     return (
         f"{count} afirmação(ões) gerada(s) pelo modelo foram descartadas na "

@@ -18,6 +18,7 @@ from democracia.generation.prompts import build_generation_messages
 from democracia.generation.verify import (
     filter_topic_drift,
     filter_unsupported_numbers,
+    filter_unsupported_statements,
     verify_answer,
 )
 from democracia.retrieval.gate import passes_gate
@@ -51,7 +52,8 @@ def _statement_dedup_key(text: str) -> str:
         "",
         norm,
     )
-    norm = re.sub(r"[^\w\s]", "", norm)
+    # Separators between digits stay, so "1,5%" and "15%" do not collapse into one key.
+    norm = re.sub(r"(?<!\d)[^\w\s]|[^\w\s](?!\d)", "", norm)
     cleaned = " ".join(norm.split())
     return cleaned if len(cleaned) >= 5 else _normalize_token(text)
 
@@ -66,25 +68,50 @@ def _clean_statement_text(text: str) -> str:
     return cleaned.strip()
 
 
+_ATTRIBUTION_VERBS = (
+    "propoe|propoem|defende|defendem|pretende|preve|se compromete|promete|afirma|diz|declara"
+    "|apoia|rejeita|quer|planeja|sugere"
+)
+_ATTRIBUTION_LEADS = (
+    "segundo|conforme|de acordo com|na visao de|nas palavras de|proposta de|plano de"
+    "|como (?:defende|propoe|pretende)"
+)
+_TITLES = "(?:o |a )?(?:candidato |candidata |presidente |senador |governador )?"
+
+
+def _name_forms(candidate: dict[str, Any]) -> list[str]:
+    names = [candidate.get("name", ""), candidate.get("ballot_name", "")]
+    names += list(candidate.get("aliases", []))
+    forms = {_normalize_token(name) for name in names if name}
+    return sorted((form for form in forms if len(form) >= 3), key=len, reverse=True)
+
+
 def _is_cross_candidate_attribution(
     text: str, current_slug: str, all_meta: list[dict[str, Any]]
 ) -> bool:
-    norm_text = _normalize_token(text)
+    """True when the statement names another candidate as the source of the proposal.
+
+    The name counts when it opens the statement ("Lula: propõe", "**Lula** propõe"), is
+    followed by a proposal verb anywhere ("como Bolsonaro defende") or follows an attribution
+    lead ("Segundo Lula,"). A name mentioned in passing ("no governo Lula") does not count.
+    """
+    norm_text = " ".join(re.sub(r"[*_#`~>|]", " ", _normalize_token(text)).split())
+    for candidate in all_meta:
+        if candidate.get("slug") == current_slug:
+            for form in _name_forms(candidate):
+                norm_text = re.sub(rf"\b{re.escape(form)}\b", " ", norm_text)
     for other in all_meta:
         other_slug = other.get("slug")
         if not other_slug or other_slug == current_slug:
             continue
-        names = [other.get("name", ""), other.get("ballot_name", "")] + list(
-            other.get("aliases", [])
-        )
-        for name in names:
-            if not name:
-                continue
-            norm_name = _normalize_token(name)
-            if len(norm_name) < 3:
-                continue
-            pattern = rf"^{re.escape(norm_name)}(?:\s|$)"
-            if re.search(pattern, norm_text):
+        for form in _name_forms(other):
+            name = re.escape(form)
+            patterns = (
+                rf"^[\W\d_]*{_TITLES}{name}\b",
+                rf"\b{name}\b\W{{0,3}}(?:\([^)]{{0,40}}\)\W{{0,3}})?(?:{_ATTRIBUTION_VERBS})\b",
+                rf"\b(?:{_ATTRIBUTION_LEADS})\s+{_TITLES}{name}\b",
+            )
+            if any(re.search(pattern, norm_text) for pattern in patterns):
                 return True
     return False
 
@@ -206,15 +233,18 @@ def apply_guardrails(
 ) -> tuple[list[Statement], Counter[DiscardReason]]:
     """Keep generated statements that survive every post-generation check.
 
-    Checks run in order: literal citation, supported numbers, topic drift against
-    `topic_anchor` (skipped without an embedder), attribution to another candidate and
-    duplicates. Returns the kept statements and the count of discards per reason.
+    Checks run in order: literal citation, supported numbers, support of the statement by
+    its excerpts, topic drift against `topic_anchor` (skipped without an embedder),
+    attribution to another candidate and duplicates. Returns the kept statements and the
+    count of discards per reason.
     """
     discard_reasons: Counter[DiscardReason] = Counter()
     verified, unverified_count = verify_answer(parsed, chunks)
     discard_reasons["unverified_citation"] += unverified_count
-    verified, unsupported_count = filter_unsupported_numbers(verified, chunks)
+    verified, unsupported_count = filter_unsupported_numbers(verified)
     discard_reasons["unsupported_number"] += unsupported_count
+    verified, unbacked_count = filter_unsupported_statements(verified)
+    discard_reasons["unsupported_statement"] += unbacked_count
     if embedder is not None and verified:
         verified, drift_count = filter_topic_drift(
             verified,

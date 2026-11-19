@@ -15,6 +15,7 @@ from run_metadata import format_run_metadata
 from democracia.comparator.build import build_comparisons, load_candidates
 from democracia.generation.verify import (
     filter_unsupported_numbers,
+    filter_unsupported_statements,
     normalize_statement_form,
     verify_answer,
 )
@@ -83,8 +84,10 @@ def check_statement(
     verified, unverified = verify_answer(GeneratedAnswer(no_base=False, statements=[parsed]), cited)
     if unverified or any(len(v.citations) != len(parsed.citations) for v in verified):
         failures.append("citation_not_literal")
-    if verified and filter_unsupported_numbers(verified, cited)[1]:
+    if verified and filter_unsupported_numbers(verified)[1]:
         failures.append("unsupported_number")
+    if verified and filter_unsupported_statements(verified)[1]:
+        failures.append("unsupported_statement")
     if any(PAST_ACTION_RE.search(normalize(c.literal_excerpt)) for c in parsed.citations):
         failures.append("possible_past_action")
     return failures
@@ -117,7 +120,6 @@ def score(
         bucket = "cover" if expected_cover else "abstain"
         per_candidate[row["candidate"]][f"{bucket}_total"] += 1
         per_candidate[row["candidate"]][f"{bucket}_ok"] += correct
-        cited_ids = {s["chunk_id"] for s in cell.get("sources", [])}
         details.append(
             {
                 "theme": row["theme"],
@@ -127,7 +129,6 @@ def score(
                 "correct": correct,
                 "attempts": cell.get("attempts"),
                 "best_rerank_score": cell.get("best_rerank_score"),
-                "cites_evidence": bool(cited_ids & set(row["evidence_chunk_ids"])),
                 "evidence_rank": _evidence_rank(cell, row["evidence_chunk_ids"]),
                 "discard_reasons": cell.get("discard_reasons", {}),
                 "statements": [s["text"] for s in cell.get("statements", [])],

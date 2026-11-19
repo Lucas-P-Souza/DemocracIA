@@ -121,9 +121,10 @@ counted under a reason code that the interfaces display.
 | Reason code | Rule |
 |---|---|
 | `unverified_citation` | No citation of the statement is found literally in the cited chunk (section 8). |
-| `unsupported_number` | The statement contains a quantity or a numbered identifier ("BR-163", "6x1") that does not appear in the cited chunks. Numbers are parsed in PT-BR format, scale words ("10 mil", "1,5 bi") are applied, and spelled-out numbers are recognized. |
+| `unsupported_number` | The statement contains a quantity or a numbered identifier ("BR-163", "6x1") that does not appear in its cited excerpts; the rest of the chunk does not count. Numbers are parsed in PT-BR format ("1,500" reads as either 1.5 or 1500), scale words ("10 mil", "1,5 bi", "um milhão") are applied, and spelled-out numbers ("seiscentas", "duzentas e cinquenta mil"), multipliers ("dobrar", "pela metade") and uppercase Roman numerals ("Fase II") are recognized. Identifiers are compared without separators ("BR 364", "BR/364" and "BR-364" are the same) and a bare prefix ("PL", "BR") does not support a numbered one. |
+| `unsupported_statement` | The cited excerpts do not back the statement, judged lexically without an NLI model: less than 40% of the statement's content words (after the candidate name and opening verb) appear in the excerpts, allowing inflection ("ampliação"/"ampliar") and acronyms ("UBS"/"Unidades Básicas de Saúde"); or the statement negates what the excerpts affirm or affirms what they negate ("não", "contra", "rejeita"); or it puts the opposite policy verb on the same object ("reduzir" for "ampliar", "manter" for "revogar"). |
 | `topic_drift` | The cosine similarity between the question and the statement (bge-m3) is below 0.42; a statement very close to its own excerpt (similarity of at least 0.70) gets a 0.08 tolerance. Applied when the caller supplies an embedder: web API, Streamlit, comparator and evaluation, but not the CLI `ask` command. |
-| `cross_attribution` | The statement opens with the name or alias of a different candidate. |
+| `cross_attribution` | The statement names a different candidate as the source of the proposal: the name or alias opens the statement (also behind markup or a colon, "**Lula** propõe", "Lula: propõe"), is followed by a proposal verb ("como Bolsonaro defende") or follows an attribution lead ("Segundo Lula,"). A name mentioned in passing ("no governo Lula") does not count. |
 | `duplicate` | The statement repeats another statement of the same candidate after normalization. |
 
 If no statement survives, the answer abstains with one of these codes:
@@ -141,27 +142,34 @@ If no statement survives, the answer abstains with one of these codes:
 `generation/verify.py` accepts a citation only if its excerpt is an exact substring of the cited
 chunk after normalization:
 
-- Normalization folds case, accents, quote and dash variants, Markdown emphasis, HTML tags,
-  footnote markers, line-break hyphenation and whitespace around punctuation. Words, digits and
-  their order are preserved. List bullets and table cell separators act as barriers, so a match
-  cannot join two list items or two cells into a new phrase.
+- Normalization folds case, accents, quote, dash and hyphen variants, Cyrillic and Greek
+  look-alike letters, Markdown emphasis, HTML tags, footnote markers, soft hyphens, line-break
+  hyphenation and whitespace around punctuation. Words, digits and their order are preserved;
+  emphasis inside a word ("**sub**financiamento") joins the word instead of splitting it.
+- List items (bullets and numbered items), the body under a heading line and table cell
+  separators act as barriers, so a match cannot join two list items, a heading with its
+  paragraph, or two cells into a new phrase. A mid-line dash is punctuation, not a bullet.
 - The excerpt must have at least 20 characters after trimming edge punctuation.
-- The match must start and end on word boundaries, so truncated prefixes ("des-", "in-") and
-  partial words are rejected.
+- The match must start and end on word boundaries, so truncated prefixes ("des-", "in-"),
+  partial words and partial numbers ("500.000" inside "1.500.000", "3" cut from "3,5%") are
+  rejected.
 - Markdown tables are also matched row by row in the "header: cell" form the prompt shows to
   the model, so an excerpt copied from a table row can be found.
 - There is no fuzzy matching: altered wording, flipped verbs and changed figures are rejected.
 
 When a citation is accepted, the excerpt shown to the user is replaced by the matching span of
-the source text. What the user reads as a quote is therefore always text from the plan, not text
+the source text, with markup and line breaks removed and the same punctuation spacing as
+matching ("Ferrogrão; adotar", not "Ferrogrão ; adotar"). What the user reads as a quote is therefore always text from the plan, not text
 produced by the model.
 
 **Limits.** Verification proves that the excerpt exists in the plan, on the page and section
 shown. It does not prove that the statement written by the model is entailed by the excerpt:
-there is no natural language inference check. The number filter catches one class of
-unsupported paraphrase (invented or altered figures) and the prompt forbids outside knowledge,
-but a statement can still overstate, generalize or shift the meaning of a correctly quoted
-excerpt. Users are told to check the cited source.
+there is no natural language inference check. The number filter catches invented or altered
+figures and the `unsupported_statement` check catches statements that share little wording with
+their excerpts, flip a negation or swap a policy verb for its opposite, but both are lexical: a
+statement can still overstate, generalize or shift the meaning of a correctly quoted excerpt
+with words that do appear in it, and a faithful abstraction worded differently from its excerpt
+can be dropped. Users are told to check the cited source.
 
 ## 9. Thematic comparator
 

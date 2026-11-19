@@ -22,6 +22,7 @@ const MAX_HISTORY_ENTRY_CHARS = 2000;
 const DISCARD_REASON_LABELS: Record<DiscardReason, string> = {
   unverified_citation: "citação não encontrada literalmente no plano",
   unsupported_number: "número ausente do trecho citado",
+  unsupported_statement: "afirmação não sustentada pelo trecho citado",
   topic_drift: "fora do tema da pergunta",
   cross_attribution: "atribuída a outro candidato",
   duplicate: "repetida",

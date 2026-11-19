@@ -1,0 +1,441 @@
+from democracia.generation.pipeline import (
+    _is_cross_candidate_attribution,
+    _statement_dedup_key,
+    apply_guardrails,
+)
+from democracia.generation.verify import (
+    filter_past_actions,
+    filter_unsupported_numbers,
+    filter_unsupported_statements,
+    verify_answer,
+)
+from democracia.schemas import Chunk, Citation, GeneratedAnswer, RetrievedChunk, Statement
+
+
+def _retrieved(chunk_id: str, text: str) -> RetrievedChunk:
+    chunk = Chunk(
+        chunk_id=chunk_id,
+        candidate="lula",
+        party="PT",
+        start_page=31,
+        end_page=31,
+        section_path="Plano de Governo / Propostas",
+        chunk_type="text",
+        text=text,
+        token_count=len(text.split()),
+    )
+    return RetrievedChunk(chunk=chunk, rerank_score=0.9)
+
+
+def _verified_span(text: str, excerpt: str) -> str | None:
+    generated = GeneratedAnswer(
+        no_base=False,
+        statements=[
+            Statement(
+                text="Lula propõe a medida.",
+                citations=[Citation(chunk_id="c1", literal_excerpt=excerpt)],
+            )
+        ],
+    )
+    verified, _ = verify_answer(generated, [_retrieved("c1", text)])
+    return verified[0].citations[0].literal_excerpt if verified else None
+
+
+def _cited(text: str, *excerpts: str) -> Statement:
+    return Statement(
+        text=text,
+        citations=[Citation(chunk_id="c1", literal_excerpt=excerpt) for excerpt in excerpts],
+    )
+
+
+def _numbers_kept(text: str, *excerpts: str) -> bool:
+    return bool(filter_unsupported_numbers([_cited(text, *excerpts)])[0])
+
+
+def _supported(text: str, *excerpts: str) -> bool:
+    return bool(filter_unsupported_statements([_cited(text, *excerpts)])[0])
+
+
+def test_excerpt_cannot_start_or_end_inside_a_number() -> None:
+    text = (
+        "O Pé-de-Meia atenderá 1.500.000 estudantes do ensino médio público, "
+        "com meta de inflação de 3,5% ao ano."
+    )
+
+    assert _verified_span(text, "500.000 estudantes do ensino médio público") is None
+    assert _verified_span(text, "000 estudantes do ensino médio público") is None
+    assert (
+        _verified_span(text, "estudantes do ensino médio público, com meta de inflação de 3")
+        is None
+    )
+    assert _verified_span(text, "atenderá 1.500.000 estudantes do ensino médio") is not None
+    assert _verified_span(text, "com meta de inflação de 3,5% ao ano") is not None
+
+
+def test_excerpt_cannot_cut_a_prefix_hidden_by_soft_hyphen_or_markup() -> None:
+    text = (
+        "Defendemos a des\u00admilitarização das polícias estaduais e o fim do "
+        "_sub_financiamento crônico do SUS."
+    )
+
+    assert _verified_span(text, "militarização das polícias estaduais") is None
+    assert _verified_span(text, "financiamento crônico do SUS") is None
+    assert _verified_span(text, "a desmilitarização das polícias estaduais") == (
+        "a desmilitarização das polícias estaduais"
+    )
+    assert _verified_span(text, "o fim do subfinanciamento crônico do SUS") == (
+        "o fim do subfinanciamento crônico do SUS"
+    )
+
+
+def test_returned_span_uses_the_same_punctuation_spacing_as_matching() -> None:
+    text = (
+        "Vamos destravar a **Ferrogrão** ; adotar o **trem de cargas** que ligará o "
+        "Centro-Oeste aos portos do Arco Norte ( Miritituba ) ."
+    )
+
+    span = _verified_span(text, "destravar a Ferrogrão ; adotar o trem de cargas que ligará")
+    tail = _verified_span(text, "Centro-Oeste aos portos do Arco Norte (Miritituba).")
+
+    assert span == "destravar a Ferrogrão; adotar o trem de cargas que ligará"
+    assert tail == "Centro-Oeste aos portos do Arco Norte (Miritituba)"
+    assert _verified_span(text, span) == span
+
+
+def test_excerpt_cannot_join_list_items_or_a_heading_with_its_body() -> None:
+    text = (
+        "## Saúde\n"
+        "Ampliar o Mais Médicos nas regiões Norte e Nordeste.\n\n"
+        "**Programa Agora Tem Especialistas**\n"
+        "Reduzir o tempo de espera por consultas e exames especializados.\n\n"
+        "- Ampliar o horário de funcionamento das UBS\n"
+        "- Revogar a cobrança de taxas em hospitais universitários\n"
+        "1. Contratar agentes comunitários de saúde\n"
+        "2. Construir policlínicas regionais\n"
+        "A cobertura vacinal — hoje abaixo da meta — será recuperada com busca ativa."
+    )
+
+    assert _verified_span(text, "Saúde Ampliar o Mais Médicos nas regiões Norte") is None
+    assert (
+        _verified_span(text, "Programa Agora Tem Especialistas Reduzir o tempo de espera") is None
+    )
+    assert _verified_span(text, "funcionamento das UBS - Revogar a cobrança de taxas") is None
+    assert _verified_span(text, "agentes comunitários de saúde 2. Construir policlínicas") is None
+    assert _verified_span(text, "Ampliar o Mais Médicos nas regiões Norte e Nordeste")
+    assert _verified_span(text, "Reduzir o tempo de espera por consultas e exames")
+    assert _verified_span(text, "- Revogar a cobrança de taxas em hospitais universitários")
+    assert _verified_span(text, "2. Construir policlínicas regionais")
+    assert _verified_span(text, "A cobertura vacinal — hoje abaixo da meta — será recuperada")
+
+
+def test_numbers_must_appear_in_the_cited_excerpt_not_elsewhere_in_the_chunk() -> None:
+    chunk = _retrieved(
+        "c1",
+        "Construir 500 novas creches em parceria com os municípios. "
+        "Até 2028, ampliar o ensino integral para 40% das matrículas.",
+    )
+    excerpt = "Construir 500 novas creches em parceria com os municípios"
+    generated = GeneratedAnswer(
+        no_base=False,
+        statements=[
+            _cited("Lula propõe construir 500 novas creches com os municípios.", excerpt),
+            _cited("Lula propõe construir 500 novas creches até 2028.", excerpt),
+        ],
+    )
+
+    kept, discards = apply_guardrails(generated, [chunk], "lula", "creches", None, [])
+
+    assert [s.text for s in kept] == ["Lula propõe construir 500 novas creches com os municípios."]
+    assert discards["unsupported_number"] == 1
+
+
+def test_spelled_out_quantities_compare_with_digits() -> None:
+    assert _numbers_kept(
+        "Lula propõe 1 milhão de moradias.", "construir um milhão de moradias populares"
+    )
+    assert not _numbers_kept(
+        "Lula propõe um milhão de moradias.", "construir cem mil moradias populares"
+    )
+    assert _numbers_kept(
+        "Lula propõe investir R$ 1 bilhão em saneamento.",
+        "investimento de um bilhão de reais em saneamento básico",
+    )
+    assert _numbers_kept(
+        "Lula propõe 600 novas escolas técnicas.", "seiscentas novas escolas técnicas"
+    )
+    assert not _numbers_kept(
+        "Lula propõe 700 novas escolas técnicas.", "seiscentas novas escolas técnicas"
+    )
+    assert _numbers_kept(
+        "Lula propõe 250 mil vagas no ensino técnico.",
+        "duzentas e cinquenta mil vagas no ensino técnico",
+    )
+    assert _numbers_kept(
+        "Lula propõe 2.500 bolsas de pós-graduação.",
+        "dois mil e quinhentas bolsas de pós-graduação",
+    )
+    assert _numbers_kept(
+        "Lula propõe 1,5 milhão de cisternas.", "um milhão e quinhentas mil cisternas no semiárido"
+    )
+
+
+def test_multipliers_halves_and_roman_numerals_are_quantities() -> None:
+    assert _numbers_kept(
+        "Lula propõe dobrar o orçamento da ciência.",
+        "duplicar o orçamento da ciência e tecnologia",
+    )
+    assert not _numbers_kept(
+        "Lula propõe triplicar o orçamento da ciência.",
+        "duplicar o orçamento da ciência e tecnologia",
+    )
+    assert _numbers_kept(
+        "Lula propõe reduzir em 50% a fila de cirurgias eletivas.",
+        "reduzir pela metade a fila de cirurgias eletivas",
+    )
+    assert not _numbers_kept(
+        "Lula propõe reduzir pela metade a fila de cirurgias eletivas.",
+        "reduzir em 30% a fila de cirurgias eletivas",
+    )
+    assert _numbers_kept(
+        "Lula propõe a fase 2 do Novo PAC.", "a fase II do Novo PAC priorizará obras paradas"
+    )
+    assert not _numbers_kept(
+        "Lula propõe a fase 3 do Novo PAC.", "a fase II do Novo PAC priorizará obras paradas"
+    )
+
+
+def test_articles_and_acronyms_are_not_read_as_numbers() -> None:
+    assert _numbers_kept(
+        "Lula propõe criar um fundo nacional de segurança pública.",
+        "criar fundo nacional de segurança pública",
+    )
+    assert _numbers_kept(
+        "Lula propõe ampliar o MCMV para famílias de baixa renda.",
+        "ampliar o Minha Casa, Minha Vida para famílias de baixa renda",
+    )
+
+
+def test_thousands_written_with_a_comma_are_not_decimals() -> None:
+    assert _numbers_kept(
+        "Lula propõe contratar 1.500 médicos.", "contratar 1,500 médicos para a atenção primária"
+    )
+    assert not _numbers_kept(
+        "Lula propõe contratar 15 mil médicos.", "contratar 1,500 médicos para a atenção primária"
+    )
+    assert not _numbers_kept(
+        "Lula propõe destinar 15% do PIB à saúde.", "destinar 1,5% do PIB à saúde pública"
+    )
+
+
+def test_bare_identifier_prefix_does_not_support_a_numbered_identifier() -> None:
+    assert not _numbers_kept(
+        "Lula propõe aprovar o PL 2630.", "aprovar o PL das Fake News e regular as plataformas"
+    )
+    assert not _numbers_kept(
+        "Lula propõe aprovar a PEC-45.", "aprovar a PEC da reforma tributária sobre o consumo"
+    )
+    assert not _numbers_kept(
+        "Lula propõe duplicar a BR-364.", "duplicar a BR que liga Rondônia ao Acre"
+    )
+    assert _numbers_kept(
+        "Lula propõe aprovar o PL 2630.", "aprovar o PL 2630/2020 e regular as plataformas"
+    )
+    assert _numbers_kept(
+        "Lula propõe reforçar a vigilância da COVID-19.",
+        "reforçar a vigilância da Covid nas fronteiras",
+    )
+
+
+def test_identifier_separator_and_glyph_variants_stay_identifiers() -> None:
+    excerpt = "duplicar a BR-364 entre Porto Velho e Rio Branco"
+    variants = [
+        "BR 364",
+        "BR/364",
+        "BR-364",
+        "br364",
+        "BR\N{NON-BREAKING HYPHEN}364",
+        "\N{CYRILLIC CAPITAL LETTER VE}R-364",
+    ]
+    for variant in variants:
+        assert _numbers_kept(f"Lula propõe duplicar a {variant}.", excerpt), variant
+
+    assert _numbers_kept(
+        "Lula propõe policiamento de fronteira com base na Lei Complementar nº 97/1999.",
+        "com poder de polícia da LC nº 97/1999",
+    )
+
+    mileage = "duplicar 163 km da BR-364 entre Porto Velho e Rio Branco"
+    assert not _numbers_kept("Lula propõe duplicar a BR 163.", mileage)
+    assert not _numbers_kept("Lula propõe duplicar a BR\N{NON-BREAKING HYPHEN}163.", mileage)
+    assert not _numbers_kept("Lula propõe duplicar a \N{CYRILLIC CAPITAL LETTER VE}R-163.", mileage)
+
+
+def test_dedup_key_keeps_decimal_and_integer_figures_apart() -> None:
+    assert _statement_dedup_key("Lula propõe destinar 1,5% do PIB à cultura.") != (
+        _statement_dedup_key("Lula propõe destinar 15% do PIB à cultura.")
+    )
+    assert _statement_dedup_key("Lula propõe destinar 1,5% do PIB à cultura.") == (
+        _statement_dedup_key("Lula defende destinar 1,5% do PIB à cultura")
+    )
+
+
+CANDIDATES_METADATA = [
+    {"slug": "lula", "ballot_name": "Lula", "aliases": ["Lula", "Presidente Lula"]},
+    {
+        "slug": "flavio-bolsonaro",
+        "ballot_name": "Flávio Bolsonaro",
+        "aliases": ["Flávio Bolsonaro", "Bolsonaro"],
+    },
+    {"slug": "renan-santos", "ballot_name": "Renan Santos", "aliases": ["Renan", "Missão"]},
+    {"slug": "zema", "ballot_name": "Romeu Zema", "aliases": ["Zema", "Romeu Zema"]},
+]
+
+
+def test_cross_attribution_finds_another_candidate_named_as_the_source() -> None:
+    attributed = [
+        "Lula: propõe ampliar o Bolsa Família para famílias com crianças.",
+        "**Lula** propõe ampliar o Bolsa Família para famílias com crianças.",
+        "- Presidente Lula defende ampliar o Bolsa Família.",
+        "Segundo Lula, o Bolsa Família será ampliado para famílias com crianças.",
+        "De acordo com Flávio Bolsonaro, o porte de armas será ampliado.",
+        "Romeu Zema propõe privatizar os Correios, como Bolsonaro defende.",
+        "A proposta de Bolsonaro prevê privatizar os Correios.",
+    ]
+    for text in attributed:
+        assert _is_cross_candidate_attribution(text, "zema", CANDIDATES_METADATA), text
+
+
+def test_cross_attribution_ignores_other_names_outside_an_attribution() -> None:
+    faithful = [
+        "Romeu Zema propõe privatizar os Correios.",
+        "Romeu Zema propõe rever as desonerações concedidas no governo Lula.",
+        "Romeu Zema propõe enviar tropas para a missão de paz da ONU no Haiti.",
+        "Zema defende que a missão do Estado é garantir segurança pública.",
+    ]
+    for text in faithful:
+        assert not _is_cross_candidate_attribution(text, "zema", CANDIDATES_METADATA), text
+
+
+def test_statement_must_share_content_with_its_excerpt() -> None:
+    excerpt = (
+        "Ampliar o programa Farmácia Popular com distribuição gratuita de medicamentos "
+        "para hipertensão e diabetes"
+    )
+
+    assert not _supported("Lula propõe privatizar a Petrobras e vender a Eletrobras.", excerpt)
+    assert not _supported("Lula propõe criar um imposto sobre grandes fortunas.", excerpt)
+    assert _supported(
+        "Lula propõe ampliar o Farmácia Popular com remédios gratuitos para hipertensão.",
+        excerpt,
+    )
+    assert _supported(
+        "Lula se compromete com a ampliação da distribuição gratuita de medicamentos.", excerpt
+    )
+
+
+def test_statement_support_accepts_acronyms_for_spelled_out_names() -> None:
+    assert _supported(
+        "Lula propõe construir novas UBS integradas.",
+        "construir vinte novas Unidades Básicas de Saúde integradas",
+    )
+    assert _supported(
+        "Lula propõe ampliar o horário das Unidades Básicas de Saúde.",
+        "ampliar o horário de funcionamento das UBS",
+    )
+
+
+def test_statement_cannot_negate_what_the_excerpt_affirms() -> None:
+    excerpt = "Vamos privatizar os Correios e a Empresa Brasil de Comunicação"
+
+    assert not _supported("Lula propõe não privatizar os Correios.", excerpt)
+    assert not _supported("Lula rejeita a privatização dos Correios.", excerpt)
+    assert _supported("Lula propõe privatizar os Correios.", excerpt)
+
+
+def test_statement_cannot_affirm_what_the_excerpt_negates() -> None:
+    no_tax = "Não vamos aumentar impostos sobre a classe média"
+    against = "Somos contra a privatização da Petrobras e do Banco do Brasil"
+
+    assert not _supported("Lula propõe aumentar impostos sobre a classe média.", no_tax)
+    assert not _supported("Lula propõe a privatização da Petrobras.", against)
+    assert _supported("Lula se compromete a não aumentar impostos sobre a classe média.", no_tax)
+    assert _supported("Lula rejeita aumentar impostos sobre a classe média.", no_tax)
+    assert _supported("Lula rejeita a privatização da Petrobras.", against)
+
+
+def test_negation_guard_keeps_faithful_paraphrases() -> None:
+    assert _supported(
+        "Lula propõe combater a fome com o fortalecimento da agricultura familiar.",
+        "luta contra a fome com o fortalecimento da agricultura familiar",
+    )
+    assert _supported(
+        "Lula propõe ampliar a pós-graduação nas regiões menos atendidas.",
+        "ampliação da pós-graduação nas regiões pouco ou não atendidas",
+    )
+    assert _supported(
+        "Lula propõe ampliar e qualificar as vagas em creches.",
+        "não só ampliar, mas também qualificar as vagas em creches",
+    )
+
+
+def test_statement_cannot_swap_a_policy_verb_for_its_opposite() -> None:
+    excerpt = "ampliar o acesso ao crédito rural e reduzir os juros do Pronaf"
+
+    assert not _supported("Lula propõe reduzir o acesso ao crédito rural.", excerpt)
+    assert not _supported("Lula propõe aumentar os juros do Pronaf.", excerpt)
+    assert not _supported(
+        "Lula propõe manter a reforma trabalhista.", "revogar a reforma trabalhista de 2017"
+    )
+    assert _supported("Lula propõe ampliar o acesso ao crédito rural.", excerpt)
+    assert _supported("Lula propõe a redução dos juros do Pronaf.", excerpt)
+
+
+def test_guardrails_report_statements_their_excerpt_does_not_back() -> None:
+    text = "Ampliar o programa Farmácia Popular com distribuição gratuita de medicamentos."
+    excerpt = "Ampliar o programa Farmácia Popular com distribuição gratuita de medicamentos"
+    generated = GeneratedAnswer(
+        no_base=False,
+        statements=[
+            _cited("Lula propõe ampliar o Farmácia Popular com medicamentos gratuitos.", excerpt),
+            _cited("Lula propõe reduzir o programa Farmácia Popular.", excerpt),
+        ],
+    )
+
+    kept, discards = apply_guardrails(
+        generated, [_retrieved("c1", text)], "lula", "saúde", None, []
+    )
+
+    assert len(kept) == 1
+    assert discards["unsupported_statement"] == 1
+
+
+def _past_action(excerpt: str) -> bool:
+    statement = _cited("Lula propõe ampliar o Bolsa Família.", excerpt)
+    return filter_past_actions([statement])[1] == 1
+
+
+def test_past_action_filter_reads_beyond_the_first_word() -> None:
+    records = [
+        "Em 2023, recriamos e expandimos o Bolsa Família para 21 milhões de famílias",
+        "O Bolsa Família foi recriado e ampliado em 2023",
+        "Nos últimos quatro anos, o governo ampliou o Farmácia Popular",
+        "Já entregamos mais de um milhão de moradias do Minha Casa, Minha Vida",
+        "Reconstruímos o Mais Médicos com 28 mil profissionais",
+        "O programa Pé-de-Meia beneficiou quatro milhões de estudantes",
+    ]
+    for excerpt in records:
+        assert _past_action(excerpt), excerpt
+
+
+def test_past_action_filter_keeps_commitments_that_mention_the_past() -> None:
+    commitments = [
+        "Vamos ampliar o Bolsa Família, que recriamos em 2023",
+        "Ampliar o Farmácia Popular, que foi expandido em 2023",
+        "Manteremos o Bolsa Família e o que construímos até aqui",
+        "Defendemos a ampliação do Bolsa Família para famílias com crianças",
+        "O programa será ampliado para famílias com crianças pequenas",
+        "Garantimos o direito à moradia digna para todas as famílias",
+        "Continuaremos a investir na ampliação das creches que entregamos",
+    ]
+    for excerpt in commitments:
+        assert not _past_action(excerpt), excerpt

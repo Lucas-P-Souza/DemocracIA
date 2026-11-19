@@ -36,7 +36,7 @@ def test_normalize_with_offsets_neutralizes_markup_and_spacing() -> None:
     text = "Criar o **Programa Escola nas Férias** , com “arte” – música<br>e esporte."
     normalized, offsets = normalize_with_offsets(text)
 
-    assert normalized == 'criar o programa escola nas ferias, com "arte" \u2022 musica e esporte.'
+    assert normalized == 'criar o programa escola nas ferias, com "arte" - musica e esporte.'
     assert len(offsets) == len(normalized)
 
 
@@ -54,3 +54,11 @@ def test_normalize_with_offsets_maps_back_to_source_span() -> None:
 def test_normalize_with_offsets_empty() -> None:
     assert normalize_with_offsets("") == ("", [])
     assert normalize_with_offsets("  ** ") == ("", [])
+
+
+def test_normalize_with_offsets_drops_invisible_and_intraword_markup() -> None:
+    text = "A des\u00admilitarização e o fim do **sub**financiamento do SUS."
+
+    assert normalize_with_offsets(text)[0] == (
+        "a desmilitarizacao e o fim do subfinanciamento do sus."
+    )

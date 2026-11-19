@@ -2,84 +2,64 @@ from __future__ import annotations
 
 import re
 import unicodedata
+from bisect import bisect_left, bisect_right
 from collections.abc import Iterable, Sequence
-from decimal import Decimal, InvalidOperation
+from dataclasses import dataclass
 from typing import Any
 
 import numpy as np
 
+from democracia.generation.past_actions import is_past_action_account
 from democracia.generation.prompts import STATEMENT_VERBS, unpack_markdown_tables
+from democracia.generation.quantities import extract_figures, identifier_supported
+from democracia.generation.support import statement_supported
 from democracia.schemas import Chunk, Citation, GeneratedAnswer, RetrievedChunk, Statement
 from democracia.settings import settings
 from democracia.textutils import (
     BLOCK_TAG_RE,
     FOOTNOTE_TAG_RE,
     INLINE_TAG_RE,
+    INTRAWORD_MARKUP_RE,
+    INVISIBLE_CHARS_RE,
+    block_starts,
     normalize_with_offsets,
 )
 
 MIN_EXCERPT_LENGTH = 20
 EDGE_PUNCTUATION = " .,;:!?\"'-\u2022"
 
-_CHUNK_ID_RE = re.compile(r"\b[0-9a-f]{16}(?:_\d+)?\b")
-_IDENTIFIER_RE = re.compile(r"(?<![a-z0-9])(?:[a-z]+-?\d+[a-z0-9]*|\d+x\d+)(?![a-z0-9])")
-_SCALES = {
-    "mil": Decimal(1_000),
-    "milhao": Decimal(1_000_000),
-    "milhoes": Decimal(1_000_000),
-    "bilhao": Decimal(1_000_000_000),
-    "bilhoes": Decimal(1_000_000_000),
-    "trilhao": Decimal(1_000_000_000_000),
-    "trilhoes": Decimal(1_000_000_000_000),
-    "mi": Decimal(1_000_000),
-    "bi": Decimal(1_000_000_000),
-    "tri": Decimal(1_000_000_000_000),
-}
-_UNITS = {"um": 1, "uma": 1, "dois": 2, "duas": 2, "tres": 3, "quatro": 4, "cinco": 5}
-_NUMBER_WORDS = {
-    "dois": 2,
-    "duas": 2,
-    "tres": 3,
-    "quatro": 4,
-    "cinco": 5,
-    "seis": 6,
-    "sete": 7,
-    "oito": 8,
-    "nove": 9,
-    "dez": 10,
-    "onze": 11,
-    "doze": 12,
-    "treze": 13,
-    "quatorze": 14,
-    "catorze": 14,
-    "quinze": 15,
-    "dezesseis": 16,
-    "dezessete": 17,
-    "dezoito": 18,
-    "dezenove": 19,
-    "vinte": 20,
-    "trinta": 30,
-    "quarenta": 40,
-    "cinquenta": 50,
-    "sessenta": 60,
-    "setenta": 70,
-    "oitenta": 80,
-    "noventa": 90,
-    "cem": 100,
-    "duzentos": 200,
-    "trezentos": 300,
-    "quinhentos": 500,
-}
-
 
 def _extends_word(text: str, idx: int, step: int) -> bool:
-    """True if the character at idx continues a word, including hyphenated prefixes ("não-")."""
+    """True if the character at idx continues the token that ends at idx - step.
+
+    Hyphenated prefixes ("não-") continue a word, and a group or decimal separator between
+    digits continues a number ("1.500.000", "3,5"), so neither can be cut.
+    """
     if not 0 <= idx < len(text):
         return False
-    if text[idx].isalnum():
+    char = text[idx]
+    if char.isalnum():
         return True
-    beyond = idx + step
-    return text[idx] == "-" and 0 <= beyond < len(text) and text[beyond].isalnum()
+    beyond, inner = idx + step, idx - step
+    if not 0 <= beyond < len(text) or not text[beyond].isalnum():
+        return False
+    if char == "-":
+        return True
+    return (
+        char in ".," and text[beyond].isdigit() and 0 <= inner < len(text) and text[inner].isdigit()
+    )
+
+
+@dataclass(frozen=True)
+class _View:
+    source: str
+    normalized: str
+    offsets: list[int]
+    barriers: list[int]
+
+    def crosses_barrier(self, start: int, end: int) -> bool:
+        idx = bisect_right(self.barriers, start)
+        return idx < len(self.barriers) and self.barriers[idx] < end
 
 
 class _LiteralIndex:
@@ -89,27 +69,29 @@ class _LiteralIndex:
             sources.extend(
                 line for line in unpack_markdown_tables(chunk.text).split("\n") if line.strip()
             )
-        self.views: list[tuple[str, str, list[int]]] = []
+        self.views: list[_View] = []
         seen: set[str] = set()
         for source in sources:
             normalized, offsets = normalize_with_offsets(source)
             if normalized and normalized not in seen:
                 seen.add(normalized)
-                self.views.append((source, normalized, offsets))
+                barriers = sorted({bisect_left(offsets, start) for start in block_starts(source)})
+                self.views.append(_View(source, normalized, offsets, barriers))
 
     def locate(self, excerpt: str) -> str | None:
         """Return the source span matching the excerpt on word boundaries, or None."""
         needle = normalize_with_offsets(excerpt)[0].strip(EDGE_PUNCTUATION)
         if len(needle) < MIN_EXCERPT_LENGTH or "|" in needle:
             return None
-        for source, normalized, offsets in self.views:
+        for view in self.views:
+            normalized = view.normalized
             pos = normalized.find(needle)
             while pos != -1:
                 end = pos + len(needle)
                 starts_clean = not needle[0].isalnum() or not _extends_word(normalized, pos - 1, -1)
                 ends_clean = not needle[-1].isalnum() or not _extends_word(normalized, end, 1)
-                if starts_clean and ends_clean:
-                    return _display_span(source, offsets[pos], offsets[end - 1] + 1)
+                if starts_clean and ends_clean and not view.crosses_barrier(pos, end):
+                    return _display_span(view.source, view.offsets[pos], view.offsets[end - 1] + 1)
                 pos = normalized.find(needle, pos + 1)
         return None
 
@@ -119,9 +101,13 @@ def _display_span(source: str, start: int, end: int) -> str:
         end += 1
     span = FOOTNOTE_TAG_RE.sub("", source[start:end])
     span = INLINE_TAG_RE.sub("", span)
+    span = INVISIBLE_CHARS_RE.sub("", span)
+    span = INTRAWORD_MARKUP_RE.sub("", span)
     span = BLOCK_TAG_RE.sub(" ", span)
     span = re.sub(r"[*_`|]", " ", span)
-    return " ".join(span.split())
+    span = " ".join(span.split())
+    # Same spacing rule as matching, so a stored excerpt reads like prose and verifies again.
+    return re.sub(r"\( | (?=[,.;:!?)%])", lambda m: m.group().strip(), span)
 
 
 def verify_answer(
@@ -130,10 +116,11 @@ def verify_answer(
 ) -> tuple[list[Statement], int]:
     """Keep statements backed by at least one excerpt found literally in a retrieved chunk.
 
-    Matching is exact after normalization (case, accents, punctuation spacing, markup) and
-    must start and end on word boundaries, so altered wording, flipped verbs, truncated
-    prefixes ("des-", "in-") and changed figures are rejected. Accepted excerpts are replaced
-    by the matching span of the source text.
+    Matching is exact after normalization (case, accents, punctuation spacing, markup), must
+    start and end on word and number boundaries and may not run across a list item or the
+    line under a heading, so altered wording, flipped verbs, truncated prefixes ("des-",
+    "in-"), cut figures and joined items are rejected. Accepted excerpts are replaced by the
+    matching span of the source text.
     """
     chunks_by_id = {item.chunk.chunk_id: item.chunk for item in retrieved}
     indexes = {cid: _LiteralIndex(chunk) for cid, chunk in chunks_by_id.items()}
@@ -166,107 +153,36 @@ def verify_answer(
     return verified_statements, discarded_statements_count
 
 
-def _parse_number(token: str) -> Decimal | None:
-    """Parse a PT-BR numeral: '.' groups thousands, ',' marks decimals ("1.500,5")."""
-    if "," in token:
-        integer, _, fraction = token.rpartition(",")
-        candidate = f"{integer.replace('.', '')}.{fraction}"
-    elif re.fullmatch(r"\d{1,3}(?:\.\d{3})+", token):
-        candidate = token.replace(".", "")
-    else:
-        candidate = token
-    try:
-        return Decimal(candidate).normalize()
-    except InvalidOperation:
-        return None
+def filter_unsupported_numbers(statements: list[Statement]) -> tuple[list[Statement], int]:
+    """Drop statements stating quantities or numbered identifiers absent from their excerpts.
 
-
-def _numbers(text: str) -> set[Decimal]:
-    """Extract the quantities stated in a text.
-
-    A numeral followed by a scale word ("10 mil", "1,5 bi") yields the scaled value only, so a
-    statement cannot drop the scale. Digits glued to letters ("COVID-19", "G20") are
-    identifiers, not quantities, and spelled-out compounds ("vinte e cinco") are combined.
+    Evidence is the cited excerpts, not the whole chunk, so a figure stated elsewhere in the
+    chunk (another program, another year) cannot back the statement.
     """
-    normalized = normalize_with_offsets(_CHUNK_ID_RE.sub(" ", text))[0]
-    tokens = re.findall(r"(?<![a-z0-9])(?<![a-z]-)(?<!\d[.,])\d+(?:[.,]\d+)*|[a-z]+", normalized)
-    found: set[Decimal] = set()
-    idx = 0
-    while idx < len(tokens):
-        token = tokens[idx]
-        if token[0].isdigit():
-            value = _parse_number(token)
-        elif token in _NUMBER_WORDS:
-            value = Decimal(_NUMBER_WORDS[token])
-            has_unit = idx + 2 < len(tokens) and tokens[idx + 1] == "e"
-            if has_unit and tokens[idx + 2] in _UNITS | _NUMBER_WORDS:
-                unit = _UNITS.get(tokens[idx + 2]) or _NUMBER_WORDS[tokens[idx + 2]]
-                if unit < value:
-                    value += unit
-                    idx += 2
-        else:
-            idx += 1
-            continue
-        if value is not None:
-            scale = _SCALES.get(tokens[idx + 1]) if idx + 1 < len(tokens) else None
-            found.add((value * scale).normalize() if scale is not None else value)
-        idx += 1
-    return found
-
-
-def _identifiers(text: str) -> set[str]:
-    normalized = normalize_with_offsets(_CHUNK_ID_RE.sub(" ", text))[0]
-    return set(_IDENTIFIER_RE.findall(normalized))
-
-
-def _identifier_prefix(identifier: str) -> str:
-    return re.match(r"[a-z]*", identifier).group()  # type: ignore[union-attr]
-
-
-def _identifier_supported(identifier: str, chunk_ids: set[str], chunk_words: set[str]) -> bool:
-    """An identifier ("BR-163", "6x1") must appear as is; a source naming only the bare word
-    ("Covid") supports a qualified form ("COVID-19") unless it uses another qualifier."""
-    if identifier in chunk_ids:
-        return True
-    prefix = _identifier_prefix(identifier)
-    return (
-        bool(prefix)
-        and prefix in chunk_words
-        and all(_identifier_prefix(other) != prefix for other in chunk_ids)
-    )
-
-
-def filter_unsupported_numbers(
-    statements: list[Statement],
-    retrieved: list[RetrievedChunk],
-) -> tuple[list[Statement], int]:
-    """Drop statements stating quantities or numbered identifiers absent from the cited chunks."""
-    evidence = {
-        item.chunk.chunk_id: (
-            _numbers(item.chunk.text),
-            _identifiers(item.chunk.text),
-            set(re.findall(r"[a-z]+", normalize_with_offsets(item.chunk.text)[0])),
-        )
-        for item in retrieved
-    }
     kept: list[Statement] = []
     discarded = 0
     for statement in statements:
-        numbers: set[Decimal] = set()
-        identifiers: set[str] = set()
-        words: set[str] = set()
-        for citation in statement.citations:
-            chunk_numbers, chunk_ids, chunk_words = evidence.get(
-                citation.chunk_id, (set(), set(), set())
-            )
-            numbers |= chunk_numbers
-            identifiers |= chunk_ids
-            words |= chunk_words
-        supported = _numbers(statement.text) <= numbers and all(
-            _identifier_supported(identifier, identifiers, words)
-            for identifier in _identifiers(statement.text)
+        evidence = extract_figures(" \n ".join(c.literal_excerpt for c in statement.citations))
+        claimed = extract_figures(statement.text)
+        available = evidence.values()
+        supported = all(values & available for values in claimed.quantities) and all(
+            identifier_supported(identifier, evidence) for identifier in claimed.identifiers
         )
         if supported:
+            kept.append(statement)
+        else:
+            discarded += 1
+    return kept, discarded
+
+
+def filter_unsupported_statements(statements: list[Statement]) -> tuple[list[Statement], int]:
+    """Drop statements their excerpts do not back: little shared content, a flipped negation
+    or an opposite policy verb on the same object."""
+    kept: list[Statement] = []
+    discarded = 0
+    for statement in statements:
+        excerpts = [c.literal_excerpt for c in statement.citations]
+        if statement_supported(statement.text, excerpts):
             kept.append(statement)
         else:
             discarded += 1
@@ -371,43 +287,13 @@ def enforce_statement_form(
     return kept, discarded
 
 
-# First-person plural verbs that open a record of government actions ("Recriamos e expandimos
-# o Bolsa Família"). Plans state commitments with the future or "vamos", and positions with
-# verbs such as "defendemos" or "apoiamos", which are deliberately absent.
-PAST_ACTION_OPENERS = frozenset(
-    {
-        "adotamos",
-        "aprovamos",
-        "construimos",
-        "conquistamos",
-        "criamos",
-        "entregamos",
-        "expandimos",
-        "fizemos",
-        "implantamos",
-        "implementamos",
-        "investimos",
-        "lancamos",
-        "recriamos",
-        "reduzimos",
-        "retomamos",
-        "tivemos",
-    }
-)
-
-
-def _opens_with_past_action(excerpt: str) -> bool:
-    words = re.findall(r"[a-z]+", normalize_with_offsets(excerpt)[0])
-    return bool(words) and words[0] in PAST_ACTION_OPENERS
-
-
 def filter_past_actions(statements: list[Statement]) -> tuple[list[Statement], int]:
-    """Drop statements whose every citation opens with an account of past government action."""
+    """Drop statements whose every citation reports a past government action."""
     kept: list[Statement] = []
     discarded = 0
     for statement in statements:
         excerpts = [c.literal_excerpt for c in statement.citations]
-        if excerpts and all(_opens_with_past_action(e) for e in excerpts):
+        if excerpts and all(is_past_action_account(e) for e in excerpts):
             discarded += 1
         else:
             kept.append(statement)

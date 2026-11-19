@@ -12,6 +12,7 @@ AbstainCode = Literal[
 DiscardReason = Literal[
     "unverified_citation",
     "unsupported_number",
+    "unsupported_statement",
     "topic_drift",
     "cross_attribution",
     "duplicate",

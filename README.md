@@ -84,8 +84,10 @@ are in [`docs/methodology.md`](docs/methodology.md) and the design rationale in
    on word boundaries and has at least 20 characters. There is no fuzzy matching.
 5. The displayed excerpt is the matching span of the plan text, not the model's copy.
 6. Statements are then dropped if they state numbers or numbered identifiers absent from the
-   cited chunks, drift from the question, attribute the content to another candidate, or repeat
-   an earlier statement. The interface lists how many statements were dropped and why.
+   cited excerpts, say something their excerpts do not back (little shared wording, a flipped
+   negation or an opposite policy verb), drift from the question, attribute the content to
+   another candidate, or repeat an earlier statement. The interface lists how many statements
+   were dropped and why.
 7. If nothing survives, the answer abstains with a reason: below the relevance gate, no basis
    found by the model, invalid model output, no verified statements, or time budget exceeded
    (each chat request has a 150-second budget).
