@@ -11,6 +11,7 @@ import numpy as np
 
 from democracia.generation.prompts import STATEMENT_VERBS, unpack_markdown_tables
 from democracia.generation.quantities import extract_figures, identifier_supported
+from democracia.generation.support import statement_supported
 from democracia.schemas import Chunk, Citation, GeneratedAnswer, RetrievedChunk, Statement
 from democracia.settings import settings
 from democracia.textutils import (
@@ -166,6 +167,20 @@ def filter_unsupported_numbers(statements: list[Statement]) -> tuple[list[Statem
             identifier_supported(identifier, evidence) for identifier in claimed.identifiers
         )
         if supported:
+            kept.append(statement)
+        else:
+            discarded += 1
+    return kept, discarded
+
+
+def filter_unsupported_statements(statements: list[Statement]) -> tuple[list[Statement], int]:
+    """Drop statements their excerpts do not back: little shared content, a flipped negation
+    or an opposite policy verb on the same object."""
+    kept: list[Statement] = []
+    discarded = 0
+    for statement in statements:
+        excerpts = [c.literal_excerpt for c in statement.citations]
+        if statement_supported(statement.text, excerpts):
             kept.append(statement)
         else:
             discarded += 1

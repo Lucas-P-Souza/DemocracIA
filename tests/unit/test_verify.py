@@ -3,7 +3,11 @@ from democracia.generation.pipeline import (
     _statement_dedup_key,
     apply_guardrails,
 )
-from democracia.generation.verify import filter_unsupported_numbers, verify_answer
+from democracia.generation.verify import (
+    filter_unsupported_numbers,
+    filter_unsupported_statements,
+    verify_answer,
+)
 from democracia.schemas import Chunk, Citation, GeneratedAnswer, RetrievedChunk, Statement
 
 
@@ -45,6 +49,10 @@ def _cited(text: str, *excerpts: str) -> Statement:
 
 def _numbers_kept(text: str, *excerpts: str) -> bool:
     return bool(filter_unsupported_numbers([_cited(text, *excerpts)])[0])
+
+
+def _supported(text: str, *excerpts: str) -> bool:
+    return bool(filter_unsupported_statements([_cited(text, *excerpts)])[0])
 
 
 def test_excerpt_cannot_start_or_end_inside_a_number() -> None:
@@ -305,3 +313,96 @@ def test_cross_attribution_ignores_other_names_outside_an_attribution() -> None:
     ]
     for text in faithful:
         assert not _is_cross_candidate_attribution(text, "zema", CANDIDATES_METADATA), text
+
+
+def test_statement_must_share_content_with_its_excerpt() -> None:
+    excerpt = (
+        "Ampliar o programa Farmácia Popular com distribuição gratuita de medicamentos "
+        "para hipertensão e diabetes"
+    )
+
+    assert not _supported("Lula propõe privatizar a Petrobras e vender a Eletrobras.", excerpt)
+    assert not _supported("Lula propõe criar um imposto sobre grandes fortunas.", excerpt)
+    assert _supported(
+        "Lula propõe ampliar o Farmácia Popular com remédios gratuitos para hipertensão.",
+        excerpt,
+    )
+    assert _supported(
+        "Lula se compromete com a ampliação da distribuição gratuita de medicamentos.", excerpt
+    )
+
+
+def test_statement_support_accepts_acronyms_for_spelled_out_names() -> None:
+    assert _supported(
+        "Lula propõe construir novas UBS integradas.",
+        "construir vinte novas Unidades Básicas de Saúde integradas",
+    )
+    assert _supported(
+        "Lula propõe ampliar o horário das Unidades Básicas de Saúde.",
+        "ampliar o horário de funcionamento das UBS",
+    )
+
+
+def test_statement_cannot_negate_what_the_excerpt_affirms() -> None:
+    excerpt = "Vamos privatizar os Correios e a Empresa Brasil de Comunicação"
+
+    assert not _supported("Lula propõe não privatizar os Correios.", excerpt)
+    assert not _supported("Lula rejeita a privatização dos Correios.", excerpt)
+    assert _supported("Lula propõe privatizar os Correios.", excerpt)
+
+
+def test_statement_cannot_affirm_what_the_excerpt_negates() -> None:
+    no_tax = "Não vamos aumentar impostos sobre a classe média"
+    against = "Somos contra a privatização da Petrobras e do Banco do Brasil"
+
+    assert not _supported("Lula propõe aumentar impostos sobre a classe média.", no_tax)
+    assert not _supported("Lula propõe a privatização da Petrobras.", against)
+    assert _supported("Lula se compromete a não aumentar impostos sobre a classe média.", no_tax)
+    assert _supported("Lula rejeita aumentar impostos sobre a classe média.", no_tax)
+    assert _supported("Lula rejeita a privatização da Petrobras.", against)
+
+
+def test_negation_guard_keeps_faithful_paraphrases() -> None:
+    assert _supported(
+        "Lula propõe combater a fome com o fortalecimento da agricultura familiar.",
+        "luta contra a fome com o fortalecimento da agricultura familiar",
+    )
+    assert _supported(
+        "Lula propõe ampliar a pós-graduação nas regiões menos atendidas.",
+        "ampliação da pós-graduação nas regiões pouco ou não atendidas",
+    )
+    assert _supported(
+        "Lula propõe ampliar e qualificar as vagas em creches.",
+        "não só ampliar, mas também qualificar as vagas em creches",
+    )
+
+
+def test_statement_cannot_swap_a_policy_verb_for_its_opposite() -> None:
+    excerpt = "ampliar o acesso ao crédito rural e reduzir os juros do Pronaf"
+
+    assert not _supported("Lula propõe reduzir o acesso ao crédito rural.", excerpt)
+    assert not _supported("Lula propõe aumentar os juros do Pronaf.", excerpt)
+    assert not _supported(
+        "Lula propõe manter a reforma trabalhista.", "revogar a reforma trabalhista de 2017"
+    )
+    assert _supported("Lula propõe ampliar o acesso ao crédito rural.", excerpt)
+    assert _supported("Lula propõe a redução dos juros do Pronaf.", excerpt)
+
+
+def test_guardrails_report_statements_their_excerpt_does_not_back() -> None:
+    text = "Ampliar o programa Farmácia Popular com distribuição gratuita de medicamentos."
+    excerpt = "Ampliar o programa Farmácia Popular com distribuição gratuita de medicamentos"
+    generated = GeneratedAnswer(
+        no_base=False,
+        statements=[
+            _cited("Lula propõe ampliar o Farmácia Popular com medicamentos gratuitos.", excerpt),
+            _cited("Lula propõe reduzir o programa Farmácia Popular.", excerpt),
+        ],
+    )
+
+    kept, discards = apply_guardrails(
+        generated, [_retrieved("c1", text)], "lula", "saúde", None, []
+    )
+
+    assert len(kept) == 1
+    assert discards["unsupported_statement"] == 1

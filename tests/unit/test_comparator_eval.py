@@ -59,6 +59,11 @@ def test_check_statement_accepts_a_faithful_statement() -> None:
             "unsupported_number",
         ),
         (
+            "Ronaldo Caiado propõe privatizar a coleta de lixo urbano.",
+            "Universalização do saneamento básico até 2033",
+            "unsupported_statement",
+        ),
+        (
             "Ronaldo Caiado defende o novo marco legal do saneamento.",
             "Adotamos o novo marco legal em 2020",
             "possible_past_action",

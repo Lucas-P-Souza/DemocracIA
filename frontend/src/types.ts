@@ -40,6 +40,7 @@ export interface SourcePayload {
 export type DiscardReason =
   | "unverified_citation"
   | "unsupported_number"
+  | "unsupported_statement"
   | "topic_drift"
   | "cross_attribution"
   | "duplicate"

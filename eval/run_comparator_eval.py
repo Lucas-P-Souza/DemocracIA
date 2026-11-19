@@ -15,6 +15,7 @@ from run_metadata import format_run_metadata
 from democracia.comparator.build import build_comparisons, load_candidates
 from democracia.generation.verify import (
     filter_unsupported_numbers,
+    filter_unsupported_statements,
     normalize_statement_form,
     verify_answer,
 )
@@ -83,6 +84,8 @@ def check_statement(
         failures.append("citation_not_literal")
     if verified and filter_unsupported_numbers(verified)[1]:
         failures.append("unsupported_number")
+    if verified and filter_unsupported_statements(verified)[1]:
+        failures.append("unsupported_statement")
     if any(PAST_ACTION_RE.search(normalize(c.literal_excerpt)) for c in parsed.citations):
         failures.append("possible_past_action")
     return failures

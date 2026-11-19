@@ -18,6 +18,7 @@ from democracia.generation.prompts import build_generation_messages
 from democracia.generation.verify import (
     filter_topic_drift,
     filter_unsupported_numbers,
+    filter_unsupported_statements,
     verify_answer,
 )
 from democracia.retrieval.gate import passes_gate
@@ -232,15 +233,18 @@ def apply_guardrails(
 ) -> tuple[list[Statement], Counter[DiscardReason]]:
     """Keep generated statements that survive every post-generation check.
 
-    Checks run in order: literal citation, supported numbers, topic drift against
-    `topic_anchor` (skipped without an embedder), attribution to another candidate and
-    duplicates. Returns the kept statements and the count of discards per reason.
+    Checks run in order: literal citation, supported numbers, support of the statement by
+    its excerpts, topic drift against `topic_anchor` (skipped without an embedder),
+    attribution to another candidate and duplicates. Returns the kept statements and the
+    count of discards per reason.
     """
     discard_reasons: Counter[DiscardReason] = Counter()
     verified, unverified_count = verify_answer(parsed, chunks)
     discard_reasons["unverified_citation"] += unverified_count
     verified, unsupported_count = filter_unsupported_numbers(verified)
     discard_reasons["unsupported_number"] += unsupported_count
+    verified, unbacked_count = filter_unsupported_statements(verified)
+    discard_reasons["unsupported_statement"] += unbacked_count
     if embedder is not None and verified:
         verified, drift_count = filter_topic_drift(
             verified,
