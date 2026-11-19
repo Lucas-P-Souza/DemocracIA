@@ -239,7 +239,7 @@ def apply_guardrails(
     count of discards per reason.
     """
     discard_reasons: Counter[DiscardReason] = Counter()
-    verified, unverified_count = verify_answer(parsed, chunks)
+    verified, unverified_count = verify_answer(parsed, chunks, candidate)
     discard_reasons["unverified_citation"] += unverified_count
     verified, unsupported_count = filter_unsupported_numbers(verified)
     discard_reasons["unsupported_number"] += unsupported_count

@@ -113,6 +113,7 @@ def _display_span(source: str, start: int, end: int) -> str:
 def verify_answer(
     generated: GeneratedAnswer,
     retrieved: list[RetrievedChunk],
+    candidate: str | None = None,
 ) -> tuple[list[Statement], int]:
     """Keep statements backed by at least one excerpt found literally in a retrieved chunk.
 
@@ -121,6 +122,9 @@ def verify_answer(
     line under a heading, so altered wording, flipped verbs, truncated prefixes ("des-",
     "in-"), cut figures and joined items are rejected. Accepted excerpts are replaced by the
     matching span of the source text.
+
+    Every citation must come from the plan of the statement's candidate: `candidate` when
+    given, else the statement's own `candidate`, else the plan of its first valid citation.
     """
     chunks_by_id = {item.chunk.chunk_id: item.chunk for item in retrieved}
     indexes = {cid: _LiteralIndex(chunk) for cid, chunk in chunks_by_id.items()}
@@ -129,23 +133,23 @@ def verify_answer(
     discarded_statements_count = 0
 
     for statement in generated.statements:
-        valid_citations: list[Citation] = []
+        located: list[Citation] = []
         for citation in statement.citations:
             index = indexes.get(citation.chunk_id)
             if index is None:
                 continue
             span = index.locate(citation.literal_excerpt)
             if span is not None:
-                valid_citations.append(Citation(chunk_id=citation.chunk_id, literal_excerpt=span))
+                located.append(Citation(chunk_id=citation.chunk_id, literal_excerpt=span))
+
+        owner = candidate or statement.candidate
+        if owner is None and located:
+            owner = chunks_by_id[located[0].chunk_id].candidate
+        valid_citations = [c for c in located if chunks_by_id[c.chunk_id].candidate == owner]
 
         if valid_citations:
-            first_chunk = chunks_by_id[valid_citations[0].chunk_id]
             verified_statements.append(
-                Statement(
-                    candidate=first_chunk.candidate,
-                    text=statement.text,
-                    citations=valid_citations,
-                )
+                Statement(candidate=owner, text=statement.text, citations=valid_citations)
             )
         else:
             discarded_statements_count += 1
@@ -288,12 +292,12 @@ def enforce_statement_form(
 
 
 def filter_past_actions(statements: list[Statement]) -> tuple[list[Statement], int]:
-    """Drop statements whose every citation reports a past government action."""
+    """Drop statements without citations or whose every citation reports a past action."""
     kept: list[Statement] = []
     discarded = 0
     for statement in statements:
         excerpts = [c.literal_excerpt for c in statement.citations]
-        if excerpts and all(is_past_action_account(e) for e in excerpts):
+        if not excerpts or all(is_past_action_account(e) for e in excerpts):
             discarded += 1
         else:
             kept.append(statement)

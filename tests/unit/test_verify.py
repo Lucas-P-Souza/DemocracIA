@@ -12,10 +12,10 @@ from democracia.generation.verify import (
 from democracia.schemas import Chunk, Citation, GeneratedAnswer, RetrievedChunk, Statement
 
 
-def _retrieved(chunk_id: str, text: str) -> RetrievedChunk:
+def _retrieved(chunk_id: str, text: str, candidate: str = "lula") -> RetrievedChunk:
     chunk = Chunk(
         chunk_id=chunk_id,
-        candidate="lula",
+        candidate=candidate,
         party="PT",
         start_page=31,
         end_page=31,
@@ -439,3 +439,58 @@ def test_past_action_filter_keeps_commitments_that_mention_the_past() -> None:
     ]
     for excerpt in commitments:
         assert not _past_action(excerpt), excerpt
+
+
+def test_citations_to_another_candidates_chunk_are_rejected() -> None:
+    retrieved = [
+        _retrieved("c1", "Vamos privatizar os Correios e a Empresa Brasil de Comunicação.", "zema"),
+        _retrieved("c2", "Vamos fortalecer os Correios como empresa pública estratégica.", "lula"),
+    ]
+    statement = Statement(
+        text="Lula propõe privatizar os Correios.",
+        citations=[
+            Citation(chunk_id="c1", literal_excerpt="Vamos privatizar os Correios e a Empresa"),
+            Citation(chunk_id="c2", literal_excerpt="Vamos fortalecer os Correios como empresa"),
+        ],
+    )
+    generated = GeneratedAnswer(no_base=False, statements=[statement])
+
+    verified, discarded = verify_answer(generated, retrieved, candidate="lula")
+    assert discarded == 0
+    assert verified[0].candidate == "lula"
+    assert [c.chunk_id for c in verified[0].citations] == ["c2"]
+
+    only_other = GeneratedAnswer(
+        no_base=False,
+        statements=[statement.model_copy(update={"citations": statement.citations[:1]})],
+    )
+    assert verify_answer(only_other, retrieved, candidate="lula") == ([], 1)
+
+
+def test_statement_candidate_is_kept_when_citations_disagree() -> None:
+    retrieved = [
+        _retrieved("c1", "Vamos privatizar os Correios e a Empresa Brasil de Comunicação.", "zema"),
+        _retrieved("c2", "Vamos fortalecer os Correios como empresa pública estratégica.", "lula"),
+    ]
+    statement = Statement(
+        candidate="lula",
+        text="Lula propõe fortalecer os Correios.",
+        citations=[
+            Citation(chunk_id="c1", literal_excerpt="Vamos privatizar os Correios e a Empresa"),
+            Citation(chunk_id="c2", literal_excerpt="Vamos fortalecer os Correios como empresa"),
+        ],
+    )
+
+    verified, _ = verify_answer(GeneratedAnswer(no_base=False, statements=[statement]), retrieved)
+
+    assert verified[0].candidate == "lula"
+    assert [c.chunk_id for c in verified[0].citations] == ["c2"]
+
+
+def test_past_action_filter_drops_statements_without_citations() -> None:
+    kept, discarded = filter_past_actions(
+        [Statement(text="Lula propõe ampliar o SUS.", citations=[])]
+    )
+
+    assert kept == []
+    assert discarded == 1
