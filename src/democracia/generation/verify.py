@@ -116,10 +116,11 @@ def verify_answer(
 ) -> tuple[list[Statement], int]:
     """Keep statements backed by at least one excerpt found literally in a retrieved chunk.
 
-    Matching is exact after normalization (case, accents, punctuation spacing, markup) and
-    must start and end on word boundaries, so altered wording, flipped verbs, truncated
-    prefixes ("des-", "in-") and changed figures are rejected. Accepted excerpts are replaced
-    by the matching span of the source text.
+    Matching is exact after normalization (case, accents, punctuation spacing, markup), must
+    start and end on word and number boundaries and may not run across a list item or the
+    line under a heading, so altered wording, flipped verbs, truncated prefixes ("des-",
+    "in-"), cut figures and joined items are rejected. Accepted excerpts are replaced by the
+    matching span of the source text.
     """
     chunks_by_id = {item.chunk.chunk_id: item.chunk for item in retrieved}
     indexes = {cid: _LiteralIndex(chunk) for cid, chunk in chunks_by_id.items()}

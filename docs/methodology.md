@@ -142,27 +142,34 @@ If no statement survives, the answer abstains with one of these codes:
 `generation/verify.py` accepts a citation only if its excerpt is an exact substring of the cited
 chunk after normalization:
 
-- Normalization folds case, accents, quote and dash variants, Markdown emphasis, HTML tags,
-  footnote markers, line-break hyphenation and whitespace around punctuation. Words, digits and
-  their order are preserved. List bullets and table cell separators act as barriers, so a match
-  cannot join two list items or two cells into a new phrase.
+- Normalization folds case, accents, quote, dash and hyphen variants, Cyrillic and Greek
+  look-alike letters, Markdown emphasis, HTML tags, footnote markers, soft hyphens, line-break
+  hyphenation and whitespace around punctuation. Words, digits and their order are preserved;
+  emphasis inside a word ("**sub**financiamento") joins the word instead of splitting it.
+- List items (bullets and numbered items), the body under a heading line and table cell
+  separators act as barriers, so a match cannot join two list items, a heading with its
+  paragraph, or two cells into a new phrase. A mid-line dash is punctuation, not a bullet.
 - The excerpt must have at least 20 characters after trimming edge punctuation.
-- The match must start and end on word boundaries, so truncated prefixes ("des-", "in-") and
-  partial words are rejected.
+- The match must start and end on word boundaries, so truncated prefixes ("des-", "in-"),
+  partial words and partial numbers ("500.000" inside "1.500.000", "3" cut from "3,5%") are
+  rejected.
 - Markdown tables are also matched row by row in the "header: cell" form the prompt shows to
   the model, so an excerpt copied from a table row can be found.
 - There is no fuzzy matching: altered wording, flipped verbs and changed figures are rejected.
 
 When a citation is accepted, the excerpt shown to the user is replaced by the matching span of
-the source text. What the user reads as a quote is therefore always text from the plan, not text
+the source text, with markup and line breaks removed and the same punctuation spacing as
+matching ("Ferrogrão; adotar", not "Ferrogrão ; adotar"). What the user reads as a quote is therefore always text from the plan, not text
 produced by the model.
 
 **Limits.** Verification proves that the excerpt exists in the plan, on the page and section
 shown. It does not prove that the statement written by the model is entailed by the excerpt:
-there is no natural language inference check. The number filter catches one class of
-unsupported paraphrase (invented or altered figures) and the prompt forbids outside knowledge,
-but a statement can still overstate, generalize or shift the meaning of a correctly quoted
-excerpt. Users are told to check the cited source.
+there is no natural language inference check. The number filter catches invented or altered
+figures and the `unsupported_statement` check catches statements that share little wording with
+their excerpts, flip a negation or swap a policy verb for its opposite, but both are lexical: a
+statement can still overstate, generalize or shift the meaning of a correctly quoted excerpt
+with words that do appear in it, and a faithful abstraction worded differently from its excerpt
+can be dropped. Users are told to check the cited source.
 
 ## 9. Thematic comparator
 
