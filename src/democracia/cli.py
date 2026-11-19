@@ -23,7 +23,7 @@ def ingest(
     slug: str | None = typer.Option(None, help="Slug do candidato"),
     force: bool = False,
 ) -> None:
-    """Executa o pipeline de ingestão de PDFs para Markdown."""
+    """Run the PDF ingestion pipeline."""
     from democracia.ingestion.pipeline import run_ingestion
 
     for target_slug in _resolve_slugs(slug):
@@ -99,7 +99,7 @@ def ask(
     candidate: list[str] | None = typer.Option(None, help="Slugs dos candidatos"),
     model: str | None = typer.Option(None, help="Modelo LLM a usar"),
 ) -> None:
-    """Faz uma pergunta ao LLM com base nos planos de governo."""
+    """Answer a question from the government plans."""
     from democracia.generation.llm_client import LLMUnavailableError, get_llm_client
     from democracia.generation.pipeline import answer
     from democracia.generation.reporting import describe_discards, describe_llm_error
@@ -173,7 +173,7 @@ def build_comparisons(
     theme: str | None = typer.Option(None, help="Tema específico"),
     force: bool = False,
 ) -> None:
-    """Constrói os resumos comparativos offline."""
+    """Precompute the thematic comparisons."""
     from democracia.comparator.build import build_comparisons as run_build
 
     console.print("[bold blue]Construindo comparações temáticas offline...[/bold blue]")
@@ -186,7 +186,7 @@ def build_comparisons(
 def build_game(
     max_per_candidate: int = typer.Option(12, help="Máximo de questões por candidato"),
 ) -> None:
-    """Seleciona trechos e gera o banco de perguntas mascaradas para o Jogo."""
+    """Build the masked question bank for the game."""
     from democracia.game.build_questions import build_game_questions
 
     console.print("[bold blue]Gerando banco de perguntas mascaradas para o Jogo...[/bold blue]")
