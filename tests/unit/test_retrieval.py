@@ -2,7 +2,12 @@ from unittest.mock import patch
 
 import pytest
 
-from democracia.retrieval.gate import calibrate_gate, evaluate_gate, passes_gate
+from democracia.retrieval.gate import (
+    calibrate_gate,
+    calibrate_gate_holdout,
+    evaluate_gate,
+    passes_gate,
+)
 from democracia.retrieval.hybrid import retrieve
 from democracia.retrieval.search import fuse_query_results, multi_query_search
 from democracia.schemas import Chunk, RetrievedChunk
@@ -419,3 +424,25 @@ def test_multi_query_search_requires_one_embedding_per_query() -> None:
     reranker = _RecordingReranker()
     with pytest.raises(ValueError):
         multi_query_search(["Saúde", "sus"], [[0.1]], "pergunta", "cand_a", reranker)  # type: ignore[arg-type]
+
+
+def test_holdout_calibration_separable_scores_generalize() -> None:
+    folds = calibrate_gate_holdout([0.9, 0.8, 0.7, 0.6], [0.3, 0.2, 0.1, 0.05])
+
+    assert [f.held_out.balanced_accuracy for f in folds] == [1.0, 1.0]
+
+
+def test_holdout_calibration_exposes_overfitting_on_overlapping_scores() -> None:
+    answerable = [0.9, 0.8, 0.12, 0.11, 0.7, 0.1]
+    traps = [0.15, 0.14, 0.13, 0.05, 0.04, 0.6]
+
+    folds = calibrate_gate_holdout(answerable, traps, seed=3)
+
+    assert any(f.held_out.balanced_accuracy < f.calibration.balanced_accuracy for f in folds)
+
+
+def test_holdout_calibration_is_deterministic_and_needs_two_scores_per_class() -> None:
+    answerable, traps = [0.9, 0.7, 0.5, 0.3], [0.4, 0.2, 0.1, 0.05]
+    assert calibrate_gate_holdout(answerable, traps) == calibrate_gate_holdout(answerable, traps)
+    with pytest.raises(ValueError):
+        calibrate_gate_holdout([0.9], traps)

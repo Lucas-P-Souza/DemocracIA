@@ -16,7 +16,13 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field, StringConstraints
 
 from democracia.candidates import load_candidates
-from democracia.comparator.build import comparisons_dir, load_comparator_themes, load_comparison
+from democracia.comparator.build import (
+    StaleComparisonError,
+    comparisons_dir,
+    index_fingerprint_if_present,
+    load_comparator_themes,
+    load_comparison,
+)
 from democracia.game.build_questions import load_game_questions
 from democracia.game.engine import GameQuestion, select_game_questions
 from democracia.generation.llm_client import LLMUnavailableError, get_llm_client
@@ -395,7 +401,14 @@ def list_themes() -> list[ThemePayload]:
 
 @app.get("/api/comparisons/{theme_id}", dependencies=[Depends(enforce_rate_limit)])
 def get_comparison(theme_id: str) -> dict[str, Any]:
-    data = load_comparison(theme_id)
+    try:
+        data = load_comparison(theme_id, expected_fingerprint=index_fingerprint_if_present())
+    except StaleComparisonError as exc:
+        logger.error("%s", exc)
+        raise HTTPException(
+            status_code=503,
+            detail="As comparações foram geradas com outro índice e precisam ser reconstruídas.",
+        ) from exc
     if data is None:
         raise HTTPException(
             status_code=404,
@@ -417,6 +430,11 @@ def _load_game_bank() -> list[GameQuestion]:
 
 
 def _round_options(correct: str, slugs: list[str], rng: random.Random) -> list[str]:
+    """The author plus uniformly drawn distractors, shuffled.
+
+    `slugs` should list registered candidates only: a rejected or withdrawn candidate as a
+    distractor would be a giveaway or an error, since players know the field.
+    """
     distractors = rng.sample(
         [slug for slug in slugs if slug != correct],
         min(GAME_OPTIONS_PER_QUESTION - 1, len(slugs) - 1),
@@ -436,7 +454,7 @@ def get_game_round(
         selected = select_game_questions(_load_game_bank(), num_questions=n)
     except ValueError as exc:
         raise HTTPException(status_code=503, detail=str(exc)) from exc
-    slugs = [c.slug for c in load_candidates()]
+    slugs = [c.slug for c in load_candidates() if c.status == "registered"]
     rng = random.Random()
     return [
         GameRoundQuestion(
@@ -455,6 +473,12 @@ def get_game_round(
     dependencies=[Depends(enforce_rate_limit)],
 )
 def answer_game_question(payload: GameAnswerRequest) -> GameAnswerResponse:
+    """Check one guess against the bank.
+
+    Stateless by design: the server keeps no round, so a guess can be checked any number
+    of times and the answer can be revealed for any question id. The game has no stakes
+    beyond the player's own score, which the client tracks.
+    """
     question = next((q for q in _load_game_bank() if q.id == payload.question_id), None)
     if question is None:
         raise HTTPException(status_code=404, detail="Pergunta do jogo não encontrada.")

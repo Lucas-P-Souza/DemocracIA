@@ -2,10 +2,13 @@ import pytest
 
 from democracia.evaluation.golden_set import GoldenItem
 from democracia.evaluation.metrics import (
+    comparator_path_metrics,
     coverage_summary,
     covered_candidates,
+    cross_candidate_metrics,
     is_retrieval_hit,
     mean_by_group,
+    ndcg,
     rank_metrics,
 )
 from democracia.schemas import Answer, Chunk, Citation, RetrievedChunk, Statement
@@ -42,9 +45,11 @@ def answerable() -> GoldenItem:
     )
 
 
-def test_is_retrieval_hit_accepts_chunk_overlapping_expected_pages(answerable) -> None:
-    assert is_retrieval_hit(answerable, make_chunk("c1", 29, 30))
-    assert not is_retrieval_hit(answerable, make_chunk("c2", 31, 32))
+def test_page_overlap_is_not_a_hit_without_the_excerpt(answerable) -> None:
+    overlapping = make_chunk("c1", 29, 30)
+    assert not is_retrieval_hit(answerable, overlapping)
+    assert is_retrieval_hit(answerable, overlapping, page_overlap=True)
+    assert not is_retrieval_hit(answerable, make_chunk("c2", 31, 32), page_overlap=True)
 
 
 def test_is_retrieval_hit_accepts_excerpt_outside_expected_pages(answerable) -> None:
@@ -53,12 +58,71 @@ def test_is_retrieval_hit_accepts_excerpt_outside_expected_pages(answerable) -> 
     assert is_retrieval_hit(answerable, chunk)
 
 
-def test_rank_metrics_scores_first_hit(answerable) -> None:
-    ranked = [make_chunk("c1", 5, 5), make_chunk("c2", 30, 31), make_chunk("c3", 30, 30)]
+def test_rank_metrics_scores_text_hits_and_reports_page_overlap_apart(answerable) -> None:
+    ranked = [
+        make_chunk("c1", 5, 5),
+        make_chunk("c2", 30, 31),
+        make_chunk("c3", 12, 12, text=f"{EXCERPT} em todo o país."),
+    ]
 
     metrics = rank_metrics(answerable, ranked)
 
-    assert metrics == {"recall@3": 1.0, "recall@5": 1.0, "recall@10": 1.0, "mrr": 0.5}
+    assert metrics["recall@3"] == 1.0
+    assert metrics["mrr"] == pytest.approx(1 / 3)
+    assert metrics["ndcg@10"] == pytest.approx(0.5)
+    assert metrics["page_mrr"] == 0.5
+    assert metrics["page_recall@3"] == 1.0
+
+
+def test_rank_metrics_without_text_match_ignores_page_overlap_in_primary_scores(
+    answerable,
+) -> None:
+    metrics = rank_metrics(answerable, [make_chunk("c1", 30, 30)])
+
+    assert metrics["recall@10"] == 0.0
+    assert metrics["mrr"] == 0.0
+    assert metrics["page_recall@3"] == 1.0
+
+
+def test_ndcg_discounts_late_and_rewards_multiple_hits() -> None:
+    assert ndcg([1]) == 1.0
+    assert ndcg([]) == 0.0
+    assert ndcg([11]) == 0.0
+    assert ndcg([2, 4]) < ndcg([1, 2]) == 1.0
+
+
+def test_cross_candidate_metrics_need_the_right_candidate(answerable) -> None:
+    ranked = [
+        make_chunk("f1", 30, 30, text=EXCERPT, candidate="cand-b"),
+        make_chunk("c1", 30, 30, text=EXCERPT, candidate="cand-a"),
+    ]
+
+    metrics = cross_candidate_metrics(answerable, ranked)
+
+    assert metrics["cross_mrr"] == 0.5
+    assert metrics["cross_recall@3"] == 1.0
+    assert metrics["own_candidate_top1"] == 0.0
+    assert metrics["foreign_top5"] == 0.5
+
+
+def test_cross_candidate_metrics_miss_when_only_another_candidate_has_the_text(
+    answerable,
+) -> None:
+    ranked = [make_chunk("f1", 30, 30, text=EXCERPT, candidate="cand-b")]
+
+    assert cross_candidate_metrics(answerable, ranked)["cross_recall@10"] == 0.0
+
+
+def test_comparator_path_metrics_locate_the_golden_chunk_in_the_pool(answerable) -> None:
+    pool = [make_chunk(f"c{i}", i, i) for i in range(6)]
+    pool[5] = make_chunk("hit", 9, 9, text=EXCERPT)
+
+    metrics = comparator_path_metrics(answerable, pool, context_k=4, retry_k=4)
+
+    assert metrics["in_first_context"] == 0.0
+    assert metrics["in_both_contexts"] == 1.0
+    assert metrics["in_pool"] == 1.0
+    assert metrics["pool_mrr"] == pytest.approx(1 / 6)
 
 
 def test_rank_metrics_ignores_traps() -> None:

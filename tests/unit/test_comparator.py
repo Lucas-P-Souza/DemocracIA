@@ -10,6 +10,8 @@ import numpy as np
 import pytest
 
 from democracia.comparator import build_comparisons, load_comparison
+from democracia.comparator.build import StaleComparisonError
+from democracia.comparator.extraction import drop_off_theme, theme_terms
 from democracia.generation.llm_client import FakeLLMClient
 from democracia.schemas import Chunk, Citation, GeneratedAnswer, RetrievedChunk, Statement
 from democracia.settings import settings
@@ -310,9 +312,9 @@ def test_statement_openings_are_normalized_to_the_ballot_name(comparator_env: _S
 def test_build_caps_statements_and_lists_only_cited_sources(comparator_env: _SearchSpy) -> None:
     proposals = [
         ("Construiremos vinte novas Unidades Básicas de Saúde", "20 novas UBS"),
-        ("integradas na região", "integração regional das UBS"),
+        ("Unidades Básicas de Saúde integradas na região", "integração regional das UBS"),
         ("Unidades Básicas de Saúde integradas", "UBS integradas"),
-        ("vinte novas Unidades Básicas", "vinte unidades novas"),
+        ("novas Unidades Básicas de Saúde", "vinte unidades novas"),
     ]
     many = GeneratedAnswer(
         no_base=False,
@@ -416,10 +418,155 @@ def test_build_uses_the_comparator_model_by_default(comparator_env: _SearchSpy) 
     factory.assert_called_once_with(component="comparator", model=settings.comparator_model)
 
 
-def test_load_candidates_keeps_config_order_without_registration_status() -> None:
+def test_load_candidates_keeps_config_order_and_registration_status() -> None:
     from democracia.comparator.build import load_candidates
 
     candidates = load_candidates()
     assert [c["slug"] for c in candidates[:3]] == ["lula", "flavio-bolsonaro", "zema"]
-    assert all("status" not in c and "status_note" not in c for c in candidates)
+    assert all("status" in c and "status_note" not in c for c in candidates)
     assert candidates[0]["ballot_name"] == "Lula"
+
+
+def _full_build(comparator_env: _SearchSpy) -> Path:
+    files = _build(FakeLLMClient(responses=[_lula_answer(), NO_BASE, NO_BASE]))
+    return files["health"]
+
+
+def test_restricted_build_merges_into_a_current_full_file(comparator_env: _SearchSpy) -> None:
+    path = _full_build(comparator_env)
+    zema_before = json.loads(path.read_text(encoding="utf-8"))["candidates"]["zema"]
+
+    files = _build(
+        FakeLLMClient(responses=[_lula_answer()]), force=True, cells={"health": ["lula"]}
+    )
+
+    data = json.loads(files["health"].read_text(encoding="utf-8"))
+    assert files["health"] == path
+    assert set(data["candidates"]) == {"lula", "zema"}
+    assert data["candidates"]["zema"] == zema_before
+    assert "partial" not in data
+
+
+def test_restricted_build_never_replaces_a_stale_full_file(
+    comparator_env: _SearchSpy,
+) -> None:
+    path = _full_build(comparator_env)
+    original = path.read_text(encoding="utf-8")
+    chunks_file = settings.index_dir / "chunks.jsonl"
+    chunks_file.write_text(
+        chunks_file.read_text(encoding="utf-8") + json.dumps({"chunk_id": "new_chunk"}) + "\n",
+        encoding="utf-8",
+    )
+
+    files = _build(FakeLLMClient(responses=[_lula_answer()]), cells={"health": ["lula"]})
+
+    assert path.read_text(encoding="utf-8") == original
+    assert files["health"].name == "health.partial.json"
+    assert json.loads(files["health"].read_text(encoding="utf-8"))["partial"] is True
+
+
+def test_partial_file_is_not_served_as_a_comparison(
+    comparator_env: _SearchSpy,
+) -> None:
+    _build(FakeLLMClient(responses=[_lula_answer()]), cells={"health": ["lula"]})
+    assert load_comparison("health") is None
+
+
+def test_build_key_ignores_the_requested_subset(comparator_env: _SearchSpy) -> None:
+    path = _full_build(comparator_env)
+    key = json.loads(path.read_text(encoding="utf-8"))["build_key"]
+    files = _build(
+        FakeLLMClient(responses=[_lula_answer()]), force=True, cells={"health": ["lula"]}
+    )
+    assert json.loads(files["health"].read_text(encoding="utf-8"))["build_key"] == key
+
+
+def test_build_rebuilds_when_guardrail_code_changes(comparator_env: _SearchSpy) -> None:
+    _build(FakeLLMClient(responses=[_lula_answer()]))
+    client = FakeLLMClient(responses=[_lula_answer()])
+    with patch("democracia.comparator.build.guardrail_code_version", return_value="other"):
+        _build(client)
+    assert client.calls
+
+
+@pytest.mark.parametrize(("attribute", "value"), [("seed", 7), ("ollama_num_ctx", 4096)])
+def test_build_rebuilds_when_sampling_settings_change(
+    comparator_env: _SearchSpy, attribute: str, value: int
+) -> None:
+    _build(FakeLLMClient(responses=[_lula_answer()]))
+    client = FakeLLMClient(responses=[_lula_answer()])
+    with patch.object(settings, attribute, value):
+        _build(client)
+    assert client.calls
+
+
+def test_build_rebuilds_when_candidate_status_changes(comparator_env: _SearchSpy) -> None:
+    _build(FakeLLMClient(responses=[_lula_answer()]))
+    withdrawn = [{**CANDIDATES[0], "status": "withdrawn"}, CANDIDATES[1]]
+    client = FakeLLMClient(responses=[_lula_answer()])
+    with patch("democracia.comparator.build.load_candidates", return_value=withdrawn):
+        _build(client)
+    assert client.calls
+
+
+def test_build_rebuilds_when_retrieval_files_change(comparator_env: _SearchSpy) -> None:
+    bm25 = settings.index_dir / "bm25_lula.pkl"
+    bm25.write_bytes(b"v1")
+    _build(FakeLLMClient(responses=[_lula_answer()]))
+    unchanged = FakeLLMClient()
+    _build(unchanged)
+    assert unchanged.calls == []
+
+    bm25.write_bytes(b"v2")
+    client = FakeLLMClient(responses=[_lula_answer()])
+    _build(client)
+    assert client.calls
+
+
+def test_write_leaves_no_temporary_files(comparator_env: _SearchSpy) -> None:
+    path = _full_build(comparator_env)
+    assert [p.name for p in path.parent.iterdir()] == ["health.json"]
+
+
+def test_load_comparison_rejects_a_file_from_another_index(comparator_env: _SearchSpy) -> None:
+    path = _full_build(comparator_env)
+    fingerprint = json.loads(path.read_text(encoding="utf-8"))["index_fingerprint"]
+
+    assert load_comparison("health", expected_fingerprint=fingerprint) is not None
+    with pytest.raises(StaleComparisonError, match="rebuild the comparisons"):
+        load_comparison("health", expected_fingerprint="0123456789ab")
+
+
+def test_statement_citing_an_off_theme_excerpt_is_dropped(comparator_env: _SearchSpy) -> None:
+    POOLS["lula"] = [
+        _retrieved(
+            "chunk_lula_fiscal",
+            "Manteremos o arcabouço fiscal e a meta de resultado primário.",
+            "lula",
+            0.8,
+        )
+    ]
+    answer = _answer(
+        "Lula propõe ampliar o atendimento da população.",
+        "chunk_lula_fiscal",
+        "Manteremos o arcabouço fiscal e a meta de resultado primário",
+    )
+    lula = _cells(_build(FakeLLMClient(responses=[answer, answer]), cells={"health": ["lula"]}))[
+        "lula"
+    ]
+
+    assert lula["covered"] is False
+    assert lula["statements"] == []
+    assert lula["uncovered_reason"] == "off_theme_excerpt"
+    assert lula["off_theme_dropped"] >= 1
+
+
+def test_drop_off_theme_keeps_statements_whose_section_names_the_theme() -> None:
+    chunk = _retrieved("c1", "Ampliaremos os leitos de retaguarda.", "lula", 0.5)
+    chunk.chunk.section_path = "Saúde > Atenção hospitalar"
+    statement = Statement(
+        text="Lula propõe ampliar os leitos de retaguarda.",
+        citations=[Citation(chunk_id="c1", literal_excerpt="Ampliaremos os leitos de retaguarda")],
+    )
+    kept, dropped = drop_off_theme([statement], [chunk], theme_terms(THEMES[0]))
+    assert (len(kept), dropped) == (1, 0)

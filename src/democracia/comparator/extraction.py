@@ -39,6 +39,7 @@ class Attempt:
     chunk_ids: list[str]
     outcome: GenerationOutcome
     discard_reasons: dict[DiscardReason, int] = field(default_factory=dict)
+    off_theme: int = 0
 
 
 @dataclass
@@ -48,6 +49,7 @@ class CellExtraction:
     sources: list[RetrievedChunk] = field(default_factory=list)
     discard_reasons: dict[DiscardReason, int] = field(default_factory=dict)
     attempts: list[Attempt] = field(default_factory=list)
+    off_theme_dropped: int = 0
 
     @property
     def covered(self) -> bool:
@@ -88,6 +90,48 @@ def keyword_hits(text: str, keywords: list[str]) -> int:
         for keyword in keywords
         if normalize(keyword)
     )
+
+
+def _mentions_theme(text: str, keywords: list[str]) -> bool:
+    normalized = normalize(text)
+    # A short suffix tolerates plurals and gender ("escola", "escolas"; "indígena", "indígenas").
+    return any(
+        re.search(rf"\b{re.escape(normalize(keyword))}\w{{0,3}}\b", normalized)
+        for keyword in keywords
+        if normalize(keyword)
+    )
+
+
+def theme_terms(theme: dict[str, Any]) -> list[str]:
+    """Keywords plus the name and the longer words of the name and description."""
+    name = str(theme.get("name", ""))
+    words = re.findall(r"[^\W\d_]{5,}", f"{name} {theme.get('description', '')}")
+    terms = [*(str(k) for k in theme.get("keywords", [])), name, *words]
+    return list(dict.fromkeys(t for t in terms if t.strip()))
+
+
+def drop_off_theme(
+    statements: list[Statement], context: list[RetrievedChunk], keywords: list[str]
+) -> tuple[list[Statement], int]:
+    """Drop statements whose cited excerpts never touch the theme.
+
+    Anchoring statements to the theme embedding lets one through when it stretches an
+    excerpt about something else. A statement stays when a cited excerpt, or the section
+    heading of the cited chunk, names a theme term (see `theme_terms`); no terms keeps all.
+    """
+    if not keywords:
+        return statements, 0
+    section_by_chunk = {item.chunk.chunk_id: item.chunk.section_path for item in context}
+    kept = [
+        statement
+        for statement in statements
+        if any(
+            _mentions_theme(citation.literal_excerpt, keywords)
+            or _mentions_theme(section_by_chunk.get(citation.chunk_id, ""), keywords)
+            for citation in statement.citations
+        )
+    ]
+    return kept, len(statements) - len(kept)
 
 
 def retry_context(
@@ -136,6 +180,7 @@ def extract_cell(
     discards: Counter[DiscardReason] = Counter()
     outcomes: Counter[str] = Counter()
     attempts: list[Attempt] = []
+    off_theme_total = 0
     shown_ids: set[str] = set()
     context = pool[: settings.comparator_context_k]
 
@@ -158,6 +203,7 @@ def extract_cell(
         outcomes[outcome] += 1
         kept: list[Statement] = []
         attempt_discards: Counter[DiscardReason] = Counter()
+        attempt_off_theme = 0
         if outcome == "statements" and parsed is not None:
             kept, attempt_discards = apply_guardrails(
                 parsed,
@@ -175,8 +221,12 @@ def extract_cell(
             attempt_discards["statement_form"] += malformed
             kept, past = filter_past_actions(kept)
             attempt_discards["past_action"] += past
+            kept, attempt_off_theme = drop_off_theme(kept, context, theme_terms(theme))
         discards.update(attempt_discards)
-        attempts.append(Attempt(context_ids, outcome, dict(+attempt_discards)))
+        off_theme_total += attempt_off_theme
+        attempts.append(
+            Attempt(context_ids, outcome, dict(+attempt_discards), off_theme=attempt_off_theme)
+        )
 
         if kept:
             statements = kept[:max_statements]
@@ -187,10 +237,12 @@ def extract_cell(
                 sources=[item for item in context if item.chunk.chunk_id in cited],
                 discard_reasons=dict(+discards),
                 attempts=attempts,
+                off_theme_dropped=off_theme_total,
             )
 
     return CellExtraction(
         status=abstain_code_for(outcomes),
         discard_reasons=dict(+discards),
         attempts=attempts,
+        off_theme_dropped=off_theme_total,
     )

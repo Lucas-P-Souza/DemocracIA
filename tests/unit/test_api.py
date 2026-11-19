@@ -470,7 +470,7 @@ def test_comparison_lists_candidates_without_data(
         "theme_name": "Saúde",
         "candidates": {"lula": {"candidate_name": "Lula"}},
     }
-    monkeypatch.setattr(api_module, "load_comparison", lambda theme_id: data)
+    monkeypatch.setattr(api_module, "load_comparison", lambda theme_id, **_: data)
     body = client.get("/api/comparisons/health").json()
     assert "lula" not in body["missing_candidates"]
     assert "zema" in body["missing_candidates"]
@@ -502,3 +502,14 @@ def test_cors_allows_only_configured_origins(client: TestClient) -> None:
     assert allowed.headers["access-control-allow-origin"] == "http://localhost:3000"
     denied = client.get("/api/candidates", headers={"Origin": "https://example.com"})
     assert "access-control-allow-origin" not in denied.headers
+
+
+def test_round_options_exclude_non_registered_candidates_as_distractors(
+    client: TestClient, game_bank: list[GameQuestion]
+) -> None:
+    for _ in range(10):
+        options = [
+            o for q in client.get("/api/game/round", params={"n": 10}).json() for o in q["options"]
+        ]
+        assert "pablo-marcal" not in options
+        assert "leonardo-avalanche" not in options

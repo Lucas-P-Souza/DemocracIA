@@ -35,6 +35,7 @@ RejectionReason = Literal[
     "truncated",
     "too_long",
     "mask_token",
+    "ambiguous_identifier",
     "denylist",
     "no_proposal_signal",
     "too_short",
@@ -583,6 +584,16 @@ def _is_style_template(block: Block, template_labels: Sequence[str]) -> bool:
     )
 
 
+def _normalize_list_item(item: str) -> str:
+    """Uniform item punctuation and capitalization.
+
+    Plans differ in how they close bullets (";", ".", nothing) and open them, which would
+    identify the author of a list without reading it.
+    """
+    item = item.rstrip(" ;,.")
+    return f"{item[:1].upper()}{item[1:]}." if item else item
+
+
 def _trim_to_sentences(paragraph: str, max_chars: int) -> str | None:
     kept: list[str] = []
     for sentence in _SENTENCE_SPLIT_RE.split(paragraph):
@@ -638,7 +649,7 @@ def evaluate_block(
             MAX_EXCERPT_CHARS
         ):
             items.pop()
-        block = Block("list", tuple(items), block.title)
+        block = Block("list", tuple(_normalize_list_item(item) for item in items), block.title)
         text = block.render()
     if len(text) > MAX_EXCERPT_CHARS * 1.5:
         return None, "too_long"
@@ -647,6 +658,8 @@ def evaluate_block(
         return None, "markup_or_garbage"
     if contains_mask_token(masker.mask(text)):
         return None, "mask_token"
+    if masker.has_ambiguous_identifier(text):
+        return None, "ambiguous_identifier"
     if denylist.find_leak(text, candidate_slug):
         return None, "denylist"
     return Passage(text, _block_score(block, text), is_list=block.kind == "list"), None

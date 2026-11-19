@@ -74,6 +74,11 @@ class EntityMasker:
             if cand.get("number") is not None:
                 numbers.add(str(cand["number"]).strip())
 
+        self._acronym_identifier: re.Pattern[str] | None = None
+        if acronyms:
+            self._acronym_identifier = re.compile(
+                _whole_word(acronyms) + r"\s*(?:n\.?[º°o]\.?\s*)?\d"
+            )
         self._substitutions: list[tuple[re.Pattern[str], str]] = []
         if names:
             self._substitutions.append((re.compile(_whole_word(names)), CANDIDATE_TOKEN))
@@ -89,6 +94,14 @@ class EntityMasker:
             group = "|".join(re.escape(n) for n in sorted(numbers, key=len, reverse=True))
             pattern = rf"({_ELECTORAL_NUMBER_CONTEXT})(?<!\d)(?:{group}){_NUMBER_END}"
             self._substitutions.append((re.compile(pattern, re.IGNORECASE), rf"\1{NUMBER_TOKEN}"))
+
+    def has_ambiguous_identifier(self, text: str) -> bool:
+        """Whether a party acronym is followed by a number ("PL 473/2026").
+
+        The acronym is kept unmasked because it may be a bill, but a reader cannot tell a
+        bill from the party, so such passages cannot be shown as a masked question.
+        """
+        return bool(self._acronym_identifier and self._acronym_identifier.search(text))
 
     def mask(self, text: str) -> str:
         for pattern, replacement in self._substitutions:

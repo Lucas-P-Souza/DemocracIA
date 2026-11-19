@@ -1,11 +1,14 @@
 from __future__ import annotations
 
 import hashlib
+import importlib
 import json
 import logging
 import os
+import tempfile
 from collections.abc import Collection, Mapping
 from datetime import datetime
+from functools import lru_cache
 from pathlib import Path
 from typing import Any
 
@@ -37,6 +40,14 @@ logger = logging.getLogger(__name__)
 EXCLUDED_THEMES = frozenset({"others"})
 MAX_STATEMENTS_PER_CELL = 3
 DIAGNOSTIC_POOL_SIZE = 16
+SAMPLING_TEMPERATURE = 0.0
+# Modules whose logic decides which statements survive; editing any of them can change a cell.
+_GUARDRAIL_MODULES = (
+    "democracia.generation.verify",
+    "democracia.generation.pipeline",
+    "democracia.comparator.extraction",
+    "democracia.textutils",
+)
 UNCOVERED_MESSAGES = {
     "below_relevance_gate": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
     "model_found_no_basis": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
@@ -49,6 +60,10 @@ UNCOVERED_MESSAGES = {
 }
 
 
+class StaleComparisonError(RuntimeError):
+    """A comparison file was built on an index other than the one in use."""
+
+
 def load_themes() -> list[dict[str, Any]]:
     path = PROJECT_ROOT / "config" / "themes.yaml"
     if not path.exists():
@@ -59,10 +74,9 @@ def load_themes() -> list[dict[str, Any]]:
 
 
 def load_candidates() -> list[dict[str, Any]]:
-    # Config order without registration status keeps the build keys of existing comparison
-    # files stable; neither affects the generated cells.
+    # Config order keeps build keys independent of the display sort.
     return [
-        c.model_dump(exclude={"status", "status_note"})
+        c.model_dump(exclude={"status_note"})
         for c in load_candidate_models(sort_by_ballot_name=False)
     ]
 
@@ -71,17 +85,31 @@ def comparisons_dir() -> Path:
     return PROJECT_ROOT / "data" / "comparisons"
 
 
-def load_comparison(theme_id: str) -> dict[str, Any] | None:
+def load_comparison(
+    theme_id: str, expected_fingerprint: str | None = None
+) -> dict[str, Any] | None:
+    """Load a theme's comparison file, or None when it is missing, unreadable or partial.
+
+    With `expected_fingerprint`, a file built on another index raises `StaleComparisonError`
+    instead of serving cells that cite chunks the index no longer holds.
+    """
     comp_file = comparisons_dir() / f"{theme_id}.json"
     if not comp_file.exists():
         return None
     try:
         with open(comp_file, encoding="utf-8") as f:
             data = json.load(f)
-            return data if isinstance(data, dict) else None
     except (OSError, json.JSONDecodeError) as exc:
         logger.warning("Failed to load comparison file %s: %s", comp_file, exc)
         return None
+    if not isinstance(data, dict) or data.get("partial"):
+        return None
+    if expected_fingerprint is not None and data.get("index_fingerprint") != expected_fingerprint:
+        raise StaleComparisonError(
+            f"Comparison '{theme_id}' was built on index {data.get('index_fingerprint')}, "
+            f"but the current index is {expected_fingerprint}; rebuild the comparisons."
+        )
+    return data
 
 
 def load_comparator_themes() -> list[dict[str, Any]]:
@@ -97,7 +125,45 @@ def index_fingerprint() -> str:
     return hashlib.sha1("\n".join(ids).encode("utf-8")).hexdigest()[:12]
 
 
-def _build_key(theme: dict[str, Any], model: str, candidates: list[dict[str, Any]]) -> str:
+def index_fingerprint_if_present() -> str | None:
+    try:
+        return index_fingerprint()
+    except FileNotFoundError:
+        return None
+
+
+@lru_cache(maxsize=1)
+def guardrail_code_version() -> str:
+    """Hash of the guardrail modules' source, so any change to them invalidates cached cells."""
+    digest = hashlib.sha1()
+    for name in _GUARDRAIL_MODULES:
+        module = importlib.import_module(name)
+        digest.update(name.encode("utf-8"))
+        digest.update(Path(str(module.__file__)).read_bytes())
+    return digest.hexdigest()[:12]
+
+
+def retrieval_files_fingerprint() -> str:
+    """Hash of the BM25 pickles and the dense vector store, which chunk IDs alone do not cover."""
+    files = sorted(settings.index_dir.glob("bm25_*.pkl"))
+    vector_store = settings.index_dir / "chroma" / "chroma.sqlite3"
+    if vector_store.exists():
+        files.append(vector_store)
+    digest = hashlib.sha1()
+    for path in files:
+        digest.update(path.name.encode("utf-8"))
+        with path.open("rb") as f:
+            while block := f.read(1 << 20):
+                digest.update(block)
+    return digest.hexdigest()[:12]
+
+
+def _build_key(
+    theme: dict[str, Any],
+    model: str,
+    candidates: list[dict[str, Any]],
+    retrieval_files: str = "",
+) -> str:
     """Hash of every input that changes a cell besides the index itself."""
     inputs = {
         "question_template": theme_question(theme, "{candidate}"),
@@ -120,25 +186,54 @@ def _build_key(theme: dict[str, Any], model: str, candidates: list[dict[str, Any
         "embed_model": settings.embed_model,
         "rerank_model": settings.rerank_model,
         "max_statements": MAX_STATEMENTS_PER_CELL,
+        "temperature": SAMPLING_TEMPERATURE,
+        "seed": settings.seed,
+        "num_ctx": settings.ollama_num_ctx,
+        "guardrail_code": guardrail_code_version(),
+        "retrieval_files": retrieval_files,
         "candidates": candidates,
     }
     encoded = json.dumps(inputs, ensure_ascii=False, sort_keys=True).encode("utf-8")
     return hashlib.sha1(encoded).hexdigest()[:12]
 
 
-def _is_current(path: Path, fingerprint: str, build_key: str) -> bool:
-    if not path.exists():
-        return False
-    data = load_comparison(path.stem)
+def _is_current(path: Path, fingerprint: str, build_key: str, slugs: Collection[str]) -> bool:
+    data = _read_payload(path)
     return bool(
-        data and data.get("index_fingerprint") == fingerprint and data.get("build_key") == build_key
+        data
+        and data.get("index_fingerprint") == fingerprint
+        and data.get("build_key") == build_key
+        and set(slugs) <= set(data.get("candidates", {}))
     )
 
 
+def _read_payload(path: Path) -> dict[str, Any] | None:
+    if not path.exists():
+        return None
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        logger.warning("Failed to read comparison file %s: %s", path, exc)
+        return None
+    return data if isinstance(data, dict) else None
+
+
 def _write_atomically(path: Path, payload: dict[str, Any]) -> None:
-    tmp_path = path.with_suffix(".json.tmp")
-    tmp_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    os.replace(tmp_path, path)
+    fd, tmp_name = tempfile.mkstemp(dir=path.parent, prefix=f".{path.stem}.", suffix=".tmp")
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
+            f.write(json.dumps(payload, ensure_ascii=False, indent=2) + "\n")
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(tmp_name, path)
+    except BaseException:
+        Path(tmp_name).unlink(missing_ok=True)
+        raise
+    dir_fd = os.open(path.parent, os.O_RDONLY)
+    try:
+        os.fsync(dir_fd)
+    finally:
+        os.close(dir_fd)
 
 
 def _diagnostics(pool: list[RetrievedChunk], extraction: CellExtraction) -> dict[str, Any]:
@@ -192,6 +287,10 @@ def _build_cell(
         "attempts": len(extraction.attempts),
         "best_rerank_score": _round_score(pool[0].rerank_score) if pool else None,
     }
+    if extraction.off_theme_dropped:
+        cell["off_theme_dropped"] = extraction.off_theme_dropped
+        if not covered:
+            cell["uncovered_reason"] = "off_theme_excerpt"
     if not covered:
         cell["diagnostics"] = _diagnostics(pool, extraction)
     return cell
@@ -214,7 +313,9 @@ def build_comparisons(
     short question, retrying once on the next chunks when nothing verifiable comes back.
     Uncovered cells record why (`status`) and what was tried (`diagnostics`). `cells`
     restricts the build to some candidates per theme; files built on another index or with
-    other settings are rebuilt.
+    other settings are rebuilt. A restricted build merges its cells into the theme's
+    current file when there is one; it never replaces a complete file with a partial one,
+    and a theme file it writes from scratch is flagged `partial` and not served.
     """
     target_dir = output_dir or comparisons_dir()
     target_dir.mkdir(parents=True, exist_ok=True)
@@ -231,6 +332,7 @@ def build_comparisons(
         themes = [t for t in themes if t["id"] in cells]
     all_candidates = load_candidates()
     fingerprint = index_fingerprint()
+    retrieval_files = retrieval_files_fingerprint()
 
     llm = client or get_llm_client(component="comparator", model=settings.comparator_model)
     model_name = getattr(llm, "model", settings.llm_model)
@@ -248,8 +350,9 @@ def build_comparisons(
             if cells is not None
             else all_candidates
         )
-        build_key = _build_key(theme, model_name, candidates)
-        if not force and _is_current(target_dir / f"{tid}.json", fingerprint, build_key):
+        build_key = _build_key(theme, model_name, all_candidates, retrieval_files)
+        slugs = [c["slug"] for c in candidates]
+        if not force and _is_current(target_dir / f"{tid}.json", fingerprint, build_key, slugs):
             logger.info("Comparison for '%s' is up to date; skipping.", tid)
             generated_files[tid] = target_dir / f"{tid}.json"
             continue
@@ -287,6 +390,19 @@ def build_comparisons(
                     MAX_STATEMENTS_PER_CELL,
                 )
                 theme_cells[cand["slug"]] = _build_cell(cand, pool, extraction)
+            target_path = target_dir / f"{tid}.json"
+            existing = _read_payload(target_path)
+            reusable = (
+                existing is not None
+                and existing.get("index_fingerprint") == fingerprint
+                and existing.get("build_key") == build_key
+            )
+            kept_cells = existing.get("candidates", {}) if existing and reusable else {}
+            merged = {**kept_cells, **theme_cells}
+            ordered = {c["slug"]: merged[c["slug"]] for c in all_candidates if c["slug"] in merged}
+            partial = len(ordered) < len(all_candidates)
+            if partial and existing is not None and not reusable and not existing.get("partial"):
+                target_path = target_dir / f"{tid}.partial.json"
             payload = {
                 "theme": tid,
                 "theme_name": theme.get("name", tid),
@@ -297,9 +413,10 @@ def build_comparisons(
                 "gate_threshold": settings.comparator_gate_threshold,
                 "index_fingerprint": fingerprint,
                 "build_key": build_key,
-                "candidates": theme_cells,
+                "candidates": ordered,
             }
-            target_path = target_dir / f"{tid}.json"
+            if partial:
+                payload["partial"] = True
             _write_atomically(target_path, payload)
             covered = sum(cell["covered"] for cell in theme_cells.values())
             logger.info(
