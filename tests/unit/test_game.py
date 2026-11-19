@@ -361,7 +361,7 @@ def test_evaluate_block_drops_glued_slide_items_but_keeps_the_list() -> None:
     passage, rejection = evaluate_block(block, "pablo-marcal", MASKER, DENYLIST)
     assert rejection is None
     assert passage is not None
-    assert passage.text == "\n".join(f"- {item}" for item in kept)
+    assert passage.text == "\n".join(f"- {item}." for item in kept)
 
 
 def test_evaluate_block_rejects_lists_shorter_than_three_items() -> None:
@@ -718,3 +718,63 @@ def test_build_game_questions_requires_indexed_chunks(tmp_path: Path) -> None:
         pytest.raises(FileNotFoundError),
     ):
         build_game_questions(output_path=tmp_path / "questions.json")
+
+
+@pytest.mark.parametrize(
+    ("slug", "text"),
+    [
+        ("lula", "Ampliar o Supercentro Brasil para atender mais famílias do campo."),
+        ("lula", "Fortalecer o PRONERA com vagas de ensino superior em assentamentos."),
+        ("lula", "Expandir o Programa Cisternas no semiárido com reservatórios familiares."),
+        ("zema", "Ampliar o Criança Feliz para visitas domiciliares a gestantes e bebês."),
+        (
+            "flavio-bolsonaro",
+            "Instituir a Casa Segura para Envelhecer com reformas de baixo custo em moradias.",
+        ),
+    ],
+)
+def test_project_denylist_rejects_signature_programs(slug: str, text: str) -> None:
+    denylist = load_game_denylist()
+    assert denylist.find_leak(text, slug) is not None
+    block = Block("paragraph", (text,))
+    assert evaluate_block(block, slug, MASKER, denylist)[1] == "denylist"
+
+
+def test_masker_flags_party_acronym_followed_by_a_number() -> None:
+    assert MASKER.has_ambiguous_identifier("Aprovar o PL 473/2026 sobre modernização industrial.")
+    assert MASKER.has_ambiguous_identifier("Regulamentar o PL nº 2.780/2024 do fundo mineral.")
+    assert not MASKER.has_ambiguous_identifier("Apoiar a modernização industrial nos estados.")
+
+
+def test_evaluate_block_rejects_ambiguous_bill_identifiers() -> None:
+    text = (
+        "Aprovar o PL 473/2026 para modernizar o parque industrial e ampliar "
+        "o crédito às empresas exportadoras."
+    )
+    block = Block("paragraph", (text,))
+    assert evaluate_block(block, "lula", MASKER, DENYLIST) == (None, "ambiguous_identifier")
+
+
+def test_list_items_share_one_punctuation_style() -> None:
+    semicolons = Block(
+        "list",
+        (
+            "Reduzir as filas de cirurgias eletivas;",
+            "Ampliar o horário das UBS;",
+            "Contratar médicos",
+        ),
+        "Saúde",
+    )
+    periods = Block(
+        "list",
+        (
+            "Reduzir as filas de cirurgias eletivas.",
+            "Ampliar o horário das UBS.",
+            "Contratar médicos.",
+        ),
+        "Saúde",
+    )
+    first, _ = evaluate_block(semicolons, "lula", MASKER, DENYLIST)
+    second, _ = evaluate_block(periods, "lula", MASKER, DENYLIST)
+    assert first is not None and second is not None
+    assert first.text == second.text

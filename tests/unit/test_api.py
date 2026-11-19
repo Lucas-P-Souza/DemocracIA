@@ -423,3 +423,14 @@ def test_chat_endpoint_verified_statements(client: TestClient, ready_pipeline: N
     assert "Renunciou" in statement["status_note"]
     assert statement["citations"][0]["source_index"] == 1
     assert data["sources"][0]["chunk_id"] == "chunk_test_1"
+
+
+def test_round_options_exclude_non_registered_candidates_as_distractors(
+    client: TestClient, game_bank: list[GameQuestion]
+) -> None:
+    for _ in range(10):
+        options = [
+            o for q in client.get("/api/game/round", params={"n": 10}).json() for o in q["options"]
+        ]
+        assert "pablo-marcal" not in options
+        assert "leonardo-avalanche" not in options
