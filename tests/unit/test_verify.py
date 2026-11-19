@@ -494,3 +494,17 @@ def test_past_action_filter_drops_statements_without_citations() -> None:
 
     assert kept == []
     assert discarded == 1
+
+
+def test_overlong_digit_strings_are_not_rounded_into_matching_figures() -> None:
+    excerpt = "fundo de R$ " + "9" * 39 + "8 para saneamento básico"
+
+    assert not _numbers_kept("Lula propõe um fundo de R$ " + "9" * 40 + ".", excerpt)
+    assert _numbers_kept(
+        "Lula propõe um fundo de R$ 1.234.567.890.123 para saneamento.",
+        "fundo de R$ 1.234.567.890.123 para saneamento básico",
+    )
+    assert not _numbers_kept(
+        "Lula propõe um fundo de R$ 1.234.567.890.124 para saneamento.",
+        "fundo de R$ 1.234.567.890.123 para saneamento básico",
+    )

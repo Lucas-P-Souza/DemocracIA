@@ -4,10 +4,14 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass, field
-from decimal import Decimal, InvalidOperation
+from decimal import Context, Decimal, InvalidOperation, localcontext
 
 from democracia.textutils import normalize_with_offsets
 
+# Longer digit strings are not read as figures: Decimal arithmetic rounds them to the context
+# precision, which would make different numbers compare equal.
+MAX_DIGITS = 24
+_CONTEXT = Context(prec=3 * MAX_DIGITS)
 _CHUNK_ID_RE = re.compile(r"\b[0-9a-f]{16}(?:_\d+)?\b")
 # Prefixes of Brazilian legal and infrastructure identifiers. With these, a space, slash or
 # "nº" before the number still forms an identifier ("BR 364", "PL nº 2630"); any other word
@@ -163,10 +167,12 @@ def _parse_number(token: str) -> frozenset[Decimal]:
         candidates = [token.replace(".", "")]
     else:
         candidates = [token]
+    if sum(c.isdigit() for c in token) > MAX_DIGITS:
+        return frozenset()
     values: set[Decimal] = set()
     for candidate in candidates:
         try:
-            values.add(Decimal(candidate).normalize())
+            values.add(Decimal(candidate).normalize(_CONTEXT))
         except InvalidOperation:
             continue
     return frozenset(values)
@@ -231,7 +237,7 @@ class _Reader:
             bound = part
             after_scale = False
             idx += 2
-        return (total + current).normalize(), idx
+        return (total + current).normalize(_CONTEXT), idx
 
 
 def extract_figures(text: str) -> Figures:
@@ -243,6 +249,11 @@ def extract_figures(text: str) -> Figures:
     ("Fase II") are quantities too. Identifiers ("BR-364", "BR 364", "6x1") are keyed without
     separators, and their digits are not counted as quantities.
     """
+    with localcontext(_CONTEXT):
+        return _extract_figures(text)
+
+
+def _extract_figures(text: str) -> Figures:
     source = _CHUNK_ID_RE.sub(" ", text)
     normalized, offsets = normalize_with_offsets(source)
     figures = Figures()
