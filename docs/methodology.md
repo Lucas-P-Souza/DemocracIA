@@ -84,9 +84,9 @@ A retrieved chunk is passed to the LLM only if its cross-encoder score is at lea
 candidate with no passing chunk is dropped from the answer; if every candidate is dropped, the
 system abstains with code `below_relevance_gate` without calling the LLM.
 
-The threshold is calibrated by `retrieval/gate.py` from the best reranker score of each golden
-set question: answerable questions should pass and `not_addressed` questions (traps) should be
-blocked. Candidate thresholds are the midpoints between consecutive observed scores, and the one
+The gate applies to the chat only; the comparator does not use it (section 9). The threshold is
+calibrated by `retrieval/gate.py` from the best reranker score of each golden set question:
+answerable questions should pass and `not_addressed` questions (traps) should be blocked. Candidate thresholds are the midpoints between consecutive observed scores, and the one
 maximizing balanced accuracy is selected:
 
 $$\mathrm{BA}(t) = \tfrac{1}{2}\left(\frac{|\{\text{answerable}: s \ge t\}|}{|\text{answerable}|} + \frac{|\{\text{traps}: s < t\}|}{|\text{traps}|}\right)$$
@@ -165,17 +165,35 @@ excerpt. Users are told to check the cited source.
 
 ## 9. Thematic comparator
 
-`democracia build-comparisons` precomputes one cell per theme and candidate (15 themes from
-`config/themes.yaml`, excluding `others`). Each cell is a single-candidate call to the same
-`answer()` function used by the chat, with a question generated from the theme name and
-description, so the comparator inherits the gate, literal verification and every
-post-generation filter. Up to three verified statements are kept per cell.
+`democracia build-comparisons` precomputes one cell per theme and candidate: the 15 themes in
+`config/themes.yaml` other than `others`, for each of the 14 candidates. Each cell has its own
+extraction path in `comparator/extraction.py`, separate from the chat's `answer()` function:
 
-Each cell records a status: `covered`, or the abstain code that explains why it is empty, so the
-interface can distinguish "no proposal found in the plan" from "proposals found but not
-verifiable". Each theme file stores a fingerprint of the indexed chunk IDs and a build key
-hashing the question, model, prompt version, gate and filter thresholds, retrieval parameters
-and candidate list; a file is rebuilt when either changes and skipped otherwise.
+- **Retrieval:** one hybrid search per retrieval query (the theme name, its description and
+  keyword groups of four keywords). Each query contributes its own top 15 chunks for the
+  candidate; the union is reranked against the theme's topic anchor and the top 4 chunks are
+  sent to the model.
+- **Question:** a short question built from the candidate's ballot name and the theme name,
+  with the theme description given as scope.
+- **Attempts:** up to two. When the first attempt yields no verified statement, the second reads
+  the next chunks of the pool, keyword-matching ones first.
+- **Output:** JSON with the statements field before `no_base`, so the model is not steered into
+  abstaining before it extracts anything.
+- **Filters:** literal verification, number and attribution checks and duplicate removal, as in
+  the chat, plus topic drift anchored on the theme keywords and description (threshold 0.40,
+  without the excerpt margin), a statement form check (the statement must open with the ballot
+  name and one of five neutral verbs: "propõe", "defende", "pretende", "prevê", "se compromete
+  a") and removal of statements that rest only on accounts of past actions.
+- **Relevance gate:** none by default. `comparator_gate_threshold` is `None`, so every non-empty
+  pool is sent to the model; the chat gate of section 5 is not applied.
+
+Up to three verified statements are kept per cell. Each cell records a status: `covered`, or
+the reason it is empty: `model_found_no_basis`, `no_verified_statements`, `invalid_model_output`,
+or `below_relevance_gate` when retrieval returns no chunk. The interface can therefore tell "no
+proposal found in the plan" from "proposals found but not verifiable". Each theme file stores a
+fingerprint of the indexed chunk IDs and a build key hashing the theme queries, topic anchors,
+model, prompt version, thresholds, retrieval parameters and candidate list; a file is rebuilt
+when either changes and skipped otherwise.
 
 ## 10. Guessing game
 
@@ -196,9 +214,13 @@ indexed chunks, with no LLM involved:
   up to about 700 characters.
 - Themes are assigned by whole-word keyword matching from `config/themes.yaml`, weighting the
   deepest section heading.
-- Every candidate gets the same number of questions (16 by default, lowered to the smallest
-  eligible pool), chosen across themes. A game draws 10 distinct questions uniformly, so a
-  candidate can appear more than once and later rounds cannot be solved by elimination.
+- Each candidate gets up to 12 questions (`DEFAULT_MAX_PER_CANDIDATE` in
+  `game/build_questions.py`), fewer when its plan yields fewer eligible excerpts, chosen across
+  themes. The committed bank (`data/game/questions.json`, 151 questions) holds between 4 and 12
+  questions per candidate, so pool sizes differ. A round picks a candidate uniformly, then one of
+  its remaining questions, so a plan with a small pool is not less likely to be the answer. A game
+  draws 10 distinct questions in total; a candidate can appear more than once across rounds, and
+  later rounds cannot be solved by elimination.
 
 ## 11. Evaluation
 

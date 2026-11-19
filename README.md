@@ -10,8 +10,8 @@ offers three tools, with a Portuguese interface:
   cites an excerpt that is verified to exist, word for word, in the candidate's plan, and is
   shown with its page and section. When nothing verifiable is found, the system abstains and
   says why.
-- **Comparator:** proposals side by side for 15 policy themes, precomputed offline through the
-  same answer pipeline as the chat.
+- **Comparator:** proposals side by side for 15 policy themes, precomputed offline with its own
+  extraction path that reuses the chat's literal verification and filters.
 - **Game ("De quem é essa proposta?"):** guess the author of a proposal excerpt from which every
   name, party, ballot number and other identifying reference has been filtered out.
 
@@ -45,7 +45,15 @@ flowchart TD
     end
 
     Out --> API["FastAPI + React UI / Streamlit / CLI"]
-    Answer -. "theme questions, qwen2.5:7b-instruct" .-> Comparisons[("Precomputed comparisons")]
+    subgraph Comparator["Comparator (offline, per theme and candidate)"]
+        ThemeQ["Theme name, description, keyword groups"] --> ThemeHybrid["Hybrid top 15 per query, union<br/>reranked against theme anchor, top 4"]
+        Dense --> ThemeHybrid
+        Sparse --> ThemeHybrid
+        ThemeHybrid --> Extract["qwen2.5:7b-instruct<br/>up to two attempts, statements + citations"]
+        Extract --> CompVerify["Literal verification, topic drift,<br/>statement form, past-action filters"]
+    end
+
+    CompVerify --> Comparisons[("Precomputed comparisons")]
     Comparisons --> API
     Game --> API
 ```
@@ -56,7 +64,7 @@ flowchart TD
 | Chunking | Paragraphs and lists of one section grouped up to 500 tokens (600 max); tables split by rows with the header repeated |
 | Retrieval | Per candidate: `BAAI/bge-m3` in ChromaDB and BM25, top 15 each, Reciprocal Rank Fusion (k = 60) |
 | Reranking | `BAAI/bge-reranker-v2-m3` cross-encoder, top 4 chunks per candidate |
-| Relevance gate | Cross-encoder score >= 0.077, calibrated by balanced accuracy |
+| Relevance gate | Chat only: cross-encoder score >= 0.077, calibrated by balanced accuracy; the comparator has none |
 | Generation | Ollama, `qwen2.5:7b-instruct` (`qwen2.5:3b-instruct` is faster but misses two guardrail targets in the evaluation); JSON schema output, temperature 0 |
 | Verification | Exact normalized substring match on word boundaries, plus number, topic-drift, attribution and duplicate filters |
 | Interfaces | FastAPI backend with a React/TypeScript frontend, a Streamlit app and a Typer CLI |
