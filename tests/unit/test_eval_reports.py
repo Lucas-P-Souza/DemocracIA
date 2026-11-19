@@ -1,6 +1,7 @@
 import json
 from pathlib import Path
 
+import pandas as pd
 import pytest
 import run_generation_eval
 import run_retrieval_eval
@@ -151,7 +152,12 @@ def test_render_report_includes_breakdowns(monkeypatch, details, comparative_det
     assert "- Abstention rate: 50.0%" in report
 
 
-def _retrieved(chunk_id: str, page: int, rerank: float | None) -> RetrievedChunk:
+def _retrieved(
+    chunk_id: str,
+    page: int,
+    rerank: float | None,
+    text: str = "Vamos manter o Farmácia Popular com medicamentos gratuitos.",
+) -> RetrievedChunk:
     chunk = Chunk(
         chunk_id=chunk_id,
         candidate="lula",
@@ -160,7 +166,7 @@ def _retrieved(chunk_id: str, page: int, rerank: float | None) -> RetrievedChunk
         end_page=page,
         section_path="Saúde",
         chunk_type="text",
-        text="Vamos manter o Farmácia Popular com medicamentos gratuitos.",
+        text=text,
         token_count=30,
     )
     return RetrievedChunk(chunk=chunk, rerank_score=rerank)
@@ -178,12 +184,22 @@ def test_evaluate_query_reports_rank_and_best_rerank_score() -> None:
     )
 
     metrics = run_retrieval_eval.evaluate_query(
-        item, [_retrieved("c1", 12, 0.4), _retrieved("c2", 36, 0.7)]
+        item,
+        [
+            _retrieved("c1", 12, 0.4),
+            _retrieved(
+                "c2",
+                36,
+                0.7,
+                "Uma inovação do programa será incluir exames laboratoriais, de diagnóstico.",
+            ),
+        ],
     )
 
     assert metrics["mrr"] == 0.5
     assert metrics["recall@3"] == 1.0
     assert metrics["best_rerank_score"] == 0.7
+    assert metrics["page_mrr"] == 0.5
 
 
 def test_build_candidate_section_uses_reranker_scores_for_traps() -> None:
@@ -251,3 +267,80 @@ def test_build_gate_section_separates_answerable_and_traps() -> None:
     section = run_retrieval_eval.build_gate_section(gate_rows)
 
     assert section.startswith("Answerable queries: 2 | Trap queries: 1")
+
+
+def _config_row(tokens: int, mode: str, recall5: float, mrr: float, ndcg: float) -> dict:
+    return {"Tokens": tokens, "Mode": mode, "Recall@5": recall5, "MRR": mrr, "nDCG@10": ndcg}
+
+
+def test_select_best_configuration_breaks_saturated_recall_with_ranking_quality() -> None:
+    df = pd.DataFrame(
+        [
+            _config_row(500, "bm25", 1.0, 0.61, 0.70),
+            _config_row(500, "hybrid+rerank", 1.0, 0.80, 0.82),
+            _config_row(350, "hybrid+rerank", 1.0, 0.80, 0.86),
+        ]
+    )
+
+    best = run_retrieval_eval.select_best_configuration(df)
+
+    assert (best["Tokens"], best["Mode"]) == (350, "hybrid+rerank")
+
+
+def test_select_best_configuration_prefers_higher_recall_first() -> None:
+    df = pd.DataFrame(
+        [_config_row(500, "dense", 0.9, 0.9, 0.9), _config_row(500, "bm25", 0.95, 0.5, 0.5)]
+    )
+    assert run_retrieval_eval.select_best_configuration(df)["Mode"] == "bm25"
+
+
+def test_gate_section_reports_a_held_out_check() -> None:
+    gate_rows = [
+        {"id": f"ans-{i}", "candidate": "lula", "type": "answerable", "best_rerank_score": s}
+        for i, s in enumerate([0.9, 0.7, 0.5, 0.3])
+    ] + [
+        {"id": f"na-{i}", "candidate": "lula", "type": "not_addressed", "best_rerank_score": s}
+        for i, s in enumerate([0.05, 0.02, 0.01, 0.2])
+    ]
+
+    section = run_retrieval_eval.build_gate_section(gate_rows)
+
+    assert "Held-out check" in section
+    assert "held-out half" in section
+
+
+def test_gate_section_skips_the_held_out_check_for_tiny_classes() -> None:
+    gate_rows = [
+        {"id": "ans-1", "candidate": "lula", "type": "answerable", "best_rerank_score": 0.6},
+        {"id": "na-1", "candidate": "lula", "type": "not_addressed", "best_rerank_score": 0.01},
+    ]
+    assert "Skipped" in run_retrieval_eval.build_gate_section(gate_rows)
+
+
+def test_comparator_path_section_summarizes_per_candidate() -> None:
+    rows = [
+        {
+            "id": "ans-1",
+            "candidate": "lula",
+            "theme": "health",
+            "in_first_context": 1.0,
+            "in_both_contexts": 1.0,
+            "in_pool": 1.0,
+            "pool_mrr": 1.0,
+        },
+        {
+            "id": "ans-2",
+            "candidate": "lula",
+            "theme": "education",
+            "in_first_context": 0.0,
+            "in_both_contexts": 1.0,
+            "in_pool": 1.0,
+            "pool_mrr": 0.2,
+        },
+    ]
+
+    section = run_retrieval_eval.build_comparator_path_section(rows)
+
+    assert "Items: 2" in section
+    assert "in_first_context 0.500" in section
+    assert "lula" in section

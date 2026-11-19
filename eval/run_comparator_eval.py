@@ -141,6 +141,7 @@ def score(
                 flagged.append({**details[-1], "statement": statement, "failures": failures})
 
     cover = [d for d in details if d["expected"] == "covered"]
+    covered_as_expected = [d for d in cover if d["correct"]]
     abstain = [d for d in details if d["expected"] == "absent"]
     scored = [
         (d["best_rerank_score"], d["expected"])
@@ -154,6 +155,11 @@ def score(
         "must_cover_recall": sum(d["correct"] for d in cover) / len(cover) if cover else 1.0,
         "must_abstain_precision": (
             sum(d["correct"] for d in abstain) / len(abstain) if abstain else 1.0
+        ),
+        "must_cover_cites_evidence": (
+            sum(d["cites_evidence"] for d in covered_as_expected) / len(covered_as_expected)
+            if covered_as_expected
+            else 1.0
         ),
         "must_cover": len(cover),
         "must_abstain": len(abstain),
@@ -199,6 +205,10 @@ def render_report(metrics: dict[str, Any], run: dict[str, object]) -> str:
     lines += ["| Metric | Value | Target |", "|---|---|---|"]
     for name, target in TARGETS.items():
         lines.append(f"| {name} | {metrics[name]:.3f} | >= {target:.2f} |")
+    lines.append(
+        f"| must_cover_cites_evidence | {metrics['must_cover_cites_evidence']:.3f} | "
+        "advisory: covered cells citing the labelled evidence chunk |"
+    )
     lines.append(f"| statements_checked | {metrics['statements_checked']} | |")
     for name, count in sorted(metrics["check_failures"].items()):
         target = "review" if name in ADVISORY_CHECKS else "0"

@@ -1,3 +1,4 @@
+import random
 from collections.abc import Sequence
 from dataclasses import dataclass
 
@@ -44,3 +45,38 @@ def calibrate_gate(answerable_scores: Sequence[float], trap_scores: Sequence[flo
     candidates = [observed[0]] + [(a + b) / 2 for a, b in zip(observed, observed[1:], strict=False)]
     points = [evaluate_gate(answerable_scores, trap_scores, t) for t in candidates]
     return max(points, key=lambda p: (p.balanced_accuracy, -p.threshold))
+
+
+@dataclass(frozen=True)
+class HoldoutFold:
+    calibration: GatePoint
+    held_out: GatePoint
+
+
+def _halves(scores: Sequence[float], rng: random.Random) -> tuple[list[float], list[float]]:
+    shuffled = list(scores)
+    rng.shuffle(shuffled)
+    middle = (len(shuffled) + 1) // 2
+    return shuffled[:middle], shuffled[middle:]
+
+
+def calibrate_gate_holdout(
+    answerable_scores: Sequence[float], trap_scores: Sequence[float], seed: int = 42
+) -> list[HoldoutFold]:
+    """Two-fold held-out check of `calibrate_gate`.
+
+    Each class is split in two random halves; the threshold calibrated on one half is
+    scored on the other, in both directions. In-sample accuracy overstates how the
+    threshold generalizes to new questions, the held-out one does not.
+    """
+    if len(answerable_scores) < 2 or len(trap_scores) < 2:
+        raise ValueError("Held-out calibration needs at least two scores per class.")
+    rng = random.Random(seed)
+    answerable_a, answerable_b = _halves(answerable_scores, rng)
+    trap_a, trap_b = _halves(trap_scores, rng)
+    folds: list[HoldoutFold] = []
+    half_a, half_b = (answerable_a, trap_a), (answerable_b, trap_b)
+    for train, test in ((half_a, half_b), (half_b, half_a)):
+        chosen = calibrate_gate(*train)
+        folds.append(HoldoutFold(chosen, evaluate_gate(*test, chosen.threshold)))
+    return folds

@@ -131,3 +131,34 @@ def test_score_reports_recall_precision_and_per_candidate_counts() -> None:
     assert metrics["details"][1]["evidence_rank"] == 2
     assert metrics["check_failures"] == {}
     assert metrics["gate_calibration"]["threshold"] < 0.2
+
+
+def test_score_reports_the_share_of_covered_cells_citing_the_labelled_evidence() -> None:
+    rows = [
+        {
+            "theme": theme,
+            "candidate": "ronaldo-caiado",
+            "expected": "covered",
+            "evidence_chunk_ids": ["san"],
+        }
+        for theme in ("housing_sanitation", "taxes_fiscal")
+    ]
+    cells = {
+        ("housing_sanitation", "ronaldo-caiado"): {
+            "covered": True,
+            "status": "covered",
+            "sources": [{"chunk_id": "san"}],
+            "statements": [],
+        },
+        ("taxes_fiscal", "ronaldo-caiado"): {
+            "covered": True,
+            "status": "covered",
+            "sources": [{"chunk_id": "fiscal"}],
+            "statements": [],
+        },
+    }
+
+    metrics = score(rows, cells, {"ronaldo-caiado": CANDIDATE}, CHUNKS)
+
+    assert metrics["must_cover_recall"] == 1.0
+    assert metrics["must_cover_cites_evidence"] == 0.5
