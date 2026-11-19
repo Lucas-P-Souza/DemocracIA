@@ -105,8 +105,8 @@ single bounded question is discarded in favor of the original text.
 passing chunks with their IDs and must return JSON matching the `GeneratedAnswer` schema: either
 `no_base: true` or one to three statements, each with at least one citation made of a `chunk_id`
 and a `literal_excerpt` copied from that chunk. Generation is local through Ollama with
-temperature 0, a fixed seed and an 8,192-token context. The chat uses `qwen2.5:3b-instruct`; the
-offline comparator uses `qwen2.5:7b-instruct`. An output that fails schema validation is
+temperature 0, a fixed seed and an 8,192-token context. The chat and the offline comparator use
+`qwen2.5:7b-instruct`; `qwen2.5:3b-instruct` is evaluated as a faster alternative. An output that fails schema validation is
 requested once more.
 
 **Time budget.** Each `/api/chat` request has a 150-second budget. Once it is spent, no new LLM

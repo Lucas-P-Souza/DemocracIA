@@ -57,7 +57,7 @@ flowchart TD
 | Retrieval | Per candidate: `BAAI/bge-m3` in ChromaDB and BM25, top 15 each, Reciprocal Rank Fusion (k = 60) |
 | Reranking | `BAAI/bge-reranker-v2-m3` cross-encoder, top 4 chunks per candidate |
 | Relevance gate | Cross-encoder score >= 0.077, calibrated by balanced accuracy |
-| Generation | Ollama, `qwen2.5:3b-instruct` for the chat and `qwen2.5:7b-instruct` for the offline comparator; JSON schema output, temperature 0 |
+| Generation | Ollama, `qwen2.5:7b-instruct` (`qwen2.5:3b-instruct` evaluated as a faster alternative); JSON schema output, temperature 0 |
 | Verification | Exact normalized substring match on word boundaries, plus number, topic-drift, attribution and duplicate filters |
 | Interfaces | FastAPI backend with a React/TypeScript frontend, a Streamlit app and a Typer CLI |
 
@@ -104,8 +104,8 @@ local model and can be incomplete; the interface asks users to check the cited s
 
 ```bash
 uv sync
-ollama pull qwen2.5:3b-instruct   # chat
-ollama pull qwen2.5:7b-instruct   # offline comparator
+ollama pull qwen2.5:7b-instruct   # chat and offline comparator
+ollama pull qwen2.5:3b-instruct   # optional, faster and less accurate
 ```
 
 The plans are not versioned. Download each candidate's plan from
