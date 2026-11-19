@@ -10,7 +10,7 @@ class Settings(BaseSettings):
     embed_model: str = "BAAI/bge-m3"
     rerank_model: str = "BAAI/bge-reranker-v2-m3"
     llm_provider: str = "ollama"
-    llm_model: str = "qwen2.5:3b-instruct"
+    llm_model: str = "qwen2.5:7b-instruct"
     comparator_model: str = "qwen2.5:7b-instruct"
     ollama_num_ctx: int = 8192
     ollama_timeout_seconds: float = 60.0
