@@ -85,31 +85,30 @@ def comparisons_dir() -> Path:
     return PROJECT_ROOT / "data" / "comparisons"
 
 
-def load_comparison(
-    theme_id: str, expected_fingerprint: str | None = None
+def read_served_comparison(
+    path: Path, expected_fingerprint: str | None = None
 ) -> dict[str, Any] | None:
-    """Load a theme's comparison file, or None when it is missing, unreadable or partial.
+    """Read a comparison file as the API serves it: None when missing, unreadable or partial.
 
     With `expected_fingerprint`, a file built on another index raises `StaleComparisonError`
     instead of serving cells that cite chunks the index no longer holds.
     """
-    comp_file = comparisons_dir() / f"{theme_id}.json"
-    if not comp_file.exists():
-        return None
-    try:
-        with open(comp_file, encoding="utf-8") as f:
-            data = json.load(f)
-    except (OSError, json.JSONDecodeError) as exc:
-        logger.warning("Failed to load comparison file %s: %s", comp_file, exc)
-        return None
-    if not isinstance(data, dict) or data.get("partial"):
+    data = _read_payload(path)
+    if data is None or data.get("partial"):
         return None
     if expected_fingerprint is not None and data.get("index_fingerprint") != expected_fingerprint:
         raise StaleComparisonError(
-            f"Comparison '{theme_id}' was built on index {data.get('index_fingerprint')}, "
+            f"Comparison '{path.stem}' was built on index {data.get('index_fingerprint')}, "
             f"but the current index is {expected_fingerprint}; rebuild the comparisons."
         )
     return data
+
+
+def load_comparison(
+    theme_id: str, expected_fingerprint: str | None = None
+) -> dict[str, Any] | None:
+    """Load a theme's served comparison, or None when it is missing, unreadable or partial."""
+    return read_served_comparison(comparisons_dir() / f"{theme_id}.json", expected_fingerprint)
 
 
 def load_comparator_themes() -> list[dict[str, Any]]:
@@ -197,14 +196,36 @@ def _build_key(
     return hashlib.sha1(encoded).hexdigest()[:12]
 
 
-def _is_current(path: Path, fingerprint: str, build_key: str, slugs: Collection[str]) -> bool:
+def _partial_path(path: Path) -> Path:
+    return path.with_suffix(".partial.json")
+
+
+def _current_payload(path: Path, fingerprint: str, build_key: str) -> dict[str, Any] | None:
     data = _read_payload(path)
-    return bool(
-        data
-        and data.get("index_fingerprint") == fingerprint
-        and data.get("build_key") == build_key
-        and set(slugs) <= set(data.get("candidates", {}))
-    )
+    if data and data.get("index_fingerprint") == fingerprint and data.get("build_key") == build_key:
+        return data
+    return None
+
+
+def _current_cells(path: Path, fingerprint: str, build_key: str) -> dict[str, Any]:
+    """Cells already built for this build key in the theme file and its partial sibling."""
+    payloads = [
+        payload
+        for payload in (
+            _current_payload(_partial_path(path), fingerprint, build_key),
+            _current_payload(path, fingerprint, build_key),
+        )
+        if payload
+    ]
+    payloads.sort(key=lambda payload: payload.get("generated_at", ""))
+    merged: dict[str, Any] = {}
+    for payload in payloads:
+        merged.update(payload.get("candidates", {}))
+    return merged
+
+
+def _is_current(path: Path, fingerprint: str, build_key: str, slugs: Collection[str]) -> bool:
+    return set(slugs) <= set(_current_cells(path, fingerprint, build_key))
 
 
 def _read_payload(path: Path) -> dict[str, Any] | None:
@@ -225,6 +246,7 @@ def _write_atomically(path: Path, payload: dict[str, Any]) -> None:
             f.write(json.dumps(payload, ensure_ascii=False, indent=2) + "\n")
             f.flush()
             os.fsync(f.fileno())
+        os.chmod(tmp_name, 0o644)
         os.replace(tmp_name, path)
     except BaseException:
         Path(tmp_name).unlink(missing_ok=True)
@@ -314,8 +336,9 @@ def build_comparisons(
     Uncovered cells record why (`status`) and what was tried (`diagnostics`). `cells`
     restricts the build to some candidates per theme; files built on another index or with
     other settings are rebuilt. A restricted build merges its cells into the theme's
-    current file when there is one; it never replaces a complete file with a partial one,
-    and a theme file it writes from scratch is flagged `partial` and not served.
+    current file when there is one; it never replaces a complete file with a partial one.
+    Cells built next to a stale complete file accumulate in `{theme}.partial.json`, which is
+    flagged `partial`, never served, and removed once a build writes the theme file.
     """
     target_dir = output_dir or comparisons_dir()
     target_dir.mkdir(parents=True, exist_ok=True)
@@ -354,7 +377,12 @@ def build_comparisons(
         slugs = [c["slug"] for c in candidates]
         if not force and _is_current(target_dir / f"{tid}.json", fingerprint, build_key, slugs):
             logger.info("Comparison for '%s' is up to date; skipping.", tid)
-            generated_files[tid] = target_dir / f"{tid}.json"
+            main_path = target_dir / f"{tid}.json"
+            generated_files[tid] = (
+                main_path
+                if _current_payload(main_path, fingerprint, build_key)
+                else _partial_path(main_path)
+            )
             continue
         pending.append((theme, candidates, build_key))
 
@@ -392,17 +420,18 @@ def build_comparisons(
                 theme_cells[cand["slug"]] = _build_cell(cand, pool, extraction)
             target_path = target_dir / f"{tid}.json"
             existing = _read_payload(target_path)
-            reusable = (
-                existing is not None
-                and existing.get("index_fingerprint") == fingerprint
-                and existing.get("build_key") == build_key
-            )
-            kept_cells = existing.get("candidates", {}) if existing and reusable else {}
+            kept_cells = _current_cells(target_path, fingerprint, build_key)
             merged = {**kept_cells, **theme_cells}
             ordered = {c["slug"]: merged[c["slug"]] for c in all_candidates if c["slug"] in merged}
             partial = len(ordered) < len(all_candidates)
-            if partial and existing is not None and not reusable and not existing.get("partial"):
-                target_path = target_dir / f"{tid}.partial.json"
+            keeps_stale_complete_file = (
+                partial
+                and existing is not None
+                and not existing.get("partial")
+                and not _current_payload(target_path, fingerprint, build_key)
+            )
+            if keeps_stale_complete_file:
+                target_path = _partial_path(target_path)
             payload = {
                 "theme": tid,
                 "theme_name": theme.get("name", tid),
@@ -418,6 +447,8 @@ def build_comparisons(
             if partial:
                 payload["partial"] = True
             _write_atomically(target_path, payload)
+            if target_path.name == f"{tid}.json":
+                _partial_path(target_path).unlink(missing_ok=True)
             covered = sum(cell["covered"] for cell in theme_cells.values())
             logger.info(
                 "Comparison '%s': %d/%d candidates covered.", tid, covered, len(theme_cells)

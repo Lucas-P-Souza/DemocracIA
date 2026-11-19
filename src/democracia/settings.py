@@ -1,7 +1,9 @@
+import json
 from pathlib import Path
-from typing import Literal
+from typing import Annotated, Any, Literal
 
-from pydantic_settings import BaseSettings, SettingsConfigDict
+from pydantic import field_validator
+from pydantic_settings import BaseSettings, NoDecode, SettingsConfigDict
 
 PROJECT_ROOT = Path(__file__).parent.parent.parent
 
@@ -33,15 +35,30 @@ class Settings(BaseSettings):
     comparator_topic_drift_threshold: float = 0.40
     seed: int = 42
 
-    api_cors_origins: list[str] = ["http://localhost:3000", "http://127.0.0.1:3000"]
+    api_cors_origins: Annotated[list[str], NoDecode] = [
+        "http://localhost:3000",
+        "http://127.0.0.1:3000",
+    ]
     # Zero disables limiting. Applied per client address to the endpoints that cost LLM calls
     # or reveal game answers.
     api_rate_limit_requests: int = 30
     api_rate_limit_window_seconds: float = 60.0
+    # Only enable behind a reverse proxy that appends the peer address to X-Forwarded-For;
+    # otherwise any client could pick its own bucket by sending the header.
+    api_trust_forwarded_for: bool = False
 
     device_policy: Literal["sequential", "cpu_retrieval"] = "sequential"
     llm_provider_by_component: dict[str, str] = {}
     gemini_model: str = "gemini-1.5-flash"
+
+    @field_validator("api_cors_origins", mode="before")
+    @classmethod
+    def _split_cors_origins(cls, value: Any) -> Any:
+        if isinstance(value, str) and not value.lstrip().startswith("["):
+            return [origin.strip() for origin in value.split(",") if origin.strip()]
+        if isinstance(value, str):
+            return json.loads(value)
+        return value
 
     model_config = SettingsConfigDict(
         env_file=PROJECT_ROOT / ".env", env_file_encoding="utf-8", extra="ignore"

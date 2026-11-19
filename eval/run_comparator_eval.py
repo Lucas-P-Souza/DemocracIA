@@ -12,7 +12,13 @@ from typing import Any
 
 from run_metadata import format_run_metadata
 
-from democracia.comparator.build import build_comparisons, load_candidates
+from democracia.comparator.build import (
+    StaleComparisonError,
+    build_comparisons,
+    index_fingerprint_if_present,
+    load_candidates,
+    read_served_comparison,
+)
 from democracia.generation.verify import (
     filter_unsupported_numbers,
     filter_unsupported_statements,
@@ -184,14 +190,30 @@ def score(
 def check_all_statements(
     comparisons_dir: Path, candidates: dict[str, dict[str, Any]], chunks: dict[str, Chunk]
 ) -> dict[str, Any]:
-    """Faithfulness checks over every stored statement of every comparison file."""
+    """Faithfulness checks over the statements of every comparison file the API would serve.
+
+    Partial files and files built on another index are ignored; statements citing chunks the
+    index no longer holds are counted in `skipped` instead of checked.
+    """
+    fingerprint = index_fingerprint_if_present()
     failures: Counter[str] = Counter()
     flagged: list[dict[str, Any]] = []
     checked = 0
+    skipped = 0
     for path in sorted(comparisons_dir.glob("*.json")):
-        data = json.loads(path.read_text(encoding="utf-8"))
+        try:
+            data = read_served_comparison(path, fingerprint)
+        except StaleComparisonError:
+            logger.warning("Skipping %s: built on another index.", path.name)
+            continue
+        if data is None:
+            continue
         for slug, cell in data.get("candidates", {}).items():
             for statement in cell.get("statements", []):
+                cited = [c["chunk_id"] for c in statement.get("citations", [])]
+                if slug not in candidates or any(chunk_id not in chunks for chunk_id in cited):
+                    skipped += 1
+                    continue
                 checked += 1
                 found = check_statement(statement, candidates[slug], chunks)
                 failures.update(found)
@@ -200,7 +222,12 @@ def check_all_statements(
                         {"theme": path.stem, "candidate": slug, "statement": statement["text"]}
                         | {"failures": found}
                     )
-    return {"statements_checked": checked, "check_failures": dict(failures), "flagged": flagged}
+    return {
+        "statements_checked": checked,
+        "statements_skipped": skipped,
+        "check_failures": dict(failures),
+        "flagged": flagged,
+    }
 
 
 def render_report(metrics: dict[str, Any], run: dict[str, object]) -> str:
@@ -318,7 +345,8 @@ def main() -> None:
     if all_checks is not None:
         metrics["all_statements"] = all_checks
         report += (
-            f"\n## All statements\n\nChecked {all_checks['statements_checked']}; failures: "
+            f"\n## All statements\n\nChecked {all_checks['statements_checked']}, "
+            f"skipped {all_checks['statements_skipped']}; failures: "
             f"{all_checks['check_failures'] or 'none'}.\n"
         )
         for item in all_checks["flagged"]:

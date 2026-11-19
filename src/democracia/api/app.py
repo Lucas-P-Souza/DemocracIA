@@ -18,7 +18,6 @@ from pydantic import BaseModel, Field, StringConstraints
 from democracia.candidates import load_candidates
 from democracia.comparator.build import (
     StaleComparisonError,
-    comparisons_dir,
     index_fingerprint_if_present,
     load_comparator_themes,
     load_comparison,
@@ -69,10 +68,18 @@ class SlidingWindowRateLimiter:
     def __init__(self) -> None:
         self._hits: defaultdict[str, deque[float]] = defaultdict(deque)
         self._lock = threading.Lock()
+        self._last_sweep = time.monotonic()
+
+    @property
+    def tracked_clients(self) -> int:
+        with self._lock:
+            return len(self._hits)
 
     def allow(self, client_id: str, limit: int, window_seconds: float) -> bool:
         now = time.monotonic()
         with self._lock:
+            if now - self._last_sweep >= window_seconds:
+                self._evict_idle(now, window_seconds)
             hits = self._hits[client_id]
             while hits and now - hits[0] >= window_seconds:
                 hits.popleft()
@@ -80,6 +87,12 @@ class SlidingWindowRateLimiter:
                 return False
             hits.append(now)
             return True
+
+    def _evict_idle(self, now: float, window_seconds: float) -> None:
+        idle = [key for key, hits in self._hits.items() if now - hits[-1] >= window_seconds]
+        for key in idle:
+            del self._hits[key]
+        self._last_sweep = now
 
     def reset(self) -> None:
         with self._lock:
@@ -89,11 +102,21 @@ class SlidingWindowRateLimiter:
 rate_limiter = SlidingWindowRateLimiter()
 
 
+def _client_id(request: Request) -> str:
+    if settings.api_trust_forwarded_for:
+        forwarded = request.headers.get("x-forwarded-for", "")
+        # The rightmost entry is the one appended by our own proxy; earlier ones are
+        # client-supplied.
+        if address := forwarded.rsplit(",", 1)[-1].strip():
+            return address
+    return request.client.host if request.client else "unknown"
+
+
 def enforce_rate_limit(request: Request) -> None:
     limit = settings.api_rate_limit_requests
     if limit <= 0:
         return
-    client_id = request.client.host if request.client else "unknown"
+    client_id = _client_id(request)
     if not rate_limiter.allow(client_id, limit, settings.api_rate_limit_window_seconds):
         raise HTTPException(
             status_code=429,
@@ -276,14 +299,17 @@ def _count_game_questions() -> int:
 
 @app.get("/api/stats", response_model=StatsResponse)
 def get_stats() -> StatsResponse:
-    output_dir = comparisons_dir()
-    themes_with_data = [
-        t for t in load_comparator_themes() if (output_dir / f"{t['id']}.json").exists()
-    ]
+    fingerprint = index_fingerprint_if_present()
+    served = 0
+    for theme in load_comparator_themes():
+        try:
+            served += load_comparison(theme["id"], expected_fingerprint=fingerprint) is not None
+        except StaleComparisonError:
+            continue
     return StatsResponse(
         candidates=len(load_candidates()),
         indexed_chunks=count_indexed_chunks(index_chunks_file()),
-        comparison_themes=len(themes_with_data),
+        comparison_themes=served,
         game_questions=_count_game_questions(),
         chat_model=settings.llm_model,
         comparator_model=settings.comparator_model,

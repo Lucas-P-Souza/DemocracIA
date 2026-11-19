@@ -217,6 +217,24 @@ def test_stats_counts_data_on_disk(
     assert data["embed_model"] == api_module.settings.embed_model
 
 
+def test_stats_counts_only_comparisons_that_are_served(
+    client: TestClient, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    themes = [t["id"] for t in client.get("/api/comparisons/themes").json()]
+    assert len(themes) >= 3
+
+    def fake_load(theme_id: str, expected_fingerprint: str | None = None) -> dict[str, Any] | None:
+        if theme_id == themes[0]:
+            return {"candidates": {}}
+        if theme_id == themes[1]:
+            raise api_module.StaleComparisonError(theme_id)
+        return None
+
+    monkeypatch.setattr(api_module, "load_comparison", fake_load)
+
+    assert client.get("/api/stats").json()["comparison_themes"] == 1
+
+
 def test_stats_reports_zero_chunks_without_index(
     client: TestClient, monkeypatch: pytest.MonkeyPatch, tmp_path: Path
 ) -> None:
@@ -495,6 +513,40 @@ def test_rate_limit_window_expires() -> None:
     assert limiter.allow("10.0.0.2", 1, 0.05)
     time.sleep(0.06)
     assert limiter.allow("10.0.0.1", 1, 0.05)
+
+
+def test_rate_limiter_evicts_idle_clients() -> None:
+    limiter = api_module.SlidingWindowRateLimiter()
+    for i in range(5):
+        assert limiter.allow(f"10.0.0.{i}", 1, 0.05)
+    assert limiter.tracked_clients == 5
+    time.sleep(0.06)
+    assert limiter.allow("10.0.1.1", 1, 0.05)
+    assert limiter.tracked_clients == 1
+
+
+def _rate_limited_request(client: TestClient, forwarded_for: str) -> int:
+    return client.get(
+        "/api/comparisons/health", headers={"X-Forwarded-For": forwarded_for}
+    ).status_code
+
+
+def test_forwarded_for_is_ignored_by_default(
+    client: TestClient, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.setattr(api_module.settings, "api_rate_limit_requests", 1)
+    _rate_limited_request(client, "203.0.113.7")
+    assert _rate_limited_request(client, "198.51.100.9") == 429
+
+
+def test_forwarded_for_separates_clients_when_trusted(
+    client: TestClient, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.setattr(api_module.settings, "api_rate_limit_requests", 1)
+    monkeypatch.setattr(api_module.settings, "api_trust_forwarded_for", True)
+    _rate_limited_request(client, "10.1.1.1, 203.0.113.7")
+    assert _rate_limited_request(client, "10.1.1.1, 198.51.100.9") != 429
+    assert _rate_limited_request(client, "10.1.1.1, 203.0.113.7") == 429
 
 
 def test_cors_allows_only_configured_origins(client: TestClient) -> None:

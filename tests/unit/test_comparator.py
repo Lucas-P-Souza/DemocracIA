@@ -41,6 +41,13 @@ CANDIDATES = [
         "aliases": ["Zema"],
     },
 ]
+THIRD_CANDIDATE = {
+    "slug": "ciro-gomes",
+    "name": "Ciro Ferreira Gomes",
+    "ballot_name": "Ciro Gomes",
+    "party_acronym": "PDT",
+    "aliases": ["Ciro"],
+}
 UBS_TEXT = "Construiremos vinte novas Unidades Básicas de Saúde integradas na região."
 VACCINE_TEXT = "Ampliaremos a oferta de vacina contra a dengue em todas as unidades do SUS."
 
@@ -463,6 +470,66 @@ def test_restricted_build_never_replaces_a_stale_full_file(
     assert path.read_text(encoding="utf-8") == original
     assert files["health"].name == "health.partial.json"
     assert json.loads(files["health"].read_text(encoding="utf-8"))["partial"] is True
+
+
+def _make_index_stale() -> None:
+    chunks_file = settings.index_dir / "chunks.jsonl"
+    chunks_file.write_text(
+        chunks_file.read_text(encoding="utf-8") + json.dumps({"chunk_id": "new_chunk"}) + "\n",
+        encoding="utf-8",
+    )
+
+
+@pytest.fixture
+def three_candidates(comparator_env: _SearchSpy):
+    with patch(
+        "democracia.comparator.build.load_candidates",
+        return_value=[*CANDIDATES, THIRD_CANDIDATE],
+    ):
+        yield comparator_env
+
+
+def test_successive_restricted_builds_accumulate_in_the_partial_file(
+    three_candidates: _SearchSpy,
+) -> None:
+    _full_build(three_candidates)
+    _make_index_stale()
+
+    _build(FakeLLMClient(responses=[_lula_answer()]), cells={"health": ["lula"]})
+    files = _build(FakeLLMClient(responses=[NO_BASE]), cells={"health": ["zema"]})
+
+    assert files["health"].name == "health.partial.json"
+    assert set(_cells(files)) == {"lula", "zema"}
+
+
+def test_restricted_build_skips_cells_already_in_the_partial_file(
+    three_candidates: _SearchSpy,
+) -> None:
+    _full_build(three_candidates)
+    _make_index_stale()
+    _build(FakeLLMClient(responses=[_lula_answer()]), cells={"health": ["lula"]})
+    three_candidates.calls.clear()
+
+    files = _build(FakeLLMClient(responses=[]), cells={"health": ["lula"]})
+
+    assert three_candidates.calls == []
+    assert files["health"].name == "health.partial.json"
+
+
+def test_full_build_removes_the_partial_sibling(three_candidates: _SearchSpy) -> None:
+    _full_build(three_candidates)
+    _make_index_stale()
+    _build(FakeLLMClient(responses=[_lula_answer()]), cells={"health": ["lula"]})
+
+    files = _build(FakeLLMClient(responses=[_lula_answer(), NO_BASE, NO_BASE]))
+
+    assert files["health"].name == "health.json"
+    assert not files["health"].with_name("health.partial.json").exists()
+
+
+def test_comparison_files_are_world_readable(comparator_env: _SearchSpy) -> None:
+    path = _full_build(comparator_env)
+    assert path.stat().st_mode & 0o777 == 0o644
 
 
 def test_partial_file_is_not_served_as_a_comparison(

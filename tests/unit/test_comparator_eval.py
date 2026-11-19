@@ -1,9 +1,11 @@
 from __future__ import annotations
 
+import json
+from pathlib import Path
 from typing import Any
 
 import pytest
-from run_comparator_eval import check_statement, score
+from run_comparator_eval import check_all_statements, check_statement, score
 
 from democracia.schemas import Chunk
 
@@ -166,3 +168,40 @@ def test_score_reports_the_share_of_covered_cells_citing_the_labelled_evidence()
 
     assert metrics["must_cover_recall"] == 1.0
     assert metrics["must_cover_cites_evidence"] == 0.5
+
+
+def _write(path: Path, payload: dict[str, Any]) -> None:
+    path.write_text(json.dumps(payload), encoding="utf-8")
+
+
+def _cell(*statements: dict[str, Any]) -> dict[str, Any]:
+    return {"candidates": {"ronaldo-caiado": {"statements": list(statements)}}}
+
+
+def test_check_all_statements_reads_only_served_files(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.setattr("run_comparator_eval.index_fingerprint_if_present", lambda: "current")
+    good = _statement(
+        "Ronaldo Caiado propõe universalizar o saneamento básico até 2033.",
+        "Universalização do saneamento básico até 2033",
+    )
+    unfaithful = _statement("Ronaldo Caiado propõe zerar a dívida pública.", "saneamento básico")
+    missing_chunk = {
+        "text": "Ronaldo Caiado propõe ampliar a rede.",
+        "citations": [{"chunk_id": "gone", "literal_excerpt": "ampliar a rede"}],
+    }
+    _write(
+        tmp_path / "sanitation.json", {"index_fingerprint": "current", **_cell(good, missing_chunk)}
+    )
+    _write(tmp_path / "health.json", {"index_fingerprint": "old", **_cell(unfaithful)})
+    _write(
+        tmp_path / "economy.partial.json",
+        {"index_fingerprint": "current", "partial": True, **_cell(unfaithful)},
+    )
+
+    result = check_all_statements(tmp_path, {CANDIDATE["slug"]: CANDIDATE}, CHUNKS)
+
+    assert result["statements_checked"] == 1
+    assert result["statements_skipped"] == 1
+    assert result["flagged"] == []

@@ -204,6 +204,17 @@ def test_save_all_chunks_to_disk_replaces_file_atomically(tmp_path, monkeypatch)
     assert [p.name for p in (tmp_path / "index").iterdir()] == ["chunks.jsonl"]
 
 
+def test_save_all_chunks_to_disk_writes_a_world_readable_file(tmp_path, monkeypatch) -> None:
+    from democracia.indexing import pipeline
+
+    monkeypatch.setattr(
+        "democracia.settings.Settings.index_dir", property(lambda self: tmp_path / "index")
+    )
+    pipeline.save_all_chunks_to_disk({"a": {"chunk_id": "a", "candidate": "lula"}})
+
+    assert (tmp_path / "index" / "chunks.jsonl").stat().st_mode & 0o777 == 0o644
+
+
 def test_save_all_chunks_to_disk_keeps_previous_file_when_write_fails(
     tmp_path, monkeypatch
 ) -> None:
