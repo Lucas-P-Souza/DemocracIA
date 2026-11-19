@@ -73,13 +73,24 @@ _NUMBER_WORDS = {
 
 
 def _extends_word(text: str, idx: int, step: int) -> bool:
-    """True if the character at idx continues a word, including hyphenated prefixes ("não-")."""
+    """True if the character at idx continues the token that ends at idx - step.
+
+    Hyphenated prefixes ("não-") continue a word, and a group or decimal separator between
+    digits continues a number ("1.500.000", "3,5"), so neither can be cut.
+    """
     if not 0 <= idx < len(text):
         return False
-    if text[idx].isalnum():
+    char = text[idx]
+    if char.isalnum():
         return True
-    beyond = idx + step
-    return text[idx] == "-" and 0 <= beyond < len(text) and text[beyond].isalnum()
+    beyond, inner = idx + step, idx - step
+    if not 0 <= beyond < len(text) or not text[beyond].isalnum():
+        return False
+    if char == "-":
+        return True
+    return (
+        char in ".," and text[beyond].isdigit() and 0 <= inner < len(text) and text[inner].isdigit()
+    )
 
 
 class _LiteralIndex:
