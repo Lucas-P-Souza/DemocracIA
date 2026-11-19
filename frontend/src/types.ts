@@ -115,6 +115,7 @@ export interface ComparisonData {
   model: string;
   prompt_version: string;
   candidates: Record<string, CandidateComparison>;
+  missing_candidates?: string[];
 }
 
 export interface GameRoundQuestion {

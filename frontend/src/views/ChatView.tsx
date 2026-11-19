@@ -57,6 +57,7 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
   const [expandedSources, setExpandedSources] = useState<Record<string, boolean>>({});
 
   const messagesEndRef = useRef<HTMLDivElement>(null);
+  const inputRef = useRef<HTMLInputElement>(null);
   const candidatesBySlug = new Map(candidates.map((c) => [c.slug, c]));
   const noneSelected = selectedSlugs.length === 0;
 
@@ -67,6 +68,10 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
   useEffect(() => {
     messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
   }, [messages, loading]);
+
+  useEffect(() => {
+    if (!loading) inputRef.current?.focus();
+  }, [loading]);
 
   const toggleCandidate = (slug: string) => {
     setSelectedSlugs((prev) =>
@@ -133,7 +138,7 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
       <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-3 mb-4 shadow-sm">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-2">
-            <Filter className="w-4 h-4 text-emerald-600" />
+            <Filter className="w-4 h-4 text-emerald-700 dark:text-emerald-400" />
             <span className="text-xs font-semibold text-slate-700 dark:text-slate-300">
               Filtro de Candidatos ({selectedSlugs.length}/{candidates.length} selecionados)
             </span>
@@ -153,8 +158,9 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
             </button>
             <button
               onClick={() => setShowFilter(!showFilter)}
+              aria-expanded={showFilter || noneSelected}
               aria-label={showFilter ? "Ocultar filtro de candidatos" : "Mostrar filtro de candidatos"}
-              className="text-xs p-1 text-slate-500 hover:text-slate-700 dark:hover:text-slate-300"
+              className="text-xs p-1 text-slate-600 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-300"
             >
               {showFilter ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
             </button>
@@ -169,10 +175,11 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
                 <button
                   key={c.slug}
                   onClick={() => toggleCandidate(c.slug)}
+                  aria-pressed={isSelected}
                   title={c.status_note || undefined}
                   className={`text-xs px-2.5 py-1 rounded-full flex items-center gap-1.5 transition-all ${
                     isSelected
-                      ? "bg-emerald-600 text-white font-medium shadow-xs"
+                      ? "bg-emerald-700 text-white font-medium shadow-xs"
                       : "bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:bg-slate-200"
                   }`}
                 >
@@ -187,10 +194,15 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
         )}
       </div>
 
-      <div className="flex-1 overflow-y-auto space-y-4 pr-1">
+      <div
+        role="log"
+        aria-live="polite"
+        aria-label="Conversa"
+        className="flex-1 overflow-y-auto space-y-4 pr-1"
+      >
         {messages.length === 0 ? (
           <div className="text-center py-12 px-4">
-            <div className="w-14 h-14 mx-auto rounded-2xl bg-emerald-100 dark:bg-emerald-950 flex items-center justify-center text-emerald-600 dark:text-emerald-400 mb-4 shadow-sm">
+            <div className="w-14 h-14 mx-auto rounded-2xl bg-emerald-100 dark:bg-emerald-950 flex items-center justify-center text-emerald-700 dark:text-emerald-400 mb-4 shadow-sm">
               <Bot className="w-8 h-8" />
             </div>
             <h2 className="text-xl font-bold text-slate-900 dark:text-white mb-2">
@@ -201,7 +213,7 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
             </p>
 
             <div className="text-left max-w-xl mx-auto">
-              <p className="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-3 flex items-center gap-1.5">
+              <p className="text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-3 flex items-center gap-1.5">
                 <Sparkles className="w-3.5 h-3.5 text-amber-500" /> Exemplos de perguntas:
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
@@ -227,7 +239,7 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
               className={`flex gap-3 ${msg.role === "user" ? "justify-end" : "justify-start"}`}
             >
               {msg.role === "assistant" && (
-                <div className="w-8 h-8 rounded-lg bg-emerald-600 text-white flex items-center justify-center shrink-0 mt-1 shadow-xs">
+                <div className="w-8 h-8 rounded-lg bg-emerald-700 text-white flex items-center justify-center shrink-0 mt-1 shadow-xs">
                   <Bot className="w-5 h-5" />
                 </div>
               )}
@@ -235,7 +247,7 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
               <div
                 className={`max-w-[85%] rounded-2xl px-4 py-3 text-sm leading-relaxed ${
                   msg.role === "user"
-                    ? "bg-slate-900 text-white dark:bg-emerald-600"
+                    ? "bg-slate-900 text-white dark:bg-emerald-700"
                     : "bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-800 dark:text-slate-200 shadow-xs"
                 }`}
               >
@@ -252,7 +264,7 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
                 ) : (
                   <div>
                     {msg.rewritten_question && (
-                      <div className="mb-3 p-2.5 bg-slate-50 dark:bg-slate-800/60 rounded-lg border border-slate-100 dark:border-slate-800 text-xs text-slate-500 dark:text-slate-400">
+                      <div className="mb-3 p-2.5 bg-slate-50 dark:bg-slate-800/60 rounded-lg border border-slate-100 dark:border-slate-800 text-xs text-slate-600 dark:text-slate-400">
                         <span className="font-semibold text-slate-700 dark:text-slate-300">Consulta contextualizada: </span>
                         {msg.rewritten_question}
                       </div>
@@ -278,7 +290,7 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
                     )}
 
                     {!!msg.discarded_statements_count && (
-                      <p className="mt-3 text-[11px] text-slate-500 dark:text-slate-400">
+                      <p className="mt-3 text-[11px] text-slate-600 dark:text-slate-400">
                         {describeDiscards(msg.discarded_statements_count, msg.discard_reasons)}
                       </p>
                     )}
@@ -287,6 +299,7 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
                       <div className="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800">
                         <button
                           onClick={() => toggleSources(msg.id)}
+                          aria-expanded={!!expandedSources[msg.id]}
                           className="flex items-center justify-between w-full text-xs font-semibold text-emerald-700 dark:text-emerald-400 hover:text-emerald-800 transition-colors"
                         >
                           <span className="flex items-center gap-1.5">
@@ -313,9 +326,9 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
                                       </span>
                                       <StatusTag note={candObj?.status_note} />
                                     </span>
-                                    <span className="text-[11px] text-slate-500 shrink-0">Pág. {src.page}</span>
+                                    <span className="text-[11px] text-slate-600 dark:text-slate-400 shrink-0">Pág. {src.page}</span>
                                   </div>
-                                  <p className="text-[11px] text-slate-500 dark:text-slate-400 mb-1.5 italic">
+                                  <p className="text-[11px] text-slate-600 dark:text-slate-400 mb-1.5 italic">
                                     Seção: {src.section || "Diretrizes Gerais"}
                                   </p>
                                   <blockquote className="border-l-2 border-emerald-500 pl-2 text-slate-700 dark:text-slate-300 text-xs italic bg-white/50 dark:bg-slate-900/50 py-1">
@@ -342,8 +355,8 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
         )}
 
         {loading && (
-          <div className="flex gap-3 items-center text-slate-500 text-xs py-2">
-            <div className="w-8 h-8 rounded-lg bg-emerald-600 text-white flex items-center justify-center shrink-0 animate-pulse">
+          <div role="status" className="flex gap-3 items-center text-slate-600 dark:text-slate-400 text-xs py-2">
+            <div className="w-8 h-8 rounded-lg bg-emerald-700 text-white flex items-center justify-center shrink-0 animate-pulse">
               <Bot className="w-5 h-5" />
             </div>
             <div className="flex items-center gap-2">
@@ -364,20 +377,25 @@ export const ChatView: React.FC<ChatViewProps> = ({ candidates }) => {
       )}
 
       <div className="mt-3 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-2 shadow-sm flex items-center gap-2">
+        <label htmlFor="chat-input" className="sr-only">
+          Pergunta sobre os planos de governo
+        </label>
         <input
+          id="chat-input"
+          ref={inputRef}
           type="text"
           value={inputQuery}
           maxLength={1000}
           onChange={(e) => setInputQuery(e.target.value)}
           onKeyDown={(e) => e.key === "Enter" && !e.shiftKey && handleSend()}
           placeholder="Digite sua dúvida sobre os planos de governo (ex: propostas de saúde)..."
-          className="flex-1 bg-transparent border-0 px-3 py-2 text-sm focus:outline-none dark:text-white placeholder:text-slate-400"
+          className="flex-1 bg-transparent border-0 px-3 py-2 text-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 rounded-lg dark:text-white placeholder:text-slate-500"
           disabled={loading}
         />
         <button
           onClick={() => handleSend()}
           disabled={loading || noneSelected || !inputQuery.trim()}
-          className="px-4 py-2 bg-emerald-600 hover:bg-emerald-700 disabled:opacity-40 text-white text-sm font-medium rounded-xl transition-all flex items-center gap-1.5 shadow-sm"
+          className="px-4 py-2 bg-emerald-700 hover:bg-emerald-800 disabled:opacity-40 text-white text-sm font-medium rounded-xl transition-all flex items-center gap-1.5 shadow-sm"
         >
           <span>Enviar</span>
           <Send className="w-4 h-4" />
@@ -432,11 +450,11 @@ const StatementsByCandidate: React.FC<StatementsByCandidateProps> = ({ statement
             <ul className="space-y-2">
               {stmts.map((stmt, sIdx) => (
                 <li key={sIdx} className="flex items-start gap-2 text-xs text-slate-700 dark:text-slate-200">
-                  <span className="text-emerald-600 font-bold">•</span>
+                  <span className="text-emerald-700 dark:text-emerald-400 font-bold">•</span>
                   <div>
                     <span>{stmt.text}</span>
                     {stmt.citations.length > 0 && (
-                      <span className="ml-1.5 text-[10px] text-emerald-600 dark:text-emerald-400 font-semibold bg-emerald-50 dark:bg-emerald-950/50 px-1.5 py-0.5 rounded border border-emerald-200 dark:border-emerald-800">
+                      <span className="ml-1.5 text-[10px] text-emerald-700 dark:text-emerald-400 font-semibold bg-emerald-50 dark:bg-emerald-950/50 px-1.5 py-0.5 rounded border border-emerald-200 dark:border-emerald-800">
                         {stmt.citations.map((c) => `[${c.source_index}]`).join("")}
                       </span>
                     )}

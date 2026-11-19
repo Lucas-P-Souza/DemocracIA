@@ -11,9 +11,15 @@ import { sortByBallotName } from "./candidates";
 
 export const App: React.FC = () => {
   const [activeTab, setActiveTab] = useState<ActiveTab>("chat");
+  const [visitedTabs, setVisitedTabs] = useState<ActiveTab[]>(["chat"]);
   const [candidates, setCandidates] = useState<Candidate[]>([]);
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState<string | null>(null);
+
+  const selectTab = (tab: ActiveTab) => {
+    setActiveTab(tab);
+    setVisitedTabs((prev) => (prev.includes(tab) ? prev : [...prev, tab]));
+  };
 
   useEffect(() => {
     fetchCandidates()
@@ -27,13 +33,13 @@ export const App: React.FC = () => {
   return (
     <div className="h-[100dvh] bg-slate-50 dark:bg-slate-950 flex flex-col font-sans transition-colors">
       <div className="shrink-0 z-50">
-        <Navbar activeTab={activeTab} onSelectTab={setActiveTab} />
+        <Navbar activeTab={activeTab} onSelectTab={selectTab} />
         <Disclaimer />
       </div>
 
       <main className="flex-1 min-h-0 overflow-y-auto">
         {loading ? (
-          <div className="flex flex-col items-center justify-center py-32 text-slate-500">
+          <div className="flex flex-col items-center justify-center py-32 text-slate-600 dark:text-slate-400">
             <div className="w-8 h-8 border-3 border-emerald-600 border-t-transparent rounded-full animate-spin mb-3" />
             <p className="text-sm font-medium">Carregando candidatos...</p>
           </div>
@@ -43,15 +49,31 @@ export const App: React.FC = () => {
           </div>
         ) : (
           <>
-            {activeTab === "chat" && <ChatView candidates={candidates} />}
-            {activeTab === "compare" && <CompareView candidates={candidates} />}
-            {activeTab === "game" && <GameView candidates={candidates} />}
-            {activeTab === "about" && <AboutView candidates={candidates} />}
+            {visitedTabs.includes("chat") && (
+              <div className={activeTab === "chat" ? "h-full" : "hidden"}>
+                <ChatView candidates={candidates} />
+              </div>
+            )}
+            {visitedTabs.includes("compare") && (
+              <div className={activeTab === "compare" ? "" : "hidden"}>
+                <CompareView candidates={candidates} />
+              </div>
+            )}
+            {visitedTabs.includes("game") && (
+              <div className={activeTab === "game" ? "" : "hidden"}>
+                <GameView candidates={candidates} />
+              </div>
+            )}
+            {visitedTabs.includes("about") && (
+              <div className={activeTab === "about" ? "" : "hidden"}>
+                <AboutView candidates={candidates} />
+              </div>
+            )}
           </>
         )}
 
         {activeTab !== "chat" && (
-          <footer className="border-t border-slate-200 dark:border-slate-800 py-4 text-center text-xs text-slate-500 dark:text-slate-400 bg-white dark:bg-slate-900 transition-colors">
+          <footer className="border-t border-slate-200 dark:border-slate-800 py-4 text-center text-xs text-slate-600 dark:text-slate-400 bg-white dark:bg-slate-900 transition-colors">
             DemocracIA — projeto independente de código aberto, sem vínculo com o TSE, partidos ou candidaturas.
           </footer>
         )}
