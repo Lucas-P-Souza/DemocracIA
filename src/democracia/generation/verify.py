@@ -27,13 +27,18 @@ from democracia.textutils import (
 
 MIN_EXCERPT_LENGTH = 20
 EDGE_PUNCTUATION = " .,;:!?\"'-\u2022"
+# A space between a group of up to three digits and one of exactly three groups thousands
+# ("1 500 000", often written with a non-breaking space).
+_LEADING_GROUP_RE = re.compile(r"(?<!\d)\d{1,3}$")
+_TRAILING_GROUP_RE = re.compile(r"\d{3}(?!\d)")
 
 
 def _extends_word(text: str, idx: int, step: int) -> bool:
     """True if the character at idx continues the token that ends at idx - step.
 
     Hyphenated prefixes ("não-") continue a word, and a group or decimal separator between
-    digits continues a number ("1.500.000", "3,5"), so neither can be cut.
+    digits continues a number ("1.500.000", "3,5", "1 500 000"), as does the dash of a
+    percentage range ("30%-40%"), so none of them can be cut.
     """
     if not 0 <= idx < len(text):
         return False
@@ -41,13 +46,19 @@ def _extends_word(text: str, idx: int, step: int) -> bool:
     if char.isalnum():
         return True
     beyond, inner = idx + step, idx - step
-    if not 0 <= beyond < len(text) or not text[beyond].isalnum():
+    if not 0 <= beyond < len(text) or not 0 <= inner < len(text):
+        return False
+    if char == "-" and text[inner].isdigit() and text[beyond] == "%":
+        return True
+    if not text[beyond].isalnum():
         return False
     if char == "-":
         return True
-    return (
-        char in ".," and text[beyond].isdigit() and 0 <= inner < len(text) and text[inner].isdigit()
-    )
+    if char == " ":
+        return _LEADING_GROUP_RE.search(text[max(0, idx - 4) : idx]) is not None and (
+            _TRAILING_GROUP_RE.match(text[idx + 1 : idx + 5]) is not None
+        )
+    return char in ".," and text[beyond].isdigit() and text[inner].isdigit()
 
 
 @dataclass(frozen=True)
@@ -89,7 +100,9 @@ class _LiteralIndex:
             while pos != -1:
                 end = pos + len(needle)
                 starts_clean = not needle[0].isalnum() or not _extends_word(normalized, pos - 1, -1)
-                ends_clean = not needle[-1].isalnum() or not _extends_word(normalized, end, 1)
+                ends_clean = not (needle[-1].isalnum() or needle[-1] == "%") or not _extends_word(
+                    normalized, end, 1
+                )
                 if starts_clean and ends_clean and not view.crosses_barrier(pos, end):
                     return _display_span(view.source, view.offsets[pos], view.offsets[end - 1] + 1)
                 pos = normalized.find(needle, pos + 1)

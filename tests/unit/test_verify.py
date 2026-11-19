@@ -508,3 +508,34 @@ def test_overlong_digit_strings_are_not_rounded_into_matching_figures() -> None:
         "Lula propõe um fundo de R$ 1.234.567.890.124 para saneamento.",
         "fundo de R$ 1.234.567.890.123 para saneamento básico",
     )
+
+
+def test_excerpt_cannot_join_lettered_or_roman_list_items() -> None:
+    text = (
+        "Diretrizes para a educação básica\n"
+        "a) universalizar a creche para crianças de 0 a 3 anos;\n"
+        "b) fechar escolas rurais com baixa matrícula;\n"
+        "i. expandir o ensino técnico integrado\n"
+        "ii. revogar o novo ensino médio\n"
+    )
+
+    assert _verified_span(text, "crianças de 0 a 3 anos; b) fechar escolas rurais") is None
+    assert _verified_span(text, "crianças de 0 a 3 anos; fechar escolas rurais") is None
+    assert _verified_span(text, "o ensino técnico integrado ii. revogar o novo") is None
+    assert _verified_span(text, "a) universalizar a creche para crianças de 0 a 3 anos")
+    assert _verified_span(text, "fechar escolas rurais com baixa matrícula")
+    assert _verified_span(text, "ii. revogar o novo ensino médio")
+
+
+def test_excerpt_cannot_cut_space_grouped_numbers_or_ranges() -> None:
+    text = (
+        "Serão criadas 1 500 000 vagas em creches municipais e o orçamento terá "
+        "R$ 2 000 por aluno. Reduzir em 30%-40% a fila de cirurgias eletivas."
+    )
+
+    assert _verified_span(text, "500 000 vagas em creches municipais") is None
+    assert _verified_span(text, "000 vagas em creches municipais") is None
+    assert _verified_span(text, "000 por aluno. Reduzir em 30%") is None
+    assert _verified_span(text, "40% a fila de cirurgias eletivas") is None
+    assert _verified_span(text, "Serão criadas 1 500 000 vagas em creches municipais")
+    assert _verified_span(text, "Reduzir em 30%-40% a fila de cirurgias eletivas")

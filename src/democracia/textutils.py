@@ -10,7 +10,10 @@ _LINE_BREAK_HYPHEN_RE = re.compile(r"-[ \t]*\n[ \t]*(?=[^\W\d_])")
 # A dash opens a list item only at the start of a line; mid-line it is punctuation
 # ("a meta — hoje distante — será cumprida"). A bullet character is a list marker anywhere.
 _BULLET_RE = re.compile(r"(?m)^[ \t]*(?P<marker>[-\u2022\u2013\u2014*+])(?=[ \t])|\u2022")
-_LIST_ITEM_RE = re.compile(r"(?m)^[ \t]*(?P<marker>[-\u2022\u2013\u2014*+]|\d{1,2}[.)])(?=[ \t])")
+_LIST_ITEM_RE = re.compile(
+    r"(?m)^[ \t]*(?P<marker>[-\u2022\u2013\u2014*+]|\d{1,2}[.)]|[a-zA-Z]\)"
+    r"|(?i:(?=[ivx])x{0,3}(?:ix|iv|v?i{0,3}))[.)])(?=[ \t])"
+)
 _HEADING_LINE_RE = re.compile(
     r"(?m)^[ \t]*(?:#{1,6}[ \t]+\S[^\n]*|(?:\*\*|__)[^*_\n]{2,160}(?:\*\*|__)[ \t]*:?[ \t]*)$"
 )
