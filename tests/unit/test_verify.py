@@ -4,6 +4,7 @@ from democracia.generation.pipeline import (
     apply_guardrails,
 )
 from democracia.generation.verify import (
+    filter_past_actions,
     filter_unsupported_numbers,
     filter_unsupported_statements,
     verify_answer,
@@ -406,3 +407,35 @@ def test_guardrails_report_statements_their_excerpt_does_not_back() -> None:
 
     assert len(kept) == 1
     assert discards["unsupported_statement"] == 1
+
+
+def _past_action(excerpt: str) -> bool:
+    statement = _cited("Lula propõe ampliar o Bolsa Família.", excerpt)
+    return filter_past_actions([statement])[1] == 1
+
+
+def test_past_action_filter_reads_beyond_the_first_word() -> None:
+    records = [
+        "Em 2023, recriamos e expandimos o Bolsa Família para 21 milhões de famílias",
+        "O Bolsa Família foi recriado e ampliado em 2023",
+        "Nos últimos quatro anos, o governo ampliou o Farmácia Popular",
+        "Já entregamos mais de um milhão de moradias do Minha Casa, Minha Vida",
+        "Reconstruímos o Mais Médicos com 28 mil profissionais",
+        "O programa Pé-de-Meia beneficiou quatro milhões de estudantes",
+    ]
+    for excerpt in records:
+        assert _past_action(excerpt), excerpt
+
+
+def test_past_action_filter_keeps_commitments_that_mention_the_past() -> None:
+    commitments = [
+        "Vamos ampliar o Bolsa Família, que recriamos em 2023",
+        "Ampliar o Farmácia Popular, que foi expandido em 2023",
+        "Manteremos o Bolsa Família e o que construímos até aqui",
+        "Defendemos a ampliação do Bolsa Família para famílias com crianças",
+        "O programa será ampliado para famílias com crianças pequenas",
+        "Garantimos o direito à moradia digna para todas as famílias",
+        "Continuaremos a investir na ampliação das creches que entregamos",
+    ]
+    for excerpt in commitments:
+        assert not _past_action(excerpt), excerpt
