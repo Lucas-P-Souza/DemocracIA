@@ -282,9 +282,7 @@ def answer(
         if not items:
             continue
         passing_chunks = [
-            item
-            for item in items
-            if passes_gate(item.rerank_score, settings.gate_threshold)
+            item for item in items if passes_gate(item.rerank_score, settings.gate_threshold)
         ]
         if not passing_chunks:
             continue

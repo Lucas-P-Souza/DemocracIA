@@ -136,8 +136,9 @@ make web           # FastAPI on port 8000, serving the API and the built fronten
 ```
 
 Open `http://localhost:8000`. For frontend development, run `npm run dev` in `frontend/`
-(port 3000, proxying `/api` to port 8000). `make web` binds to `0.0.0.0`; it is meant for a
-local network, with no authentication.
+(port 3000, proxying `/api` to port 8000). `make web` binds to `127.0.0.1`; CORS origins and the per-client rate limit are set through
+`API_CORS_ORIGINS` and `API_RATE_LIMIT_REQUESTS`. Exposing it to a
+network requires changing the host explicitly; there is no authentication.
 
 The Streamlit app offers the same three tools:
 

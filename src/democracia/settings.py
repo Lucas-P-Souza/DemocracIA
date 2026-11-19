@@ -33,6 +33,12 @@ class Settings(BaseSettings):
     comparator_topic_drift_threshold: float = 0.40
     seed: int = 42
 
+    api_cors_origins: list[str] = ["http://localhost:3000", "http://127.0.0.1:3000"]
+    # Zero disables limiting. Applied per client address to the endpoints that cost LLM calls
+    # or reveal game answers.
+    api_rate_limit_requests: int = 30
+    api_rate_limit_window_seconds: float = 60.0
+
     device_policy: Literal["sequential", "cpu_retrieval"] = "sequential"
     llm_provider_by_component: dict[str, str] = {}
     gemini_model: str = "gemini-1.5-flash"

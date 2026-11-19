@@ -4,10 +4,11 @@ import logging
 import random
 import threading
 import time
+from collections import defaultdict, deque
 from pathlib import Path
 from typing import Annotated, Any, Literal
 
-from fastapi import FastAPI, HTTPException, Query, Request
+from fastapi import Depends, FastAPI, HTTPException, Query, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
@@ -46,13 +47,53 @@ app = FastAPI(
     version="1.0.0",
 )
 
+if "*" in settings.api_cors_origins:
+    raise ValueError("API_CORS_ORIGINS must list explicit origins; a wildcard is not allowed.")
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=settings.api_cors_origins,
     allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
+    allow_methods=["GET", "POST"],
+    allow_headers=["Content-Type"],
 )
+
+
+class SlidingWindowRateLimiter:
+    def __init__(self) -> None:
+        self._hits: defaultdict[str, deque[float]] = defaultdict(deque)
+        self._lock = threading.Lock()
+
+    def allow(self, client_id: str, limit: int, window_seconds: float) -> bool:
+        now = time.monotonic()
+        with self._lock:
+            hits = self._hits[client_id]
+            while hits and now - hits[0] >= window_seconds:
+                hits.popleft()
+            if len(hits) >= limit:
+                return False
+            hits.append(now)
+            return True
+
+    def reset(self) -> None:
+        with self._lock:
+            self._hits.clear()
+
+
+rate_limiter = SlidingWindowRateLimiter()
+
+
+def enforce_rate_limit(request: Request) -> None:
+    limit = settings.api_rate_limit_requests
+    if limit <= 0:
+        return
+    client_id = request.client.host if request.client else "unknown"
+    if not rate_limiter.allow(client_id, limit, settings.api_rate_limit_window_seconds):
+        raise HTTPException(
+            status_code=429,
+            detail="Muitas requisições em pouco tempo. Aguarde um instante e tente novamente.",
+        )
+
 
 _model_lock = threading.Lock()
 _cached_embedder: Embedder | None = None
@@ -245,7 +286,7 @@ def get_stats() -> StatsResponse:
     )
 
 
-@app.post("/api/chat", response_model=ChatResponse)
+@app.post("/api/chat", response_model=ChatResponse, dependencies=[Depends(enforce_rate_limit)])
 def handle_chat(payload: ChatRequest) -> ChatResponse:
     deadline = time.monotonic() + settings.chat_request_budget_seconds
     candidates_meta = {c.slug: c for c in load_candidates()}
@@ -299,6 +340,12 @@ def handle_chat(payload: ChatRequest) -> ChatResponse:
             )
         )
 
+    def source_index_for(chunk_id: str) -> int:
+        try:
+            return chunk_to_source_index[chunk_id]
+        except KeyError as exc:
+            raise RuntimeError(f"Citation references unknown source chunk {chunk_id}.") from exc
+
     verified_out: list[StatementPayload] = []
     for stmt in result.verified_statements:
         slug = stmt.candidate or ""
@@ -316,7 +363,7 @@ def handle_chat(payload: ChatRequest) -> ChatResponse:
                     CitationPayload(
                         chunk_id=cit.chunk_id,
                         literal_excerpt=cit.literal_excerpt,
-                        source_index=chunk_to_source_index.get(cit.chunk_id, 1),
+                        source_index=source_index_for(cit.chunk_id),
                     )
                     for cit in stmt.citations
                 ],
@@ -346,7 +393,7 @@ def list_themes() -> list[ThemePayload]:
     return [ThemePayload.model_validate(t) for t in load_comparator_themes()]
 
 
-@app.get("/api/comparisons/{theme_id}")
+@app.get("/api/comparisons/{theme_id}", dependencies=[Depends(enforce_rate_limit)])
 def get_comparison(theme_id: str) -> dict[str, Any]:
     data = load_comparison(theme_id)
     if data is None:
@@ -354,6 +401,9 @@ def get_comparison(theme_id: str) -> dict[str, Any]:
             status_code=404,
             detail=f"Comparação para o tema '{theme_id}' não encontrada.",
         )
+    covered = data.get("candidates")
+    covered_slugs = covered.keys() if isinstance(covered, dict) else set()
+    data["missing_candidates"] = [c.slug for c in load_candidates() if c.slug not in covered_slugs]
     return data
 
 
@@ -399,7 +449,11 @@ def get_game_round(
     ]
 
 
-@app.post("/api/game/answer", response_model=GameAnswerResponse)
+@app.post(
+    "/api/game/answer",
+    response_model=GameAnswerResponse,
+    dependencies=[Depends(enforce_rate_limit)],
+)
 def answer_game_question(payload: GameAnswerRequest) -> GameAnswerResponse:
     question = next((q for q in _load_game_bank() if q.id == payload.question_id), None)
     if question is None:
