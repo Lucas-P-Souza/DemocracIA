@@ -574,39 +574,40 @@ def test_answer_processes_all_eligible_candidates() -> None:
 
     from democracia.generation.pipeline import answer
 
+    health_excerpt = "Ampliar a atenção primária à saúde com novas UBS"
+    health_text = f"{health_excerpt} nos municípios da região metropolitana."
+
     def _make_candidate_chunk(cand: str, score: float) -> list[RetrievedChunk]:
-        c = _make_retrieved_chunk(
-            f"chk_{cand}", f"Texto sobre tema do candidato {cand}", candidate=cand
-        )
+        c = _make_retrieved_chunk(f"chk_{cand}", health_text, candidate=cand)
         c.rerank_score = score
         return [c]
 
     search_return = {
-        "c1": _make_candidate_chunk("c1", 0.95),
-        "c2": _make_candidate_chunk("c2", 0.90),
-        "c3": _make_candidate_chunk("c3", 0.85),
+        "silva-2026": _make_candidate_chunk("silva-2026", 0.95),
+        "oliveira-2026": _make_candidate_chunk("oliveira-2026", 0.90),
+        "santos-2026": _make_candidate_chunk("santos-2026", 0.85),
     }
 
-    dummy_statement = GeneratedAnswer(
+    health_statement = GeneratedAnswer(
         no_base=False,
         statements=[
             Statement(
-                text="Texto sobre tema do candidato",
+                text="Ampliação da atenção primária à saúde com novas UBS.",
                 citations=[
                     Citation(
-                        chunk_id="chk_c1",
-                        literal_excerpt="Texto sobre tema do candidato",
+                        chunk_id="chk_silva-2026",
+                        literal_excerpt=health_excerpt,
                     )
                 ],
             )
         ],
     )
-    fake_client = FakeLLMClient(responses=[dummy_statement.model_dump_json()] * 3)
+    fake_client = FakeLLMClient(responses=[health_statement.model_dump_json()] * 3)
 
     with patch("democracia.generation.pipeline.search", return_value=search_return):
         result = answer(
             "Quais as propostas para saúde?",
-            candidates=["c1", "c2", "c3"],
+            candidates=["silva-2026", "oliveira-2026", "santos-2026"],
             client=fake_client,
         )
 
