@@ -1039,3 +1039,34 @@ def test_cross_attribution_ignores_common_words_and_other_people_sharing_a_name(
     ]
     for text in faithful:
         assert not _is_cross_candidate_attribution(text, "lula", ATTRIBUTION_METADATA), text
+
+
+def test_trailing_future_clause_does_not_clear_a_completed_action() -> None:
+    records = [
+        "Criamos o Desenrola Brasil, que bateu a meta de renegociar 15 milhões de dívidas",
+        "Retomamos o Minha Casa, Minha Vida, que vai beneficiar 2 milhões de famílias",
+        "Criamos o Pé-de-Meia, que irá atender estudantes de baixa renda",
+        "Fizemos as propostas de reforma tributária aprovadas pelo Congresso em 2023",
+        "Retomar o crescimento: em 2023 ampliamos o investimento público",
+        "Tiramos o Brasil do Mapa da Fome da ONU em 2025",
+        "Conseguimos zerar a fila do INSS no primeiro semestre de 2024",
+        "Foram entregues 1 milhão de moradias do Minha Casa, Minha Vida",
+        "O programa Desenrola já está em vigor e atendeu 15 milhões de pessoas",
+        "O presidente sancionou a lei de igualdade salarial entre homens e mulheres",
+    ]
+    for excerpt in records:
+        assert _past_action(excerpt), excerpt
+
+
+def test_past_action_filter_keeps_a_diagnosis_followed_by_a_commitment() -> None:
+    commitments = [
+        "O SUS foi criado em 1988 e precisa ser fortalecido com mais recursos",
+        "O teto de gastos foi revogado e deve ser substituído por uma nova regra fiscal",
+        "A reforma trabalhista aprovada em 2017 retirou direitos e precisa ser revista",
+        "O Bolsa Família foi desmontado pelo governo anterior e deve ser reconstruído",
+        "O governo anterior cortou verbas da educação; é preciso recompor o orçamento",
+        "Recriamos o Mais Médicos e vamos ampliá-lo para todo o país",
+        "Em 2023 retomamos o Farmácia Popular. Agora vamos levá-lo a todos os municípios",
+    ]
+    for excerpt in commitments:
+        assert not _past_action(excerpt), excerpt
