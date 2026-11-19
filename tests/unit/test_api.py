@@ -217,6 +217,24 @@ def test_stats_counts_data_on_disk(
     assert data["embed_model"] == api_module.settings.embed_model
 
 
+def test_stats_counts_only_comparisons_that_are_served(
+    client: TestClient, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    themes = [t["id"] for t in client.get("/api/comparisons/themes").json()]
+    assert len(themes) >= 3
+
+    def fake_load(theme_id: str, expected_fingerprint: str | None = None) -> dict[str, Any] | None:
+        if theme_id == themes[0]:
+            return {"candidates": {}}
+        if theme_id == themes[1]:
+            raise api_module.StaleComparisonError(theme_id)
+        return None
+
+    monkeypatch.setattr(api_module, "load_comparison", fake_load)
+
+    assert client.get("/api/stats").json()["comparison_themes"] == 1
+
+
 def test_stats_reports_zero_chunks_without_index(
     client: TestClient, monkeypatch: pytest.MonkeyPatch, tmp_path: Path
 ) -> None:

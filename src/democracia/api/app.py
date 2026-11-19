@@ -18,7 +18,6 @@ from pydantic import BaseModel, Field, StringConstraints
 from democracia.candidates import load_candidates
 from democracia.comparator.build import (
     StaleComparisonError,
-    comparisons_dir,
     index_fingerprint_if_present,
     load_comparator_themes,
     load_comparison,
@@ -276,14 +275,17 @@ def _count_game_questions() -> int:
 
 @app.get("/api/stats", response_model=StatsResponse)
 def get_stats() -> StatsResponse:
-    output_dir = comparisons_dir()
-    themes_with_data = [
-        t for t in load_comparator_themes() if (output_dir / f"{t['id']}.json").exists()
-    ]
+    fingerprint = index_fingerprint_if_present()
+    served = 0
+    for theme in load_comparator_themes():
+        try:
+            served += load_comparison(theme["id"], expected_fingerprint=fingerprint) is not None
+        except StaleComparisonError:
+            continue
     return StatsResponse(
         candidates=len(load_candidates()),
         indexed_chunks=count_indexed_chunks(index_chunks_file()),
-        comparison_themes=len(themes_with_data),
+        comparison_themes=served,
         game_questions=_count_game_questions(),
         chat_model=settings.llm_model,
         comparator_model=settings.comparator_model,
