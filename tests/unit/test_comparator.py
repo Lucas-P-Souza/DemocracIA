@@ -547,7 +547,7 @@ def test_statement_citing_an_off_theme_excerpt_is_dropped(comparator_env: _Searc
         )
     ]
     answer = _answer(
-        "Lula propõe ampliar o atendimento da população.",
+        "Lula propõe manter o arcabouço fiscal e a meta de resultado primário.",
         "chunk_lula_fiscal",
         "Manteremos o arcabouço fiscal e a meta de resultado primário",
     )

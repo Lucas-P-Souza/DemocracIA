@@ -120,6 +120,7 @@ def score(
         bucket = "cover" if expected_cover else "abstain"
         per_candidate[row["candidate"]][f"{bucket}_total"] += 1
         per_candidate[row["candidate"]][f"{bucket}_ok"] += correct
+        cited_ids = {s["chunk_id"] for s in cell.get("sources", [])}
         details.append(
             {
                 "theme": row["theme"],
@@ -129,6 +130,7 @@ def score(
                 "correct": correct,
                 "attempts": cell.get("attempts"),
                 "best_rerank_score": cell.get("best_rerank_score"),
+                "cites_evidence": bool(cited_ids & set(row["evidence_chunk_ids"])),
                 "evidence_rank": _evidence_rank(cell, row["evidence_chunk_ids"]),
                 "discard_reasons": cell.get("discard_reasons", {}),
                 "statements": [s["text"] for s in cell.get("statements", [])],
