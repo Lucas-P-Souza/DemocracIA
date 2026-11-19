@@ -4,7 +4,7 @@ from functools import lru_cache
 
 from transformers import AutoTokenizer
 
-from democracia.ingestion.clean import is_readable_text
+from democracia.ingestion.clean import is_graphic_noise, is_readable_text
 from democracia.schemas import Block, Candidate, Chunk
 from democracia.settings import settings
 
@@ -30,6 +30,16 @@ def _count_tokens(text: str) -> int:
 def _format_embedding_text(candidate: Candidate, section_path: str, text: str) -> str:
     display_name = candidate.ballot_name or candidate.name
     return f"[{display_name} | {section_path}]\n{text}"
+
+
+def _text_budget(candidate: Candidate, section_path: str, max_tokens: int) -> int:
+    """Token room left for the chunk text once the contextual prefix is counted.
+
+    The embedder sees the prefixed text, so the limit applies to that whole string. A very
+    long section path cannot squeeze the text below half of the limit.
+    """
+    prefix_tokens = _count_tokens(_format_embedding_text(candidate, section_path, ""))
+    return max(max_tokens - prefix_tokens, max_tokens // 2)
 
 
 def _build_chunk(
@@ -59,6 +69,7 @@ def _split_table(block: Block, candidate: Candidate, max_tokens: int) -> list[Ch
     lines = [line.strip() for line in block.text.split("\n") if line.strip()]
     if not lines:
         return []
+    max_tokens = _text_budget(candidate, block.section_path, max_tokens)
 
     if len(lines) == 1:
         return [
@@ -137,6 +148,7 @@ def _split_table(block: Block, candidate: Candidate, max_tokens: int) -> list[Ch
 
 def _split_list(block: Block, candidate: Candidate, max_tokens: int) -> list[Chunk]:
     lines = block.text.split("\n")
+    max_tokens = _text_budget(candidate, block.section_path, max_tokens)
     chunks: list[Chunk] = []
     current_items: list[str] = []
     current_tokens = 0
@@ -186,6 +198,7 @@ def _split_paragraph(
 ) -> list[Chunk]:
     tokenizer = _get_tokenizer()
     tokens = tokenizer.encode(text, add_special_tokens=False)
+    max_tokens = _text_budget(candidate, block.section_path, max_tokens)
     chunks: list[Chunk] = []
 
     overlap_tokens = int(max_tokens * overlap_ratio)
@@ -212,7 +225,7 @@ def _chunk_single_block(
     block: Block, candidate: Candidate, overlap_ratio: float, max_tokens: int
 ) -> list[Chunk]:
     chunk_type = "list" if block.block_type == "list" else "text"
-    if _count_tokens(block.text) <= max_tokens:
+    if _count_tokens(block.text) <= _text_budget(candidate, block.section_path, max_tokens):
         return [
             _build_chunk(
                 candidate,
@@ -252,7 +265,7 @@ def chunk_blocks(blocks: list[Block], candidate: Candidate) -> list[Chunk]:
         start_page = current_blocks[0].page_number
         end_page = current_blocks[-1].page_number
         section_path = current_blocks[0].section_path
-        if _count_tokens(text) <= max_tokens:
+        if _count_tokens(text) <= _text_budget(candidate, section_path, max_tokens):
             is_list = all(b.block_type == "list" for b in current_blocks)
             chunk_type = "list" if is_list else "text"
             chunks.append(
@@ -270,7 +283,7 @@ def chunk_blocks(blocks: list[Block], candidate: Candidate) -> list[Chunk]:
 
         if block.block_type == "table":
             flush_group()
-            if block_tokens > max_tokens:
+            if block_tokens > _text_budget(candidate, block.section_path, max_tokens):
                 chunks.extend(_split_table(block, candidate, max_tokens))
             else:
                 chunks.append(
@@ -303,11 +316,27 @@ def _has_content(chunk: Chunk) -> bool:
     """Drop OCR noise and empty pseudo-tables that carry no searchable language."""
     if chunk.chunk_type == "table":
         return sum(c.isalnum() for c in chunk.text) >= MIN_TABLE_ALNUM_CHARS
-    return is_readable_text(chunk.text, min_words=3, min_ratio=0.5)
+    return not is_graphic_noise(chunk.text) and is_readable_text(
+        chunk.text, min_words=3, min_ratio=0.5
+    )
+
+
+def _is_merge_target(chunk: Chunk, small: Chunk, *, following: bool) -> bool:
+    if chunk.chunk_type not in ("text", "list"):
+        return False
+    if chunk.section_path == small.section_path:
+        return True
+    return following and chunk.section_path.startswith(f"{small.section_path} > ")
 
 
 def _merge_small_chunks(chunks: list[Chunk], candidate: Candidate) -> list[Chunk]:
+    """Fold undersized chunks into a neighbour of the same section.
+
+    A chunk that only carries a heading (and maybe a subtitle) is attached to the first
+    chunk of its subsection, which keeps the heading text next to the content it introduces.
+    """
     final_chunks: list[Chunk] = []
+    max_tokens = settings.chunk_max_tokens
     i = 0
     while i < len(chunks):
         chunk = chunks[i]
@@ -326,12 +355,19 @@ def _merge_small_chunks(chunks: list[Chunk], candidate: Candidate) -> list[Chunk
 
         prev = final_chunks[-1] if final_chunks else None
         nxt = chunks[i + 1] if i + 1 < len(chunks) else None
-        if prev and prev.section_path == chunk.section_path and prev.chunk_type in ("text", "list"):
-            final_chunks[-1] = _merge_pair(prev, chunk, candidate)
-        elif nxt and nxt.section_path == chunk.section_path and nxt.chunk_type in ("text", "list"):
-            chunks[i + 1] = _merge_pair(chunk, nxt, candidate)
-        else:
-            final_chunks.append(chunk)
+        if prev and _is_merge_target(prev, chunk, following=False):
+            merged = _merge_pair(prev, chunk, candidate)
+            if merged.token_count <= max_tokens:
+                final_chunks[-1] = merged
+                i += 1
+                continue
+        if nxt and _is_merge_target(nxt, chunk, following=True):
+            merged = _merge_pair(chunk, nxt, candidate)
+            if merged.token_count <= max_tokens:
+                chunks[i + 1] = merged
+                i += 1
+                continue
+        final_chunks.append(chunk)
         i += 1
     return final_chunks
 
@@ -339,11 +375,12 @@ def _merge_small_chunks(chunks: list[Chunk], candidate: Candidate) -> list[Chunk
 def _merge_pair(first: Chunk, second: Chunk, candidate: Candidate) -> Chunk:
     both_lists = first.chunk_type == "list" and second.chunk_type == "list"
     delimiter = "\n" if both_lists else "\n\n"
+    section_path = max(first.section_path, second.section_path, key=len)
     return _build_chunk(
         candidate,
         first.start_page,
         second.end_page,
-        first.section_path,
+        section_path,
         "list" if both_lists else "text",
         f"{first.text}{delimiter}{second.text}",
     )

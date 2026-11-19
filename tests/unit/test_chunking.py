@@ -154,3 +154,71 @@ def test_chunk_blocks_drops_noise_and_suffixes_only_repeated_ids() -> None:
     assert all(c.section_path not in ("Capa", "Imagem") for c in chunks)
     assert len(ids) == len(set(ids))
     assert sum("_" in chunk_id for chunk_id in ids) == 1
+
+
+def test_token_count_and_split_limit_are_measured_on_the_embedding_text() -> None:
+    from democracia.indexing.chunking import _count_tokens
+    from democracia.settings import settings
+
+    long_section = (
+        "TEMA 4 · ESTABILIZAÇÃO FISCAL > Regra fiscal e sustentabilidade da dívida pública"
+    )
+    sentence = "O novo arcabouço limitará o crescimento da despesa primária à variação da receita. "
+    chunks = chunk_blocks([_block(sentence * 120, section=long_section)], _candidate())
+
+    assert len(chunks) > 1
+    for chunk in chunks:
+        assert chunk.token_count == _count_tokens(chunk.embedding_text)
+        assert chunk.token_count <= settings.chunk_max_tokens
+
+
+def test_table_chunks_respect_the_limit_including_the_prefix() -> None:
+    from democracia.settings import settings
+
+    rows = "\n".join(f"| Programa {i} | Investimento em saneamento R$ {i} bi |" for i in range(200))
+    table = f"| Programa | Valor |\n|---|---|\n{rows}"
+    chunks = chunk_blocks([_block(table, "table", section="Infraestrutura")], _candidate())
+
+    assert len(chunks) > 1
+    assert all(c.token_count <= settings.chunk_max_tokens for c in chunks)
+
+
+def test_heading_only_chunk_is_merged_into_the_first_chunk_of_its_subsection() -> None:
+    blocks = [
+        _block(
+            "**CAPÍTULO VI INFRAESTRUTURA**\n_Recuperação e modernização da infraestrutura_",
+            section="**CAPÍTULO VI INFRAESTRUTURA**",
+        ),
+        _block(
+            "A Missão Rondon concederá rodovias e ferrovias com contratos de longo prazo, "
+            "metas de manutenção e fiscalização independente, ampliando o investimento privado.",
+            section="**CAPÍTULO VI INFRAESTRUTURA** > **MISSÃO RONDON**",
+        ),
+    ]
+
+    chunks = chunk_blocks(blocks, _candidate())
+
+    assert len(chunks) == 1
+    assert chunks[0].section_path.endswith("**MISSÃO RONDON**")
+    assert "Recuperação e modernização" in chunks[0].text
+    assert "concederá rodovias" in chunks[0].text
+
+
+def test_short_list_items_stay_attached_to_their_heading() -> None:
+    blocks = [
+        _block("Estratégia", section="Energia"),
+        _block("- Segurança jurídica", "list", section="Energia"),
+        _block("- Incentivos fiscais inteligentes", "list", section="Energia"),
+    ]
+
+    chunks = chunk_blocks(blocks, _candidate())
+
+    assert len(chunks) == 1
+    assert chunks[0].text.startswith("Estratégia")
+    assert "- Incentivos fiscais inteligentes" in chunks[0].text
+
+
+def test_chart_label_fragments_do_not_become_chunks() -> None:
+    chart = "TP\nni\n. da\nE\nRi\nPartido Missão\nBrasil"
+    chunks = chunk_blocks([_block(chart, section="O Futuro é Glorioso")], _candidate())
+    assert chunks == []
