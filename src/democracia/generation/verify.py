@@ -110,7 +110,6 @@ class _LiteralIndex:
                 self.views.append(_View(source, normalized, offsets, barriers, paragraphs))
 
     def locate(self, excerpt: str) -> str | None:
-        """Return the source span matching the excerpt on word boundaries, or None."""
         needle = normalize_with_offsets(excerpt)[0].strip(EDGE_PUNCTUATION)
         if len(needle) < MIN_EXCERPT_LENGTH or "|" in needle:
             return None

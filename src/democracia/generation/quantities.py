@@ -376,8 +376,6 @@ def _extract_figures(text: str) -> Figures:
 
 
 def _read_vague(tokens: list[str], idx: int, figures: Figures) -> int:
-    """Record a vague count at idx ("milhares", "dezenas de milhares") and return the next
-    index to read."""
     magnitude = _VAGUE_MAGNITUDES.get(tokens[idx])
     if magnitude is None:
         return idx + 1
@@ -415,7 +413,8 @@ def _small_number(token: str) -> int | None:
 
 
 def _thirds(count: Decimal) -> frozenset[Decimal]:
-    """ "Um terço" read as a fraction and as the percentages it is usually written as."""
+    """Values of "um terço" or "dois terços": the fraction and the percentages it is usually
+    written as."""
     share = count / 3
     return frozenset(
         {

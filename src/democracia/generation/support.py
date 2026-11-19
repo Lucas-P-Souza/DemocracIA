@@ -391,7 +391,6 @@ def _initials(tokens: Sequence[str]) -> set[str]:
 
 
 def _acronym_expansions(tokens: Sequence[str], acronyms: set[str]) -> set[int]:
-    """Positions of statement words that spell out an acronym used in the excerpts."""
     positions = [i for i, t in enumerate(tokens) if t.isalpha() and t not in _ACRONYM_SKIP]
     covered: set[int] = set()
     for start in range(len(positions)):
@@ -487,7 +486,6 @@ def _supported_words(
     claim_acronyms: set[str],
     evidence_acronyms: set[str],
 ) -> set[int]:
-    """Positions of claim words found in the evidence by stem, action or acronym."""
     evidence_stems = {_stem(t) for t in evidence if _is_content(t)}
     evidence_initials = _initials(evidence)
     expanded = _acronym_expansions(claim, evidence_acronyms)
