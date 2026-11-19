@@ -213,7 +213,7 @@ def apply_guardrails(
     discard_reasons: Counter[DiscardReason] = Counter()
     verified, unverified_count = verify_answer(parsed, chunks)
     discard_reasons["unverified_citation"] += unverified_count
-    verified, unsupported_count = filter_unsupported_numbers(verified, chunks)
+    verified, unsupported_count = filter_unsupported_numbers(verified)
     discard_reasons["unsupported_number"] += unsupported_count
     if embedder is not None and verified:
         verified, drift_count = filter_topic_drift(

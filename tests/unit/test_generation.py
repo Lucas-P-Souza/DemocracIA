@@ -863,15 +863,14 @@ def test_filter_unsupported_numbers() -> None:
     from democracia.generation.verify import filter_unsupported_numbers
 
     chunk_text = "Elevar o investimento em saneamento para 1,5% do PIB e construir vinte estações."
-    retrieved = [_make_retrieved_chunk("chunk_san_01", chunk_text, theme="saneamento")]
-    citation = Citation(chunk_id="chunk_san_01", literal_excerpt="investimento em saneamento")
+    citation = Citation(chunk_id="chunk_san_01", literal_excerpt=chunk_text)
     statements = [
         Statement(text="Investimento de 1,5% do PIB em saneamento.", citations=[citation]),
         Statement(text="Construção de 20 estações de tratamento.", citations=[citation]),
         Statement(text="Investimento de 1,17% do PIB em saneamento.", citations=[citation]),
     ]
 
-    kept, discarded = filter_unsupported_numbers(statements, retrieved)
+    kept, discarded = filter_unsupported_numbers(statements)
 
     assert [s.text for s in kept] == [
         "Investimento de 1,5% do PIB em saneamento.",
@@ -943,12 +942,11 @@ def test_filter_unsupported_numbers_distinguishes_decimals_and_scales() -> None:
         "Destinar 1,5% do PIB ao saneamento, criar 10 mil vagas, construir vinte "
         "estações e pagar R$ 1,50 por litro."
     )
-    retrieved = [_make_retrieved_chunk("chunk_san_02", chunk_text, theme="saneamento")]
-    citation = Citation(chunk_id="chunk_san_02", literal_excerpt="Destinar 1,5% do PIB")
+    citation = Citation(chunk_id="chunk_san_02", literal_excerpt=chunk_text)
 
     def kept(text: str) -> bool:
         statement = Statement(text=text, citations=[citation])
-        return bool(filter_unsupported_numbers([statement], retrieved)[0])
+        return bool(filter_unsupported_numbers([statement])[0])
 
     assert kept("Destinar 1,5% do PIB ao saneamento.")
     assert kept("Criar 10.000 vagas.")
@@ -984,12 +982,11 @@ def test_filter_unsupported_numbers_checks_numbered_identifiers() -> None:
     from democracia.generation.verify import filter_unsupported_numbers
 
     chunk_text = "Duplicar a BR-163, acabar com a escala 6x1 e reforçar a vigilância da Covid."
-    retrieved = [_make_retrieved_chunk("chunk_inf_01", chunk_text, theme="infraestrutura")]
-    citation = Citation(chunk_id="chunk_inf_01", literal_excerpt="Duplicar a BR-163")
+    citation = Citation(chunk_id="chunk_inf_01", literal_excerpt=chunk_text)
 
     def kept(text: str) -> bool:
         statement = Statement(text=text, citations=[citation])
-        return bool(filter_unsupported_numbers([statement], retrieved)[0])
+        return bool(filter_unsupported_numbers([statement])[0])
 
     assert kept("Duplicação da BR-163.")
     assert kept("Fim da escala 6x1.")

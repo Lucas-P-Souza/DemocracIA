@@ -81,7 +81,7 @@ def check_statement(
     verified, unverified = verify_answer(GeneratedAnswer(no_base=False, statements=[parsed]), cited)
     if unverified or any(len(v.citations) != len(parsed.citations) for v in verified):
         failures.append("citation_not_literal")
-    if verified and filter_unsupported_numbers(verified, cited)[1]:
+    if verified and filter_unsupported_numbers(verified)[1]:
         failures.append("unsupported_number")
     if any(PAST_ACTION_RE.search(normalize(c.literal_excerpt)) for c in parsed.citations):
         failures.append("possible_past_action")

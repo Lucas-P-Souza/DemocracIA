@@ -29,6 +29,54 @@ _CHAR_MAP = {
     "\u2212": "-",
     "\u00b0": "o",
 }
+# Cyrillic and Greek letters drawn like Latin ones, keyed by their lowercase form, so a
+# look-alike cannot hide a word or identifier ("\u0412R-364" for "BR-364") from matching.
+_HOMOGLYPHS = {
+    unicodedata.lookup(f"{script} SMALL LETTER {name}"): latin
+    for script, pairs in (
+        (
+            "CYRILLIC",
+            (
+                ("A", "a"),
+                ("VE", "b"),
+                ("IE", "e"),
+                ("KA", "k"),
+                ("EM", "m"),
+                ("EN", "h"),
+                ("O", "o"),
+                ("ER", "p"),
+                ("ES", "c"),
+                ("TE", "t"),
+                ("U", "y"),
+                ("HA", "x"),
+                ("BYELORUSSIAN-UKRAINIAN I", "i"),
+                ("JE", "j"),
+                ("DZE", "s"),
+            ),
+        ),
+        (
+            "GREEK",
+            (
+                ("ALPHA", "a"),
+                ("BETA", "b"),
+                ("EPSILON", "e"),
+                ("ZETA", "z"),
+                ("ETA", "h"),
+                ("IOTA", "i"),
+                ("KAPPA", "k"),
+                ("MU", "m"),
+                ("NU", "n"),
+                ("OMICRON", "o"),
+                ("RHO", "p"),
+                ("TAU", "t"),
+                ("UPSILON", "y"),
+                ("CHI", "x"),
+            ),
+        ),
+    )
+    for name, latin in pairs
+}
+_CHAR_MAP.update(_HOMOGLYPHS)
 _MARKUP_CHARS = frozenset("*_#`~")
 _CLOSING_PUNCTUATION = frozenset(",.;:!?)%")
 # Soft hyphens and zero-width characters are invisible, so they never separate words.

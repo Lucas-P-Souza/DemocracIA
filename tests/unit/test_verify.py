@@ -1,4 +1,5 @@
-from democracia.generation.verify import verify_answer
+from democracia.generation.pipeline import apply_guardrails
+from democracia.generation.verify import filter_unsupported_numbers, verify_answer
 from democracia.schemas import Chunk, Citation, GeneratedAnswer, RetrievedChunk, Statement
 
 
@@ -29,6 +30,17 @@ def _verified_span(text: str, excerpt: str) -> str | None:
     )
     verified, _ = verify_answer(generated, [_retrieved("c1", text)])
     return verified[0].citations[0].literal_excerpt if verified else None
+
+
+def _cited(text: str, *excerpts: str) -> Statement:
+    return Statement(
+        text=text,
+        citations=[Citation(chunk_id="c1", literal_excerpt=excerpt) for excerpt in excerpts],
+    )
+
+
+def _numbers_kept(text: str, *excerpts: str) -> bool:
+    return bool(filter_unsupported_numbers([_cited(text, *excerpts)])[0])
 
 
 def test_excerpt_cannot_start_or_end_inside_a_number() -> None:
@@ -101,3 +113,145 @@ def test_excerpt_cannot_join_list_items_or_a_heading_with_its_body() -> None:
     assert _verified_span(text, "- Revogar a cobrança de taxas em hospitais universitários")
     assert _verified_span(text, "2. Construir policlínicas regionais")
     assert _verified_span(text, "A cobertura vacinal — hoje abaixo da meta — será recuperada")
+
+
+def test_numbers_must_appear_in_the_cited_excerpt_not_elsewhere_in_the_chunk() -> None:
+    chunk = _retrieved(
+        "c1",
+        "Construir 500 novas creches em parceria com os municípios. "
+        "Até 2028, ampliar o ensino integral para 40% das matrículas.",
+    )
+    excerpt = "Construir 500 novas creches em parceria com os municípios"
+    generated = GeneratedAnswer(
+        no_base=False,
+        statements=[
+            _cited("Lula propõe construir 500 novas creches com os municípios.", excerpt),
+            _cited("Lula propõe construir 500 novas creches até 2028.", excerpt),
+        ],
+    )
+
+    kept, discards = apply_guardrails(generated, [chunk], "lula", "creches", None, [])
+
+    assert [s.text for s in kept] == ["Lula propõe construir 500 novas creches com os municípios."]
+    assert discards["unsupported_number"] == 1
+
+
+def test_spelled_out_quantities_compare_with_digits() -> None:
+    assert _numbers_kept(
+        "Lula propõe 1 milhão de moradias.", "construir um milhão de moradias populares"
+    )
+    assert not _numbers_kept(
+        "Lula propõe um milhão de moradias.", "construir cem mil moradias populares"
+    )
+    assert _numbers_kept(
+        "Lula propõe investir R$ 1 bilhão em saneamento.",
+        "investimento de um bilhão de reais em saneamento básico",
+    )
+    assert _numbers_kept(
+        "Lula propõe 600 novas escolas técnicas.", "seiscentas novas escolas técnicas"
+    )
+    assert not _numbers_kept(
+        "Lula propõe 700 novas escolas técnicas.", "seiscentas novas escolas técnicas"
+    )
+    assert _numbers_kept(
+        "Lula propõe 250 mil vagas no ensino técnico.",
+        "duzentas e cinquenta mil vagas no ensino técnico",
+    )
+    assert _numbers_kept(
+        "Lula propõe 2.500 bolsas de pós-graduação.",
+        "dois mil e quinhentas bolsas de pós-graduação",
+    )
+    assert _numbers_kept(
+        "Lula propõe 1,5 milhão de cisternas.", "um milhão e quinhentas mil cisternas no semiárido"
+    )
+
+
+def test_multipliers_halves_and_roman_numerals_are_quantities() -> None:
+    assert _numbers_kept(
+        "Lula propõe dobrar o orçamento da ciência.",
+        "duplicar o orçamento da ciência e tecnologia",
+    )
+    assert not _numbers_kept(
+        "Lula propõe triplicar o orçamento da ciência.",
+        "duplicar o orçamento da ciência e tecnologia",
+    )
+    assert _numbers_kept(
+        "Lula propõe reduzir em 50% a fila de cirurgias eletivas.",
+        "reduzir pela metade a fila de cirurgias eletivas",
+    )
+    assert not _numbers_kept(
+        "Lula propõe reduzir pela metade a fila de cirurgias eletivas.",
+        "reduzir em 30% a fila de cirurgias eletivas",
+    )
+    assert _numbers_kept(
+        "Lula propõe a fase 2 do Novo PAC.", "a fase II do Novo PAC priorizará obras paradas"
+    )
+    assert not _numbers_kept(
+        "Lula propõe a fase 3 do Novo PAC.", "a fase II do Novo PAC priorizará obras paradas"
+    )
+
+
+def test_articles_and_acronyms_are_not_read_as_numbers() -> None:
+    assert _numbers_kept(
+        "Lula propõe criar um fundo nacional de segurança pública.",
+        "criar fundo nacional de segurança pública",
+    )
+    assert _numbers_kept(
+        "Lula propõe ampliar o MCMV para famílias de baixa renda.",
+        "ampliar o Minha Casa, Minha Vida para famílias de baixa renda",
+    )
+
+
+def test_thousands_written_with_a_comma_are_not_decimals() -> None:
+    assert _numbers_kept(
+        "Lula propõe contratar 1.500 médicos.", "contratar 1,500 médicos para a atenção primária"
+    )
+    assert not _numbers_kept(
+        "Lula propõe contratar 15 mil médicos.", "contratar 1,500 médicos para a atenção primária"
+    )
+    assert not _numbers_kept(
+        "Lula propõe destinar 15% do PIB à saúde.", "destinar 1,5% do PIB à saúde pública"
+    )
+
+
+def test_bare_identifier_prefix_does_not_support_a_numbered_identifier() -> None:
+    assert not _numbers_kept(
+        "Lula propõe aprovar o PL 2630.", "aprovar o PL das Fake News e regular as plataformas"
+    )
+    assert not _numbers_kept(
+        "Lula propõe aprovar a PEC-45.", "aprovar a PEC da reforma tributária sobre o consumo"
+    )
+    assert not _numbers_kept(
+        "Lula propõe duplicar a BR-364.", "duplicar a BR que liga Rondônia ao Acre"
+    )
+    assert _numbers_kept(
+        "Lula propõe aprovar o PL 2630.", "aprovar o PL 2630/2020 e regular as plataformas"
+    )
+    assert _numbers_kept(
+        "Lula propõe reforçar a vigilância da COVID-19.",
+        "reforçar a vigilância da Covid nas fronteiras",
+    )
+
+
+def test_identifier_separator_and_glyph_variants_stay_identifiers() -> None:
+    excerpt = "duplicar a BR-364 entre Porto Velho e Rio Branco"
+    variants = [
+        "BR 364",
+        "BR/364",
+        "BR-364",
+        "br364",
+        "BR\N{NON-BREAKING HYPHEN}364",
+        "\N{CYRILLIC CAPITAL LETTER VE}R-364",
+    ]
+    for variant in variants:
+        assert _numbers_kept(f"Lula propõe duplicar a {variant}.", excerpt), variant
+
+    assert _numbers_kept(
+        "Lula propõe policiamento de fronteira com base na Lei Complementar nº 97/1999.",
+        "com poder de polícia da LC nº 97/1999",
+    )
+
+    mileage = "duplicar 163 km da BR-364 entre Porto Velho e Rio Branco"
+    assert not _numbers_kept("Lula propõe duplicar a BR 163.", mileage)
+    assert not _numbers_kept("Lula propõe duplicar a BR\N{NON-BREAKING HYPHEN}163.", mileage)
+    assert not _numbers_kept("Lula propõe duplicar a \N{CYRILLIC CAPITAL LETTER VE}R-163.", mileage)
