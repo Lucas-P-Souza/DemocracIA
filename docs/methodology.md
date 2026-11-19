@@ -198,10 +198,28 @@ extraction path in `comparator/extraction.py`, separate from the chat's `answer(
 Up to three verified statements are kept per cell. Each cell records a status: `covered`, or
 the reason it is empty: `model_found_no_basis`, `no_verified_statements`, `invalid_model_output`,
 or `below_relevance_gate` when retrieval returns no chunk. The interface can therefore tell "no
-proposal found in the plan" from "proposals found but not verifiable". Each theme file stores a
-fingerprint of the indexed chunk IDs and a build key hashing the theme queries, topic anchors,
-model, prompt version, thresholds, retrieval parameters and candidate list; a file is rebuilt
-when either changes and skipped otherwise.
+proposal found in the plan" from "proposals found but not verifiable".
+
+Each theme file stores a fingerprint of the indexed chunk IDs and a build key. The key hashes
+the theme queries, scope and topic anchors; the model, prompt version, sampling temperature,
+seed and context size (`num_ctx`); the thresholds, retrieval parameters and embedding and
+reranker models; the statement and past-action verb lists; a hash of the guardrail modules'
+source code; a hash of the retrieval files (chunks, BM25 index and vector store); and the
+candidate list. A file is rebuilt when either the fingerprint or the key changes and skipped
+otherwise.
+
+A build restricted to some cells (`cells`) merges them into the theme's current file. When the
+existing complete file is stale it is left untouched: the new cells accumulate in
+`{theme}.partial.json` instead, flagged `"partial": true`, and later restricted builds add to
+that file as long as its fingerprint and build key stay current. Partial files are never
+served; a build that writes the theme file removes the partial sibling.
+
+The API serves a theme through `/api/comparisons/{theme}`. A file built on another index
+fingerprint is not served: the endpoint answers 503 so the interface can ask for a rebuild
+instead of showing cells that cite chunks the index no longer holds. The response carries a
+`missing_candidates` field listing the candidates absent from the file. Comparison, chat and
+game-answer endpoints are rate limited per client; exceeding the limit returns 429 (see the
+README for the settings).
 
 ## 10. Guessing game
 
