@@ -765,3 +765,77 @@ def test_negation_in_a_previous_paragraph_or_aside_does_not_govern_the_excerpt()
 
     assert _verified_span(text, "A fila do SUS vai zerar com tecnologia")
     assert _verified_span(text, "investir em tecnologia dentro da sala de aula")
+
+
+def test_statement_cannot_end_restrict_or_freeze_what_the_excerpt_expands() -> None:
+    excerpt = "Vamos ampliar o Programa Farmácia Popular para todos os municípios brasileiros"
+    for verb in (
+        "encerrar",
+        "descontinuar",
+        "acabar com",
+        "extinguir",
+        "eliminar",
+        "restringir",
+        "suspender",
+        "enxugar",
+        "congelar",
+        "limitar",
+    ):
+        statement = f"Lula propõe {verb} o Programa Farmácia Popular nos municípios brasileiros."
+        assert not _supported(statement, excerpt), verb
+
+    assert not _supported(
+        "Lula propõe o fim da gratuidade do ensino superior nas universidades federais.",
+        "Vamos garantir a gratuidade do ensino superior nas universidades federais",
+    )
+    assert not _supported(
+        "Lula propõe fortalecer o teto de gastos e criar uma nova regra fiscal.",
+        "Vamos revogar o teto de gastos e criar uma nova regra fiscal",
+    )
+
+
+def test_statement_cannot_soften_privatize_or_speed_up_against_the_excerpt() -> None:
+    state_oil = (
+        "Defendemos a Petrobras 100% estatal, com a redução do ritmo da exploração do petróleo"
+    )
+
+    assert not _supported("Edmilson Costa defende privatizar a Petrobras.", state_oil)
+    assert not _supported(
+        "Edmilson Costa defende acelerar o ritmo da exploração do petróleo.", state_oil
+    )
+    assert not _supported(
+        "Flávio Bolsonaro propõe abrandar a lei para agressores de mulheres.",
+        "Vamos endurecer a lei e obrigar agressores de mulheres a cumprir integralmente suas penas",
+    )
+    assert _supported("Edmilson Costa defende a Petrobras 100% estatal.", state_oil)
+    assert _supported(
+        "Edmilson Costa defende reduzir o ritmo da exploração do petróleo.", state_oil
+    )
+
+
+def test_opposite_action_check_keeps_eradication_paraphrases() -> None:
+    faithful = [
+        (
+            "Combater a fome e a insegurança alimentar com o fortalecimento do PAA e da merenda "
+            "escolar",
+            "Lula propõe acabar com a fome por meio do PAA e da merenda escolar.",
+        ),
+        (
+            "Defendemos o fim da escala 6x1, sem redução de salários",
+            "Lula propõe acabar com a escala 6x1 sem reduzir salários.",
+        ),
+        (
+            "Ampliar a fiscalização para eliminar o trabalho escravo nas cadeias produtivas",
+            "Lula propõe eliminar o trabalho escravo com mais fiscalização.",
+        ),
+        (
+            "Vamos garantir o fim do desmatamento ilegal na Amazônia até 2030",
+            "Lula propõe acabar com o desmatamento ilegal na Amazônia.",
+        ),
+        (
+            "Ampliar o crédito do Pronaf e reduzir a burocracia para pequenos produtores",
+            "Lula propõe reduzir a burocracia e ampliar o crédito do Pronaf.",
+        ),
+    ]
+    for excerpt, statement in faithful:
+        assert _supported(statement, excerpt), statement

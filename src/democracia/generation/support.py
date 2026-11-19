@@ -127,34 +127,50 @@ _ACTION_CLASSES: dict[str, frozenset[str]] = {
     name: frozenset(words.split())
     for name, words in {
         "grow": "aumentar aumento aumentaremos aumentara ampliar ampliacao ampliaremos ampliara "
-        "expandir expansao expandiremos expandira elevar elevacao elevaremos elevara",
+        "expandir expansao expandiremos expandira elevar elevacao elevaremos elevara fortalecer "
+        "fortalecimento fortaleceremos fortalecera acelerar aceleracao aceleraremos",
         "shrink": "reduzir reducao reduziremos reduzira diminuir diminuicao diminuiremos "
-        "diminuira cortar cortaremos",
+        "diminuira cortar corte cortes cortaremos desacelerar frear",
+        "restrict": "restringir restricao restringiremos limitar limitacao limitaremos congelar "
+        "congelamento congelaremos enxugar enxugamento enxugaremos",
+        "end": "encerrar encerramento encerraremos descontinuar descontinuidade "
+        "descontinuaremos acabar acabaremos extinguir extincao extinguiremos eliminar "
+        "eliminacao eliminaremos suspender suspensao suspenderemos abolir abolicao aboliremos "
+        "fim desmontar desmonte",
+        "keep": "manter manutencao manteremos preservar preservacao preservaremos garantir "
+        "garantiremos",
         "create": "criar criacao criaremos criara instituir instituiremos implantar implantacao "
         "implantaremos",
-        "abolish": "extinguir extincao extinguiremos abolir abolicao",
+        "repeal": "revogar revogacao revogaremos",
         "open": "abrir abertura abriremos",
         "close": "fechar fechamento fecharemos",
         "privatize": "privatizar privatizacao privatizaremos desestatizar desestatizacao",
         "nationalize": "estatizar estatizacao reestatizar reestatizacao nacionalizar "
-        "nacionalizacao",
-        "keep": "manter manutencao manteremos preservar preservacao preservaremos",
-        "repeal": "revogar revogacao revogaremos",
-        "loosen": "flexibilizar flexibilizacao flexibilizaremos afrouxar",
-        "harden": "endurecer endurecimento endureceremos restringir restricao restringiremos",
-        "legalize": "legalizar legalizacao descriminalizar descriminalizacao liberar liberacao",
+        "nacionalizacao estatal estatais",
+        "loosen": "flexibilizar flexibilizacao flexibilizaremos afrouxar abrandar abrandamento",
+        "harden": "endurecer endurecimento endureceremos",
+        "legalize": "legalizar legalizacao descriminalizar descriminalizacao",
         "ban": "proibir proibicao proibiremos criminalizar criminalizacao",
     }.items()
 }
+# Garantir and manter are only opposed to ending: "congelar" or "limitar" a tariff can be how
+# a plan keeps it low.
 _OPPOSITE_CLASSES = (
     ("grow", "shrink"),
-    ("create", "abolish"),
+    ("grow", "restrict"),
+    ("grow", "end"),
+    ("grow", "repeal"),
+    ("keep", "end"),
+    ("keep", "repeal"),
+    ("create", "end"),
     ("open", "close"),
     ("privatize", "nationalize"),
-    ("keep", "repeal"),
     ("loosen", "harden"),
+    ("loosen", "restrict"),
     ("legalize", "ban"),
 )
+# Adjectives naming an action's result after its object ("a Petrobras 100% estatal").
+_POSTPOSED_ACTIONS = frozenset({"estatal", "estatais"})
 _SUFFIXES = sorted(
     """
     amentos imentos amento imento acoes icoes ucoes acao icao ucao coes cao mente idades idade
@@ -407,7 +423,13 @@ def _actions(tokens: Sequence[str]) -> list[tuple[str, str]]:
         action = _CLASS_BY_STEM.get(_stem(token))
         if action is None or _negated(idx, negations):
             continue
-        target = _target(tokens, idx + 1, _phrase_end(tokens, idx + 1))
+        if token == "fim" and idx > 0 and tokens[idx - 1] == "a":
+            continue
+        if token in _POSTPOSED_ACTIONS:
+            before = [i for i in range(max(0, idx - 3), idx) if _is_content(tokens[i])]
+            target = before[-1] if before else None
+        else:
+            target = _target(tokens, idx + 1, _phrase_end(tokens, idx + 1))
         if target is not None:
             found.append((action, _stem(tokens[target])))
     return found
