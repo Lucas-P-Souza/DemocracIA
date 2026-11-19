@@ -284,14 +284,11 @@ def answer(
         passing_chunks = [
             item
             for item in items
-            if item.rerank_score is None or passes_gate(item.rerank_score, settings.gate_threshold)
+            if passes_gate(item.rerank_score, settings.gate_threshold)
         ]
         if not passing_chunks:
             continue
-        best_score = max(
-            (item.rerank_score for item in passing_chunks if item.rerank_score is not None),
-            default=1.0,
-        )
+        best_score = max(item.rerank_score or 0.0 for item in passing_chunks)
         scored_eligible.append((cand, best_score, passing_chunks))
 
     if not scored_eligible:
