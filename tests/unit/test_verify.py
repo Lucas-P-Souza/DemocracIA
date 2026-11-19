@@ -1,5 +1,6 @@
 from democracia.generation.pipeline import (
     _is_cross_candidate_attribution,
+    _statement_dedup_key,
     apply_guardrails,
 )
 from democracia.generation.verify import filter_unsupported_numbers, verify_answer
@@ -258,6 +259,15 @@ def test_identifier_separator_and_glyph_variants_stay_identifiers() -> None:
     assert not _numbers_kept("Lula propõe duplicar a BR 163.", mileage)
     assert not _numbers_kept("Lula propõe duplicar a BR\N{NON-BREAKING HYPHEN}163.", mileage)
     assert not _numbers_kept("Lula propõe duplicar a \N{CYRILLIC CAPITAL LETTER VE}R-163.", mileage)
+
+
+def test_dedup_key_keeps_decimal_and_integer_figures_apart() -> None:
+    assert _statement_dedup_key("Lula propõe destinar 1,5% do PIB à cultura.") != (
+        _statement_dedup_key("Lula propõe destinar 15% do PIB à cultura.")
+    )
+    assert _statement_dedup_key("Lula propõe destinar 1,5% do PIB à cultura.") == (
+        _statement_dedup_key("Lula defende destinar 1,5% do PIB à cultura")
+    )
 
 
 CANDIDATES_METADATA = [

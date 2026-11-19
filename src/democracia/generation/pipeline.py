@@ -51,7 +51,8 @@ def _statement_dedup_key(text: str) -> str:
         "",
         norm,
     )
-    norm = re.sub(r"[^\w\s]", "", norm)
+    # Separators between digits stay, so "1,5%" and "15%" do not collapse into one key.
+    norm = re.sub(r"(?<!\d)[^\w\s]|[^\w\s](?!\d)", "", norm)
     cleaned = " ".join(norm.split())
     return cleaned if len(cleaned) >= 5 else _normalize_token(text)
 
