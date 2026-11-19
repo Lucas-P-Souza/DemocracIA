@@ -1,684 +1,955 @@
 [
   {
-    "id": "q001",
-    "type": "resposta",
-    "candidate": "flavio-bolsonaro",
-    "question": "Qual medida será adotada para monitorar os portos e aeroportos brasileiros?",
+    "id": "ans-001",
+    "type": "answerable",
+    "candidate": "lula",
+    "question": "Como ficaria a organização do governo federal na área de segurança pública?",
     "abstain": false,
     "abstain_reason": null,
     "statements": [
-      "Flávio Bolsonaro propõe ocupar e monitorar, de forma permanente, os portos e aeroportos brasileiros"
+      "Lula propõe criar o Ministério da Segurança Pública para coordenar políticas de segurança pública"
     ],
     "discard_reasons": {
-      "unverified_citation": 0,
+      "unverified_citation": 1,
+      "unsupported_number": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 10.218
+    "latency_seconds": 13.284
   },
   {
-    "id": "q002",
-    "type": "resposta",
-    "candidate": "flavio-bolsonaro",
-    "question": "Qual assunto está relacionado à economia digital no currículo escolar?",
+    "id": "ans-002",
+    "type": "answerable",
+    "candidate": "lula",
+    "question": "Qual é a meta para a alfabetização das crianças?",
     "abstain": false,
     "abstain_reason": null,
     "statements": [
-      "Flávio Bolsonaro propõe incluir competências para a economia digital no currículo escolar"
+      "Lula defende fortalecer políticas de enfrentamento do analfabetismo na população adulta"
+    ],
+    "discard_reasons": {
+      "unverified_citation": 1,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 3.699
+  },
+  {
+    "id": "ans-003",
+    "type": "answerable",
+    "candidate": "lula",
+    "question": "O que muda no programa Farmácia Popular?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Lula propõe ampliar o número de medicamentos gratuitos no Farmácia Popular para 41",
+      "Lula propõe incluir exames laboratoriais no Farmácia Popular",
+      "Lula propõe ampliar a distribuição de fraldas geriátricas no Farmácia Popular"
     ],
     "discard_reasons": {
       "unverified_citation": 0,
+      "unsupported_number": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 1.959
+    "latency_seconds": 5.955
   },
   {
-    "id": "q003",
-    "type": "resposta",
-    "candidate": "flavio-bolsonaro",
-    "question": "Qual serviço específico será oferecido para mulheres sem conexão de internet?",
+    "id": "ans-004",
+    "type": "answerable",
+    "candidate": "lula",
+    "question": "Existe alguma meta para reduzir o desmatamento?",
     "abstain": true,
     "abstain_reason": "As informações encontradas nos planos não foram suficientes para sustentar afirmações verificáveis com citações literais.",
     "statements": [],
     "discard_reasons": {
-      "unverified_citation": 2
-    },
-    "latency_seconds": 2.676
-  },
-  {
-    "id": "q004",
-    "type": "resposta",
-    "candidate": "flavio-bolsonaro",
-    "question": "Como o plano pretende preencher os cargos nas estatais?",
-    "abstain": false,
-    "abstain_reason": null,
-    "statements": [
-      "Flávio Bolsonaro propõe blindar os fundos de pensão das estatais da indicação política",
-      "Flávio Bolsonaro propõe retomar o Programa Nacional de Desestatização com critério"
-    ],
-    "discard_reasons": {
-      "unverified_citation": 0,
-      "topic_drift": 0
-    },
-    "latency_seconds": 3.487
-  },
-  {
-    "id": "q005",
-    "type": "resposta",
-    "candidate": "flavio-bolsonaro",
-    "question": "O que será oferecido nas escolas durante as férias?",
-    "abstain": false,
-    "abstain_reason": null,
-    "statements": [
-      "Flávio Bolsonaro propõe <Escola nas Férias>..."
-    ],
-    "discard_reasons": {
-      "unverified_citation": 0,
-      "topic_drift": 0
-    },
-    "latency_seconds": 1.915
-  },
-  {
-    "id": "q006",
-    "type": "resposta",
-    "candidate": "flavio-bolsonaro",
-    "question": "Qual serviço será agendado por inteligência artificial?",
-    "abstain": false,
-    "abstain_reason": null,
-    "statements": [
-      "Flávio Bolsonaro propõe que a inteligência artificial agende serviços de saúde...",
-      "Flávio Bolsonaro propõe que a inteligência artificial auxilie na obtenção de benefícios e serviços..."
-    ],
-    "discard_reasons": {
-      "unverified_citation": 0,
-      "topic_drift": 0
-    },
-    "latency_seconds": 4.538
-  },
-  {
-    "id": "q007",
-    "type": "resposta",
-    "candidate": "flavio-bolsonaro",
-    "question": "Qual benefício será garantido para todas as crianças?",
-    "abstain": false,
-    "abstain_reason": null,
-    "statements": [
-      "Flávio Bolsonaro propõe garantir cuidado especial para crianças com Transtorno do Espectro Autista (TEA)",
-      "Flávio Bolsonaro propõe fortalecer e ampliar a atenção à saúde mental, incluindo diagnóstico precoce para crianças com TDAH"
-    ],
-    "discard_reasons": {
-      "unverified_citation": 0,
-      "topic_drift": 0
-    },
-    "latency_seconds": 3.741
-  },
-  {
-    "id": "q008",
-    "type": "resposta",
-    "candidate": "flavio-bolsonaro",
-    "question": "Qual será o novo papel da CAIXA no plano de governo?",
-    "abstain": false,
-    "abstain_reason": null,
-    "statements": [
-      "Flávio Bolsonaro propõe transformar a CAIXA em Banco da Prosperidade"
-    ],
-    "discard_reasons": {
-      "unverified_citation": 0,
+      "unverified_citation": 1,
+      "unsupported_number": 0,
       "topic_drift": 1
     },
-    "latency_seconds": 4.302
+    "latency_seconds": 3.638
   },
   {
-    "id": "q009",
-    "type": "resposta",
+    "id": "ans-005",
+    "type": "answerable",
     "candidate": "flavio-bolsonaro",
-    "question": "O programa oferece cursos gratuitos para mulheres?",
+    "question": "O que está previsto para o sistema prisional e para os presos de alta periculosidade?",
     "abstain": false,
     "abstain_reason": null,
     "statements": [
-      "Flávio Bolsonaro propõe programas de capacitação feminina gratuitos",
-      "Flávio Bolsonaro propõe benefícios financeiros para mulheres"
+      "Flávio Bolsonaro propõe criar 5 novos presídios de segurança máxima",
+      "Flávio Bolsonaro propõe criar meio milhão de novas vagas no sistema prisional em 4 anos"
     ],
     "discard_reasons": {
       "unverified_citation": 0,
+      "unsupported_number": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 4.318
+    "latency_seconds": 3.535
   },
   {
-    "id": "q010",
-    "type": "resposta",
+    "id": "ans-006",
+    "type": "answerable",
     "candidate": "flavio-bolsonaro",
-    "question": "Como o plano pretende dar um caminho de desenvolvimento à população da Amazônia?",
+    "question": "O que acontece se faltar vaga em creche pública para o meu filho?",
     "abstain": false,
     "abstain_reason": null,
     "statements": [
-      "Flávio Bolsonaro propõe <medida concreta> dar um caminho de desenvolvimento à população da Amazônia",
-      "Flávio Bolsonaro propõe <medida concreta> apoiar cadeias produtivas sustentáveis"
+      "Flávio Bolsonaro propõe que a família receberá um voucher-creche para acesso à rede privada credenciada",
+      "Flávio Bolsonaro propõe que a família receberá um voucher educacional para matricular o filho em outra escola"
     ],
     "discard_reasons": {
       "unverified_citation": 0,
+      "unsupported_number": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 5.161
+    "latency_seconds": 4.036
   },
   {
-    "id": "q011",
-    "type": "resposta",
+    "id": "ans-007",
+    "type": "answerable",
     "candidate": "flavio-bolsonaro",
-    "question": "Como o governo vai facilitar a vida do cidadão com serviços digitais?",
+    "question": "Quais são os planos para ajudar as famílias a conquistar a casa própria?",
     "abstain": false,
     "abstain_reason": null,
     "statements": [
-      "Flávio Bolsonaro propõe digitalizar 100% dos serviços públicos do Governo Federal",
-      "Flávio Bolsonaro propõe eliminar a exigência de reapresentar documentos que o Estado já possui"
+      "Flávio Bolsonaro propõe retomar o Casa Verde e Amarela com meta de 2,5 milhões de residências"
     ],
     "discard_reasons": {
       "unverified_citation": 0,
-      "topic_drift": 0
+      "unsupported_number": 0,
+      "topic_drift": 2
     },
-    "latency_seconds": 4.472
+    "latency_seconds": 8.671
   },
   {
-    "id": "q012",
-    "type": "resposta",
+    "id": "ans-008",
+    "type": "answerable",
     "candidate": "flavio-bolsonaro",
-    "question": "O que o plano visa ao tratar o investimento na mineração com o mesmo respeito que a indústria de transformação?",
+    "question": "O que o plano propõe para mudar o funcionamento do Supremo Tribunal Federal?",
     "abstain": false,
     "abstain_reason": null,
     "statements": [
-      "Flávio Bolsonaro propõe tratar o investimento na mineração com o mesmo respeito que a indústria de transformação"
+      "Flávio Bolsonaro propõe fim das competências criminais originárias do STF",
+      "Flávio Bolsonaro propõe limitação das decisões monocráticas do STF"
     ],
     "discard_reasons": {
       "unverified_citation": 0,
+      "unsupported_number": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 3.3
+    "latency_seconds": 3.435
   },
   {
-    "id": "q013",
-    "type": "nao_aborda",
-    "candidate": "flavio-bolsonaro",
-    "question": "Qual a proposta do candidato para adoção do Bitcoin como moeda de curso forçado no país?",
-    "abstain": true,
-    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
-    "statements": [],
-    "discard_reasons": {},
-    "latency_seconds": 0.378
-  },
-  {
-    "id": "q014",
-    "type": "nao_aborda",
-    "candidate": "flavio-bolsonaro",
-    "question": "Como o plano propõe extinguir os tribunais de contas estaduais e municipais?",
-    "abstain": true,
-    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
-    "statements": [],
-    "discard_reasons": {},
-    "latency_seconds": 0.403
-  },
-  {
-    "id": "q015",
-    "type": "nao_aborda",
-    "candidate": "flavio-bolsonaro",
-    "question": "Qual o cronograma previsto para estatização de todas as companhias aéreas comerciais?",
-    "abstain": true,
-    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
-    "statements": [],
-    "discard_reasons": {},
-    "latency_seconds": 0.322
-  },
-  {
-    "id": "q016",
-    "type": "nao_aborda",
-    "candidate": "flavio-bolsonaro",
-    "question": "O que o candidato propõe sobre a obrigatoriedade do ensino de latim clássico no ensino fundamental?",
-    "abstain": true,
-    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
-    "statements": [],
-    "discard_reasons": {},
-    "latency_seconds": 0.295
-  },
-  {
-    "id": "q021",
-    "type": "resposta",
-    "candidate": "lula",
-    "question": "O que será feito para garantir a conclusão das obras na periferia?",
+    "id": "ans-009",
+    "type": "answerable",
+    "candidate": "zema",
+    "question": "O que será feito com as empresas estatais?",
     "abstain": false,
     "abstain_reason": null,
     "statements": [
-      "Lula propõe continuar investindo em obras de urbanização de favelas e regularização fundiária",
-      "Lula propõe garantir recursos para a conclusão de obras em periferias por elas atendidas",
-      "Lula propõe continuar investindo em obras de urbanização e regularização fundiária"
-    ],
-    "discard_reasons": {
-      "unverified_citation": 0,
-      "topic_drift": 0
-    },
-    "latency_seconds": 7.12
-  },
-  {
-    "id": "q022",
-    "type": "resposta",
-    "candidate": "lula",
-    "question": "Qual a ação do governo para preparar as cidades contra mudanças climáticas?",
-    "abstain": false,
-    "abstain_reason": null,
-    "statements": [
-      "Lula propõe investir R$ 25 bilhões em obras de contenção de encostas e drenagem urbana sustentável."
+      "Romeu Zema propõe privatizar todas as empresas estatais para reduzir escândalos de corrupção e garantir mais eficiência."
     ],
     "discard_reasons": {
       "unverified_citation": 1,
+      "unsupported_number": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 4.987
+    "latency_seconds": 4.996
   },
   {
-    "id": "q023",
-    "type": "resposta",
-    "candidate": "lula",
-    "question": "A Petrobras voltará a distribuir combustíveis?",
+    "id": "ans-010",
+    "type": "answerable",
+    "candidate": "zema",
+    "question": "Como o plano pretende tirar os trabalhadores da informalidade?",
     "abstain": false,
     "abstain_reason": null,
     "statements": [
-      "Lula propõe que a Petrobras retorne ao segmento de distribuição de combustíveis",
-      "Lula defende que a Petrobras continue a orientar para a transição energética"
-    ],
-    "discard_reasons": {
-      "unverified_citation": 0,
-      "topic_drift": 0
-    },
-    "latency_seconds": 4.691
-  },
-  {
-    "id": "q024",
-    "type": "resposta",
-    "candidate": "lula",
-    "question": "Como os músicos serão compensados quando suas obras são usadas em plataformas digitais?",
-    "abstain": false,
-    "abstain_reason": null,
-    "statements": [
-      "Lula propõe regulamentação da inteligência artificial para pagamento de artistas"
-    ],
-    "discard_reasons": {
-      "unverified_citation": 0,
-      "topic_drift": 0
-    },
-    "latency_seconds": 2.906
-  },
-  {
-    "id": "q025",
-    "type": "resposta",
-    "candidate": "lula",
-    "question": "Como você planeja garantir a estabilidade de preços no governo?",
-    "abstain": false,
-    "abstain_reason": null,
-    "statements": [
-      "Lula propõe manter a inflação sob controle de forma duradoura e sustentável",
-      "Lula propõe garantir a estabilidade e a saúde do sistema financeiro nacional"
-    ],
-    "discard_reasons": {
-      "unverified_citation": 0,
-      "topic_drift": 0
-    },
-    "latency_seconds": 4.132
-  },
-  {
-    "id": "q026",
-    "type": "resposta",
-    "candidate": "lula",
-    "question": "Quanto dinheiro será investido no Programa Brasil Contra o Crime Organizado?",
-    "abstain": false,
-    "abstain_reason": null,
-    "statements": [
-      "Lula propõe R$ 10 bilhões para o Programa Brasil Contra o Crime Organizado"
-    ],
-    "discard_reasons": {
-      "unverified_citation": 0,
-      "topic_drift": 0
-    },
-    "latency_seconds": 2.91
-  },
-  {
-    "id": "q027",
-    "type": "resposta",
-    "candidate": "lula",
-    "question": "Qual será o foco da diplomacia brasileira no enfrentamento da emergência climática?",
-    "abstain": false,
-    "abstain_reason": null,
-    "statements": [
-      "Lula propõe implementar a Aliança Global contra a Fome e a Pobreza para enfrentamento da emergência climática"
+      "Romeu Zema propõe zerar os encargos sobre o equivalente a um salário mínimo na contratação de quem está há mais de um ano na informalidade, em empresas de todos os setores"
     ],
     "discard_reasons": {
       "unverified_citation": 1,
+      "unsupported_number": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 4.728
+    "latency_seconds": 5.376
   },
   {
-    "id": "q028",
-    "type": "resposta",
-    "candidate": "lula",
-    "question": "Quais medidas serão tomadas para melhorar o atendimento ao câncer no Brasil?",
-    "abstain": false,
-    "abstain_reason": null,
-    "statements": [
-      "Lula propõe ampliar os Centros Especializados de diagnóstico e tratamento do câncer (UNACONS e CACONS)"
-    ],
-    "discard_reasons": {
-      "unverified_citation": 1,
-      "topic_drift": 0
-    },
-    "latency_seconds": 6.807
-  },
-  {
-    "id": "q029",
-    "type": "resposta",
-    "candidate": "lula",
-    "question": "Como o governo Lula planeja fortalecer as políticas culturais?",
-    "abstain": false,
-    "abstain_reason": null,
-    "statements": [
-      "Lula propõe aperfeiçoar e implementar os principais instrumentos de fomento à cultura, como a Lei Aldir Blanc e a Lei Rouanet, de forma transparente e democrática.",
-      "Lula defende a fortalecer ainda mais as iniciativas culturais comunitárias e ampliar o fomento ao desenvolvimento da infraestrutura cultural em territórios periféricos.",
-      "Lula propõe fortalecer a diplomacia cultural e a internacionalização da produção brasileira, ampliando a presença de artistas e obras nacionais no exterior."
-    ],
-    "discard_reasons": {
-      "unverified_citation": 0,
-      "topic_drift": 0
-    },
-    "latency_seconds": 8.848
-  },
-  {
-    "id": "q030",
-    "type": "resposta",
-    "candidate": "lula",
-    "question": "Como o plano pretende impulsionar o crescimento econômico de longo prazo?",
-    "abstain": false,
-    "abstain_reason": null,
-    "statements": [
-      "Lula propõe elevar a taxa de investimento da economia para impulsionar o crescimento econômico de longo prazo",
-      "Lula propõe criar as condições para uma redução sustentada das taxas de juros para impulsionar investimentos produtivos e crescimento econômico de longo prazo"
-    ],
-    "discard_reasons": {
-      "unverified_citation": 0,
-      "topic_drift": 0
-    },
-    "latency_seconds": 5.692
-  },
-  {
-    "id": "q031",
-    "type": "resposta",
-    "candidate": "lula",
-    "question": "Como o plano pretende reduzir as desigualdades regionais?",
+    "id": "ans-011",
+    "type": "answerable",
+    "candidate": "zema",
+    "question": "Qual é a posição do plano sobre a participação do Brasil no BRICS?",
     "abstain": true,
     "abstain_reason": "As informações encontradas nos planos não foram suficientes para sustentar afirmações verificáveis com citações literais.",
     "statements": [],
     "discard_reasons": {
-      "unverified_citation": 2
+      "unverified_citation": 1,
+      "unsupported_number": 0
     },
-    "latency_seconds": 6.175
+    "latency_seconds": 1.881
   },
   {
-    "id": "q032",
-    "type": "resposta",
-    "candidate": "lula",
-    "question": "Qual grupo será amplamente atendido na área da saúde mental?",
-    "abstain": true,
-    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
-    "statements": [],
-    "discard_reasons": {},
-    "latency_seconds": 0.449
-  },
-  {
-    "id": "q033",
-    "type": "nao_aborda",
-    "candidate": "lula",
-    "question": "Qual a proposta do candidato para adoção do Bitcoin como moeda de curso forçado no país?",
-    "abstain": true,
-    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
-    "statements": [],
-    "discard_reasons": {},
-    "latency_seconds": 0.451
-  },
-  {
-    "id": "q034",
-    "type": "nao_aborda",
-    "candidate": "lula",
-    "question": "Como o plano propõe extinguir os tribunais de contas estaduais e municipais?",
-    "abstain": true,
-    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
-    "statements": [],
-    "discard_reasons": {},
-    "latency_seconds": 0.447
-  },
-  {
-    "id": "q035",
-    "type": "nao_aborda",
-    "candidate": "lula",
-    "question": "Qual o cronograma previsto para estatização de todas as companhias aéreas comerciais?",
-    "abstain": true,
-    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
-    "statements": [],
-    "discard_reasons": {},
-    "latency_seconds": 0.459
-  },
-  {
-    "id": "q036",
-    "type": "nao_aborda",
-    "candidate": "lula",
-    "question": "O que o candidato propõe sobre a obrigatoriedade do ensino de latim clássico no ensino fundamental?",
-    "abstain": true,
-    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
-    "statements": [],
-    "discard_reasons": {},
-    "latency_seconds": 0.454
-  },
-  {
-    "id": "q041",
-    "type": "resposta",
+    "id": "ans-012",
+    "type": "answerable",
     "candidate": "zema",
-    "question": "Qual é a principal forma de mudança para os moradores de favelas de acordo com o plano de governo?",
+    "question": "Como o plano pretende diminuir a espera por consultas e cirurgias no SUS?",
     "abstain": false,
     "abstain_reason": null,
     "statements": [
-      "Romeu Zema propõe simplificar os impostos para os moradores de favelas",
-      "Romeu Zema propõe destravar a infraestrutura para os moradores de favelas"
+      "Romeu Zema propõe expandir a rede de hospitais, UPAs e atendimentos com especialistas por meio de concessões, PPPs e parcerias com OSs"
     ],
     "discard_reasons": {
-      "unverified_citation": 0,
-      "topic_drift": 0
-    },
-    "latency_seconds": 3.73
-  },
-  {
-    "id": "q042",
-    "type": "resposta",
-    "candidate": "zema",
-    "question": "Qual é o principal motivo para privatizar as empresas estatais segundo o candidato Zema?",
-    "abstain": false,
-    "abstain_reason": null,
-    "statements": [
-      "Romeu Zema propõe <medida concreta>..."
-    ],
-    "discard_reasons": {
-      "unverified_citation": 0,
-      "topic_drift": 0
-    },
-    "latency_seconds": 2.205
-  },
-  {
-    "id": "q043",
-    "type": "resposta",
-    "candidate": "zema",
-    "question": "Qual é a ação proposta para aumentar a segurança hídrica?",
-    "abstain": false,
-    "abstain_reason": null,
-    "statements": [
-      "Romeu Zema propõe expandir reservatórios e barragens para aumentar segurança hídrica"
-    ],
-    "discard_reasons": {
-      "unverified_citation": 0,
-      "topic_drift": 0
-    },
-    "latency_seconds": 2.483
-  },
-  {
-    "id": "q044",
-    "type": "resposta",
-    "candidate": "zema",
-    "question": "Qual é a postura do candidato em relação ao BRICS?",
-    "abstain": true,
-    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
-    "statements": [],
-    "discard_reasons": {},
-    "latency_seconds": 0.495
-  },
-  {
-    "id": "q045",
-    "type": "resposta",
-    "candidate": "zema",
-    "question": "Qual é a proposta para modernizar o CadÚnico?",
-    "abstain": false,
-    "abstain_reason": null,
-    "statements": [
-      "Romeu Zema propõe modernizar o CadÚnico, integrando fontes alternativas de dados...",
-      "Romeu Zema propõe unificar programas de transferência de renda e aumentar a qualidade do CadÚnico..."
-    ],
-    "discard_reasons": {
-      "unverified_citation": 0,
-      "topic_drift": 1
-    },
-    "latency_seconds": 8.465
-  },
-  {
-    "id": "q046",
-    "type": "resposta",
-    "candidate": "zema",
-    "question": "Como o candidato planeja limitar as emendas parlamentares?",
-    "abstain": false,
-    "abstain_reason": null,
-    "statements": [
-      "Romeu Zema propõe limitar as emendas parlamentares a um percentual reduzido do orçamento discricionário e condicioná-las ao cumprimento de critérios objetivos de interesse público e transparência"
-    ],
-    "discard_reasons": {
-      "unverified_citation": 0,
-      "topic_drift": 0
-    },
-    "latency_seconds": 3.653
-  },
-  {
-    "id": "q047",
-    "type": "resposta",
-    "candidate": "zema",
-    "question": "Qual aspecto do plano visa preservar o patrimônio natural?",
-    "abstain": false,
-    "abstain_reason": null,
-    "statements": [
-      "Romeu Zema propõe estruturar destinos de turismo sustentável...",
-      "Romeu Zema propõe qualificando mão de obra local...",
-      "Romeu Zema propõe garantindo infraestrutura e marco regulatório..."
-    ],
-    "discard_reasons": {
-      "unverified_citation": 0,
-      "topic_drift": 0
-    },
-    "latency_seconds": 5.143
-  },
-  {
-    "id": "q048",
-    "type": "resposta",
-    "candidate": "zema",
-    "question": "Quanto será o prêmio para as famílias que deixarem o Bolsa Família?",
-    "abstain": false,
-    "abstain_reason": null,
-    "statements": [
-      "Romeu Zema propõe conceder um prêmio de R$5 mil às famílias que deixarem o Bolsa Família após superar o limite de renda"
-    ],
-    "discard_reasons": {
-      "unverified_citation": 0,
-      "topic_drift": 0
-    },
-    "latency_seconds": 3.093
-  },
-  {
-    "id": "q049",
-    "type": "resposta",
-    "candidate": "zema",
-    "question": "Qual medida será tomada para estudantes com deficiência e TEA?",
-    "abstain": false,
-    "abstain_reason": null,
-    "statements": [
-      "Romeu Zema propõe ampliar o acesso de estudantes com deficiência e TEA a atendimento adequado às suas necessidades em ambientes inclusivos",
-      "Romeu Zema propõe ampliar a integração com o setor privado nas ações de cuidados a pessoas com TEA"
-    ],
-    "discard_reasons": {
-      "unverified_citation": 0,
+      "unverified_citation": 1,
+      "unsupported_number": 0,
       "topic_drift": 0
     },
     "latency_seconds": 4.779
   },
   {
-    "id": "q050",
-    "type": "resposta",
-    "candidate": "zema",
-    "question": "Qual é a medida para reduzir o custo oculto de contratar?",
+    "id": "ans-013",
+    "type": "answerable",
+    "candidate": "ronaldo-caiado",
+    "question": "O que será feito com as obras públicas que estão paradas?",
     "abstain": false,
     "abstain_reason": null,
     "statements": [
-      "Romeu Zema propõe reduzir contribuições sobre a folha sem relação com o trabalho, como o repasse ao INCRA, e simplificar obrigações acessórias",
-      "Romeu Zema propõe reduzir o custo oculto de contratar através de simplificação de obrigações acessórias"
+      "Ronaldo Caiado propõe instituir um programa nacional de triagem das obras paralisadas...",
+      "Ronaldo Caiado propõe concluir com gestão profissionalizada..."
     ],
     "discard_reasons": {
       "unverified_citation": 0,
+      "unsupported_number": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 5.717
+    "latency_seconds": 3.416
   },
   {
-    "id": "q051",
-    "type": "resposta",
-    "candidate": "zema",
-    "question": "Qual é a proposta do candidato para ampliar a influência internacional do Brasil?",
-    "abstain": true,
-    "abstain_reason": "As informações encontradas nos planos não foram suficientes para sustentar afirmações verificáveis com citações literais.",
-    "statements": [],
-    "discard_reasons": {
-      "unverified_citation": 2
-    },
-    "latency_seconds": 3.812
-  },
-  {
-    "id": "q052",
-    "type": "resposta",
-    "candidate": "zema",
-    "question": "Qual tecnologia será utilizada para monitorar o território nacional?",
+    "id": "ans-014",
+    "type": "answerable",
+    "candidate": "ronaldo-caiado",
+    "question": "Quais são as propostas para o cinema e o audiovisual brasileiro?",
     "abstain": false,
     "abstain_reason": null,
     "statements": [
-      "Romeu Zema propõe uso de sensoriamento remoto por satélite para monitorar o território nacional"
+      "Ronaldo Caiado propõe fortalecer Ancine e Fundo Setorial do Audiovisual com governança, financiamento estável e instrumentos para roteiro, produção, distribuição e formação de público.",
+      "Ronaldo Caiado propõe apoiar primeiras obras, coproduções, animação, jogos e diversidade regional."
     ],
     "discard_reasons": {
       "unverified_citation": 0,
+      "unsupported_number": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 2.761
+    "latency_seconds": 4.028
   },
   {
-    "id": "q053",
-    "type": "nao_aborda",
-    "candidate": "zema",
-    "question": "Qual a proposta do candidato para adoção do Bitcoin como moeda de curso forçado no país?",
+    "id": "ans-015",
+    "type": "answerable",
+    "candidate": "ronaldo-caiado",
+    "question": "Como as famílias atingidas por enchentes e outros desastres seriam atendidas?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Ronaldo Caiado propõe criar cadastro e protocolo para transferência rápida..."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "unsupported_number": 0,
+      "topic_drift": 2
+    },
+    "latency_seconds": 4.637
+  },
+  {
+    "id": "ans-016",
+    "type": "answerable",
+    "candidate": "ronaldo-caiado",
+    "question": "Existe proposta de cooperação com os países vizinhos contra o tráfico de drogas e armas?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Ronaldo Caiado propõe criar a SULPOL para ampliar a cooperação sul-americana contra o crime transnacional"
+    ],
+    "discard_reasons": {
+      "unverified_citation": 1,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 4.935
+  },
+  {
+    "id": "ans-017",
+    "type": "answerable",
+    "candidate": "renan-santos",
+    "question": "Como o plano pretende organizar a fila de atendimento do SUS?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Renan Santos propõe criar a ENER, um sistema de fila viva que atenda critérios de prioridade relativa ao estado do paciente.",
+      "Renan Santos defende a integração entre saúde e tecnologia, inspirada no DoctorSV, de El Salvador."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 4.969
+  },
+  {
+    "id": "ans-018",
+    "type": "answerable",
+    "candidate": "renan-santos",
+    "question": "O que o plano propõe para as favelas?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Renan Santos propõe desfavelização integral do Brasil em dez anos"
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "unsupported_number": 0,
+      "topic_drift": 1
+    },
+    "latency_seconds": 3.968
+  },
+  {
+    "id": "ans-019",
+    "type": "answerable",
+    "candidate": "renan-santos",
+    "question": "Qual método de alfabetização o plano pretende adotar nas escolas?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Renan Santos propõe adotar o sistema fônico de alfabetização..."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 3.329
+  },
+  {
+    "id": "ans-020",
+    "type": "answerable",
+    "candidate": "renan-santos",
+    "question": "Qual seria a abordagem jurídica para enfrentar as facções criminosas?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Renan Santos defende a criação de uma Comissão Nacional de Classificação para avaliar e classificar organizações criminosas."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 1,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 4.011
+  },
+  {
+    "id": "ans-021",
+    "type": "answerable",
+    "candidate": "pablo-marcal",
+    "question": "Há alguma proposta para quem está com o nome negativado?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Pablo Marçal propõe renegociação de dívidas para beneficiar os brasileiros com nome negativado"
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 2.374
+  },
+  {
+    "id": "ans-022",
+    "type": "answerable",
+    "candidate": "pablo-marcal",
+    "question": "Existe alguma proposta para recompensar quem preserva a floresta?",
     "abstain": true,
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.488
+    "latency_seconds": 0.424
   },
   {
-    "id": "q054",
-    "type": "nao_aborda",
-    "candidate": "zema",
-    "question": "Como o plano propõe extinguir os tribunais de contas estaduais e municipais?",
+    "id": "ans-023",
+    "type": "answerable",
+    "candidate": "pablo-marcal",
+    "question": "Qual seria a regra fiscal para controlar a dívida pública?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.367
+  },
+  {
+    "id": "ans-024",
+    "type": "answerable",
+    "candidate": "pablo-marcal",
+    "question": "Como o governo pretende apoiar as startups?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Pablo Marçal propõe criar o Fundo de coinvestimento público para startups."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 1,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 4.284
+  },
+  {
+    "id": "ans-025",
+    "type": "answerable",
+    "candidate": "leonardo-avalanche",
+    "question": "Como ficaria a cobrança de impostos para o consumidor?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Leonardo Avalanche propõe cobrar IPVA fixo de R$ 50 por mês"
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "unsupported_number": 0,
+      "topic_drift": 1
+    },
+    "latency_seconds": 5.099
+  },
+  {
+    "id": "ans-026",
+    "type": "answerable",
+    "candidate": "leonardo-avalanche",
+    "question": "Como o plano pretende melhorar o transporte de cargas no país?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Leonardo Avalanche propõe ampliar ferrovia e hidrovia para reequilibrar a matriz de transporte de cargas",
+      "Leonardo Avalanche defende investir em porto, terminal e dragagem para viabilizar uso comercial de trechos hidroviários",
+      "Leonardo Avalanche propõe reequilibrar a matriz de transporte de cargas com IPVA zero para caminhoneiro"
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 6.536
+  },
+  {
+    "id": "ans-027",
+    "type": "answerable",
+    "candidate": "leonardo-avalanche",
+    "question": "Existe alguma proposta voltada às mulheres na menopausa?",
+    "abstain": true,
+    "abstain_reason": "As informações encontradas nos planos não foram suficientes para sustentar afirmações verificáveis com citações literais.",
+    "statements": [],
+    "discard_reasons": {
+      "unverified_citation": 2,
+      "unsupported_number": 0
+    },
+    "latency_seconds": 3.614
+  },
+  {
+    "id": "ans-028",
+    "type": "answerable",
+    "candidate": "leonardo-avalanche",
+    "question": "Que apoio o plano oferece às mães de crianças autistas?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Leonardo Avalanche propõe criar a rede nacional Abraço Azul para apoio à mãe atípica"
+    ],
+    "discard_reasons": {
+      "unverified_citation": 2,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 4.856
+  },
+  {
+    "id": "ans-029",
+    "type": "answerable",
+    "candidate": "clariana-barao",
+    "question": "Quais critérios seriam usados para incluir novos tratamentos no SUS?",
+    "abstain": true,
+    "abstain_reason": "As informações encontradas nos planos não foram suficientes para sustentar afirmações verificáveis com citações literais.",
+    "statements": [],
+    "discard_reasons": {
+      "unverified_citation": 3,
+      "unsupported_number": 0
+    },
+    "latency_seconds": 4.278
+  },
+  {
+    "id": "ans-030",
+    "type": "answerable",
+    "candidate": "clariana-barao",
+    "question": "O que o plano propõe para o sistema prisional?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Clariana Barão propõe separação e gestão de lideranças criminosas conforme a lei",
+      "Clariana Barão propõe trabalho, educação e qualificação para presos"
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 2.998
+  },
+  {
+    "id": "ans-031",
+    "type": "answerable",
+    "candidate": "clariana-barao",
+    "question": "Quais são as propostas para o ensino técnico?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Clariana Barão propõe expansão de formação técnica conectada às vocações regionais",
+      "Clariana Barão propõe orientação de carreira e aprendizagem profissional"
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 3.057
+  },
+  {
+    "id": "ans-032",
+    "type": "answerable",
+    "candidate": "clariana-barao",
+    "question": "Como o governo pretende apoiar os pequenos negócios?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Clariana Barão propõe implementar crédito produtivo e garantias para pequenos negócios.",
+      "Clariana Barão defende capacitação gerencial e digital para pequenos negócios."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 2.904
+  },
+  {
+    "id": "ans-033",
+    "type": "answerable",
+    "candidate": "edmilson-costa",
+    "question": "O que o plano propõe para a jornada de trabalho?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Edmilson Costa propõe a implantação da jornada de 30 horas semanais sem redução salarial",
+      "Edmilson Costa propõe o fim da escala 6x1"
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 5.688
+  },
+  {
+    "id": "ans-034",
+    "type": "answerable",
+    "candidate": "edmilson-costa",
+    "question": "Quanto o plano pretende investir na saúde pública?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Edmilson Costa propõe investimento de 10% do PIB na saúde pública"
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 2.088
+  },
+  {
+    "id": "ans-035",
+    "type": "answerable",
+    "candidate": "edmilson-costa",
+    "question": "O que muda no transporte coletivo das cidades?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Edmilson Costa propõe reestatizar portos, aeroportos, ferrovias e rodovias para garantir transporte público de qualidade.",
+      "Edmilson Costa propõe modernização e ampliação da malha ferroviária e hidroviária nacional para reduzir custos e racionalizar fluxos comerciais.",
+      "Edmilson Costa propõe encampação pública de transporte de passageiros nas cidades, centralizando e renovando a estrutura de transporte."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 5.846
+  },
+  {
+    "id": "ans-036",
+    "type": "answerable",
+    "candidate": "edmilson-costa",
+    "question": "Como o plano pretende enfrentar a falta de moradia?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Edmilson Costa propõe utilizar imóveis e terrenos da União para moradia digna..."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "unsupported_number": 0,
+      "topic_drift": 1
+    },
+    "latency_seconds": 3.846
+  },
+  {
+    "id": "ans-037",
+    "type": "answerable",
+    "candidate": "hertz-dias",
+    "question": "Quem ficaria isento do imposto de renda?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.422
+  },
+  {
+    "id": "ans-038",
+    "type": "answerable",
+    "candidate": "hertz-dias",
+    "question": "O que o plano propõe para as regras de aposentadoria?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Hertz Dias propõe revogar a reforma da Previdência",
+      "Hertz Dias defende garantia de aposentadoria digna para todos os trabalhadores"
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 3.367
+  },
+  {
+    "id": "ans-039",
+    "type": "answerable",
+    "candidate": "hertz-dias",
+    "question": "Qual é a proposta para o agronegócio e as grandes propriedades no campo?",
+    "abstain": true,
+    "abstain_reason": "As informações encontradas nos planos não foram suficientes para sustentar afirmações verificáveis com citações literais.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 1.193
+  },
+  {
+    "id": "ans-040",
+    "type": "answerable",
+    "candidate": "hertz-dias",
+    "question": "Como o plano pretende combater as milícias e as facções?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Hertz Dias propõe confisco dos bens obtidos por atividades criminosas, punição dos agentes públicos envolvidos com organizações criminosas e dissolução dos grupos e estruturas milicianizadas existentes no aparelho de Estado.",
+      "Hertz Dias propõe dissolução dos grupos e estruturas milicianizadas existentes no aparelho de Estado."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 6.055
+  },
+  {
+    "id": "ans-041",
+    "type": "answerable",
+    "candidate": "rui-costa-pimenta",
+    "question": "Como os salários seriam protegidos da inflação?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Rui Costa Pimenta propõe implementar uma escalada móvel dos salários...",
+      "Rui Costa Pimenta propõe garantir um salário mínimo vital suficiente..."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 4.076
+  },
+  {
+    "id": "ans-042",
+    "type": "answerable",
+    "candidate": "rui-costa-pimenta",
+    "question": "Quanto o plano propõe de remuneração mínima para os professores?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.313
+  },
+  {
+    "id": "ans-043",
+    "type": "answerable",
+    "candidate": "rui-costa-pimenta",
+    "question": "Como o plano pretende resolver a falta de médicos?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Rui Costa Pimenta propõe abertura imediata de centenas de cursos de medicina..."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 2.551
+  },
+  {
+    "id": "ans-044",
+    "type": "answerable",
+    "candidate": "rui-costa-pimenta",
+    "question": "O que o plano propõe para o futebol e os clubes?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.402
+  },
+  {
+    "id": "ans-045",
+    "type": "answerable",
+    "candidate": "samara-martins",
+    "question": "Como ficaria a organização das polícias?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Samara Martins propõe desmilitarizar as Polícias...",
+      "Samara Martins propõe reorganização das carreiras policiais..."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 3.332
+  },
+  {
+    "id": "ans-046",
+    "type": "answerable",
+    "candidate": "samara-martins",
+    "question": "Como o plano pretende garantir a produção de remédios e vacinas?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Samara Martins propõe fortalecimento e unificação do SUS 100% Estatal",
+      "Samara Martins propõe valorização dos trabalhadores da saúde"
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 3.372
+  },
+  {
+    "id": "ans-047",
+    "type": "answerable",
+    "candidate": "samara-martins",
+    "question": "O que o plano propõe sobre os impostos pagos pelos mais pobres?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Samara Martins propõe isenção total de imposto de renda para os trabalhadores",
+      "Samara Martins propõe instituição do imposto progressivo sobre grandes fortunas"
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 3.607
+  },
+  {
+    "id": "ans-048",
+    "type": "answerable",
+    "candidate": "samara-martins",
+    "question": "O que o plano diz sobre o uso de pesticidas na agricultura?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Samara Martins propõe proibição de Agrotóxicos Banidos no Exterior"
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 2.293
+  },
+  {
+    "id": "ans-049",
+    "type": "answerable",
+    "candidate": "wilson-grassi",
+    "question": "Como seria a reforma dos impostos federais?",
+    "abstain": true,
+    "abstain_reason": "As informações encontradas nos planos não foram suficientes para sustentar afirmações verificáveis com citações literais.",
+    "statements": [],
+    "discard_reasons": {
+      "unverified_citation": 2,
+      "unsupported_number": 0
+    },
+    "latency_seconds": 5.03
+  },
+  {
+    "id": "ans-050",
+    "type": "answerable",
+    "candidate": "wilson-grassi",
+    "question": "Quais são as propostas para quem mora de aluguel e quer comprar um imóvel?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Veterinário Wilson Grassi propõe que quem paga aluguel e comprova a capacidade de pagamento por esse histórico tem acesso automático a financiamento habitacional de parcela equivalente ao aluguel que já paga.",
+      "Veterinário Wilson Grassi defende que quem tem histórico de aluguel e não tem entrada, recebe garantia pública parcial para financiamento de quem tem histórico de aluguel e não tem entrada."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 4.67
+  },
+  {
+    "id": "ans-051",
+    "type": "answerable",
+    "candidate": "wilson-grassi",
+    "question": "O que o plano propõe para evitar a saída de pesquisadores do país?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Veterinário Wilson Grassi propõe criar uma carreira federal de pesquisador..."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "unsupported_number": 0,
+      "topic_drift": 1
+    },
+    "latency_seconds": 3.749
+  },
+  {
+    "id": "ans-052",
+    "type": "answerable",
+    "candidate": "wilson-grassi",
+    "question": "Quais são as propostas para punir os maus-tratos contra animais?",
+    "abstain": true,
+    "abstain_reason": "As informações encontradas nos planos não foram suficientes para sustentar afirmações verificáveis com citações literais.",
+    "statements": [],
+    "discard_reasons": {
+      "unverified_citation": 2,
+      "unsupported_number": 0
+    },
+    "latency_seconds": 4.354
+  },
+  {
+    "id": "ans-053",
+    "type": "answerable",
+    "candidate": "augusto-cury",
+    "question": "O plano propõe mudar o sistema de governo do país?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Escritor Augusto Cury propõe mudar o sistema de governo do país para semipresidencialismo"
+    ],
+    "discard_reasons": {
+      "unverified_citation": 1,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 3.66
+  },
+  {
+    "id": "ans-054",
+    "type": "answerable",
+    "candidate": "augusto-cury",
+    "question": "Como os pequenos empreendedores teriam acesso a crédito?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Escritor Augusto Cury propõe criar um banco especializado em financiar pequenos empreendedores...",
+      "Escritor Augusto Cury propõe simplificar regulatória para esses negócios..."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 3.664
+  },
+  {
+    "id": "ans-055",
+    "type": "answerable",
+    "candidate": "augusto-cury",
+    "question": "Como o plano pretende levar atendimento especializado a regiões distantes?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Escritor Augusto Cury propõe ampliar as consultas remotas para regiões distantes.",
+      "Escritor Augusto Cury propõe integrar consultas remotas com hospitais e clínicas."
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 4.027
+  },
+  {
+    "id": "ans-056",
+    "type": "answerable",
+    "candidate": "augusto-cury",
+    "question": "O que o plano propõe para a saúde emocional dos alunos nas escolas?",
+    "abstain": false,
+    "abstain_reason": null,
+    "statements": [
+      "Escritor Augusto Cury propõe implantar programas permanentes de gestão da emoção nas escolas"
+    ],
+    "discard_reasons": {
+      "unverified_citation": 1,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 3.728
+  },
+  {
+    "id": "na-001",
+    "type": "not_addressed",
+    "candidate": "lula",
+    "question": "Qual é a posição do plano sobre as escolas cívico-militares?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.439
+  },
+  {
+    "id": "na-002",
+    "type": "not_addressed",
+    "candidate": "lula",
+    "question": "O que o plano propõe sobre a adoção do voto distrital?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.394
+  },
+  {
+    "id": "na-003",
+    "type": "not_addressed",
+    "candidate": "flavio-bolsonaro",
+    "question": "Qual é a posição do plano sobre as cotas raciais nas universidades?",
     "abstain": true,
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
@@ -686,25 +957,967 @@
     "latency_seconds": 0.345
   },
   {
-    "id": "q055",
-    "type": "nao_aborda",
-    "candidate": "zema",
-    "question": "Qual o cronograma previsto para estatização de todas as companhias aéreas comerciais?",
+    "id": "na-004",
+    "type": "not_addressed",
+    "candidate": "flavio-bolsonaro",
+    "question": "Qual é a posição do plano sobre o aborto?",
     "abstain": true,
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.166
+    "latency_seconds": 0.342
   },
   {
-    "id": "q056",
-    "type": "nao_aborda",
+    "id": "na-005",
+    "type": "not_addressed",
     "candidate": "zema",
-    "question": "O que o candidato propõe sobre a obrigatoriedade do ensino de latim clássico no ensino fundamental?",
+    "question": "Qual é a proposta do plano sobre tarifa zero no transporte coletivo?",
     "abstain": true,
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
     "latency_seconds": 0.319
+  },
+  {
+    "id": "na-006",
+    "type": "not_addressed",
+    "candidate": "zema",
+    "question": "Qual é a posição do plano sobre o aborto?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.353
+  },
+  {
+    "id": "na-007",
+    "type": "not_addressed",
+    "candidate": "ronaldo-caiado",
+    "question": "Qual é a posição do plano sobre a educação domiciliar?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.355
+  },
+  {
+    "id": "na-008",
+    "type": "not_addressed",
+    "candidate": "ronaldo-caiado",
+    "question": "O que o plano propõe para os Correios?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.383
+  },
+  {
+    "id": "na-009",
+    "type": "not_addressed",
+    "candidate": "renan-santos",
+    "question": "Quais são as propostas para a saúde mental?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.381
+  },
+  {
+    "id": "na-010",
+    "type": "not_addressed",
+    "candidate": "renan-santos",
+    "question": "Quais são as propostas para as pessoas com deficiência?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.397
+  },
+  {
+    "id": "na-011",
+    "type": "not_addressed",
+    "candidate": "pablo-marcal",
+    "question": "Quais são as propostas para ampliar a vacinação da população?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.401
+  },
+  {
+    "id": "na-012",
+    "type": "not_addressed",
+    "candidate": "pablo-marcal",
+    "question": "O que o plano propõe para a previdência e as aposentadorias?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.378
+  },
+  {
+    "id": "na-013",
+    "type": "not_addressed",
+    "candidate": "leonardo-avalanche",
+    "question": "Qual é a posição do plano sobre o Mercosul?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.394
+  },
+  {
+    "id": "na-014",
+    "type": "not_addressed",
+    "candidate": "leonardo-avalanche",
+    "question": "O que o plano propõe sobre energia nuclear?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.391
+  },
+  {
+    "id": "na-015",
+    "type": "not_addressed",
+    "candidate": "clariana-barao",
+    "question": "Quais são as propostas para a reforma agrária?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.131
+  },
+  {
+    "id": "na-016",
+    "type": "not_addressed",
+    "candidate": "clariana-barao",
+    "question": "Como o plano pretende tratar o reajuste do salário mínimo?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.185
+  },
+  {
+    "id": "na-017",
+    "type": "not_addressed",
+    "candidate": "edmilson-costa",
+    "question": "O que o plano propõe sobre o uso de inteligência artificial?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.411
+  },
+  {
+    "id": "na-018",
+    "type": "not_addressed",
+    "candidate": "edmilson-costa",
+    "question": "O que o plano propõe sobre o mercado de carbono?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.376
+  },
+  {
+    "id": "na-019",
+    "type": "not_addressed",
+    "candidate": "hertz-dias",
+    "question": "Quais são as propostas para ampliar a vacinação da população?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.377
+  },
+  {
+    "id": "na-020",
+    "type": "not_addressed",
+    "candidate": "hertz-dias",
+    "question": "Quais são as propostas para incentivar o turismo?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.383
+  },
+  {
+    "id": "na-021",
+    "type": "not_addressed",
+    "candidate": "rui-costa-pimenta",
+    "question": "Como o plano pretende combater o desmatamento?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.332
+  },
+  {
+    "id": "na-022",
+    "type": "not_addressed",
+    "candidate": "rui-costa-pimenta",
+    "question": "Quais são as propostas para ampliar as vagas em creches?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.331
+  },
+  {
+    "id": "na-023",
+    "type": "not_addressed",
+    "candidate": "samara-martins",
+    "question": "Quais são as propostas para a produção de hidrogênio verde?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.375
+  },
+  {
+    "id": "na-024",
+    "type": "not_addressed",
+    "candidate": "samara-martins",
+    "question": "Qual é a proposta do plano sobre o uso de câmeras corporais pelos policiais?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.395
+  },
+  {
+    "id": "na-025",
+    "type": "not_addressed",
+    "candidate": "wilson-grassi",
+    "question": "O que o plano propõe sobre o uso de inteligência artificial?",
+    "abstain": true,
+    "abstain_reason": "As informações encontradas nos planos não foram suficientes para sustentar afirmações verificáveis com citações literais.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.854
+  },
+  {
+    "id": "na-026",
+    "type": "not_addressed",
+    "candidate": "wilson-grassi",
+    "question": "Qual é a posição do plano sobre as cotas raciais nas universidades?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.399
+  },
+  {
+    "id": "na-027",
+    "type": "not_addressed",
+    "candidate": "augusto-cury",
+    "question": "Qual é a proposta do plano sobre a maioridade penal?",
+    "abstain": true,
+    "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.395
+  },
+  {
+    "id": "na-028",
+    "type": "not_addressed",
+    "candidate": "augusto-cury",
+    "question": "O que o plano propõe para a Petrobras?",
+    "abstain": true,
+    "abstain_reason": "As informações encontradas nos planos não foram suficientes para sustentar afirmações verificáveis com citações literais.",
+    "statements": [],
+    "discard_reasons": {},
+    "latency_seconds": 0.669
+  },
+  {
+    "id": "cmp-001",
+    "type": "comparative",
+    "theme": "health",
+    "question": "O que os candidatos propõem para reduzir as filas de espera no SUS?",
+    "abstain": false,
+    "abstain_reason": null,
+    "covered": [
+      "augusto-cury",
+      "flavio-bolsonaro",
+      "leonardo-avalanche",
+      "lula",
+      "pablo-marcal",
+      "renan-santos",
+      "ronaldo-caiado",
+      "wilson-grassi",
+      "zema"
+    ],
+    "expected": [
+      "augusto-cury",
+      "clariana-barao",
+      "flavio-bolsonaro",
+      "leonardo-avalanche",
+      "lula",
+      "renan-santos",
+      "ronaldo-caiado",
+      "samara-martins",
+      "wilson-grassi",
+      "zema"
+    ],
+    "missing": [
+      "clariana-barao",
+      "samara-martins"
+    ],
+    "unexpected": [
+      "pablo-marcal"
+    ],
+    "coverage": 0.8,
+    "statements": [
+      {
+        "candidate": "augusto-cury",
+        "text": "Escritor Augusto Cury propõe digitalizar os prontuários para reduzir filas..."
+      },
+      {
+        "candidate": "augusto-cury",
+        "text": "Escritor Augusto Cury propõe integrar inteligência artificial e telemedicina para reduzir filas..."
+      },
+      {
+        "candidate": "augusto-cury",
+        "text": "Escritor Augusto Cury propõe democratizar o acesso à saúde para reduzir filas..."
+      },
+      {
+        "candidate": "flavio-bolsonaro",
+        "text": "Flávio Bolsonaro propõe ampliar a Estratégia Saúde da Família para levar cuidado para perto de casa."
+      },
+      {
+        "candidate": "flavio-bolsonaro",
+        "text": "Flávio Bolsonaro propõe criar o Programa de Atendimento aos Idosos para atender melhor quem envelhece."
+      },
+      {
+        "candidate": "leonardo-avalanche",
+        "text": "Leonardo Avalanche propõe instalar um sistema de inteligência artificial para monitorar em tempo real o estoque de medicamentos em hospitais."
+      },
+      {
+        "candidate": "lula",
+        "text": "Lula propõe continuar ampliando e modernizando equipamentos de saúde..."
+      },
+      {
+        "candidate": "pablo-marcal",
+        "text": "Pablo Marçal propõe garantir prontuário único nacional para reduzir filas no SUS"
+      },
+      {
+        "candidate": "renan-santos",
+        "text": "Renan Santos propõe criar um sistema digital de saúde..."
+      },
+      {
+        "candidate": "zema",
+        "text": "Romeu Zema propõe expandir a rede de hospitais, UPAs e atendimentos com especialistas por meio de concessões, PPPs e parcerias com OSs"
+      },
+      {
+        "candidate": "ronaldo-caiado",
+        "text": "Ronaldo Caiado propõe reduzir em 50% o tempo mediano das filas prioritárias nas regiões com maior espera até 2030"
+      },
+      {
+        "candidate": "wilson-grassi",
+        "text": "Veterinário Wilson Grassi propõe expandir a cobertura de equipes de saúde da família com meta por município e cofinanciamento federal estável"
+      },
+      {
+        "candidate": "wilson-grassi",
+        "text": "Veterinário Wilson Grassi propõe levar profissional para região de difícil fixação com carreira, e não com contrato precário renovado a cada crise"
+      }
+    ],
+    "discard_reasons": {
+      "unverified_citation": 5,
+      "unsupported_number": 0,
+      "topic_drift": 1,
+      "duplicate": 1
+    },
+    "latency_seconds": 43.216
+  },
+  {
+    "id": "cmp-002",
+    "type": "comparative",
+    "theme": "education",
+    "question": "Quais são as propostas dos candidatos para a alfabetização das crianças?",
+    "abstain": false,
+    "abstain_reason": null,
+    "covered": [
+      "clariana-barao",
+      "lula",
+      "pablo-marcal",
+      "renan-santos",
+      "ronaldo-caiado",
+      "zema"
+    ],
+    "expected": [
+      "augusto-cury",
+      "clariana-barao",
+      "flavio-bolsonaro",
+      "lula",
+      "pablo-marcal",
+      "renan-santos",
+      "ronaldo-caiado",
+      "wilson-grassi",
+      "zema"
+    ],
+    "missing": [
+      "augusto-cury",
+      "flavio-bolsonaro",
+      "wilson-grassi"
+    ],
+    "unexpected": [],
+    "coverage": 0.6666666666666666,
+    "statements": [
+      {
+        "candidate": "clariana-barao",
+        "text": "Clariana Barão propõe alfabetização na idade adequada para garantir que crianças tenham acesso a um ensino de qualidade."
+      },
+      {
+        "candidate": "clariana-barao",
+        "text": "Clariana Barão defende a recomposição de aprendizagem para garantir que crianças que já tenham perdido o ritmo de aprendizado possam recuperar suas habilidades."
+      },
+      {
+        "candidate": "lula",
+        "text": "Lula propõe fortalecer ações de enfrentamento do analfabetismo na população adulta"
+      },
+      {
+        "candidate": "lula",
+        "text": "Lula propõe instituir uma estratégia nacional permanente de recomposição e aceleração das aprendizagens"
+      },
+      {
+        "candidate": "pablo-marcal",
+        "text": "Pablo Marçal propõe Alfabetização Precoce..."
+      },
+      {
+        "candidate": "renan-santos",
+        "text": "Renan Santos propõe adotar o sistema fônico de alfabetização"
+      },
+      {
+        "candidate": "zema",
+        "text": "Romeu Zema propõe transformar o Pacto Nacional pela Recomposição das Aprendizagens em uma estratégia nacional clara, com prioridade para alfabetização na idade certa e apoio intensivo aos estudantes com defasagens acumuladas."
+      },
+      {
+        "candidate": "ronaldo-caiado",
+        "text": "Ronaldo Caiado propõe apoio a estados e municípios para alfabetização de crianças até o fim do 2o ano"
+      },
+      {
+        "candidate": "ronaldo-caiado",
+        "text": "Ronaldo Caiado defende aliança nacional para garantir alfabetização e formação docente"
+      }
+    ],
+    "discard_reasons": {
+      "unverified_citation": 1,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 25.429
+  },
+  {
+    "id": "cmp-003",
+    "type": "comparative",
+    "theme": "public_security",
+    "question": "Como os candidatos pretendem combater o crime organizado e as facções?",
+    "abstain": false,
+    "abstain_reason": null,
+    "covered": [
+      "augusto-cury",
+      "flavio-bolsonaro",
+      "hertz-dias",
+      "ronaldo-caiado"
+    ],
+    "expected": [
+      "augusto-cury",
+      "clariana-barao",
+      "edmilson-costa",
+      "flavio-bolsonaro",
+      "hertz-dias",
+      "leonardo-avalanche",
+      "lula",
+      "pablo-marcal",
+      "renan-santos",
+      "ronaldo-caiado",
+      "samara-martins",
+      "wilson-grassi",
+      "zema"
+    ],
+    "missing": [
+      "clariana-barao",
+      "edmilson-costa",
+      "leonardo-avalanche",
+      "lula",
+      "pablo-marcal",
+      "renan-santos",
+      "samara-martins",
+      "wilson-grassi",
+      "zema"
+    ],
+    "unexpected": [],
+    "coverage": 0.3076923076923077,
+    "statements": [
+      {
+        "candidate": "augusto-cury",
+        "text": "Escritor Augusto Cury propõe enfraquecer financeiramente as organizações criminosas."
+      },
+      {
+        "candidate": "flavio-bolsonaro",
+        "text": "Flávio Bolsonaro propõe declarar todas as facções como organizações narcoterroristas"
+      },
+      {
+        "candidate": "flavio-bolsonaro",
+        "text": "Flávio Bolsonaro propõe dobrar os investimentos federais em segurança pública"
+      },
+      {
+        "candidate": "hertz-dias",
+        "text": "Hertz Dias propõe combater o crime organizado por meio da investigação e desarticulação de seus negócios"
+      },
+      {
+        "candidate": "hertz-dias",
+        "text": "Hertz Dias defende a confisco dos bens obtidos por atividades criminosas"
+      },
+      {
+        "candidate": "ronaldo-caiado",
+        "text": "Ronaldo Caiado propõe combater o crime organizado e as facções em escala nacional"
+      }
+    ],
+    "discard_reasons": {
+      "unverified_citation": 7,
+      "unsupported_number": 0,
+      "topic_drift": 2
+    },
+    "latency_seconds": 31.324
+  },
+  {
+    "id": "cmp-004",
+    "type": "comparative",
+    "theme": "taxes_fiscal",
+    "question": "O que os candidatos propõem para a reforma tributária e a cobrança de impostos?",
+    "abstain": false,
+    "abstain_reason": null,
+    "covered": [
+      "augusto-cury",
+      "edmilson-costa",
+      "flavio-bolsonaro",
+      "leonardo-avalanche",
+      "samara-martins",
+      "wilson-grassi",
+      "zema"
+    ],
+    "expected": [
+      "augusto-cury",
+      "edmilson-costa",
+      "flavio-bolsonaro",
+      "leonardo-avalanche",
+      "lula",
+      "pablo-marcal",
+      "renan-santos",
+      "ronaldo-caiado",
+      "samara-martins",
+      "wilson-grassi",
+      "zema"
+    ],
+    "missing": [
+      "lula",
+      "pablo-marcal",
+      "renan-santos",
+      "ronaldo-caiado"
+    ],
+    "unexpected": [],
+    "coverage": 0.6363636363636364,
+    "statements": [
+      {
+        "candidate": "edmilson-costa",
+        "text": "Edmilson Costa propõe redução da tributação sobre o consumo, com cobrança progressiva de impostos..."
+      },
+      {
+        "candidate": "edmilson-costa",
+        "text": "Edmilson Costa propõe criação de um imposto especial sobre lucros e dividendos..."
+      },
+      {
+        "candidate": "augusto-cury",
+        "text": "Escritor Augusto Cury propõe simplificação dos tributos e redução da burocracia para aumentar a competitividade."
+      },
+      {
+        "candidate": "augusto-cury",
+        "text": "Escritor Augusto Cury defende revisão do pacto federativo para reduzir a carga tributária sobre os Municípios."
+      },
+      {
+        "candidate": "flavio-bolsonaro",
+        "text": "Flávio Bolsonaro propõe revisar e redimensionar a reforma tributária em curso"
+      },
+      {
+        "candidate": "flavio-bolsonaro",
+        "text": "Flávio Bolsonaro propõe reduzir o IVA e assegurar a não cumulatividade"
+      },
+      {
+        "candidate": "leonardo-avalanche",
+        "text": "Leonardo Avalanche propõe reduzir impostos com um Imposto Único de 3,5%"
+      },
+      {
+        "candidate": "zema",
+        "text": "Romeu Zema propõe reformar a tributação das empresas..."
+      },
+      {
+        "candidate": "zema",
+        "text": "Romeu Zema propõe facilitar a abertura, operação e o fechamento de empresas..."
+      },
+      {
+        "candidate": "samara-martins",
+        "text": "Samara Martins propõe tributação progressiva e fim dos impostos abusivos sobre os pobres"
+      },
+      {
+        "candidate": "samara-martins",
+        "text": "Samara Martins propõe instituição do imposto progressivo sobre grandes fortunas"
+      },
+      {
+        "candidate": "wilson-grassi",
+        "text": "Veterinário Wilson Grassi propõe substituir o conjunto de tributos federais por um único imposto."
+      },
+      {
+        "candidate": "wilson-grassi",
+        "text": "Veterinário Wilson Grassi propõe extinção das obrigações acessórias federais de cada tributo substituído."
+      }
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 29.365
+  },
+  {
+    "id": "cmp-005",
+    "type": "comparative",
+    "theme": "environment_climate",
+    "question": "Quais são as propostas dos candidatos para combater o desmatamento?",
+    "abstain": false,
+    "abstain_reason": null,
+    "covered": [
+      "edmilson-costa",
+      "flavio-bolsonaro",
+      "pablo-marcal",
+      "ronaldo-caiado",
+      "samara-martins",
+      "wilson-grassi",
+      "zema"
+    ],
+    "expected": [
+      "augusto-cury",
+      "edmilson-costa",
+      "flavio-bolsonaro",
+      "leonardo-avalanche",
+      "lula",
+      "pablo-marcal",
+      "renan-santos",
+      "ronaldo-caiado",
+      "samara-martins",
+      "wilson-grassi",
+      "zema"
+    ],
+    "missing": [
+      "augusto-cury",
+      "leonardo-avalanche",
+      "lula",
+      "renan-santos"
+    ],
+    "unexpected": [],
+    "coverage": 0.6363636363636364,
+    "statements": [
+      {
+        "candidate": "edmilson-costa",
+        "text": "Edmilson Costa propõe combate rigoroso ao desmatamento em todos os ecossistemas"
+      },
+      {
+        "candidate": "edmilson-costa",
+        "text": "Edmilson Costa propõe controle sobre a região amazônica, pantanal e outros biomas"
+      },
+      {
+        "candidate": "flavio-bolsonaro",
+        "text": "Flávio Bolsonaro propõe zerar o desmatamento ilegal até 2029"
+      },
+      {
+        "candidate": "pablo-marcal",
+        "text": "Pablo Marçal propõe combater o desmatamento ilegal criando política que remunere os serviços ambientais prestados pelas florestas em pé"
+      },
+      {
+        "candidate": "zema",
+        "text": "Romeu Zema propõe combater rigorosamente a grilagem e o desmatamento ilegal"
+      },
+      {
+        "candidate": "ronaldo-caiado",
+        "text": "Ronaldo Caiado propõe implantar uma Plataforma Integrada de Governança Fundiária da Amazônia"
+      },
+      {
+        "candidate": "ronaldo-caiado",
+        "text": "Ronaldo Caiado defende combater a extração e o comércio de madeira ilegal por meio de rastreabilidade"
+      },
+      {
+        "candidate": "samara-martins",
+        "text": "Samara Martins propõe combater desmatamento ilegal"
+      },
+      {
+        "candidate": "samara-martins",
+        "text": "Samara Martins propõe proteger biomas"
+      },
+      {
+        "candidate": "wilson-grassi",
+        "text": "Veterinário Wilson Grassi propõe combater o desmatamento ilegal com inteligência e rastreabilidade da cadeia produtiva"
+      },
+      {
+        "candidate": "wilson-grassi",
+        "text": "Veterinário Wilson Grassi defende responsabilidade patrimonial para combater o desmatamento ilegal"
+      }
+    ],
+    "discard_reasons": {
+      "unverified_citation": 4,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 31.739
+  },
+  {
+    "id": "cmp-006",
+    "type": "comparative",
+    "theme": "housing_sanitation",
+    "question": "O que os candidatos propõem para reduzir o déficit habitacional?",
+    "abstain": false,
+    "abstain_reason": null,
+    "covered": [
+      "renan-santos",
+      "wilson-grassi"
+    ],
+    "expected": [
+      "edmilson-costa",
+      "flavio-bolsonaro",
+      "hertz-dias",
+      "leonardo-avalanche",
+      "lula",
+      "renan-santos",
+      "ronaldo-caiado",
+      "rui-costa-pimenta",
+      "samara-martins",
+      "wilson-grassi",
+      "zema"
+    ],
+    "missing": [
+      "edmilson-costa",
+      "flavio-bolsonaro",
+      "hertz-dias",
+      "leonardo-avalanche",
+      "lula",
+      "ronaldo-caiado",
+      "rui-costa-pimenta",
+      "samara-martins",
+      "zema"
+    ],
+    "unexpected": [],
+    "coverage": 0.18181818181818182,
+    "statements": [
+      {
+        "candidate": "renan-santos",
+        "text": "Renan Santos propõe criar Zonas Econômicas Especiais (ZEEs) para reduzir o déficit habitacional."
+      },
+      {
+        "candidate": "renan-santos",
+        "text": "Renan Santos defende a implementação de Zonas Econômicas Especiais para combater o déficit habitacional."
+      },
+      {
+        "candidate": "wilson-grassi",
+        "text": "Veterinário Wilson Grassi propõe reduzir o déficit habitacional por meio da requalificação de áreas urbanas já com infraestrutura"
+      }
+    ],
+    "discard_reasons": {
+      "unverified_citation": 2,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 13.914
+  },
+  {
+    "id": "cmp-007",
+    "type": "comparative",
+    "theme": "economy_employment",
+    "question": "O que os candidatos propõem sobre a jornada de trabalho e a escala 6x1?",
+    "abstain": true,
+    "abstain_reason": "As informações encontradas nos planos não foram suficientes para sustentar afirmações verificáveis com citações literais.",
+    "covered": [],
+    "expected": [
+      "edmilson-costa",
+      "hertz-dias",
+      "leonardo-avalanche",
+      "lula",
+      "rui-costa-pimenta",
+      "samara-martins"
+    ],
+    "missing": [
+      "edmilson-costa",
+      "hertz-dias",
+      "leonardo-avalanche",
+      "lula",
+      "rui-costa-pimenta",
+      "samara-martins"
+    ],
+    "unexpected": [],
+    "coverage": 0.0,
+    "statements": [],
+    "discard_reasons": {
+      "unverified_citation": 8,
+      "unsupported_number": 0
+    },
+    "latency_seconds": 18.388
+  },
+  {
+    "id": "cmp-008",
+    "type": "comparative",
+    "theme": "social_assistance_poverty",
+    "question": "Como os candidatos tratam o Bolsa Família e os programas de transferência de renda?",
+    "abstain": false,
+    "abstain_reason": null,
+    "covered": [
+      "zema"
+    ],
+    "expected": [
+      "augusto-cury",
+      "hertz-dias",
+      "leonardo-avalanche",
+      "lula",
+      "pablo-marcal",
+      "renan-santos",
+      "ronaldo-caiado",
+      "rui-costa-pimenta",
+      "zema"
+    ],
+    "missing": [
+      "augusto-cury",
+      "hertz-dias",
+      "leonardo-avalanche",
+      "lula",
+      "pablo-marcal",
+      "renan-santos",
+      "ronaldo-caiado",
+      "rui-costa-pimenta"
+    ],
+    "unexpected": [],
+    "coverage": 0.1111111111111111,
+    "statements": [
+      {
+        "candidate": "zema",
+        "text": "Romeu Zema propõe unificar os critérios de pobreza no Brasil para melhorar o Bolsa Família"
+      },
+      {
+        "candidate": "zema",
+        "text": "Romeu Zema propõe concentrar recursos de transferências de renda no Bolsa Família"
+      }
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "unsupported_number": 0,
+      "topic_drift": 1
+    },
+    "latency_seconds": 9.52
+  },
+  {
+    "id": "cmp-009",
+    "type": "comparative",
+    "theme": "foreign_policy_defense",
+    "question": "Qual é a posição dos candidatos sobre o Mercosul?",
+    "abstain": false,
+    "abstain_reason": null,
+    "covered": [
+      "lula",
+      "ronaldo-caiado"
+    ],
+    "expected": [
+      "augusto-cury",
+      "hertz-dias",
+      "lula",
+      "pablo-marcal",
+      "ronaldo-caiado",
+      "samara-martins",
+      "zema"
+    ],
+    "missing": [
+      "augusto-cury",
+      "hertz-dias",
+      "pablo-marcal",
+      "samara-martins",
+      "zema"
+    ],
+    "unexpected": [],
+    "coverage": 0.2857142857142857,
+    "statements": [
+      {
+        "candidate": "lula",
+        "text": "Lula propõe consolidar o Mercosul como principal plataforma de integração econômica, produtiva, política e social da América do Sul"
+      },
+      {
+        "candidate": "ronaldo-caiado",
+        "text": "Ronaldo Caiado propõe fortalecer simultaneamente as relações com os Estados Unidos, a União Europeia, a América Latina, a África, a Ásia e o Oriente Médio"
+      },
+      {
+        "candidate": "ronaldo-caiado",
+        "text": "Ronaldo Caiado propõe consolidar o acordo entre o Mercosul e a União Europeia"
+      }
+    ],
+    "discard_reasons": {
+      "unverified_citation": 0,
+      "unsupported_number": 0,
+      "topic_drift": 1
+    },
+    "latency_seconds": 12.896
+  },
+  {
+    "id": "cmp-010",
+    "type": "comparative",
+    "theme": "agriculture_agrarian",
+    "question": "O que os candidatos propõem para a reforma agrária?",
+    "abstain": false,
+    "abstain_reason": null,
+    "covered": [
+      "edmilson-costa",
+      "lula",
+      "samara-martins"
+    ],
+    "expected": [
+      "augusto-cury",
+      "edmilson-costa",
+      "hertz-dias",
+      "lula",
+      "renan-santos",
+      "rui-costa-pimenta",
+      "samara-martins"
+    ],
+    "missing": [
+      "augusto-cury",
+      "hertz-dias",
+      "renan-santos",
+      "rui-costa-pimenta"
+    ],
+    "unexpected": [],
+    "coverage": 0.42857142857142855,
+    "statements": [
+      {
+        "candidate": "edmilson-costa",
+        "text": "Edmilson Costa propõe transferir títulos de terra para famílias sem teto em periferias de cidades"
+      },
+      {
+        "candidate": "lula",
+        "text": "Lula propõe manter a política de reforma agrária e assentar as famílias acampadas"
+      },
+      {
+        "candidate": "lula",
+        "text": "Lula propõe ampliar a regularização fundiária, especialmente na região Norte"
+      },
+      {
+        "candidate": "samara-martins",
+        "text": "Samara Martins propõe executar um amplo programa nacional de reforma agrária"
+      },
+      {
+        "candidate": "samara-martins",
+        "text": "Samara Martins propõe aplicar a expropriação prevista constitucionalmente"
+      }
+    ],
+    "discard_reasons": {
+      "unverified_citation": 2,
+      "unsupported_number": 0,
+      "topic_drift": 0
+    },
+    "latency_seconds": 17.021
   }
 ]
