@@ -57,7 +57,7 @@ flowchart TD
 | Retrieval | Per candidate: `BAAI/bge-m3` in ChromaDB and BM25, top 15 each, Reciprocal Rank Fusion (k = 60) |
 | Reranking | `BAAI/bge-reranker-v2-m3` cross-encoder, top 4 chunks per candidate |
 | Relevance gate | Cross-encoder score >= 0.077, calibrated by balanced accuracy |
-| Generation | Ollama, `qwen2.5:7b-instruct` (`qwen2.5:3b-instruct` evaluated as a faster alternative); JSON schema output, temperature 0 |
+| Generation | Ollama, `qwen2.5:7b-instruct` (`qwen2.5:3b-instruct` is faster but misses two guardrail targets in the evaluation); JSON schema output, temperature 0 |
 | Verification | Exact normalized substring match on word boundaries, plus number, topic-drift, attribution and duplicate filters |
 | Interfaces | FastAPI backend with a React/TypeScript frontend, a Streamlit app and a Typer CLI |
 
@@ -250,6 +250,45 @@ Known limitations of the evaluation:
   reading of every plan.
 - The valid citation rate measures whether excerpts exist in the plan, not whether statements
   are faithful to them.
+
+## Evaluation results
+
+Setup: golden set v2 (56 answerable, 28 `not_addressed` traps, 10 comparative questions), the
+production index with 1,686 chunks, `BAAI/bge-m3` embeddings and `BAAI/bge-reranker-v2-m3`,
+gate threshold 0.077, commit `b56b902`. Full reports are in `eval/reports/`.
+
+Retrieval (500-token chunks, 56 answerable questions):
+
+| Mode | Recall@3 | Recall@5 | Recall@10 | MRR |
+|---|---:|---:|---:|---:|
+| dense | 1.000 | 1.000 | 1.000 | 0.863 |
+| bm25 | 0.875 | 0.911 | 0.946 | 0.781 |
+| hybrid | 0.929 | 1.000 | 1.000 | 0.871 |
+| hybrid+rerank | 0.982 | 0.982 | 1.000 | 0.929 |
+
+Relevance gate (hybrid+rerank): the calibrated threshold is 0.050 (balanced accuracy 0.920,
+answerable passed 0.946, traps blocked 0.893). The configured threshold, 0.077, has balanced
+accuracy 0.920, answerable passed 0.911 and traps blocked 0.929.
+
+Generation (targets in parentheses):
+
+| Metric | `qwen2.5:3b-instruct` | `qwen2.5:7b-instruct` |
+|---|---:|---:|
+| Valid citation rate (>= 85%) | 77.2% (fail) | 92.9% (pass) |
+| Correct abstention on traps (>= 80%) | 100.0% (pass) | 100.0% (pass) |
+| False abstention on answerable (<= 15%) | 21.4% (fail) | 12.5% (pass) |
+| Comparative abstention rate | 10.0% | 0.0% |
+| Comparative mean coverage of expected candidates | 40.5% | 48.3% |
+| Median latency, single-candidate questions | 3.19 s | 8.95 s |
+| p90 latency | 5.24 s | 21.68 s |
+| Invalid JSON responses (107 LLM calls) | 0 | 0 |
+
+Limitations: the set is small, so per-candidate rates move in large steps. The gate threshold
+was chosen on the same questions used to report it, and balanced accuracy is equal at 0.050 and
+0.077. The 3B model misses two of the three guardrail targets. On comparative questions the
+answers cover only about 40% (3B) to 48% (7B) of the plans expected. Verification checks that
+the cited excerpt exists in the plan, not that the statement is entailed by it. There is no CI,
+and the evaluation runs only locally.
 
 ## Neutrality and legal notes
 
