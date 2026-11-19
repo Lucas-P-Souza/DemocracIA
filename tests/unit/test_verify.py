@@ -539,3 +539,85 @@ def test_excerpt_cannot_cut_space_grouped_numbers_or_ranges() -> None:
     assert _verified_span(text, "40% a fila de cirurgias eletivas") is None
     assert _verified_span(text, "Serão criadas 1 500 000 vagas em creches municipais")
     assert _verified_span(text, "Reduzir em 30%-40% a fila de cirurgias eletivas")
+
+
+def test_excerpt_cannot_leave_out_the_negation_that_governs_it() -> None:
+    cases = [
+        (
+            "Não vamos privatizar a Petrobras, o Banco do Brasil nem a Caixa Econômica Federal.",
+            [
+                "privatizar a Petrobras, o Banco do Brasil nem a Caixa",
+                "o Banco do Brasil nem a Caixa Econômica Federal",
+                "a Caixa Econômica Federal",
+            ],
+        ),
+        (
+            "Somos contra a reforma administrativa que precariza o serviço público.",
+            ["reforma administrativa que precariza o serviço público"],
+        ),
+        (
+            "O governo não vai aumentar a idade mínima da aposentadoria rural.",
+            ["aumentar a idade mínima da aposentadoria rural"],
+        ),
+        (
+            "Rejeitamos a cobrança de mensalidades nas universidades públicas federais.",
+            ["a cobrança de mensalidades nas universidades públicas federais"],
+        ),
+        (
+            "Não vamos, em hipótese alguma, permitir a privatização da Eletrobras.",
+            ["permitir a privatização da Eletrobras"],
+        ),
+        (
+            "Somos contrários a qualquer forma de privatização da Sabesp e da Cedae.",
+            ["privatização da Sabesp e da Cedae"],
+        ),
+        (
+            "Fim da escala 6x1 sem redução salarial para os trabalhadores.",
+            ["redução salarial para os trabalhadores"],
+        ),
+        (
+            "• Ampliar a educação em tempo integral • Não reduzir o piso salarial dos professores",
+            ["reduzir o piso salarial dos professores"],
+        ),
+    ]
+    for text, excerpts in cases:
+        for excerpt in excerpts:
+            assert _verified_span(text, excerpt) is None, excerpt
+
+
+def test_excerpt_may_start_after_a_negation_that_does_not_govern_it() -> None:
+    cases = [
+        (
+            "O governo não vai aumentar impostos sobre a classe média e vai taxar grandes "
+            "fortunas e dividendos.",
+            "vai taxar grandes fortunas e dividendos",
+        ),
+        (
+            "Não vamos privatizar a Petrobras, vamos fortalecer a empresa como indutora do "
+            "desenvolvimento.",
+            "vamos fortalecer a empresa como indutora do desenvolvimento",
+        ),
+        (
+            "Na luta contra a fome com o fortalecimento da agricultura familiar e do PAA.",
+            "o fortalecimento da agricultura familiar e do PAA",
+        ),
+        (
+            "Não podemos aceitar que o Brasil continue desigual. Vamos taxar os super-ricos.",
+            "Vamos taxar os super-ricos",
+        ),
+        (
+            "Não só ampliar, mas também qualificar as vagas em creches públicas.",
+            "qualificar as vagas em creches públicas",
+        ),
+        (
+            "Não vamos privatizar a Petrobras, o Banco do Brasil nem a Caixa Econômica Federal.",
+            "Não vamos privatizar a Petrobras, o Banco do Brasil",
+        ),
+        (
+            "Enquanto o reassentamento não se concretiza no prazo, nosso governo vai garantir "
+            "água e esgoto às famílias.",
+            "nosso governo vai garantir água e esgoto às famílias",
+        ),
+    ]
+    for text, excerpt in cases:
+        assert _verified_span(text, excerpt), excerpt

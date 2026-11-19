@@ -12,7 +12,7 @@ import numpy as np
 from democracia.generation.past_actions import is_past_action_account
 from democracia.generation.prompts import STATEMENT_VERBS, unpack_markdown_tables
 from democracia.generation.quantities import extract_figures, identifier_supported
-from democracia.generation.support import statement_supported
+from democracia.generation.support import excerpt_drops_negation, statement_supported
 from democracia.schemas import Chunk, Citation, GeneratedAnswer, RetrievedChunk, Statement
 from democracia.settings import settings
 from democracia.textutils import (
@@ -26,6 +26,7 @@ from democracia.textutils import (
 )
 
 MIN_EXCERPT_LENGTH = 20
+MAX_PRECEDING_CHARS = 200
 EDGE_PUNCTUATION = " .,;:!?\"'-\u2022"
 # A space between a group of up to three digits and one of exactly three groups thousands
 # ("1 500 000", often written with a non-breaking space).
@@ -72,6 +73,14 @@ class _View:
         idx = bisect_right(self.barriers, start)
         return idx < len(self.barriers) and self.barriers[idx] < end
 
+    def preceding(self, pos: int) -> str:
+        """Text before `pos` back to the start of its list item, heading body or sentence."""
+        start = max(0, pos - MAX_PRECEDING_CHARS)
+        idx = bisect_right(self.barriers, pos) - 1
+        if idx >= 0:
+            start = max(start, self.barriers[idx])
+        return self.normalized[start:pos]
+
 
 class _LiteralIndex:
     def __init__(self, chunk: Chunk) -> None:
@@ -103,7 +112,12 @@ class _LiteralIndex:
                 ends_clean = not (needle[-1].isalnum() or needle[-1] == "%") or not _extends_word(
                     normalized, end, 1
                 )
-                if starts_clean and ends_clean and not view.crosses_barrier(pos, end):
+                if (
+                    starts_clean
+                    and ends_clean
+                    and not view.crosses_barrier(pos, end)
+                    and not excerpt_drops_negation(view.preceding(pos), needle)
+                ):
                     return _display_span(view.source, view.offsets[pos], view.offsets[end - 1] + 1)
                 pos = normalized.find(needle, pos + 1)
         return None

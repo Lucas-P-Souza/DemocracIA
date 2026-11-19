@@ -107,6 +107,38 @@ _OPPOSITE_ACTIONS: tuple[tuple[frozenset[str], frozenset[str]], ...] = tuple(
         ),
     )
 )
+# Cues whose scope runs to the end of the clause ("não vamos privatizar a A, a B nem a C"),
+# and cues that only govern the noun phrase right after them ("contra a reforma").
+_CLAUSE_CUES = frozenset({"nao", "nunca", "jamais", "nem"})
+_PHRASE_CUES = frozenset(
+    """
+    sem contra contrario contraria contrarios contrarias nenhum nenhuma nenhuns nenhumas
+    rejeita rejeitamos rejeitar rejeitaremos opoe opomos opor vetamos vetar vetaremos
+    revogar revogaremos revogacao
+    """.split()
+)
+_CLAUSE_BREAKS = frozenset(".;:!?")
+_CONNECTORS = frozenset(
+    "mas porem contudo entretanto todavia pois porque portanto enquanto embora logo".split()
+)
+# A negation inside a clause opened by these ends with that clause ("enquanto a obra não
+# termina, o governo vai ...").
+_SUBORDINATORS = frozenset({"enquanto", "quando", "caso", "embora", "porque"})
+_FINITE_VERBS = frozenset(
+    """
+    vamos iremos vai vao ira irao sera serao devemos deve devem precisamos precisa queremos
+    pretendemos propomos defendemos apoiamos faremos daremos teremos garantimos
+    """.split()
+)
+_FUTURE_RE = re.compile(r"[a-z]{2,}(?:aremos|eremos|iremos|arao|erao|irao)")
+# Words between a cue and the phrase it governs ("contra qualquer forma de privatização").
+_FILLERS = frozenset(
+    """
+    qualquer quaisquer forma formas tipo tipos especie modo maneira hipotese alguma algum
+    nenhum nenhuma intencao objetivo
+    """.split()
+)
+MAX_CLAUSE_WORDS = 8
 _SUFFIXES = sorted(
     """
     amentos imentos amento imento acoes icoes ucoes acao icao ucao coes cao mente idades idade
@@ -121,6 +153,62 @@ _SUFFIXES = sorted(
 
 def _tokens(text: str) -> list[str]:
     return re.findall(r"[a-z]+", normalize_with_offsets(text)[0])
+
+
+def _clause_tokens(text: str) -> list[str]:
+    return re.findall(r"[a-z]+|[,.;:!?]", normalize_with_offsets(text)[0])
+
+
+def _is_finite(word: str) -> bool:
+    return word in _FINITE_VERBS or _FUTURE_RE.fullmatch(word) is not None
+
+
+def _is_cue(tokens: Sequence[str], idx: int) -> bool:
+    token = tokens[idx]
+    if token == "nao":
+        return idx + 1 >= len(tokens) or tokens[idx + 1] not in _NOT_A_NEGATION_AFTER
+    return token in _CLAUSE_CUES or token in _PHRASE_CUES
+
+
+def _scope_end(tokens: Sequence[str], start: int) -> int:
+    """Index where the clause running from `start` ends: a sentence break, a connector,
+    a new verb shortly after a comma or "e", or too many words."""
+    words = 0
+    for idx in range(start, len(tokens)):
+        token = tokens[idx]
+        if token in _CLAUSE_BREAKS or token in _CONNECTORS:
+            return idx
+        if token in (",", "e", "ou") and any(map(_is_finite, tokens[idx + 1 : idx + 4])):
+            return idx
+        if token != ",":
+            words += 1
+            if words > MAX_CLAUSE_WORDS:
+                return idx
+    return len(tokens)
+
+
+def excerpt_drops_negation(preceding: str, excerpt: str) -> bool:
+    """True when the source text right before an excerpt negates or opposes what the excerpt
+    says ("Não vamos | privatizar a Petrobras"), so the excerpt alone reads as the opposite.
+
+    `preceding` is the source text from the start of the excerpt's sentence or list item.
+    """
+    before = _clause_tokens(preceding)
+    breaks = [idx for idx, token in enumerate(before) if token in _CLAUSE_BREAKS]
+    before = before[breaks[-1] + 1 :] if breaks else before
+    cues = [idx for idx in range(len(before)) if _is_cue(before, idx)]
+    if not cues:
+        return False
+    cue = cues[-1]
+    gap = before[cue + 1 :]
+    if before[cue] in _PHRASE_CUES:
+        return all(token in _FUNCTION_WORDS or token in _FILLERS for token in gap)
+    if not gap:
+        return True
+    if _SUBORDINATORS.intersection(before[:cue]) and "," in gap:
+        return False
+    tokens = before + _clause_tokens(excerpt)[:3]
+    return _scope_end(tokens, cue + 1) > len(before)
 
 
 def _stem(word: str) -> str:
