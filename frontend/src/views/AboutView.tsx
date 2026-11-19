@@ -69,7 +69,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ candidates }) => {
           </div>
           <h3 className="font-bold text-base text-slate-900 dark:text-white mb-2">Tratamento igual entre candidatos</h3>
           <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-            A busca é feita separadamente em cada plano, com o mesmo número de trechos por candidato, para que documentos mais longos não dominem as respostas. Os candidatos aparecem sempre em ordem alfabética do nome de urna. A ferramenta não emite opinião nem recomenda voto.
+            A busca é feita separadamente em cada plano, com o mesmo número de trechos por candidato, para que documentos mais longos não dominem as respostas. Nas listas, os candidatos aparecem em ordem alfabética do nome de urna; no jogo, as alternativas são sorteadas. A ferramenta não emite opinião nem recomenda voto.
           </p>
         </div>
 
