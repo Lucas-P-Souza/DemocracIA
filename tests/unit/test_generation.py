@@ -918,7 +918,7 @@ def test_verify_answer_rejects_excerpt_joining_table_rows() -> None:
     assert len(verified) == 1
 
 
-def test_verify_answer_accepts_superscript_ordinals_and_list_items() -> None:
+def test_verify_answer_accepts_superscript_ordinals_and_single_list_items() -> None:
     chunk_text = (
         "O Brasil ocupa a 3<sup>a</sup> posição no ranking.\n"
         "- Ampliar creches\n- Reformar escolas\n"
@@ -930,8 +930,8 @@ def test_verify_answer_accepts_superscript_ordinals_and_list_items() -> None:
         return bool(verify_answer(_single_citation_answer("chunk_edu_03", excerpt), retrieved)[0])
 
     assert accepted("O Brasil ocupa a 3ª posição no ranking")
-    assert accepted("Ampliar creches - Reformar escolas")
-    assert accepted("- Ampliar creches • Reformar escolas")
+    assert accepted("- Combater o desmatamento")
+    assert not accepted("Ampliar creches - Reformar escolas")
     assert not accepted("Ampliar creches Reformar escolas")
     assert not accepted("Combater o desmatamento ilegal ocupação de terras")
 

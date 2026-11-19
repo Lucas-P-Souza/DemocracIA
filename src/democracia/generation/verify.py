@@ -2,7 +2,9 @@ from __future__ import annotations
 
 import re
 import unicodedata
+from bisect import bisect_left, bisect_right
 from collections.abc import Iterable, Sequence
+from dataclasses import dataclass
 from decimal import Decimal, InvalidOperation
 from typing import Any
 
@@ -17,6 +19,7 @@ from democracia.textutils import (
     INLINE_TAG_RE,
     INTRAWORD_MARKUP_RE,
     INVISIBLE_CHARS_RE,
+    block_starts,
     normalize_with_offsets,
 )
 
@@ -95,6 +98,18 @@ def _extends_word(text: str, idx: int, step: int) -> bool:
     )
 
 
+@dataclass(frozen=True)
+class _View:
+    source: str
+    normalized: str
+    offsets: list[int]
+    barriers: list[int]
+
+    def crosses_barrier(self, start: int, end: int) -> bool:
+        idx = bisect_right(self.barriers, start)
+        return idx < len(self.barriers) and self.barriers[idx] < end
+
+
 class _LiteralIndex:
     def __init__(self, chunk: Chunk) -> None:
         sources = [chunk.text]
@@ -102,27 +117,29 @@ class _LiteralIndex:
             sources.extend(
                 line for line in unpack_markdown_tables(chunk.text).split("\n") if line.strip()
             )
-        self.views: list[tuple[str, str, list[int]]] = []
+        self.views: list[_View] = []
         seen: set[str] = set()
         for source in sources:
             normalized, offsets = normalize_with_offsets(source)
             if normalized and normalized not in seen:
                 seen.add(normalized)
-                self.views.append((source, normalized, offsets))
+                barriers = sorted({bisect_left(offsets, start) for start in block_starts(source)})
+                self.views.append(_View(source, normalized, offsets, barriers))
 
     def locate(self, excerpt: str) -> str | None:
         """Return the source span matching the excerpt on word boundaries, or None."""
         needle = normalize_with_offsets(excerpt)[0].strip(EDGE_PUNCTUATION)
         if len(needle) < MIN_EXCERPT_LENGTH or "|" in needle:
             return None
-        for source, normalized, offsets in self.views:
+        for view in self.views:
+            normalized = view.normalized
             pos = normalized.find(needle)
             while pos != -1:
                 end = pos + len(needle)
                 starts_clean = not needle[0].isalnum() or not _extends_word(normalized, pos - 1, -1)
                 ends_clean = not needle[-1].isalnum() or not _extends_word(normalized, end, 1)
-                if starts_clean and ends_clean:
-                    return _display_span(source, offsets[pos], offsets[end - 1] + 1)
+                if starts_clean and ends_clean and not view.crosses_barrier(pos, end):
+                    return _display_span(view.source, view.offsets[pos], view.offsets[end - 1] + 1)
                 pos = normalized.find(needle, pos + 1)
         return None
 

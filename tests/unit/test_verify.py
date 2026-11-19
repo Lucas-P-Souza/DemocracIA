@@ -75,3 +75,29 @@ def test_returned_span_uses_the_same_punctuation_spacing_as_matching() -> None:
     assert span == "destravar a Ferrogrão; adotar o trem de cargas que ligará"
     assert tail == "Centro-Oeste aos portos do Arco Norte (Miritituba)"
     assert _verified_span(text, span) == span
+
+
+def test_excerpt_cannot_join_list_items_or_a_heading_with_its_body() -> None:
+    text = (
+        "## Saúde\n"
+        "Ampliar o Mais Médicos nas regiões Norte e Nordeste.\n\n"
+        "**Programa Agora Tem Especialistas**\n"
+        "Reduzir o tempo de espera por consultas e exames especializados.\n\n"
+        "- Ampliar o horário de funcionamento das UBS\n"
+        "- Revogar a cobrança de taxas em hospitais universitários\n"
+        "1. Contratar agentes comunitários de saúde\n"
+        "2. Construir policlínicas regionais\n"
+        "A cobertura vacinal — hoje abaixo da meta — será recuperada com busca ativa."
+    )
+
+    assert _verified_span(text, "Saúde Ampliar o Mais Médicos nas regiões Norte") is None
+    assert (
+        _verified_span(text, "Programa Agora Tem Especialistas Reduzir o tempo de espera") is None
+    )
+    assert _verified_span(text, "funcionamento das UBS - Revogar a cobrança de taxas") is None
+    assert _verified_span(text, "agentes comunitários de saúde 2. Construir policlínicas") is None
+    assert _verified_span(text, "Ampliar o Mais Médicos nas regiões Norte e Nordeste")
+    assert _verified_span(text, "Reduzir o tempo de espera por consultas e exames")
+    assert _verified_span(text, "- Revogar a cobrança de taxas em hospitais universitários")
+    assert _verified_span(text, "2. Construir policlínicas regionais")
+    assert _verified_span(text, "A cobertura vacinal — hoje abaixo da meta — será recuperada")

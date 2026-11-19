@@ -36,7 +36,7 @@ def test_normalize_with_offsets_neutralizes_markup_and_spacing() -> None:
     text = "Criar o **Programa Escola nas Férias** , com “arte” – música<br>e esporte."
     normalized, offsets = normalize_with_offsets(text)
 
-    assert normalized == 'criar o programa escola nas ferias, com "arte" \u2022 musica e esporte.'
+    assert normalized == 'criar o programa escola nas ferias, com "arte" - musica e esporte.'
     assert len(offsets) == len(normalized)
 
 
