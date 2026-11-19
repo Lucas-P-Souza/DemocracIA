@@ -527,6 +527,11 @@ def test_full_build_removes_the_partial_sibling(three_candidates: _SearchSpy) ->
     assert not files["health"].with_name("health.partial.json").exists()
 
 
+def test_comparison_files_are_world_readable(comparator_env: _SearchSpy) -> None:
+    path = _full_build(comparator_env)
+    assert path.stat().st_mode & 0o777 == 0o644
+
+
 def test_partial_file_is_not_served_as_a_comparison(
     comparator_env: _SearchSpy,
 ) -> None:

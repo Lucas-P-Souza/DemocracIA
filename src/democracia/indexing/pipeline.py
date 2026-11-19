@@ -60,6 +60,7 @@ def save_all_chunks_to_disk(chunks_dict: dict[str, dict]) -> None:
                 f.write(json.dumps(chunk_data) + "\n")
             f.flush()
             os.fsync(f.fileno())
+        os.chmod(tmp_name, 0o644)
         os.replace(tmp_name, chunks_file)
     except BaseException:
         os.unlink(tmp_name)

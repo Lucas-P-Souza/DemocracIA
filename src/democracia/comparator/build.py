@@ -246,6 +246,7 @@ def _write_atomically(path: Path, payload: dict[str, Any]) -> None:
             f.write(json.dumps(payload, ensure_ascii=False, indent=2) + "\n")
             f.flush()
             os.fsync(f.fileno())
+        os.chmod(tmp_name, 0o644)
         os.replace(tmp_name, path)
     except BaseException:
         Path(tmp_name).unlink(missing_ok=True)
