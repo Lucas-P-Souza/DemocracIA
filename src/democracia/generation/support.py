@@ -1,8 +1,9 @@
 """Lexical checks that a statement says what its excerpts say, without an NLI model.
 
 A statement must share most of its content words with its excerpts (allowing inflection and
-acronyms), must not negate what the excerpts affirm or affirm what they negate, and must not
-swap a policy verb for its opposite on the same object ("ampliar" for "reduzir").
+acronyms) and all of its names, places and drastic actions, must not negate what the
+excerpts affirm or affirm what they negate, and must not swap a policy verb for its opposite
+on the same object ("ampliar" for "reduzir").
 """
 
 from __future__ import annotations
@@ -168,6 +169,17 @@ _OPPOSITE_CLASSES = (
     ("loosen", "harden"),
     ("loosen", "restrict"),
     ("legalize", "ban"),
+)
+# Actions a statement may not add to its excerpts even when the rest of it matches; ending
+# is also backed by combating ("acabar com a fome" for "combater a fome").
+_DRASTIC_ACTIONS = frozenset({"privatize", "nationalize", "end", "repeal", "ban", "legalize"})
+# Capitalized words that name the country or the kind of program rather than a specific one.
+_GENERIC_NAMES = frozenset(
+    """
+    brasil brasileiro brasileira brasileiros brasileiras pais governo federal nacional estado
+    estados uniao republica programa plano politica sistema fundo lei projeto publico publica
+    social
+    """.split()
 )
 # Adjectives naming an action's result after its object ("a Petrobras 100% estatal").
 _POSTPOSED_ACTIONS = frozenset({"estatal", "estatais"})
@@ -444,34 +456,79 @@ def _swaps_opposite_action(claim: list[str], evidence: list[str]) -> bool:
     return False
 
 
-def shared_content(claim: list[str], evidence: list[str]) -> float:
-    """Share of the claim's content words found in the evidence, by stem or acronym."""
-    content = [idx for idx, token in enumerate(claim) if _is_content(token)]
-    if not content:
-        return 1.0
+def _capitalized(text: str) -> set[str]:
+    """Words written with a capital that does not open a sentence: names, places, acronyms."""
+    found: set[str] = set()
+    for match in re.finditer(r"[^\W\d_]+", text):
+        if not match.group()[0].isupper():
+            continue
+        before = text[max(0, match.start() - 4) : match.start()].rstrip(" *_\"'(\u201c")
+        if before and before[-1] not in ".!?:\n":
+            found.add(normalize_with_offsets(match.group())[0])
+    return found - _GENERIC_NAMES
+
+
+def _acronyms(text: str) -> set[str]:
+    """Acronyms as written ("SUS", "PcD"); none in text set in capitals, where every word
+    would look like one."""
+    letters = [c for c in text if c.isalpha()]
+    if not letters or sum(c.isupper() for c in letters) > len(letters) / 2:
+        return set()
+    return {
+        normalize_with_offsets(word)[0]
+        for word in re.findall(r"[^\W\d_]+", text)
+        if 2 <= len(word) <= MAX_ACRONYM_LENGTH and sum(c.isupper() for c in word) >= 2
+    }
+
+
+def _supported_words(
+    claim: list[str],
+    evidence: list[str],
+    claim_acronyms: set[str],
+    evidence_acronyms: set[str],
+) -> set[int]:
+    """Positions of claim words found in the evidence by stem, action or acronym."""
     evidence_stems = {_stem(t) for t in evidence if _is_content(t)}
     evidence_initials = _initials(evidence)
-    evidence_acronyms = {t for t in evidence if 2 <= len(t) <= MAX_ACRONYM_LENGTH}
     expanded = _acronym_expansions(claim, evidence_acronyms)
-    supported = sum(
-        idx in expanded
-        or any(_related(_stem(claim[idx]), stem) for stem in evidence_stems)
-        or claim[idx] in evidence_initials
-        for idx in content
-    )
-    return supported / len(content)
+    return {
+        idx
+        for idx, token in enumerate(claim)
+        if idx in expanded
+        or any(_related(_stem(token), stem) for stem in evidence_stems)
+        or (token in claim_acronyms and token in evidence_initials)
+    }
 
 
-def statement_supported(text: str, excerpts: Sequence[str]) -> bool:
-    """True when the statement is lexically backed by its excerpts and keeps their polarity."""
+def statement_supported(text: str, excerpts: Sequence[str], names: Iterable[str] = ()) -> bool:
+    """True when the statement is lexically backed by its excerpts and keeps their polarity.
+
+    Most content words must be found in the excerpts, and every proper name, place, acronym
+    and drastic action (privatize, end, repeal, ban) must be. `names` are words of the
+    candidate's own name, which the excerpts need not repeat.
+    """
+    own_names = {normalize_with_offsets(name)[0] for name in names}
     claim = _strip_opening(_tokens(text))
     evidence: list[str] = []
     for excerpt in excerpts:
         evidence.extend([*_tokens(excerpt), "."])
-    if not any(token.isalpha() for token in evidence):
+    content = [i for i, t in enumerate(claim) if _is_content(t) and t not in own_names]
+    if not content or not any(token.isalpha() for token in evidence):
         return False
-    return (
-        shared_content(claim, evidence) >= MIN_SHARED_CONTENT
-        and not _contradicts_negation(claim, evidence)
-        and not _swaps_opposite_action(claim, evidence)
+    evidence_acronyms = set().union(*map(_acronyms, excerpts))
+    supported = _supported_words(claim, evidence, _acronyms(text), evidence_acronyms)
+    if len(supported.intersection(content)) < MIN_SHARED_CONTENT * len(content):
+        return False
+    proper = _capitalized(text)
+    eradicates = not _ERADICATION.isdisjoint(evidence)
+    for idx in content:
+        if idx in supported:
+            continue
+        action = _CLASS_BY_STEM.get(_stem(claim[idx]))
+        if claim[idx] in proper or (
+            action in _DRASTIC_ACTIONS and not (action == "end" and eradicates)
+        ):
+            return False
+    return not _contradicts_negation(claim, evidence) and not _swaps_opposite_action(
+        claim, evidence
     )

@@ -220,7 +220,8 @@ def filter_unsupported_statements(statements: list[Statement]) -> tuple[list[Sta
     discarded = 0
     for statement in statements:
         excerpts = [c.literal_excerpt for c in statement.citations]
-        if statement_supported(statement.text, excerpts):
+        names = (statement.candidate or "").split("-")
+        if statement_supported(statement.text, excerpts, names):
             kept.append(statement)
         else:
             discarded += 1

@@ -839,3 +839,55 @@ def test_opposite_action_check_keeps_eradication_paraphrases() -> None:
     ]
     for excerpt, statement in faithful:
         assert _supported(statement, excerpt), statement
+
+
+def test_statement_names_places_and_drastic_actions_must_be_in_the_excerpt() -> None:
+    sanitation = (
+        "Vamos ampliar o investimento público em saneamento básico nas regiões Norte e Nordeste"
+    )
+    health = (
+        "Vamos fortalecer o Sistema Único de Saúde, com ampliação das equipes de Saúde da Família"
+    )
+
+    assert not _supported(
+        "Lula propõe ampliar o investimento público em segurança nas regiões Sul e Sudeste.",
+        sanitation,
+    )
+    assert not _supported("Lula propõe fortalecer o Exército.", health)
+    assert not _supported(
+        "Lula propõe fortalecer o Sistema Único de Saúde e privatizar hospitais universitários.",
+        health,
+    )
+    assert _supported(
+        "Lula propõe aumentar os investimentos públicos em saneamento no Norte e no Nordeste.",
+        sanitation,
+    )
+    assert _supported("Lula propõe fortalecer o SUS e ampliar as equipes da ESF.", health)
+    assert _supported(
+        "Lula propõe fortalecer o Sistema Único de Saúde ampliando o Mais Médicos no Brasil.",
+        "O SUS será fortalecido com a ampliação do Mais Médicos para os municípios mais pobres",
+    )
+    assert _supported(
+        "Lula propõe apoiar famílias que cuidam de idosos e de PcD.",
+        "apoio às famílias que cuidam de idosos e pessoas com deficiência",
+    )
+
+
+def test_only_written_acronyms_expand_and_empty_claims_are_unsupported() -> None:
+    assert not _supported(
+        "Lula propõe ampliar o programa de apoio rural agrícola.",
+        "ampliar o atendimento para famílias rurais",
+    )
+    assert not _supported("Lula propõe isso.", "ampliar o atendimento para famílias rurais")
+
+
+def test_candidate_name_inside_the_statement_is_not_required_in_the_excerpt() -> None:
+    statement = Statement(
+        candidate="renan-santos",
+        text="O plano de Renan Santos prevê a criação do Cadastro Fundiário Unificado.",
+        citations=[
+            Citation(chunk_id="c1", literal_excerpt="criação do Cadastro Fundiário Unificado")
+        ],
+    )
+
+    assert filter_unsupported_statements([statement])[0]
