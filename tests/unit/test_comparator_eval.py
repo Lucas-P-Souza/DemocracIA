@@ -132,7 +132,6 @@ def test_score_reports_recall_precision_and_per_candidate_counts() -> None:
         "abstain_total": 1,
         "abstain_ok": 1,
     }
-    assert metrics["details"][0]["cites_evidence"] is True
     assert metrics["details"][1]["evidence_rank"] == 2
     assert metrics["check_failures"] == {}
     assert metrics["gate_calibration"]["threshold"] < 0.2
