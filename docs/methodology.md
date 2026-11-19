@@ -123,7 +123,7 @@ counted under a reason code that the interfaces display.
 | `unverified_citation` | No citation of the statement is found literally in the cited chunk (section 8). |
 | `unsupported_number` | The statement contains a quantity or a numbered identifier ("BR-163", "6x1") that does not appear in its cited excerpts; the rest of the chunk does not count. Numbers are parsed in PT-BR format ("1,500" reads as either 1.5 or 1500), scale words ("10 mil", "1,5 bi", "um milhão") are applied, and spelled-out numbers ("seiscentas", "duzentas e cinquenta mil"), multipliers ("dobrar", "pela metade") and uppercase Roman numerals ("Fase II") are recognized. Identifiers are compared without separators ("BR 364", "BR/364" and "BR-364" are the same) and a bare prefix ("PL", "BR") does not support a numbered one. |
 | `topic_drift` | The cosine similarity between the question and the statement (bge-m3) is below 0.42; a statement very close to its own excerpt (similarity of at least 0.70) gets a 0.08 tolerance. Applied when the caller supplies an embedder: web API, Streamlit, comparator and evaluation, but not the CLI `ask` command. |
-| `cross_attribution` | The statement opens with the name or alias of a different candidate. |
+| `cross_attribution` | The statement names a different candidate as the source of the proposal: the name or alias opens the statement (also behind markup or a colon, "**Lula** propõe", "Lula: propõe"), is followed by a proposal verb ("como Bolsonaro defende") or follows an attribution lead ("Segundo Lula,"). A name mentioned in passing ("no governo Lula") does not count. |
 | `duplicate` | The statement repeats another statement of the same candidate after normalization. |
 
 If no statement survives, the answer abstains with one of these codes:

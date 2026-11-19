@@ -1,4 +1,7 @@
-from democracia.generation.pipeline import apply_guardrails
+from democracia.generation.pipeline import (
+    _is_cross_candidate_attribution,
+    apply_guardrails,
+)
 from democracia.generation.verify import filter_unsupported_numbers, verify_answer
 from democracia.schemas import Chunk, Citation, GeneratedAnswer, RetrievedChunk, Statement
 
@@ -255,3 +258,40 @@ def test_identifier_separator_and_glyph_variants_stay_identifiers() -> None:
     assert not _numbers_kept("Lula propõe duplicar a BR 163.", mileage)
     assert not _numbers_kept("Lula propõe duplicar a BR\N{NON-BREAKING HYPHEN}163.", mileage)
     assert not _numbers_kept("Lula propõe duplicar a \N{CYRILLIC CAPITAL LETTER VE}R-163.", mileage)
+
+
+CANDIDATES_METADATA = [
+    {"slug": "lula", "ballot_name": "Lula", "aliases": ["Lula", "Presidente Lula"]},
+    {
+        "slug": "flavio-bolsonaro",
+        "ballot_name": "Flávio Bolsonaro",
+        "aliases": ["Flávio Bolsonaro", "Bolsonaro"],
+    },
+    {"slug": "renan-santos", "ballot_name": "Renan Santos", "aliases": ["Renan", "Missão"]},
+    {"slug": "zema", "ballot_name": "Romeu Zema", "aliases": ["Zema", "Romeu Zema"]},
+]
+
+
+def test_cross_attribution_finds_another_candidate_named_as_the_source() -> None:
+    attributed = [
+        "Lula: propõe ampliar o Bolsa Família para famílias com crianças.",
+        "**Lula** propõe ampliar o Bolsa Família para famílias com crianças.",
+        "- Presidente Lula defende ampliar o Bolsa Família.",
+        "Segundo Lula, o Bolsa Família será ampliado para famílias com crianças.",
+        "De acordo com Flávio Bolsonaro, o porte de armas será ampliado.",
+        "Romeu Zema propõe privatizar os Correios, como Bolsonaro defende.",
+        "A proposta de Bolsonaro prevê privatizar os Correios.",
+    ]
+    for text in attributed:
+        assert _is_cross_candidate_attribution(text, "zema", CANDIDATES_METADATA), text
+
+
+def test_cross_attribution_ignores_other_names_outside_an_attribution() -> None:
+    faithful = [
+        "Romeu Zema propõe privatizar os Correios.",
+        "Romeu Zema propõe rever as desonerações concedidas no governo Lula.",
+        "Romeu Zema propõe enviar tropas para a missão de paz da ONU no Haiti.",
+        "Zema defende que a missão do Estado é garantir segurança pública.",
+    ]
+    for text in faithful:
+        assert not _is_cross_candidate_attribution(text, "zema", CANDIDATES_METADATA), text
