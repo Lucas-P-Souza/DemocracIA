@@ -15,7 +15,13 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field, StringConstraints
 
 from democracia.candidates import load_candidates
-from democracia.comparator.build import comparisons_dir, load_comparator_themes, load_comparison
+from democracia.comparator.build import (
+    StaleComparisonError,
+    comparisons_dir,
+    index_fingerprint_if_present,
+    load_comparator_themes,
+    load_comparison,
+)
 from democracia.game.build_questions import load_game_questions
 from democracia.game.engine import GameQuestion, select_game_questions
 from democracia.generation.llm_client import LLMUnavailableError, get_llm_client
@@ -348,7 +354,14 @@ def list_themes() -> list[ThemePayload]:
 
 @app.get("/api/comparisons/{theme_id}")
 def get_comparison(theme_id: str) -> dict[str, Any]:
-    data = load_comparison(theme_id)
+    try:
+        data = load_comparison(theme_id, expected_fingerprint=index_fingerprint_if_present())
+    except StaleComparisonError as exc:
+        logger.error("%s", exc)
+        raise HTTPException(
+            status_code=503,
+            detail="As comparações foram geradas com outro índice e precisam ser reconstruídas.",
+        ) from exc
     if data is None:
         raise HTTPException(
             status_code=404,

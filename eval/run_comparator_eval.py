@@ -51,10 +51,12 @@ def load_chunks() -> dict[str, Chunk]:
         }
 
 
-def load_cells(comparisons_dir: Path, themes: set[str]) -> dict[tuple[str, str], dict[str, Any]]:
+def load_cells(
+    comparisons_dir: Path, themes: set[str], built: dict[str, Path] | None = None
+) -> dict[tuple[str, str], dict[str, Any]]:
     cells: dict[tuple[str, str], dict[str, Any]] = {}
     for theme in themes:
-        path = comparisons_dir / f"{theme}.json"
+        path = (built or {}).get(theme, comparisons_dir / f"{theme}.json")
         if not path.exists():
             logger.warning("Missing comparison file: %s", path)
             continue
@@ -271,6 +273,7 @@ def main() -> None:
     run: dict[str, object] = {"Regression set": args.regression_set.name, "Cells": len(rows)}
 
     with tempfile.TemporaryDirectory(prefix="comparator_eval_") as tmp:
+        built: dict[str, Path] | None = None
         if args.comparisons_dir:
             comparisons_dir = args.comparisons_dir
             run["Source"] = str(comparisons_dir)
@@ -280,7 +283,7 @@ def main() -> None:
             for row in rows:
                 requested[row["theme"]].append(row["candidate"])
             started = time.monotonic()
-            build_comparisons(output_dir=comparisons_dir, cells=requested, force=True)
+            built = build_comparisons(output_dir=comparisons_dir, cells=requested, force=True)
             elapsed = time.monotonic() - started
             run.update(
                 {
@@ -290,7 +293,7 @@ def main() -> None:
                     "Output": str(comparisons_dir),
                 }
             )
-        cells = load_cells(comparisons_dir, themes)
+        cells = load_cells(comparisons_dir, themes, built)
         candidates = {c["slug"]: c for c in load_candidates()}
         chunks = load_chunks()
         metrics = score(rows, cells, candidates, chunks)
