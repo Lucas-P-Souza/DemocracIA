@@ -85,31 +85,30 @@ def comparisons_dir() -> Path:
     return PROJECT_ROOT / "data" / "comparisons"
 
 
-def load_comparison(
-    theme_id: str, expected_fingerprint: str | None = None
+def read_served_comparison(
+    path: Path, expected_fingerprint: str | None = None
 ) -> dict[str, Any] | None:
-    """Load a theme's comparison file, or None when it is missing, unreadable or partial.
+    """Read a comparison file as the API serves it: None when missing, unreadable or partial.
 
     With `expected_fingerprint`, a file built on another index raises `StaleComparisonError`
     instead of serving cells that cite chunks the index no longer holds.
     """
-    comp_file = comparisons_dir() / f"{theme_id}.json"
-    if not comp_file.exists():
-        return None
-    try:
-        with open(comp_file, encoding="utf-8") as f:
-            data = json.load(f)
-    except (OSError, json.JSONDecodeError) as exc:
-        logger.warning("Failed to load comparison file %s: %s", comp_file, exc)
-        return None
-    if not isinstance(data, dict) or data.get("partial"):
+    data = _read_payload(path)
+    if data is None or data.get("partial"):
         return None
     if expected_fingerprint is not None and data.get("index_fingerprint") != expected_fingerprint:
         raise StaleComparisonError(
-            f"Comparison '{theme_id}' was built on index {data.get('index_fingerprint')}, "
+            f"Comparison '{path.stem}' was built on index {data.get('index_fingerprint')}, "
             f"but the current index is {expected_fingerprint}; rebuild the comparisons."
         )
     return data
+
+
+def load_comparison(
+    theme_id: str, expected_fingerprint: str | None = None
+) -> dict[str, Any] | None:
+    """Load a theme's served comparison, or None when it is missing, unreadable or partial."""
+    return read_served_comparison(comparisons_dir() / f"{theme_id}.json", expected_fingerprint)
 
 
 def load_comparator_themes() -> list[dict[str, Any]]:
