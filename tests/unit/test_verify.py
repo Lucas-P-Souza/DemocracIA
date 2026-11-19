@@ -621,3 +621,147 @@ def test_excerpt_may_start_after_a_negation_that_does_not_govern_it() -> None:
     ]
     for text, excerpt in cases:
         assert _verified_span(text, excerpt), excerpt
+
+
+def test_negating_the_opening_verb_negates_the_statement() -> None:
+    excerpt = "Vamos privatizar os Correios e a Empresa Brasil de Comunicação"
+
+    assert not _supported(
+        "Lula não propõe privatizar os Correios e a Empresa Brasil de Comunicação.", excerpt
+    )
+    assert not _supported("Lula nunca defende privatizar os Correios e a EBC.", excerpt)
+    assert not _supported("Lula não é favorável a privatizar os Correios e a EBC.", excerpt)
+    assert _supported("Lula propõe privatizar os Correios e a EBC.", excerpt)
+    assert _supported("Lula propõe desestatizar os Correios e a EBC.", excerpt)
+
+
+def test_negation_reaches_past_fillers_auxiliaries_and_negative_determiners() -> None:
+    negated = [
+        (
+            "Não haverá qualquer aumento de impostos para a classe média",
+            "Lula propõe aumento de impostos para a classe média.",
+        ),
+        (
+            "Não admitiremos nenhuma privatização de empresas estratégicas como a Petrobras",
+            "Lula propõe a privatização de empresas estratégicas como a Petrobras.",
+        ),
+        (
+            "O nosso governo não pretende privatizar os Correios",
+            "Lula pretende privatizar os Correios.",
+        ),
+        (
+            "Não é nossa intenção privatizar os Correios ou a Eletrobras",
+            "Lula pretende privatizar os Correios e a Eletrobras.",
+        ),
+        (
+            "Nenhuma empresa pública estratégica será privatizada em nosso governo",
+            "Lula propõe privatizar empresas públicas estratégicas.",
+        ),
+        (
+            "Somos contrários à privatização dos Correios e da Eletrobras",
+            "Lula propõe a privatização dos Correios e da Eletrobras.",
+        ),
+        (
+            "Não vamos, em hipótese alguma, permitir a privatização da Eletrobras",
+            "Lula propõe a privatização da Eletrobras.",
+        ),
+        (
+            "Somos contra qualquer forma de privatização da Sabesp e da Cedae",
+            "Lula propõe a privatização da Sabesp e da Cedae.",
+        ),
+        (
+            "Não haverá aumento da idade mínima para aposentadoria dos trabalhadores rurais",
+            "Lula propõe elevar a idade mínima de aposentadoria rural.",
+        ),
+        (
+            "Não vamos privatizar a Petrobras, o Banco do Brasil nem a Caixa Econômica Federal",
+            "Lula defende a desestatização da Caixa Econômica Federal.",
+        ),
+        (
+            "Vamos ampliar o investimento público em saneamento básico no Norte e Nordeste",
+            "Lula propõe manter o saneamento básico do Norte e Nordeste sem investimento público.",
+        ),
+    ]
+    for excerpt, statement in negated:
+        assert not _supported(statement, excerpt), statement
+
+
+def test_coordinated_nem_continues_the_negation_instead_of_flipping_it() -> None:
+    state_banks = (
+        "Não vamos privatizar a Petrobras, o Banco do Brasil nem a Caixa Econômica Federal"
+    )
+    faithful = [
+        (
+            state_banks,
+            "Lula se compromete a não privatizar a Petrobras, o Banco do Brasil e a Caixa.",
+        ),
+        (state_banks, "Lula é contra a privatização da Petrobras, do Banco do Brasil e da Caixa."),
+        (state_banks, "Lula se opõe à privatização da Petrobras e do Banco do Brasil."),
+        (
+            state_banks,
+            "Lula defende manter a Petrobras, o Banco do Brasil e a Caixa sob controle público, "
+            "sem privatizar.",
+        ),
+        (
+            "A reforma não vai retirar direitos dos trabalhadores nem dos aposentados",
+            "Lula se compromete a não retirar direitos dos trabalhadores e dos aposentados.",
+        ),
+        (
+            "Não aceitaremos cortes na educação nem na saúde pública",
+            "Lula se compromete a não aceitar cortes na educação e na saúde pública.",
+        ),
+        (
+            "Não aceitaremos cortes na educação nem na saúde pública",
+            "Lula se compromete a não cortar recursos da educação nem da saúde pública.",
+        ),
+    ]
+    for excerpt, statement in faithful:
+        assert _supported(statement, excerpt), statement
+
+
+def test_negation_guard_keeps_restrictions_and_unrelated_clauses() -> None:
+    faithful = [
+        (
+            "Revogar a reforma trabalhista e não permitir a terceirização irrestrita",
+            "Lula propõe revogar a reforma trabalhista e limitar a terceirização.",
+        ),
+        (
+            "Não haverá aumento de impostos sobre a cesta básica",
+            "Lula propõe manter a cesta básica sem aumento de impostos.",
+        ),
+        (
+            "Não haverá aumento de impostos sobre a cesta básica",
+            "Lula se opõe ao aumento de impostos sobre a cesta básica.",
+        ),
+        (
+            "O governo não vai aumentar impostos sobre a classe média e vai ampliar o "
+            "investimento em saúde",
+            "Lula propõe ampliar o investimento em saúde.",
+        ),
+        (
+            "Nenhuma família ficará sem moradia digna no nosso governo",
+            "Lula propõe garantir moradia digna às famílias.",
+        ),
+        (
+            "Fim da escala 6x1 sem redução salarial para os trabalhadores",
+            "Lula propõe o fim da escala 6x1 sem redução de salários.",
+        ),
+    ]
+    for excerpt, statement in faithful:
+        assert _supported(statement, excerpt), statement
+    assert not _supported(
+        "Lula propõe o fim da escala 6x1 com redução salarial.",
+        "Fim da escala 6x1 sem redução salarial para os trabalhadores",
+    )
+
+
+def test_negation_in_a_previous_paragraph_or_aside_does_not_govern_the_excerpt() -> None:
+    text = (
+        "_Remédio que nunca vai faltar nas farmácias populares_\n\n"
+        "A fila do SUS vai zerar com tecnologia no controle de estoque. "
+        "Não é só usar tecnologia como ferramenta pontual — é investir em tecnologia dentro "
+        "da sala de aula."
+    )
+
+    assert _verified_span(text, "A fila do SUS vai zerar com tecnologia")
+    assert _verified_span(text, "investir em tecnologia dentro da sala de aula")

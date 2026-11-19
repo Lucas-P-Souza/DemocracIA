@@ -32,6 +32,7 @@ EDGE_PUNCTUATION = " .,;:!?\"'-\u2022"
 # ("1 500 000", often written with a non-breaking space).
 _LEADING_GROUP_RE = re.compile(r"(?<!\d)\d{1,3}$")
 _TRAILING_GROUP_RE = re.compile(r"\d{3}(?!\d)")
+_PARAGRAPH_BREAK_RE = re.compile(r"\n[ \t]*\n")
 
 
 def _extends_word(text: str, idx: int, step: int) -> bool:
@@ -68,17 +69,19 @@ class _View:
     normalized: str
     offsets: list[int]
     barriers: list[int]
+    paragraphs: list[int]
 
     def crosses_barrier(self, start: int, end: int) -> bool:
         idx = bisect_right(self.barriers, start)
         return idx < len(self.barriers) and self.barriers[idx] < end
 
     def preceding(self, pos: int) -> str:
-        """Text before `pos` back to the start of its list item, heading body or sentence."""
+        """Text before `pos` back to the start of its paragraph, list item or heading body."""
         start = max(0, pos - MAX_PRECEDING_CHARS)
-        idx = bisect_right(self.barriers, pos) - 1
-        if idx >= 0:
-            start = max(start, self.barriers[idx])
+        for limits in (self.barriers, self.paragraphs):
+            idx = bisect_right(limits, pos) - 1
+            if idx >= 0:
+                start = max(start, limits[idx])
         return self.normalized[start:pos]
 
 
@@ -96,7 +99,11 @@ class _LiteralIndex:
             if normalized and normalized not in seen:
                 seen.add(normalized)
                 barriers = sorted({bisect_left(offsets, start) for start in block_starts(source)})
-                self.views.append(_View(source, normalized, offsets, barriers))
+                paragraphs = [
+                    bisect_left(offsets, match.end())
+                    for match in _PARAGRAPH_BREAK_RE.finditer(source)
+                ]
+                self.views.append(_View(source, normalized, offsets, barriers, paragraphs))
 
     def locate(self, excerpt: str) -> str | None:
         """Return the source span matching the excerpt on word boundaries, or None."""
