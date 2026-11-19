@@ -114,7 +114,7 @@ def test_verify_answer_ignores_markup_and_returns_source_span() -> None:
 
     assert len(verified) == 1
     assert verified[0].citations[0].literal_excerpt == (
-        "Programa Escola nas Férias , oferecendo esporte, arte"
+        "Programa Escola nas Férias, oferecendo esporte, arte"
     )
 
 

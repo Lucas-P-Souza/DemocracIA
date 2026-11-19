@@ -15,6 +15,8 @@ from democracia.textutils import (
     BLOCK_TAG_RE,
     FOOTNOTE_TAG_RE,
     INLINE_TAG_RE,
+    INTRAWORD_MARKUP_RE,
+    INVISIBLE_CHARS_RE,
     normalize_with_offsets,
 )
 
@@ -130,9 +132,13 @@ def _display_span(source: str, start: int, end: int) -> str:
         end += 1
     span = FOOTNOTE_TAG_RE.sub("", source[start:end])
     span = INLINE_TAG_RE.sub("", span)
+    span = INVISIBLE_CHARS_RE.sub("", span)
+    span = INTRAWORD_MARKUP_RE.sub("", span)
     span = BLOCK_TAG_RE.sub(" ", span)
     span = re.sub(r"[*_`|]", " ", span)
-    return " ".join(span.split())
+    span = " ".join(span.split())
+    # Same spacing rule as matching, so a stored excerpt reads like prose and verifies again.
+    return re.sub(r"\( | (?=[,.;:!?)%])", lambda m: m.group().strip(), span)
 
 
 def verify_answer(

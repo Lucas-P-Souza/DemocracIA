@@ -21,6 +21,11 @@ _CHAR_MAP = {
 }
 _MARKUP_CHARS = frozenset("*_#`~")
 _CLOSING_PUNCTUATION = frozenset(",.;:!?)%")
+# Soft hyphens and zero-width characters are invisible, so they never separate words.
+INVISIBLE_CHARS_RE = re.compile("[­​‌‍⁠﻿]")
+# Emphasis markers inside a word ("**sub**financiamento") are dropped instead of spaced, so
+# a match cannot start after them in the middle of the word.
+INTRAWORD_MARKUP_RE = re.compile(r"(?<=[^\W_])[*_`~]+(?=[^\W_])")
 
 
 def normalize(text: str | None) -> str:
@@ -49,7 +54,13 @@ def normalize_with_offsets(text: str) -> tuple[str, list[int]]:
     """
     dropped: set[int] = set()
     blanked: set[int] = set()
-    for pattern in (FOOTNOTE_TAG_RE, INLINE_TAG_RE, _LINE_BREAK_HYPHEN_RE):
+    for pattern in (
+        FOOTNOTE_TAG_RE,
+        INLINE_TAG_RE,
+        _LINE_BREAK_HYPHEN_RE,
+        INVISIBLE_CHARS_RE,
+        INTRAWORD_MARKUP_RE,
+    ):
         for match in pattern.finditer(text):
             dropped.update(range(match.start(), match.end()))
     for match in BLOCK_TAG_RE.finditer(text):
