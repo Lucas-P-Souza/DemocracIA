@@ -53,10 +53,10 @@ export const AboutView: React.FC<AboutViewProps> = ({ candidates }) => {
             key={metric.label}
             className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 rounded-2xl text-center shadow-xs"
           >
-            <div className="text-3xl font-black text-emerald-600 mb-1">
+            <div className="text-3xl font-black text-emerald-700 dark:text-emerald-400 mb-1">
               {metric.value === undefined ? "–" : numberFormat.format(metric.value)}
             </div>
-            <div className="text-xs font-semibold text-slate-500 uppercase">{metric.label}</div>
+            <div className="text-xs font-semibold text-slate-600 dark:text-slate-400 uppercase">{metric.label}</div>
           </div>
         ))}
       </div>
@@ -84,7 +84,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ candidates }) => {
         </div>
 
         <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 rounded-2xl shadow-xs">
-          <div className="w-10 h-10 rounded-xl bg-emerald-100 dark:bg-emerald-950 flex items-center justify-center text-emerald-600 mb-4">
+          <div className="w-10 h-10 rounded-xl bg-emerald-100 dark:bg-emerald-950 flex items-center justify-center text-emerald-700 dark:text-emerald-400 mb-4">
             <Cpu className="w-5 h-5" />
           </div>
           <h3 className="font-bold text-base text-slate-900 dark:text-white mb-2">Execução local</h3>
@@ -112,8 +112,8 @@ export const AboutView: React.FC<AboutViewProps> = ({ candidates }) => {
                     Nº {c.number ?? "-"}
                   </span>
                 </div>
-                <p className="text-xs text-slate-500 mb-0.5">{c.name}</p>
-                <p className="text-xs font-semibold text-emerald-600">
+                <p className="text-xs text-slate-600 dark:text-slate-400 mb-0.5">{c.name}</p>
+                <p className="text-xs font-semibold text-emerald-700 dark:text-emerald-400">
                   {c.party} ({c.party_acronym})
                 </p>
                 <StatusTag note={c.status_note} className="mt-2" />
@@ -125,7 +125,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ candidates }) => {
                     href={c.source_url}
                     target="_blank"
                     rel="noreferrer"
-                    className="text-[11px] font-semibold text-slate-400 hover:text-emerald-600 flex items-center gap-1 transition-colors"
+                    className="text-[11px] font-semibold text-slate-600 dark:text-slate-400 hover:text-emerald-700 flex items-center gap-1 transition-colors"
                   >
                     <span>Plano de governo no TSE</span>
                     <ExternalLink className="w-3 h-3" />

@@ -22,6 +22,13 @@ api_module = importlib.import_module("democracia.api.app")
 app = api_module.app
 
 
+@pytest.fixture(autouse=True)
+def reset_rate_limiter() -> Iterator[None]:
+    api_module.rate_limiter.reset()
+    yield
+    api_module.rate_limiter.reset()
+
+
 @pytest.fixture
 def client() -> TestClient:
     return TestClient(app)
@@ -423,3 +430,75 @@ def test_chat_endpoint_verified_statements(client: TestClient, ready_pipeline: N
     assert "Renunciou" in statement["status_note"]
     assert statement["citations"][0]["source_index"] == 1
     assert data["sources"][0]["chunk_id"] == "chunk_test_1"
+
+
+def test_chat_rejects_citation_to_unknown_source(client: TestClient, ready_pipeline: None) -> None:
+    chunk = Chunk(
+        chunk_id="chunk_test_1",
+        candidate="lula",
+        party="PT",
+        start_page=3,
+        end_page=3,
+        section_path="Saúde",
+        chunk_type="text",
+        text="Ampliar a rede de Unidades Básicas de Saúde.",
+        token_count=12,
+    )
+    stmt = Statement(
+        candidate="lula",
+        text="Ampliação das Unidades Básicas de Saúde.",
+        citations=[Citation(chunk_id="chunk_other", literal_excerpt="Unidades Básicas")],
+    )
+    fake_ans = Answer(
+        question="Saúde",
+        abstain=False,
+        verified_statements=[stmt],
+        sources=[RetrievedChunk(chunk=chunk, rerank_score=0.9)],
+    )
+    with patch("democracia.api.app.answer", return_value=fake_ans):
+        with pytest.raises(RuntimeError, match="unknown source chunk"):
+            TestClient(app, raise_server_exceptions=True).post(
+                "/api/chat", json={"question": "Saúde?", "candidates": ["lula"]}
+            )
+
+
+def test_comparison_lists_candidates_without_data(
+    client: TestClient, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    data = {
+        "theme": "health",
+        "theme_name": "Saúde",
+        "candidates": {"lula": {"candidate_name": "Lula"}},
+    }
+    monkeypatch.setattr(api_module, "load_comparison", lambda theme_id: data)
+    body = client.get("/api/comparisons/health").json()
+    assert "lula" not in body["missing_candidates"]
+    assert "zema" in body["missing_candidates"]
+
+
+def test_game_answer_is_rate_limited(
+    client: TestClient, game_bank: list[GameQuestion], monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.setattr(api_module.settings, "api_rate_limit_requests", 2)
+    payload = {"question_id": game_bank[0].id, "guessed_candidate": "lula"}
+    assert client.post("/api/game/answer", json=payload).status_code == 200
+    assert client.post("/api/game/answer", json=payload).status_code == 200
+    blocked = client.post("/api/game/answer", json=payload)
+    assert blocked.status_code == 429
+    assert "Muitas requisições" in blocked.json()["detail"]
+
+
+def test_rate_limit_window_expires() -> None:
+    limiter = api_module.SlidingWindowRateLimiter()
+    assert limiter.allow("10.0.0.1", 1, 0.05)
+    assert not limiter.allow("10.0.0.1", 1, 0.05)
+    assert limiter.allow("10.0.0.2", 1, 0.05)
+    time.sleep(0.06)
+    assert limiter.allow("10.0.0.1", 1, 0.05)
+
+
+def test_cors_allows_only_configured_origins(client: TestClient) -> None:
+    allowed = client.get("/api/candidates", headers={"Origin": "http://localhost:3000"})
+    assert allowed.headers["access-control-allow-origin"] == "http://localhost:3000"
+    denied = client.get("/api/candidates", headers={"Origin": "https://example.com"})
+    assert "access-control-allow-origin" not in denied.headers

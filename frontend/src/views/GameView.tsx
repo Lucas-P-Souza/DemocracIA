@@ -87,7 +87,7 @@ export const GameView: React.FC<GameViewProps> = ({ candidates }) => {
   if (sessionQuestions.length === 0) {
     return (
       <div className="max-w-2xl mx-auto px-4 py-20 text-center">
-        <p className="text-slate-500 text-sm">{loadError || "Carregando perguntas do jogo..."}</p>
+        <p className="text-slate-600 dark:text-slate-400 text-sm">{loadError || "Carregando perguntas do jogo..."}</p>
       </div>
     );
   }
@@ -107,8 +107,8 @@ export const GameView: React.FC<GameViewProps> = ({ candidates }) => {
         </p>
 
         <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-6 mb-8 shadow-sm">
-          <div className="text-5xl font-black text-emerald-600 mb-2">{score} / {total}</div>
-          <p className="text-xs uppercase tracking-wider font-semibold text-slate-400">
+          <div className="text-5xl font-black text-emerald-700 dark:text-emerald-400 mb-2">{score} / {total}</div>
+          <p className="text-xs uppercase tracking-wider font-semibold text-slate-600 dark:text-slate-400">
             Taxa de Acerto: {pct}%
           </p>
         </div>
@@ -116,7 +116,7 @@ export const GameView: React.FC<GameViewProps> = ({ candidates }) => {
         {loadError && <p className="text-rose-600 text-sm mb-4">{loadError}</p>}
         <button
           onClick={startNewGame}
-          className="px-6 py-3 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-2xl shadow-sm transition-all flex items-center gap-2 mx-auto"
+          className="px-6 py-3 bg-emerald-700 hover:bg-emerald-800 text-white font-semibold rounded-2xl shadow-sm transition-all flex items-center gap-2 mx-auto"
         >
           <RotateCcw className="w-4 h-4" /> Jogar Novamente
         </button>
@@ -131,21 +131,21 @@ export const GameView: React.FC<GameViewProps> = ({ candidates }) => {
   return (
     <div className="max-w-2xl mx-auto px-4 py-8">
       <div className="mb-6">
-        <div className="flex items-center justify-between text-xs font-semibold text-slate-500 mb-2">
+        <div className="flex items-center justify-between text-xs font-semibold text-slate-600 dark:text-slate-400 mb-2">
           <span>Questão {currentIndex + 1} de {sessionQuestions.length}</span>
-          <span className="text-emerald-600 font-bold">Placar: {score} acertos</span>
+          <span className="text-emerald-700 dark:text-emerald-400 font-bold">Placar: {score} acertos</span>
         </div>
         <div className="w-full h-2 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
           <div
-            className="h-full bg-emerald-600 transition-all duration-300"
+            className="h-full bg-emerald-700 transition-all duration-300"
             style={{ width: `${((currentIndex + 1) / sessionQuestions.length) * 100}%` }}
           />
         </div>
       </div>
 
       <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-6 sm:p-8 shadow-sm mb-6">
-        <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-slate-400 mb-4">
-          <HelpCircle className="w-4 h-4 text-emerald-600" />
+        <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-4">
+          <HelpCircle className="w-4 h-4 text-emerald-700 dark:text-emerald-400" />
           <span>Tema: {themeNames[currentQ.theme] || currentQ.theme.replace(/_/g, " ")}</span>
         </div>
 
@@ -153,7 +153,7 @@ export const GameView: React.FC<GameViewProps> = ({ candidates }) => {
           "{currentQ.masked_text}"
         </blockquote>
 
-        <p className="text-xs font-semibold text-slate-500 mb-3">De quem é essa proposta?</p>
+        <p className="text-xs font-semibold text-slate-600 dark:text-slate-400 mb-3">De quem é essa proposta?</p>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
           {options.map((slug) => {
@@ -180,6 +180,7 @@ export const GameView: React.FC<GameViewProps> = ({ candidates }) => {
                 key={slug}
                 onClick={() => handleSelectOption(slug)}
                 disabled={selectedOption !== null}
+                aria-pressed={isThisSelected}
                 className={`p-4 rounded-2xl border text-left font-semibold text-sm transition-all flex items-center justify-between shadow-xs ${buttonStyle}`}
               >
                 <div>
@@ -187,13 +188,14 @@ export const GameView: React.FC<GameViewProps> = ({ candidates }) => {
                   <div className="text-[11px] opacity-70">{cand?.party || cand?.party_acronym}</div>
                   <StatusTag note={cand?.status_note} className="mt-1" />
                 </div>
-                {isThisCorrect && <CheckCircle className="w-5 h-5 text-emerald-600 shrink-0" />}
+                {isThisCorrect && <CheckCircle className="w-5 h-5 text-emerald-700 dark:text-emerald-400 shrink-0" />}
                 {answered && isThisSelected && !isThisCorrect && <XCircle className="w-5 h-5 text-rose-600 shrink-0" />}
               </button>
             );
           })}
         </div>
 
+        <div aria-live="polite">
         {answerError && <p className="mt-4 text-sm text-rose-600">{answerError}</p>}
 
         {answer && (
@@ -218,13 +220,14 @@ export const GameView: React.FC<GameViewProps> = ({ candidates }) => {
 
             <button
               onClick={handleNext}
-              className="w-full py-3 bg-slate-900 hover:bg-slate-800 dark:bg-emerald-600 dark:hover:bg-emerald-700 text-white font-semibold text-sm rounded-xl transition-all flex items-center justify-center gap-2 shadow-sm"
+              className="w-full py-3 bg-slate-900 hover:bg-slate-800 dark:bg-emerald-700 dark:hover:bg-emerald-800 text-white font-semibold text-sm rounded-xl transition-all flex items-center justify-center gap-2 shadow-sm"
             >
               <span>{currentIndex + 1 === sessionQuestions.length ? "Ver Placar Final" : "Próxima Proposta"}</span>
               <ArrowRight className="w-4 h-4" />
             </button>
           </div>
         )}
+        </div>
       </div>
     </div>
   );

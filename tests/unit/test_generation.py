@@ -457,6 +457,21 @@ def test_answer_pipeline_abstains_when_gate_fails() -> None:
     assert result.verified_statements == []
 
 
+def test_answer_pipeline_abstains_when_rerank_score_is_missing() -> None:
+    from unittest.mock import patch
+
+    from democracia.generation.pipeline import answer
+
+    unscored = [_make_retrieved_chunk("chunk_1", "Texto sobre saneamento básico")]
+    unscored[0].rerank_score = None
+
+    with patch("democracia.generation.pipeline.search", return_value={"lula": unscored}):
+        result = answer("Qual a proposta sobre saneamento?", candidates=["lula"])
+
+    assert result.abstain is True
+    assert result.abstain_code == "below_relevance_gate"
+
+
 def test_answer_pipeline_successful_generation() -> None:
     from unittest.mock import patch
 
