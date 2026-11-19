@@ -170,9 +170,17 @@ _OPPOSITE_CLASSES = (
     ("loosen", "restrict"),
     ("legalize", "ban"),
 )
-# Actions a statement may not add to its excerpts even when the rest of it matches; ending
-# is also backed by combating ("acabar com a fome" for "combater a fome").
-_DRASTIC_ACTIONS = frozenset({"privatize", "nationalize", "end", "repeal", "ban", "legalize"})
+# Actions a statement may not add to its excerpts even when the rest of it matches, with the
+# other actions that also back each: ending or banning by combating ("acabar com a fome" for
+# "combater a fome"), ending by repealing ("o fim do teto" for "revogar o teto").
+_DRASTIC_ACTIONS: dict[str, frozenset[str]] = {
+    "privatize": frozenset(),
+    "nationalize": frozenset(),
+    "end": frozenset({"repeal", "eradicate"}),
+    "repeal": frozenset({"end"}),
+    "ban": frozenset({"eradicate"}),
+    "legalize": frozenset(),
+}
 # Capitalized words that name the country or the kind of program rather than a specific one.
 _GENERIC_NAMES = frozenset(
     """
@@ -518,14 +526,15 @@ def statement_supported(text: str, excerpts: Sequence[str], names: Iterable[str]
     if len(supported.intersection(content)) < MIN_SHARED_CONTENT * len(content):
         return False
     proper = _capitalized(text)
-    eradicates = not _ERADICATION.isdisjoint(evidence)
+    evidence_actions = {_CLASS_BY_STEM.get(_stem(token)) for token in evidence}
+    if not _ERADICATION.isdisjoint(evidence):
+        evidence_actions.add("eradicate")
     for idx in content:
         if idx in supported:
             continue
         action = _CLASS_BY_STEM.get(_stem(claim[idx]))
-        if claim[idx] in proper or (
-            action in _DRASTIC_ACTIONS and not (action == "end" and eradicates)
-        ):
+        backing = _DRASTIC_ACTIONS.get(action or "")
+        if claim[idx] in proper or (backing is not None and not backing & evidence_actions):
             return False
     return not _contradicts_negation(claim, evidence) and not _swaps_opposite_action(
         claim, evidence

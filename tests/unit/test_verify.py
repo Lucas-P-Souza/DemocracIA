@@ -871,6 +871,14 @@ def test_statement_names_places_and_drastic_actions_must_be_in_the_excerpt() -> 
         "Lula propõe apoiar famílias que cuidam de idosos e de PcD.",
         "apoio às famílias que cuidam de idosos e pessoas com deficiência",
     )
+    assert _supported(
+        "Lula propõe o fim do teto de gastos e a criação de uma nova regra fiscal.",
+        "Vamos revogar o teto de gastos e criar uma nova regra fiscal",
+    )
+    assert _supported(
+        "Lula propõe proibir o garimpo ilegal em terras indígenas, com ação da PF e do Ibama.",
+        "Combater o garimpo ilegal em terras indígenas com a Polícia Federal e o Ibama",
+    )
 
 
 def test_only_written_acronyms_expand_and_empty_claims_are_unsupported() -> None:
