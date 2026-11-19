@@ -11,7 +11,11 @@ import numpy as np
 
 from democracia.generation.past_actions import is_past_action_account
 from democracia.generation.prompts import STATEMENT_VERBS, unpack_markdown_tables
-from democracia.generation.quantities import extract_figures, identifier_supported
+from democracia.generation.quantities import (
+    counts_match_excerpts,
+    extract_figures,
+    figures_supported,
+)
 from democracia.generation.support import excerpt_drops_negation, statement_supported
 from democracia.schemas import Chunk, Citation, GeneratedAnswer, RetrievedChunk, Statement
 from democracia.settings import settings
@@ -195,17 +199,18 @@ def filter_unsupported_numbers(statements: list[Statement]) -> tuple[list[Statem
     """Drop statements stating quantities or numbered identifiers absent from their excerpts.
 
     Evidence is the cited excerpts, not the whole chunk, so a figure stated elsewhere in the
-    chunk (another program, another year) cannot back the statement.
+    chunk (another program, another year) cannot back the statement, and with several
+    excerpts a figure must come from one that names what the statement counts with it.
     """
     kept: list[Statement] = []
     discarded = 0
     for statement in statements:
-        evidence = extract_figures(" \n ".join(c.literal_excerpt for c in statement.citations))
+        excerpts = [c.literal_excerpt for c in statement.citations]
+        evidence = extract_figures(" \n ".join(excerpts))
         claimed = extract_figures(statement.text)
-        available = evidence.values()
-        supported = all(values & available for values in claimed.quantities) and all(
-            identifier_supported(identifier, evidence) for identifier in claimed.identifiers
-        )
+        supported = figures_supported(claimed, evidence)
+        if supported and len(excerpts) > 1:
+            supported = counts_match_excerpts(claimed, [extract_figures(e) for e in excerpts])
         if supported:
             kept.append(statement)
         else:

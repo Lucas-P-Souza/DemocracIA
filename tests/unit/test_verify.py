@@ -891,3 +891,82 @@ def test_candidate_name_inside_the_statement_is_not_required_in_the_excerpt() ->
     )
 
     assert filter_unsupported_statements([statement])[0]
+
+
+def test_halves_percent_words_and_digit_groups_match_their_numeric_forms() -> None:
+    prison = "vamos criar meio milhão de novas vagas no sistema prisional em 4 anos"
+    housing = "construir 1.500.000 moradias populares pelo Minha Casa, Minha Vida até 2030"
+    education = "destinar 3,5% do PIB à educação básica"
+
+    assert _numbers_kept("Lula propõe criar 500 mil vagas no sistema prisional em 4 anos.", prison)
+    assert _numbers_kept("Lula propõe criar meio milhão de vagas prisionais em 4 anos.", prison)
+    assert _numbers_kept("Lula propõe um milhão e meio de moradias até 2030.", housing)
+    assert _numbers_kept("Lula propõe 1 500 000 moradias até 2030.", housing)
+    assert _numbers_kept(
+        "Lula propõe 1,5 milhão de moradias até 2030.",
+        "construir 1 500 000 moradias populares até 2030",
+    )
+    assert _numbers_kept("Lula propõe destinar 3,5 por cento do PIB à educação.", education)
+    assert _numbers_kept("Lula propõe destinar três e meio por cento do PIB.", education)
+    assert _numbers_kept(
+        "Lula propõe reajuste de 5% ao ano para os servidores.",
+        "reajuste de 5 por cento ao ano para os servidores da educação",
+    )
+
+
+def test_halves_thirds_percent_words_and_vague_magnitudes_are_not_free() -> None:
+    cameras = "com mais de 1 milhão de novas câmeras espalhadas por todo o país"
+    housing = "construir 1.500.000 moradias populares pelo Minha Casa, Minha Vida até 2030"
+    education = "destinar 3,5% do PIB à educação básica"
+
+    assert not _numbers_kept("Lula propõe meio milhão de novas câmeras.", cameras)
+    assert not _numbers_kept("Lula propõe um milhão e meio de novas câmeras.", cameras)
+    assert not _numbers_kept(
+        "Lula propõe reajuste de 100% ao ano.", "reajuste de 5 por cento ao ano"
+    )
+    assert not _numbers_kept("Lula propõe destinar um terço do PIB à educação.", education)
+    assert not _numbers_kept("Lula propõe quadruplicar o percentual do PIB.", education)
+    assert not _numbers_kept(
+        "Lula propõe destinar 3,5 pontos percentuais a mais do PIB à educação.", education
+    )
+    for vague in ("milhares", "dezenas de milhares", "centenas de milhares"):
+        assert not _numbers_kept(f"Lula propõe construir {vague} de moradias.", housing), vague
+    assert _numbers_kept(
+        "Lula propõe atender milhões de famílias.", "atender 21 milhões de famílias"
+    )
+    assert _numbers_kept(
+        "Lula propõe destinar um terço do orçamento à atenção básica.",
+        "destinar 33% do orçamento à atenção básica",
+    )
+
+
+def test_spaced_and_spelled_identifiers_match_and_legal_acts_are_identifiers() -> None:
+    assert _numbers_kept("Lula propõe sediar a COP30 em Belém.", "sediar a COP 30 em Belém")
+    assert _numbers_kept("Lula propõe sediar a COP-30 em Belém.", "sediar a COP 30 em Belém")
+    assert _numbers_kept("Lula propõe sediar a COP 30 em Belém.", "Sediar a COP30 em Belém")
+    assert _numbers_kept(
+        "Lula propõe acabar com a escala seis por um.", "Defendemos o fim da escala 6x1"
+    )
+    assert _numbers_kept(
+        "Lula propõe regulamentar a Lei nº 14.133.", "Regulamentar a Lei 14.133 de licitações"
+    )
+    assert not _numbers_kept(
+        "Lula propõe regulamentar o Decreto 14.133.", "Regulamentar a Lei 14.133 de licitações"
+    )
+    assert not _numbers_kept(
+        "Lula propõe revogar a Portaria 2.436.", "revogar a Resolução 2.436 do Ministério"
+    )
+
+
+def test_a_figure_cannot_be_borrowed_from_an_unrelated_excerpt() -> None:
+    excerpts = (
+        "Ampliar o Pé-de-Meia para 4 milhões de estudantes",
+        "Construir 2 mil escolas de tempo integral",
+    )
+
+    assert not _numbers_kept("Lula propõe ampliar o Pé-de-Meia para 2 mil estudantes.", *excerpts)
+    assert _numbers_kept(
+        "Lula propõe ampliar o Pé-de-Meia para 4 milhões de estudantes e construir 2 mil "
+        "escolas de tempo integral.",
+        *excerpts,
+    )
