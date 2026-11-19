@@ -97,6 +97,68 @@ def is_readable_text(text: str, min_words: int = 4, min_ratio: float = 0.6) -> b
     return len(wordlike) >= min_words and len(wordlike) / len(textual) >= min_ratio
 
 
+_MARK_TAG_RE = re.compile(r"</?mark\b[^>]*>", re.IGNORECASE)
+_BREAK_TAG_RE = re.compile(r"<br\s*/?>", re.IGNORECASE)
+_ADJACENT_BOLD_RE = re.compile(r"\*\*[ \t]+\*\*")
+_NUMBERED_MARKER_RE = re.compile(r"\d{1,3}[.)]")
+_NEUTRAL_SHORT_TOKENS = _SHORT_WORDS | {"bi", "mi", "tri", "mil", "r$"}
+_NOISE_MIN_TOKENS = 6
+_NOISE_JUNK_RATIO = 0.3
+
+
+def strip_inline_html(text: str) -> str:
+    """Remove highlight tags and turn line-break tags into separators.
+
+    Breaks inside table rows become spaces so a cell stays on one line; elsewhere they
+    become newlines. Bold runs split only by a break are rejoined ("**A**<br>**B**").
+    """
+    lines = []
+    for line in _MARK_TAG_RE.sub("", text).split("\n"):
+        separator = " " if line.lstrip().startswith("|") else "\n"
+        lines.append(_BREAK_TAG_RE.sub(separator, line))
+    return _ADJACENT_BOLD_RE.sub(" ", "\n".join(lines))
+
+
+def strip_noise_lines(text: str) -> str:
+    """Drop lines made of isolated symbols or one- and two-character fragments.
+
+    Chart and illustration text comes out of extraction as stray glyphs on their own lines.
+    Table rows, numbered markers ("1.") and blank lines are preserved.
+    """
+    kept = []
+    for line in text.split("\n"):
+        stripped = line.strip()
+        if not stripped or stripped.startswith("|") or _NUMBERED_MARKER_RE.fullmatch(stripped):
+            kept.append(line)
+        elif sum(c.isalnum() for c in stripped) > 2:
+            kept.append(line)
+    return "\n".join(kept)
+
+
+def _is_junk_token(token: str) -> bool:
+    if re.search(r"\d|%", token) or token.lower() in _NEUTRAL_SHORT_TOKENS:
+        return False
+    if re.fullmatch(r"(.)\1{2,}", token, re.IGNORECASE):
+        return True
+    if len(token) <= 2:
+        return True
+    return not token.isupper() and not any(c in _VOWELS for c in token)
+
+
+def is_graphic_noise(text: str) -> bool:
+    """Detect text recovered from charts or illustrations: mostly stray fragments.
+
+    Real prose keeps the share of one- and two-letter fragments and vowel-less lowercase
+    tokens well under a third, even with acronyms and figures.
+    """
+    tokens = [t.strip(".,;:!?()\"'*_~[]{}<>-—–|=&/\\") for t in text.split()]
+    tokens = [t for t in tokens if t]
+    if len(tokens) < _NOISE_MIN_TOKENS:
+        return False
+    junk = sum(_is_junk_token(t) for t in tokens)
+    return junk / len(tokens) >= _NOISE_JUNK_RATIO
+
+
 def unwrap_picture_text(text: str) -> str:
     """Keep readable text found inside pictures and drop extractor markers and noise.
 
@@ -161,7 +223,7 @@ def remove_repeated_lines(pages: list[PageText]) -> list[PageText]:
 
 def clean_pages(pages: list[PageText]) -> list[PageText]:
     for page in pages:
-        page.markdown = unwrap_picture_text(normalize_unicode(page.markdown))
+        page.markdown = strip_inline_html(unwrap_picture_text(normalize_unicode(page.markdown)))
     keep = inline_hyphenated_words([page.markdown for page in pages])
     for page in pages:
         page.markdown = dehyphenate(page.markdown, keep)

@@ -1,12 +1,14 @@
 import json
 import logging
+import os
+import tempfile
 
 import yaml
 
 from democracia.indexing.bm25 import build_bm25_index
 from democracia.indexing.chunking import chunk_blocks
 from democracia.indexing.embed import Embedder
-from democracia.indexing.store import delete_candidate, delete_chunks, upsert_chunks
+from democracia.indexing.store import delete_chunks, upsert_chunks
 from democracia.schemas import Block, Candidate
 from democracia.settings import settings
 
@@ -51,9 +53,17 @@ def load_all_chunks_from_disk() -> dict[str, dict]:
 def save_all_chunks_to_disk(chunks_dict: dict[str, dict]) -> None:
     chunks_file = settings.index_dir / "chunks.jsonl"
     chunks_file.parent.mkdir(parents=True, exist_ok=True)
-    with open(chunks_file, "w") as f:
-        for chunk_data in chunks_dict.values():
-            f.write(json.dumps(chunk_data) + "\n")
+    fd, tmp_name = tempfile.mkstemp(dir=chunks_file.parent, prefix="chunks.", suffix=".tmp")
+    try:
+        with os.fdopen(fd, "w") as f:
+            for chunk_data in chunks_dict.values():
+                f.write(json.dumps(chunk_data) + "\n")
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(tmp_name, chunks_file)
+    except BaseException:
+        os.unlink(tmp_name)
+        raise
 
 
 def run_indexing(slug: str, rebuild: bool = False, embedder: Embedder | None = None) -> None:
@@ -70,12 +80,9 @@ def run_indexing(slug: str, rebuild: bool = False, embedder: Embedder | None = N
 
     if rebuild:
         logger.info("Rebuilding index for '%s'", slug)
-        delete_candidate(slug)
-        keys_to_delete = [k for k, v in all_chunks_dict.items() if v["candidate"] == slug]
-        for key in keys_to_delete:
-            del all_chunks_dict[key]
-
-    new_chunks = [c for c in chunks if c.chunk_id not in all_chunks_dict]
+        new_chunks = list(chunks)
+    else:
+        new_chunks = [c for c in chunks if c.chunk_id not in all_chunks_dict]
     if not new_chunks:
         logger.info("All %d chunks for '%s' are already indexed.", len(chunks), slug)
     else:

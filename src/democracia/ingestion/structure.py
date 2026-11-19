@@ -2,6 +2,7 @@ import re
 import unicodedata
 from typing import Literal
 
+from democracia.ingestion.clean import is_graphic_noise, strip_noise_lines
 from democracia.schemas import Block, PageText
 
 _TOP_LEVEL_PATTERN = re.compile(
@@ -25,6 +26,47 @@ def is_toc_title(title: str) -> bool:
         "tabeladeconteudo",
         "sumariodeconteudo",
     )
+
+
+_DOT_LEADER_PAGE_RE = re.compile(
+    r"(?:\.{4,}|…{2,}|(?:\.\s){4,})\s*\d{1,3}(?:\s*,\s*\d{1,3})*\s*(?:\||<br|$)",
+    re.IGNORECASE,
+)
+_NUMBERED_INDEX_ROW_RE = re.compile(r"^\|\s*\d{1,3}\s*\|.+\|\s*\d{1,3}\s*\|$")
+_TABLE_SEPARATOR_RE = re.compile(r"^\|?[\s\-:|]+\|?$")
+_TOC_ROW_MIN_SHARE = 0.6
+
+
+def _is_toc_row(row: str) -> bool:
+    plain = row.replace("*", "")
+    return bool(_DOT_LEADER_PAGE_RE.search(plain) or _NUMBERED_INDEX_ROW_RE.match(plain.strip()))
+
+
+def is_toc_table(text: str) -> bool:
+    """Tell index and summary tables apart from data tables.
+
+    Index rows end in a dot leader plus page numbers ("Energia ..... 55, 71") or are
+    numbered entries with a trailing page cell. Rows holding only a bold label (a section
+    title of the index) are ignored when counting.
+    """
+    toc_rows = other_rows = 0
+    for row in (line.strip() for line in text.split("\n")):
+        if not row or _TABLE_SEPARATOR_RE.match(row):
+            continue
+        cells = [c.strip() for c in row.strip("|").split("|")]
+        if _is_toc_row(row):
+            toc_rows += 1
+        elif len(cells) == 1 and re.fullmatch(r"\*\*[^*]+\*\*", cells[0]):
+            continue
+        else:
+            other_rows += 1
+    if toc_rows == 0:
+        return other_rows == 0
+    return toc_rows / (toc_rows + other_rows) >= _TOC_ROW_MIN_SHARE
+
+
+def _is_dot_leader_line(line: str) -> bool:
+    return bool(_DOT_LEADER_PAGE_RE.search(line.replace("*", "")))
 
 
 CONTENT_HEADING_MIN_LEVEL = 4
@@ -80,6 +122,10 @@ class _BlockBuilder:
     def flush(self, page_number: int) -> None:
         text = "\n".join(self.lines).strip()
         self.lines.clear()
+        if text and self.block_type == "table":
+            text = "" if is_toc_table(text) else text
+        elif text:
+            text = "" if is_graphic_noise(text) else strip_noise_lines(text).strip()
         if not text:
             return
         if self.pending_heading and self.block_type != "table":
@@ -169,6 +215,9 @@ def structure_pages(pages: list[PageText]) -> list[Block]:
                     builder.add_line(page_number, title, "paragraph")
                 else:
                     builder.open_section(page_number, level, title)
+                continue
+
+            if not stripped.startswith("|") and _is_dot_leader_line(stripped):
                 continue
 
             if not stripped.startswith("|") and _is_heuristic_heading(stripped):

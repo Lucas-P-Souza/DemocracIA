@@ -156,3 +156,69 @@ def test_run_indexing_keeps_old_chunks_when_embedding_fails(monkeypatch) -> None
         pipeline.run_indexing("lula", embedder=embedder)
 
     assert events == []
+
+
+def test_run_indexing_rebuild_keeps_collection_when_embedding_fails(monkeypatch) -> None:
+    import pytest
+
+    events: list[str] = []
+    pipeline, embedder = _indexing_env(
+        monkeypatch, events, {"new_1": _stored_chunk("new_1")}, embed_error=True
+    )
+    monkeypatch.setattr(
+        "democracia.indexing.store.delete_candidate", lambda slug: events.append("delete_all")
+    )
+
+    with pytest.raises(RuntimeError):
+        pipeline.run_indexing("lula", rebuild=True, embedder=embedder)
+
+    assert events == []
+
+
+def test_run_indexing_rebuild_reencodes_every_chunk_without_wiping_first(monkeypatch) -> None:
+    events: list[str] = []
+    stored = {"new_1": _stored_chunk("new_1"), "old_1": _stored_chunk("old_1")}
+    pipeline, embedder = _indexing_env(monkeypatch, events, stored)
+    monkeypatch.setattr(
+        "democracia.indexing.store.delete_candidate", lambda slug: events.append("delete_all")
+    )
+
+    pipeline.run_indexing("lula", rebuild=True, embedder=embedder)
+
+    assert events == ["upsert", "delete:['old_1']", "save", "bm25"]
+
+
+def test_save_all_chunks_to_disk_replaces_file_atomically(tmp_path, monkeypatch) -> None:
+    import json
+
+    from democracia.indexing import pipeline
+
+    monkeypatch.setattr(
+        "democracia.settings.Settings.index_dir", property(lambda self: tmp_path / "index")
+    )
+    pipeline.save_all_chunks_to_disk({"a": {"chunk_id": "a", "candidate": "lula"}})
+    pipeline.save_all_chunks_to_disk({"b": {"chunk_id": "b", "candidate": "zema"}})
+
+    lines = (tmp_path / "index" / "chunks.jsonl").read_text().splitlines()
+    assert [json.loads(line)["chunk_id"] for line in lines] == ["b"]
+    assert [p.name for p in (tmp_path / "index").iterdir()] == ["chunks.jsonl"]
+
+
+def test_save_all_chunks_to_disk_keeps_previous_file_when_write_fails(
+    tmp_path, monkeypatch
+) -> None:
+    import pytest
+
+    from democracia.indexing import pipeline
+
+    monkeypatch.setattr(
+        "democracia.settings.Settings.index_dir", property(lambda self: tmp_path / "index")
+    )
+    pipeline.save_all_chunks_to_disk({"a": {"chunk_id": "a", "candidate": "lula"}})
+    before = (tmp_path / "index" / "chunks.jsonl").read_text()
+
+    with pytest.raises(TypeError):
+        pipeline.save_all_chunks_to_disk({"b": {"chunk_id": "b", "bad": object()}})
+
+    assert (tmp_path / "index" / "chunks.jsonl").read_text() == before
+    assert [p.name for p in (tmp_path / "index").iterdir()] == ["chunks.jsonl"]
