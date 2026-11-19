@@ -217,3 +217,90 @@ def test_table_rows_are_never_inferred_headings() -> None:
 
     assert blocks[0].block_type == "table"
     assert blocks[0].section_path == ""
+
+
+def _page(markdown: str, page_number: int = 3):
+    return PageText(
+        candidate="test",
+        page_number=page_number,
+        markdown=markdown,
+        extraction_method="layout",
+        char_count=len(markdown),
+    )
+
+
+def test_table_of_contents_rows_with_dot_leaders_are_dropped() -> None:
+    md = (
+        "# **SUMÁRIO**\n\n"
+        "|Armazenamento de safras .......................... 31, 53|\n"
+        "|---|\n"
+        "|Cadastro ambiental rural ................................... 55|\n"
+        "|Combustíveis .......................................... 53|\n\n"
+        "# **EDUCAÇÃO**\n\n"
+        "|Alfabetização (método fônico) ......................... 35|\n"
+        "|---|\n"
+        "|Altas habilidades .................................... 35|\n"
+    )
+    assert structure_pages([_page(md)]) == []
+
+
+def test_bold_table_of_contents_with_break_tags_is_dropped() -> None:
+    md = (
+        "# SUMÁRIO\n\n"
+        "|**CARTA DE COMPROMISSO ........................ 2**<br>**SUMÁRIO ........ 3**|\n"
+        "|---|\n"
+        "|**PROJETO 16 - PETRA BR**<br>**................................ 178**|\n"
+    )
+    assert structure_pages([_page(md)]) == []
+
+
+def test_index_table_with_numbered_rows_is_dropped() -> None:
+    md = (
+        "# ÍNDICE\n\n"
+        "|**01**|Imposto Único de 3,5%|**4**|\n"
+        "|---|---|---|\n"
+        "|**02**|iPhone para Todo Brasileiro|**7**|\n"
+        "|**03**|Zerar a Fila do SUS|**9**|\n"
+    )
+    assert structure_pages([_page(md)]) == []
+
+
+def test_dot_leader_lines_outside_tables_are_dropped() -> None:
+    md = "**IDOSOS**\nEnergia ....................................................... 55\n"
+    assert structure_pages([_page(md)]) == []
+
+
+def test_executive_summary_heading_and_content_are_kept() -> None:
+    md = (
+        "**TEMA 4 · ESTABILIZAÇÃO FISCAL**\n"
+        "**Sumário executivo**\n"
+        "A estabilização fiscal será o ponto de partida para reduzir juros e recuperar "
+        "o investimento público e privado.\n"
+    )
+    blocks = structure_pages([_page(md)])
+    assert len(blocks) == 1
+    assert "Sumário executivo" in blocks[0].text
+    assert "estabilização fiscal" in blocks[0].text
+
+
+def test_data_table_with_numeric_columns_is_kept() -> None:
+    md = (
+        "|Componente|Valor anual|\n"
+        "|---|---|\n"
+        "|Tributos federais substituídos|− R$ 1.562 bi|\n"
+        "|Receita estimada do imposto único|R$ 1.610 bi|\n"
+    )
+    blocks = structure_pages([_page(md)])
+    assert [b.block_type for b in blocks] == ["table"]
+
+
+def test_graphic_noise_blocks_are_dropped_but_real_sentence_survives() -> None:
+    md = "O que nos move são os sonhos do povo brasileiro.\n<;\ngo\n=.\nAS\ne\nA\n"
+    blocks = structure_pages([_page(md)])
+    assert len(blocks) == 1
+    assert blocks[0].text == "O que nos move são os sonhos do povo brasileiro."
+
+
+def test_pure_chart_label_block_is_dropped() -> None:
+    md = "Dia\nde:\nÉ\nqu\nEL)\no%o\nA\na\nYO\nRego!\nam\ncui\n"
+    assert structure_pages([_page(md)]) == []

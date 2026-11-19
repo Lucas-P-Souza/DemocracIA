@@ -2,9 +2,12 @@ from democracia.ingestion.clean import (
     collapse_whitespace,
     dehyphenate,
     inline_hyphenated_words,
+    is_graphic_noise,
     normalize_unicode,
     remove_repeated_lines,
     repair_ligatures,
+    strip_inline_html,
+    strip_noise_lines,
     unwrap_picture_text,
 )
 from democracia.schemas import PageText
@@ -108,4 +111,46 @@ def test_is_readable_text_ignores_markdown_markers() -> None:
 
     assert is_readable_text(
         "**MISSÃO RONDON**\n_Recuperação e modernização da infraestrutura brasileira_"
+    )
+
+
+def test_strip_inline_html_removes_highlight_marks_and_keeps_bold() -> None:
+    text = "**<mark>Muito pra mostrar</mark>**\n<mark>Será promovida a integração.</mark>"
+    assert strip_inline_html(text) == ("**Muito pra mostrar**\nSerá promovida a integração.")
+
+
+def test_strip_inline_html_turns_table_breaks_into_spaces() -> None:
+    row = "|**DIRETRIZES**<br>**PARA**<br>**O**<br>**PROGRAMA**|**BRASIL:**|"
+    assert strip_inline_html(row) == "|**DIRETRIZES PARA O PROGRAMA**|**BRASIL:**|"
+
+
+def test_strip_inline_html_keeps_plain_text_untouched() -> None:
+    assert strip_inline_html("Receita < despesa e 3 > 2") == "Receita < despesa e 3 > 2"
+
+
+def test_strip_noise_lines_drops_isolated_symbols_and_fragments() -> None:
+    text = "O que nos move são os sonhos do povo brasileiro.\n\n<;\ngo\n=.\nAS\ne\nA"
+    assert strip_noise_lines(text) == "O que nos move são os sonhos do povo brasileiro.\n"
+
+
+def test_strip_noise_lines_keeps_numbered_items_and_short_headings() -> None:
+    text = "1.\nSaúde\nSUS\n- Ampliar a atenção primária"
+    assert strip_noise_lines(text) == text
+
+
+def test_is_graphic_noise_flags_chart_and_ocr_fragments() -> None:
+    assert is_graphic_noise("Dia\nde:\nÉ\nqu\nEL)\no%o\nA\na\nYO\nRego!\nam\ncui")
+    assert is_graphic_noise("TP\nni\n. da\nE\nRi\nPartido Missão\nBrasil")
+    assert is_graphic_noise("AAAAAA\nNaa\n\nAAAAAA\nAMA\nA\nél Sds\nMo.\no ENA\nko\n[ V By")
+    assert is_graphic_noise("= PROJETO 3 =\n(0)\n=\n-\n=\n\n+ — e EE ===\n]\n$i\nSEA\nx”\npn")
+
+
+def test_is_graphic_noise_keeps_real_proposals_with_acronyms() -> None:
+    assert not is_graphic_noise(
+        "Ampliar o piso da atenção primária para R$ 12 bi e integrar o SUS ao CAPS "
+        "em todos os municípios com mais de 50 mil habitantes."
+    )
+    assert not is_graphic_noise("Fortalecer a atenção primária em todos os municípios.")
+    assert not is_graphic_noise(
+        "PROJETO 17\nFLORESTA VIVA - BR\nPreservar hoje,\npara um Brasil sustentável"
     )
