@@ -2,12 +2,12 @@
   "theme": "education",
   "theme_name": "Educação",
   "description": "Educação básica, ensino médio, universidades, creches, valorização de professores, alfabetização e ensino técnico.",
-  "generated_at": "2026-11-18T23:57:10",
+  "generated_at": "2026-11-27T02:16:27",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "2.1.0",
   "gate_threshold": null,
-  "index_fingerprint": "ea37da457b96",
-  "build_key": "2f8421dd023d",
+  "index_fingerprint": "4b4303b9e350",
+  "build_key": "ee9fb503ef2f",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -38,11 +38,11 @@
         },
         {
           "candidate": "lula",
-          "text": "Lula se compromete a investir na ampliação e melhoria da qualidade de pós-graduação, especialmente nas regiões menos atendidas.",
+          "text": "Lula se compromete a garantir a permanência e a conclusão dos cursos pelos estudantes nas instituições públicas, aperfeiçoando a assistência estudantil.",
           "citations": [
             {
               "chunk_id": "da30c64762d60a40",
-              "literal_excerpt": "Continuaremos a investir na ampliação e na melhoria da qualidade de pósgraduação nas áreas de conhecimento, nas regiões e nas localidades pouco ou não atendidas"
+              "literal_excerpt": "Adotaremos medidas para aperfeiçoar a assistência estudantil, para garantir a permanência e a conclusão dos cursos pelos estudantes nas instituições públicas"
             }
           ]
         }
@@ -76,26 +76,6 @@
       "statements": [
         {
           "candidate": "flavio-bolsonaro",
-          "text": "Flávio Bolsonaro propõe priorizar o método fônico para alfabetização.",
-          "citations": [
-            {
-              "chunk_id": "4ee2bf8f5c81b840",
-              "literal_excerpt": "Vamos priorizar o método fônico , que é o de melhor resultado comprovado pela ciência"
-            }
-          ]
-        },
-        {
-          "candidate": "flavio-bolsonaro",
-          "text": "Flávio Bolsonaro se compromete a criar o Programa Acolher para reforço escolar.",
-          "citations": [
-            {
-              "chunk_id": "4ee2bf8f5c81b840",
-              "literal_excerpt": "vamos criar o Programa Acolher: um aluno com bom desempenho é remunerado para dar reforço aos colegas que precisam"
-            }
-          ]
-        },
-        {
-          "candidate": "flavio-bolsonaro",
           "text": "Flávio Bolsonaro defende a ampliação da oferta de educação técnica para o ensino médio.",
           "citations": [
             {
@@ -107,13 +87,6 @@
       ],
       "sources": [
         {
-          "chunk_id": "4ee2bf8f5c81b840",
-          "page": 34,
-          "end_page": 35,
-          "section": "**BRASIL QUE PREPARA** > **Ensinar de verdade**",
-          "text": "**Ensinar de verdade**\n_escola boa é escola onde o aluno aprende_\n\nHá anos o Brasil empurra alunos de um ano para o outro sem que eles tenham aprendido. A criança que não é alfabetizada na idade certa vira o adolescente que passa de série sem entender a matéria e o jovem que termina a escola sem saber o suficiente para conseguir um bom emprego. E não é por falta de dinheiro: o país **mais do que triplicou o gasto por aluno e continua entre as últimas colocações do mundo** . No PISA, principal avaliação internacional de\n\neducação, o Brasil aparece na **65a posição entre 81 países em matemática** . Faltou método, faltou cobrança e sobrou ideologia.\n\nO começo de tudo é alfabetizar direito. Vamos priorizar o **método fônico** , que é o de melhor resultado comprovado pela ciência, ensinando a criança a ligar cada som à sua letra, em vez das abordagens que fracassaram por décadas.\n\nE, para o aluno com dificuldade ao longo do ensino fundamental, vamos criar o **Programa Acolher: um aluno com bom desempenho é remunerado para dar reforço aos colegas que precisam** , de forma remota ou presencial. Todos ganham, quem precisa recebe ajuda de alguém próximo, que fala a sua língua, e quem ajuda ganha uma renda e aprende ainda mais ao ensinar. O objetivo é claro: ninguém avança de série sem ter aprendido.\n\nA escola será cobrada pelo que existe para fazer. A gestão passa a ser **baseada em indicadores de resultado e proficiência** , e o financiamento seguirá o **orçamento por resultados** , com repasses vinculados a metas de aprendizagem, sem abandonar regiões que enfrentam maiores dificuldades. Os professores terão **qualificação contínua baseada em evidências científicas** , e não em modismos pedagógicos, com formação que os prepare para ensinar bem, e não para militar em sala de aula."
-        },
-        {
           "chunk_id": "bac828aea845cdd3",
           "page": 36,
           "end_page": 36,
@@ -123,7 +96,8 @@
       ],
       "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.2767
+      "best_rerank_score": 0.2767,
+      "off_theme_dropped": 2
     },
     "zema": {
       "candidate_name": "Romeu Zema",
@@ -218,17 +192,7 @@
       "statements": [
         {
           "candidate": "renan-santos",
-          "text": "Renan Santos propõe estabelecer uma ordem disciplinar rígida para as escolas.",
-          "citations": [
-            {
-              "chunk_id": "861d1db13c5bcfcc",
-              "literal_excerpt": "Estabelecer uma ordem disciplinar rígida, que possa restaurar a função de autoridade dos pedagogos e auxiliar na otimização do processo de aprendizado"
-            }
-          ]
-        },
-        {
-          "candidate": "renan-santos",
-          "text": "Renan Santos se compromete a implementar um código de conduta para os estudantes com punições objetivas.",
+          "text": "Renan Santos propõe implementar um código de conduta para os estudantes com punições objetivas.",
           "citations": [
             {
               "chunk_id": "861d1db13c5bcfcc",
@@ -248,7 +212,8 @@
       ],
       "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.3263
+      "best_rerank_score": 0.3263,
+      "off_theme_dropped": 1
     },
     "pablo-marcal": {
       "candidate_name": "Pablo Marçal",
@@ -262,43 +227,26 @@
           "text": "Pablo Marçal propõe implantar educação sobre a vida, trabalho e empreendedorismo.",
           "citations": [
             {
-              "chunk_id": "c50cb02578852124",
+              "chunk_id": "a3c5b7d876ba3005",
               "literal_excerpt": "Educação: Implantar educação sobre a vida, trabalho e empreendedorismo"
-            }
-          ]
-        },
-        {
-          "candidate": "pablo-marcal",
-          "text": "Pablo Marçal propõe virtualizar a interface cidadão-Estado e empresarizar a periferia.",
-          "citations": [
-            {
-              "chunk_id": "0241d0b0a9ee52ec",
-              "literal_excerpt": "Educação: Virtualização da interface cidadão-Estado Empresarização da periferia"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "c50cb02578852124",
+          "chunk_id": "a3c5b7d876ba3005",
           "page": 17,
           "end_page": 17,
           "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES**",
-          "text": "|**Família**|**Saúde**|**Educação**|**Educação**|\n|---|---|---|---|\n|Fortalecer a família como núcleo<br>central da sociedade|Reduzir filas e ampliar acesso à<br>atenção básica|Implantar educação sobre a vida,<br>trabalho e empreendedorismo|Crédito Mirim: Criação de<br>programa de bonificação para<br>|\n|Lançar o Programa Nacional de|Garantir prontuário único nacional|Letrar empreendedorismo e|alunos da rede publica|\n|Fortalecimento da Família|ldii il id|educação financeira desde o|Universidade Federal Digital|\n|Lançar o Programa Nacional de<br>Combate à Violência Domestica<br>Ampliar a mediação familiar pré-<br>judicial|Teemecna nacona ntegraa<br>ao SUS<br>Lançar o Programa Nacional de<br>Saúde Mental<br>Programa para prevenção de<br>|ensino fundamental<br>Alphabyte: Fortalecer ensino de<br>computação e IA nas escolas<br>Garantir a alfabetização plena até<br>o 2o ano|(UFD)<br>Graduação, Virtualização e<br>Empresarização (GVE)<br>Incentivo à troca de<br>conhecimento e experiências|\n|Inaugurar o Programa Nacional de<br>Paternidade Responsável|doenças, mediante o incentivo da<br>prática de hábitos saudáveis|Bolsa de estudo para engenharia,<br>ciências, matemática e TIC|<br>entre empresas e academia|\n|**Primeira infância**|Pró-Saúde: Programa destinado a<br>conferir maior eficiência à rede de<br>saúde pública e atendimento|ForSuper: Programa de formação<br>para superdotados<br>|**Tríade V.E.M.**|\n||respeitoso aos usuários|Valorização dos professores:||"
-        },
-        {
-          "chunk_id": "0241d0b0a9ee52ec",
-          "page": 17,
-          "end_page": 17,
-          "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES**",
-          "text": "|**Família**|**Saúde**|**Educação**|**Educação**|\n|---|---|---|---|\n|Universalização de creches para<br>famílias vulneráveis<br>Monitoramento nacional do<br>desenvolvimento infantil|<br>Polos Tecnológicos de Saúde - PTS:<br>Promoveremos a criação de polos<br>tecnológicos de saúde com|salario, segurança e capacitação<br>Alfabetização Precoce: Programa<br>que visa estimular o<br>|Virtualização da interface<br>cidadão-Estado<br>Empresarização da periferia|\n|<br>Expandir visitação domiciliar na<br>primeira infância|infraestrutura para o atendimento<br>aos usuários|desenvolvimento cognitivo da<br>criança|Lançar programas comunitários<br>de mudança de mentalidade|"
+          "text": "|**Família**|**Saúde**|**Educação**|**Educação**|\n|---|---|---|---|\n|Fortalecer a família como núcleo central da sociedade|Reduzir filas e ampliar acesso à atenção básica|Implantar educação sobre a vida, trabalho e empreendedorismo|Crédito Mirim: Criação de programa de bonificação para |\n|Lançar o Programa Nacional de|Garantir prontuário único nacional|Letrar empreendedorismo e|alunos da rede publica|\n|Fortalecimento da Família|ldii il id|educação financeira desde o|Universidade Federal Digital|\n|Lançar o Programa Nacional de Combate à Violência Domestica Ampliar a mediação familiar pré- judicial|Teemecna nacona ntegraa ao SUS Lançar o Programa Nacional de Saúde Mental Programa para prevenção de |ensino fundamental Alphabyte: Fortalecer ensino de computação e IA nas escolas Garantir a alfabetização plena até o 2o ano|(UFD) Graduação, Virtualização e Empresarização (GVE) Incentivo à troca de conhecimento e experiências|\n|Inaugurar o Programa Nacional de Paternidade Responsável|doenças, mediante o incentivo da prática de hábitos saudáveis|Bolsa de estudo para engenharia, ciências, matemática e TIC| entre empresas e academia|\n|**Primeira infância**|Pró-Saúde: Programa destinado a conferir maior eficiência à rede de saúde pública e atendimento|ForSuper: Programa de formação para superdotados |**Tríade V.E.M.**|\n||respeitoso aos usuários|Valorização dos professores:||\n|Universalização de creches para famílias vulneráveis Monitoramento nacional do desenvolvimento infantil| Polos Tecnológicos de Saúde - PTS: Promoveremos a criação de polos tecnológicos de saúde com|salario, segurança e capacitação Alfabetização Precoce: Programa que visa estimular o |Virtualização da interface cidadão-Estado Empresarização da periferia|\n| Expandir visitação domiciliar na primeira infância|infraestrutura para o atendimento aos usuários|desenvolvimento cognitivo da criança|Lançar programas comunitários de mudança de mentalidade|"
         }
       ],
       "discard_reasons": {
         "unverified_citation": 1
       },
       "attempts": 1,
-      "best_rerank_score": 0.2937
+      "best_rerank_score": 0.369
     },
     "leonardo-avalanche": {
       "candidate_name": "Leonardo Avalanche",
@@ -313,7 +261,7 @@
           "citations": [
             {
               "chunk_id": "c3af5d7b20f60d45",
-              "literal_excerpt": "investir tecnologia de verdade dentro da sala de aula , da creche ao ensino médio"
+              "literal_excerpt": "investir tecnologia de verdade dentro da sala de aula, da creche ao ensino médio"
             }
           ]
         },
@@ -599,7 +547,7 @@
       "statements": [
         {
           "candidate": "wilson-grassi",
-          "text": "Veterinário Wilson Grassi propõe alfabetização até o fim do segundo ano, com o resultado de cada escola publicado.",
+          "text": "Veterinário Wilson Grassi se compromete a publicar o resultado de cada escola em relação à alfabetização até o fim do segundo ano.",
           "citations": [
             {
               "chunk_id": "65402b0ee7f9c0f1",
@@ -609,11 +557,11 @@
         },
         {
           "candidate": "wilson-grassi",
-          "text": "Veterinário Wilson Grassi se compromete a garantir transparência total do dado por escola, com foco em redes que melhorem ou pioram.",
+          "text": "Veterinário Wilson Grassi se compromete a garantir educação física de verdade, com professor formado e material, no lugar da aula vaga com bola no pátio.",
           "citations": [
             {
-              "chunk_id": "30d2e131ef22bf5b",
-              "literal_excerpt": "Transparência total do dado por escola. Rede que melhora precisa ser reconhecida e rede que piora precisa ser socorrida, e nenhuma das duas coisas acontece com dado escondido"
+              "chunk_id": "65402b0ee7f9c0f1",
+              "literal_excerpt": "Educação física de verdade, com professor formado e material, no lugar da aula vaga com bola no pátio"
             }
           ]
         }
@@ -625,18 +573,11 @@
           "end_page": 17,
           "section": "**Eixo 1 — Reforma tributária: o Imposto Único Federal** > **1.10 Metas** > **Na escola do seu filho**",
           "text": "**Na escola do seu filho**\nAlfabetização até o fim do segundo ano, com o resultado de cada escola publicado. Educação física de verdade, com professor formado e material, no lugar da aula vaga com bola no pátio.\n\nE quem tiver talento para o esporte se inscreve sozinho na bolsa federal, sem depender de indicação de federação, com pagamento direto do governo para a conta do atleta."
-        },
-        {
-          "chunk_id": "30d2e131ef22bf5b",
-          "page": 36,
-          "end_page": 36,
-          "section": "**Eixo 8 — Educação e formação** > **8.1 Alfabetização na idade certa**",
-          "text": "**8.1 Alfabetização na idade certa**\n- Continuidade e endurecimento da política federal de alfabetização na idade certa, que já existe desde 2023 e cujo mérito não vamos fingir que é nosso. O que acrescentamos é condicionalidade: apoio técnico e financeiro vinculado a resultado aferido em avaliação externa, e não apenas a adesão formal do ente.\n\n- Transparência total do dado por escola. Rede que melhora precisa ser reconhecida e rede que piora precisa ser socorrida, e nenhuma das duas coisas acontece com dado escondido."
         }
       ],
       "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.3152
+      "best_rerank_score": 0.315
     },
     "augusto-cury": {
       "candidate_name": "Escritor Augusto Cury",
@@ -651,17 +592,17 @@
           "citations": [
             {
               "chunk_id": "819585d5d607ec1c",
-              "literal_excerpt": "A educação será a principal política de transformação nacional"
+              "literal_excerpt": "A educação será a principal política de transformação nacional. Investiremos na alfabetização na idade certa, na melhoria da aprendizagem, na valorização dos professores e na redução das desigualdades educacionais"
             }
           ]
         },
         {
           "candidate": "augusto-cury",
-          "text": "Escritor Augusto Cury propõe investir na alfabetização na idade certa, na melhoria da aprendizagem, na valorização dos professores e na redução das desigualdades educacionais.",
+          "text": "Escritor Augusto Cury defende a formação continuada de professores e a criação de protocolos de inclusão em cada escola.",
           "citations": [
             {
-              "chunk_id": "819585d5d607ec1c",
-              "literal_excerpt": "Investiremos na alfabetização na idade certa, na melhoria da aprendizagem, na valorização dos professores e na redução das desigualdades educacionais"
+              "chunk_id": "23c593f2e75be65b",
+              "literal_excerpt": "O programa deverá alcançar progressivamente todas as redes públicas de educação básica, estabelecer formação continuada de professores, criar protocolos de inclusão em cada escola e desenvolver indicadores objetivos de redução de evasão, bullying e exclusão, além de acompanhar aprendizagem, participação e bem-estar dos estudantes"
             }
           ]
         }
@@ -673,6 +614,13 @@
           "end_page": 43,
           "section": "**INTRODUÇÃO** > **g) Zonas de Processamento de Exportação**",
           "text": "**g) Zonas de Processamento de Exportação**\nO Brasil dispõe de um regime de Zonas de Processamento de Exportação criado há décadas e até hoje pouco aproveitado. Faremos desse instrumento uma política efetiva de industrialização, modernizando suas regras, simplificando os processos de habilitação e assegurando prazos definidos para as autorizações, hoje um dos principais obstáculos à instalação de novos projetos.\n\nAs ZPEs oferecem ao investidor tratamento tributário e cambial próprio das operações destinadas ao mercado externo, plenamente compatível com os acordos internacionais firmados pelo país, sem depender de benefícios em extinção. Priorizaremos sua implantação em regiões a serem definidas e junto aos Corredores Estratégicos de Exportação, com contrapartidas claras de investimento, geração de empregos e agregação de valor à produção nacional, atraindo indústrias exportadoras que hoje escolhem outros países por falta de um ambiente competitivo no Brasil.\n\n**h) Crédito e Garantias para o Exportador**\n\nNão basta reduzir tributos e prazos se o exportador brasileiro continuar financiando sua produção a um custo muito superior ao de seus concorrentes internacionais. Ampliaremos e simplificaremos as linhas de financiamento à exportação, com condições compatíveis com as praticadas nos mercados com que competimos, alcançando efetivamente as pequenas e médias empresas, que hoje raramente conseguem acessá-las. Fortaleceremos os mecanismos de garantia e de seguro de crédito à exportação, reduzindo o risco das operações e permitindo que o pequeno\n\nprodutor e a agroindústria vendam ao exterior sem depender de estruturas financeiras que não possuem. Estimularemos ainda a concorrência bancária, inclusive com bancos internacionais, e o uso de instrumentos de mercado de capitais no financiamento do comércio exterior, ampliando a oferta de crédito e reduzindo o custo final para quem gera divisas para o país.\n\n**5. EDUCAÇÃO PARA O BRASIL DO FUTURO**\n\n**a) Prioridade absoluta para a educação básica**\n\nA educação será a principal política de transformação nacional. Investiremos na alfabetização na idade certa, na melhoria da aprendizagem, na valorização dos professores e na redução das desigualdades educacionais. Nenhum país alcançou elevado desenvolvimento econômico sem colocar a educação básica como prioridade absoluta."
+        },
+        {
+          "chunk_id": "23c593f2e75be65b",
+          "page": 84,
+          "end_page": 85,
+          "section": "**INTRODUÇÃO** > **7. META NACIONAL**",
+          "text": "**7. META NACIONAL**\nO programa deverá alcançar progressivamente todas as redes públicas de educação básica, estabelecer formação continuada de professores, criar protocolos de inclusão em cada escola e desenvolver indicadores objetivos de redução de evasão, bullying e exclusão, além de acompanhar aprendizagem, participação e bem-estar dos estudantes.\n\nA avaliação do projeto não perguntará apenas quantos alunos passaram de ano, mas também: quantos passaram a participar? Quantos deixaram de sofrer silenciosamente? Quantos descobriram habilidades que a escola tradicional jamais enxergaria?\n\n**Princípio do Projeto:** Uma mente diferente não é uma mente inferior.\n\n**Na escola do século XXI, o professor não será apenas alguém que transmite conhecimento. Será um artesão de mentes: provocará a arte de perguntar, desafiará a arte de pensar e elogiará a arte de participar. Quando fizermos isso, não estaremos construindo uma escola apenas para neurodivergentes. Construiremos uma escola mais inteligente, humana e saudável para todos os alunos brasileiros.**\n\n[9] Te"
         }
       ],
       "discard_reasons": {},

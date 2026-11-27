@@ -2,12 +2,12 @@
   "theme": "science_technology_innovation",
   "theme_name": "Ciência, Tecnologia e Inovação",
   "description": "Pesquisa científica, transformação digital, inteligência artificial, inclusão digital, conectividade e apoio a startups.",
-  "generated_at": "2026-11-19T00:22:13",
+  "generated_at": "2026-11-27T02:38:59",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "2.1.0",
   "gate_threshold": null,
-  "index_fingerprint": "ea37da457b96",
-  "build_key": "3eae172ca75d",
+  "index_fingerprint": "4b4303b9e350",
+  "build_key": "62fd4e831ba9",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -66,16 +66,6 @@
       "statements": [
         {
           "candidate": "flavio-bolsonaro",
-          "text": "Flávio Bolsonaro propõe ampliar a oferta de educação técnica para os alunos do ensino médio.",
-          "citations": [
-            {
-              "chunk_id": "bac828aea845cdd3",
-              "literal_excerpt": "ampliar a oferta de educação técnica para os alunos do ensino médio"
-            }
-          ]
-        },
-        {
-          "candidate": "flavio-bolsonaro",
           "text": "Flávio Bolsonaro se compromete a fortalecer os parques tecnológicos, expandir as incubadoras e apoiar as startups de base tecnológica.",
           "citations": [
             {
@@ -92,20 +82,14 @@
           "end_page": 57,
           "section": "**BRASIL QUE CRESCE** > **Tecnologia e inovação**",
           "text": "**Tecnologia e inovação**\n_a inovação que faz o pequeno vender mais e o jovem trabalhar sem sair do país_\n\nDaremos alta prioridade à pesquisa e ao desenvolvimento, que são a base da inovação. A tecnologia terá, ao mesmo tempo, duas funções: **modernizar o Estado e ser motor de produtividade da economia** . A primeira já foi tratada no Brasil sem Fila, com o Estado Digital que coloca todos os serviços públicos na palma da mão do cidadão. A segunda é a deste capítulo: usar a tecnologia para fazer a economia brasileira produzir mais e melhor.\n\nA tecnologia não é assunto de elite: é o que multiplica o valor do trabalho de todos. A **Estratégia Nacional de Inteligência Artificial** vai difundir a IA para as **micro, pequenas e médias empresas** em larga escala, com prioridade para indústria, agronegócio, saúde e logística.\n\nMais do que usar a inteligência artificial, o Brasil tem tudo para produzi-la. Podemos reunir o que poucos países têm ao mesmo tempo: energia limpa e barata para alimentar os data centers, os minerais críticos que são a matériaprima da tecnologia, e o talento de um povo criativo, que este Plano se compromete a formar. **Não seremos apenas consumidores de tecnologia: seremos também seus desenvolvedores e produtores** . Esses elementos, hoje tratados como peças soltas, formam uma única estratégia nacional para tornar o **Brasil protagonista da economia do século 21** .\n\nPara isso, o Estado atuará como indutor, pelas compras públicas, pelo GovTech e pelo investimento em pesquisa, e vamos elevar a participação brasileira nas patentes de inteligência artificial. Proporemos uma **legislação voltada à liberdade de criar e inovar** , inspirada nas melhores práticas internacionais, para que a tecnologia seja desenvolvida aqui sem entraves, em vez de\n\nsufocada por regras que afugentam o investimento. E vamos construir o ambiente onde a inovação nasce: **fortalecer os parques tecnológicos, expandir as incubadoras, apoiar as startups de base tecnológica e aproximar universidades e empresas** , com a gestão das universidades integrada à ciência e à tecnologia. É assim que o jovem encontra trabalho qualificado sem precisar deixar o país."
-        },
-        {
-          "chunk_id": "bac828aea845cdd3",
-          "page": 36,
-          "end_page": 36,
-          "section": "**BRASIL QUE PREPARA** > **Preparar para o trabalho que existe**",
-          "text": "**Preparar para o trabalho que existe**\n_estudar tem que levar a emprego, não a um diploma sem uso_\n\nHá jovem formado sem encontrar emprego e empresa com vaga aberta sem encontrar quem saiba fazer. Essa distância entre o que a escola ensina e o que o mercado precisa custa caro duas vezes: custa ao jovem os anos de estudo que não viram trabalho, e custa ao país o crescimento que ele deixa de ter por falta de gente qualificada.\n\nHá anos, setores organizados resistem a um ensino técnico voltado às necessidades reais do mercado, como se preparar o jovem para trabalhar fosse algo menor. Vamos **ampliar a oferta de educação técnica para os alunos do ensino médio** , para que o jovem saia da escola já com uma profissão na mão, e não apenas com um diploma. E vamos fazer essa **formação técnica em**\n\n**parceria com o setor produtivo, com foco na inovação** , de modo que quem forma o profissional converse diretamente com quem vai contratá-lo. Nessa parceria, o **setor produtivo poderá custear bolsas de formação técnica** , financiando a qualificação dos profissionais de que precisa.\n\nA escola também precisa preparar para a economia que vem chegando. Vamos tratar a **formação como vetor da transformação tecnológica** , adequando o que se ensina às profissões do presente e do futuro, e criar a **Política Nacional de Formação de Talentos** , para identificar e desenvolver as habilidades que o mercado de trabalho vai exigir. O Brasil não pode formar gente para o passado enquanto o mundo do trabalho corre para a frente.\n\nNo **ensino superior** , vamos transferir a governança para o **Ministério da Ciência, Tecnologia e Inovações** , unificando ciência e ensino superior sob o mesmo teto. A **CAPES e o CNPq** passarão a priorizar o **impacto produtivo, a inovação e a transferência de tecnologia** , para que a pesquisa feita na universidade chegue à indústria e vire produto, emprego e renda, em vez de ficar na estante. E os **cursos de pós-graduação voltados ao mercado** , o _lato_"
         }
       ],
       "discard_reasons": {
         "unverified_citation": 1
       },
       "attempts": 1,
-      "best_rerank_score": 0.9247
+      "best_rerank_score": 0.9247,
+      "off_theme_dropped": 1
     },
     "zema": {
       "candidate_name": "Romeu Zema",
@@ -123,16 +107,6 @@
               "literal_excerpt": "Concentrar recursos de pesquisa, ciência e tecnologia nas instituições com histórico comprovado de produção científica relevante, criando um modelo de financiamento baseado em desempenho que premie resultados e atraia talentos"
             }
           ]
-        },
-        {
-          "candidate": "zema",
-          "text": "Romeu Zema se compromete a vincular bolsas de mestrado e doutorado à relevância científica das pesquisas e sua aplicação prática.",
-          "citations": [
-            {
-              "chunk_id": "075385cac6a583d7",
-              "literal_excerpt": "Vincular bolsas de mestrado e doutorado à relevância científica das pesquisas e sua aplicação prática: Reformular os critérios de concessão de bolsas, como as da Capes e do CNPq, para priorizar pesquisas com impacto científico mensurável ou que resolvam um problema real do mercado, utilizando também bolsas dentro de empresas privadas"
-            }
-          ]
         }
       ],
       "sources": [
@@ -144,7 +118,9 @@
           "text": "IMPULSIONAR A CIÊNCIA E TECNOLOGIA BRASILEIRA\n**Impulsionar as instituições que desenvolvem pesquisa, ciência e tecnologia de ponta:**\n\nConcentrar recursos de pesquisa, ciência e tecnologia nas instituições com histórico comprovado de produção científica relevante, criando um modelo de financiamento baseado em desempenho que premie resultados e atraia talentos.\n\n**Permitir que universidades públicas federais tenham profissionais dedicados unicamente ao ensino ou à pesquisa:**\n\nPermitir que as universidades tenham professores e pesquisadores de excelência sem que necessariamente o mesmo profissional precise exercer as duas funções.\n\n**Vincular bolsas de mestrado e doutorado à relevância científica das pesquisas e sua aplicação prática:**\n\nReformular os critérios de concessão de bolsas, como as da Capes e do CNPq, para priorizar pesquisas com impacto científico mensurável ou que resolvam um problema real do mercado, utilizando também bolsas dentro de empresas privadas.\n\n**Ampliar a transparência do gasto público à inovação:**\n\nPublicar em formato aberto quem recebeu recursos de apoio público à inovação, com nome do beneficiário, valor e resultado alcançado, como os da Lei do Bem, os editais e a subvenção econômica da Finep, os empréstimos do FNDCT, os repasses a organizações sociais e as chamadas do CNPq, permitindo que a sociedade cobre entrega de quem recebe dinheiro do contribuinte.\n\nCONECTAR AS UNIVERSIDADES ÀS DEMANDAS DO MERCADO\n\n**Fortalecer a formação dos brasileiros em ciências, tecnologias, engenharias e matemáticas:**\n\nAmpliar as vagas e o financiamento de bolsas de pesquisa para as áreas de ciências, tecnologia, engenharia e matemática, alinhando a oferta do ensino superior às demandas da economia e aos setores com maior potencial de geração de renda e inovação para o Brasil.\n\n**Eliminar barreiras à criação de centros de inovação e pesquisa de empresas dentro das universidades brasileiras:**\n\nCriar um ambiente regulatório que facilite a instalação de centros de pesquisa e desenvolvimento, com apoio do setor produtivo dentro das universidades públicas, aproximando a produção científica das demandas reais do mercado e gerando o financiamento privado complementar às instituições."
         }
       ],
-      "discard_reasons": {},
+      "discard_reasons": {
+        "unverified_citation": 1
+      },
       "attempts": 1,
       "best_rerank_score": 0.4263
     },
@@ -161,17 +137,17 @@
           "citations": [
             {
               "chunk_id": "40ae9508d867fbfb",
-              "literal_excerpt": "Assegurar execução plurianual do FNDCT, proteção contra contingenciamentos, governança transparente, avaliação por resultados e estímulo a fundos patrimoniais que deem estabilidade às instituições e aos projetos de longo prazo"
+              "literal_excerpt": "Financiamento estável e previsível para a ciência. Assegurar execução plurianual do FNDCT, proteção contra contingenciamentos, governança transparente, avaliação por resultados e estímulo a fundos patrimoniais que deem estabilidade às instituições e aos projetos de longo prazo"
             }
           ]
         },
         {
           "candidate": "ronaldo-caiado",
-          "text": "Ronaldo Caiado propõe segurança jurídica para exportar serviços digitais.",
+          "text": "Ronaldo Caiado defende a segurança jurídica para exportar serviços digitais.",
           "citations": [
             {
               "chunk_id": "149e2d87675fe25a",
-              "literal_excerpt": "Definir de forma objetiva a exportação pelo local de consumo e fruição, uniformizar interpretações da Receita e do Comitê Gestor do IBS, proteger a transição contra autuações retroativas por mudança de entendimento, simplificar câmbio e remessas e produzir estatísticas oficiais do setor"
+              "literal_excerpt": "Segurança jurídica para exportar serviços digitais. Definir de forma objetiva a exportação pelo local de consumo e fruição, uniformizar interpretações da Receita e do Comitê Gestor do IBS, proteger a transição contra autuações retroativas por mudança de entendimento, simplificar câmbio e remessas e produzir estatísticas oficiais do setor"
             }
           ]
         },
@@ -181,7 +157,7 @@
           "citations": [
             {
               "chunk_id": "149e2d87675fe25a",
-              "literal_excerpt": "Construir capacidade nacional de forma gradual, priorizando etapas em que o Brasil possa competir, apoiar nichos estratégicos com Finep e BNDES, desenvolver fornecedores e reduzir dependência em componentes críticos, ao mesmo tempo em que o país participa da pesquisa e das aplicações emergentes em computação quântica"
+              "literal_excerpt": "Semicondutores e computação quântica: presença na fronteira. Construir capacidade nacional de forma gradual, priorizando etapas em que o Brasil possa competir, apoiar nichos estratégicos com Finep e BNDES, desenvolver fornecedores e reduzir dependência em componentes críticos, ao mesmo tempo em que o país participa da pesquisa e das aplicações emergentes em computação quântica"
             }
           ]
         }
@@ -215,27 +191,30 @@
       "statements": [
         {
           "candidate": "renan-santos",
-          "text": "Renan Santos propõe implementar o Marco Brasileiro da Inteligência Artificial (MBIA) com o objetivo de tornar o Brasil o maior exportador de inferência computacional do hemisfério ocidental.",
+          "text": "Renan Santos propõe criar centro de pesquisa universitários voltados para explorar o potencial das terras raras e criar a tecnologia capaz de produzir uma cadeia produtiva completa.",
           "citations": [
             {
-              "chunk_id": "d3302cbdd21d7649",
-              "literal_excerpt": "Favorece políticas de incentivo para a instalação de datacenters e o arcabouço regulatório que permita o Brasil tornar-se o maior exportador de inferência computacional do hemisfério ocidental, transformando o Nordeste, em especial, na “Arábia Saudita do Brasil"
+              "chunk_id": "861d1db13c5bcfcc",
+              "literal_excerpt": "criar centro de pesquisa universitários voltados para explorar o potencial das terras raras e criar a tecnologia capaz de produzir uma cadeia produtiva completa"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "d3302cbdd21d7649",
-          "page": 43,
-          "end_page": 43,
-          "section": "**PARTE 2: MARCO BRASILEIRO DA INTELIGÊNCIA ARTIFICIAL**",
-          "text": "**PARTE 2: MARCO BRASILEIRO DA INTELIGÊNCIA ARTIFICIAL**\nO MBIA é uma arquitetura de catorze medidas distribuídas também em cinco eixos. A tese é simples: nenhuma medida isolada resolve; o conjunto, sim, pode mudar o regime.\n\nO **Eixo I** ataca o obstáculo mais evidente ao desenvolvimento das empresas brasileiras de IA: a combinação de escassez de capital paciente com tributação punitiva ao reinvestimento. Suas medidas visam a reduzir impostos sobre empresas de tecnologia, facilitar a distribuição de _stock options_ e maximizar o investimento em _venture capital_ por fundos brasileiros.\n\nO **Eixo II** se articula em três movimentos: reter, formar e repatriar os jovens talentosos do Brasil, garantindo que contribuam para o desenvolvimento tecnológico do país.\n\nO **Eixo III** ataca o problema da dependência computacional do exterior. Favorece políticas de incentivo para a instalação de _datacenters_ e o arcabouço regulatório que permita o Brasil tornar-se o maior exportador de inferência computacional do hemisfério ocidental, transformando o Nordeste, em especial, na “Arábia Saudita do Brasil”.\n\nO **Eixo IV** é aquele em que as duas frentes deste capítulo se encontram. Pela **Base Agro-Bio Nacional** , visamos à unificação técnica do maior acervo de dados agropecuários do planeta, viabilizando também a criação de drones agrícolas e robótica movidos por IA proprietária brasileira.\n\nPor fim, o Eixo V entrega os dois projetos mais ambiciosos do MBIA. O Projeto Abaporu será um laboratório nacional de inteligência artificial com capital privado majoritário, governança independente e mandato concentrado na exploração das vantagens competitivas únicas do nosso país. As Zonas Econômicas de Alta Inteligência (ZEAIs) serão a aplicação das ZEEs à inteligência artificial, um subtipo ao lado das ZEEs de defesa e de terras raras dos capítulos 10 e 11, com regime regulatório, tributário e energético próprio da cadeia da IA."
+          "chunk_id": "861d1db13c5bcfcc",
+          "page": 31,
+          "end_page": 32,
+          "section": "**REFORMAS DE BASE** > **PROPOSTAS E SOLUÇÕES DA MISSÃO**",
+          "text": "Por fim, temos no horizonte uma ambiciosa reforma do ensino superior, dentro da qual devemos também enfrentar uma série de questões centrais, que tensionarão esta relação ainda mais: devemos realocar os recursos atualmente investidos em cursos bacharelescos para a área de STEM; substituir o sistema de cotas por um sistema de bolsas de mérito; criar faculdades cuja oferta de cursos dialogue com as necessidades de desenvolvimento industrial delineadas no plano industrial da Missão; criar centro de pesquisa universitários voltados para explorar o potencial das terras raras e criar a tecnologia capaz de produzir uma cadeia produtiva completa, que vá da extração do minério até a produção de componentes tecnológicos avançados. Nosso modelo deverá ser o de países como China, Cingapura e Israel, entre outros, amplamente exitosos na preparação de quadros qualificados para inovação e tecnologia.\n\nAs propostas principais da Missão para a educação obedecem a duas injunções principais, que foram colocadas como problemas na seção anterior. O partido Missão, portanto, avança com as seguintes propostas fundamentais:\n\n- **1** Elevar o nível de qualidade de nossas escolas, com foco especial nas disciplinas básicas do currículo (língua portuguesa e matemática), assegurando formação sólida em ambas.\n\n- **2** Estabelecer uma ordem disciplinar rígida, que possa restaurar a função de autoridade dos pedagogos e auxiliar na otimização do processo de aprendizado.\n\n- **3** Criar um programa de retenção de talentos no Brasil para mitigar a fuga de cérebros no país, com algumas sugestões sobre a aliança entre produção, empreendedorismo e educação de ponta.\n\n- **4** Abolir o sistema de cotas na educação brasileira e em geral.\n\n- **5** Implementar uma reforma na educação superior brasileira, substituindo a autonomia universitária por uma perspectiva de alinhamento estratégico.\n\n- **6** Criar um código de conduta para o estudante, implementado em nível nacional, que lhe prescreva punições objetivas para comportamentos inadequados em sala de aula, com classificação das punições e rol de comportamentos. O código deverá ser amplamente publicizado nas escolas brasileiras."
         }
       ],
-      "discard_reasons": {},
-      "attempts": 1,
-      "best_rerank_score": 0.6545
+      "discard_reasons": {
+        "unsupported_statement": 1
+      },
+      "attempts": 2,
+      "best_rerank_score": 0.6545,
+      "off_theme_dropped": 1
     },
     "pablo-marcal": {
       "candidate_name": "Pablo Marçal",
@@ -246,7 +225,7 @@
       "statements": [],
       "sources": [],
       "discard_reasons": {
-        "unverified_citation": 2
+        "unverified_citation": 3
       },
       "attempts": 2,
       "best_rerank_score": 0.4144,
@@ -269,14 +248,9 @@
             "rerank_score": 0.31
           },
           {
-            "chunk_id": "c50cb02578852124",
+            "chunk_id": "a3c5b7d876ba3005",
             "page": 17,
-            "rerank_score": 0.0981
-          },
-          {
-            "chunk_id": "0241d0b0a9ee52ec",
-            "page": 17,
-            "rerank_score": 0.0273
+            "rerank_score": 0.0647
           },
           {
             "chunk_id": "c2eef028f4e9d92d",
@@ -284,9 +258,9 @@
             "rerank_score": 0.0237
           },
           {
-            "chunk_id": "eb4b9b577962431f",
+            "chunk_id": "e1c544aa88607a9e",
             "page": 26,
-            "rerank_score": 0.017
+            "rerank_score": 0.0132
           },
           {
             "chunk_id": "97671e28226f97e3",
@@ -302,6 +276,11 @@
             "chunk_id": "0c02994df84e7b3f",
             "page": 25,
             "rerank_score": 0.007
+          },
+          {
+            "chunk_id": "b72f4d524dc8e631",
+            "page": 23,
+            "rerank_score": 0.006
           },
           {
             "chunk_id": "6813d6fe9fb10aa0",
@@ -340,11 +319,11 @@
               "171294ebc912e065",
               "10a113b8d5287544",
               "93255ecd922b9403",
-              "c50cb02578852124"
+              "a3c5b7d876ba3005"
             ],
             "outcome": "statements",
             "discard_reasons": {
-              "unverified_citation": 1
+              "unverified_citation": 2
             }
           },
           {
@@ -352,7 +331,7 @@
               "97671e28226f97e3",
               "6813d6fe9fb10aa0",
               "c2eef028f4e9d92d",
-              "eb4b9b577962431f"
+              "e1c544aa88607a9e"
             ],
             "outcome": "statements",
             "discard_reasons": {
@@ -371,16 +350,6 @@
       "statements": [
         {
           "candidate": "leonardo-avalanche",
-          "text": "Leonardo Avalanche propõe tornar o Brasil o maior polo tecnológico do mundo.",
-          "citations": [
-            {
-              "chunk_id": "0bd734ded3c5ff74",
-              "literal_excerpt": "Será nossa meta prioritária tornar o Brasil, ao longo dos próximos anos, o maior polo tecnológico do mundo"
-            }
-          ]
-        },
-        {
-          "candidate": "leonardo-avalanche",
           "text": "Leonardo Avalanche se compromete a criar um polo tecnológico de escala mundial em território brasileiro, com incentivo fiscal pesado para empresas brasileiras de tecnologia.",
           "citations": [
             {
@@ -392,13 +361,6 @@
       ],
       "sources": [
         {
-          "chunk_id": "0bd734ded3c5ff74",
-          "page": 19,
-          "end_page": 19,
-          "section": "**IPVA de R$ 50 por Mês** > **Um Polo Tecnológico de Escala Mundial no Brasil**",
-          "text": "**Um Polo Tecnológico de Escala Mundial no Brasil**\n_O profissional e o pesquisador brasileiro não precisam mais ir embora pra ter uma carreira de ponta em tecnologia ou ciência_\n\n**O Brasil vai se tornar o maior polo tecnológico do mundo — um exemplo pra outros países, não mais um exportador de talento pra eles.**\n\nSerá nossa meta prioritária tornar o Brasil, ao longo dos próximos anos, **o maior polo tecnológico do mundo** . Não um polo que só recebe empresa de fora, mas um polo que nasce daqui, que exporta tecnologia e conhecimento brasileiro pro resto do planeta — o Brasil deixando de ser plateia da revolução tecnológica mundial pra se tornar protagonista dela.\n\nMas o que significa, na prática, ser um polo tecnológico mundial? Significa ser o lugar pro qual o mundo olha quando pensa em tecnologia — onde as maiores empresas de tecnologia do planeta escolhem instalar sede e centro de pesquisa, onde nascem as startups que viram gigantes globais, onde os melhores cientistas e engenheiros do mundo querem morar e trabalhar, e de onde saem as invenções, os softwares, as vacinas e as patentes que o resto do mundo compra e usa. É isso que os Estados Unidos conseguiram construir com o Vale do Silício: um único vale que hoje concentra empresas como Google, Apple e Meta, e que sozinho já teve um peso econômico maior que o de países inteiros. Ser um polo tecnológico mundial é ter esse mesmo tipo de força — só que em escala de país, com o tamanho e a riqueza natural que só o Brasil tem.\n\nHoje, o Brasil forma gente brilhante em tecnologia, pesquisa e ciência — mas não consegue dar estrutura pra esse talento crescer dentro de casa. O orçamento da Capes, principal agência de fomento à pesquisa do país, **caiu de R$ 5,13 bilhões em 2012 para R$ 2,48 bilhões hoje** , e as bolsas de mestrado e doutorado ficaram **9 anos sem reajuste** , perdendo 66,6% do valor real. Enquanto isso, o mundo inteiro disputa a liderança em inteligência artificial e inovação, e o Brasil, que tem tudo pra liderar essa corrida, fica só assistindo de fora."
-        },
-        {
           "chunk_id": "dec20e63d3abf406",
           "page": 19,
           "end_page": 20,
@@ -408,7 +370,8 @@
       ],
       "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.8922
+      "best_rerank_score": 0.8922,
+      "off_theme_dropped": 1
     },
     "clariana-barao": {
       "candidate_name": "Clariana Barão",
@@ -417,16 +380,6 @@
       "status": "covered",
       "status_message": null,
       "statements": [
-        {
-          "candidate": "clariana-barao",
-          "text": "Clariana Barão propõe inclusão de competências digitais na educação.",
-          "citations": [
-            {
-              "chunk_id": "5f7af1070b4968b8",
-              "literal_excerpt": "Educação financeira, cidadania e competências digitais"
-            }
-          ]
-        },
         {
           "candidate": "clariana-barao",
           "text": "Clariana Barão se compromete a incorporar tecnologias na saúde com base em segurança, eficácia e custo-efetividade.",
@@ -450,13 +403,6 @@
       ],
       "sources": [
         {
-          "chunk_id": "5f7af1070b4968b8",
-          "page": 7,
-          "end_page": 7,
-          "section": "**PLANO DE GOVERNO** > **3. Educação - preparar para o futuro** > **3.4 Escola para o século XXI**",
-          "text": "**3.4 Escola para o século XXI**\n- Tecnologia e inteligência artificial com uso responsável\n\n- Pensamento crítico, ciência e resolução de problemas\n\n- Educação financeira, cidadania e competências digitais\n\nIndicadores sugeridos: conectividade escolar; competências digitais; desempenho em ciências; participação em programas."
-        },
-        {
           "chunk_id": "758062033ba9a1e7",
           "page": 11,
           "end_page": 11,
@@ -473,7 +419,8 @@
       ],
       "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.3451
+      "best_rerank_score": 0.3451,
+      "off_theme_dropped": 1
     },
     "edmilson-costa": {
       "candidate_name": "Edmilson Costa",
@@ -509,35 +456,127 @@
     "hertz-dias": {
       "candidate_name": "Hertz Dias",
       "party": "PSTU",
-      "covered": true,
-      "status": "covered",
-      "status_message": null,
-      "statements": [
-        {
-          "candidate": "hertz-dias",
-          "text": "Hertz Dias propõe a construção de uma infraestrutura digital sob controle público e dos trabalhadores.",
-          "citations": [
-            {
-              "chunk_id": "de010f2351e2408b",
-              "literal_excerpt": "Gestão democrática da infraestrutura digital por conselhos"
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "de010f2351e2408b",
-          "page": 29,
-          "end_page": 29,
-          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > O financiamento do plano dos trabalhadores > SOBERANIA DIGITAL",
-          "text": "Gestão democrática da infraestrutura digital por conselhos compostos por trabalhadores da tecnologia, dos trabalhadores que utilizam esses sistemas e daqueles cujo conhecimento é embutido nos sistemas, com poder de auditoria sobre algoritmos e sistemas automatizados.\n\nRedução automática da jornada de trabalho, sem redução salarial, na proporção dos ganhos de produtividade oriundos do uso de ferramentas de inteligência artificial e correlatas.\n\nGarantia do direito à desconexão no trabalho remoto, proibindo mecanismos de disponibilidade permanente e jornada invisível.\n\nProibição de sistemas invasivos de vigilância digital e de monitoramento opaco de desempenho, assegurando transparência e controle social sobre todas as ferramentas digitais utilizadas no trabalho.\n\nA construção de uma infraestrutura digital sob controle público e dos trabalhadores também se coloca como parte desse mesmo processo: garantir soberania sobre os dados, a produção e o conhecimento implica enfrentar o controle privado e estrangeiro dessas ferramentas.\n\nTodas essas medidas, no entanto, não podem ser implementadas dentro dos limites atuais da institucionalidade e da correlação de forças existente.\n\nElas exigem mobilização;organização; e enfrentamento direto com os interesses dominantes.Ao lutar pelas suas reivindicações até o final, a classe trabalhadora é levada a esse enfrentamento.\n\nÉ esse processo que coloca, na prática, a necessidade de organização independente e da construção de poder por parte dos trabalhadores. Sem isso, mesmo as medidas mais necessárias permanecem bloqueadas."
-        }
-      ],
+      "covered": false,
+      "status": "no_verified_statements",
+      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
+      "statements": [],
+      "sources": [],
       "discard_reasons": {
-        "unverified_citation": 1
+        "unverified_citation": 1,
+        "unsupported_statement": 1
       },
-      "attempts": 1,
-      "best_rerank_score": 0.2829
+      "attempts": 2,
+      "best_rerank_score": 0.2829,
+      "diagnostics": {
+        "pool_size": 27,
+        "retrieved": [
+          {
+            "chunk_id": "4032d566d38717f4",
+            "page": 28,
+            "rerank_score": 0.2829
+          },
+          {
+            "chunk_id": "61fb5450e066a7e2",
+            "page": 6,
+            "rerank_score": 0.1774
+          },
+          {
+            "chunk_id": "de010f2351e2408b",
+            "page": 29,
+            "rerank_score": 0.018
+          },
+          {
+            "chunk_id": "3c9a3daecd5a25ce",
+            "page": 26,
+            "rerank_score": 0.0087
+          },
+          {
+            "chunk_id": "8435378404511bc5",
+            "page": 9,
+            "rerank_score": 0.0069
+          },
+          {
+            "chunk_id": "d160442f9536f9a5",
+            "page": 4,
+            "rerank_score": 0.004
+          },
+          {
+            "chunk_id": "ab70fb119328673e",
+            "page": 2,
+            "rerank_score": 0.0018
+          },
+          {
+            "chunk_id": "4cc322548d8b218c",
+            "page": 3,
+            "rerank_score": 0.0014
+          },
+          {
+            "chunk_id": "f4cdcd46846aa330",
+            "page": 11,
+            "rerank_score": 0.0013
+          },
+          {
+            "chunk_id": "f55b448829261d4c",
+            "page": 9,
+            "rerank_score": 0.0009
+          },
+          {
+            "chunk_id": "57397531401f3e26",
+            "page": 8,
+            "rerank_score": 0.0008
+          },
+          {
+            "chunk_id": "d822b3defe1da20a",
+            "page": 4,
+            "rerank_score": 0.0007
+          },
+          {
+            "chunk_id": "8886a11e35762923",
+            "page": 7,
+            "rerank_score": 0.0004
+          },
+          {
+            "chunk_id": "a8f184032ebd802b",
+            "page": 21,
+            "rerank_score": 0.0004
+          },
+          {
+            "chunk_id": "bb4aabf5d1056998",
+            "page": 11,
+            "rerank_score": 0.0004
+          },
+          {
+            "chunk_id": "7d8b5732cb872c8d",
+            "page": 25,
+            "rerank_score": 0.0003
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "4032d566d38717f4",
+              "61fb5450e066a7e2",
+              "de010f2351e2408b",
+              "3c9a3daecd5a25ce"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {
+              "unverified_citation": 1,
+              "unsupported_statement": 1
+            }
+          },
+          {
+            "chunk_ids": [
+              "4cc322548d8b218c",
+              "f55b448829261d4c",
+              "8435378404511bc5",
+              "d160442f9536f9a5"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "rui-costa-pimenta": {
       "candidate_name": "Rui Costa Pimenta",
@@ -594,13 +633,13 @@
             "rerank_score": 0.0004
           },
           {
-            "chunk_id": "fd7d8b6b4c8c1d75",
-            "page": 7,
-            "rerank_score": 0.0001
+            "chunk_id": "a18d55247364b438",
+            "page": 1,
+            "rerank_score": 0.0002
           },
           {
-            "chunk_id": "423abca20860947d",
-            "page": 4,
+            "chunk_id": "fd7d8b6b4c8c1d75",
+            "page": 7,
             "rerank_score": 0.0001
           },
           {
@@ -609,13 +648,13 @@
             "rerank_score": 0.0001
           },
           {
-            "chunk_id": "e77084d5fcc12f42",
-            "page": 6,
+            "chunk_id": "423abca20860947d",
+            "page": 4,
             "rerank_score": 0.0001
           },
           {
-            "chunk_id": "6333db4cc848e22a",
-            "page": 1,
+            "chunk_id": "e77084d5fcc12f42",
+            "page": 6,
             "rerank_score": 0.0001
           },
           {
@@ -629,9 +668,9 @@
             "rerank_score": 0.0001
           },
           {
-            "chunk_id": "3b06757d55a6bc3e",
-            "page": 1,
-            "rerank_score": 0.0
+            "chunk_id": "85c85e63f8aceb8d",
+            "page": 7,
+            "rerank_score": 0.0001
           }
         ],
         "attempts": [
@@ -692,33 +731,121 @@
     "wilson-grassi": {
       "candidate_name": "Veterinário Wilson Grassi",
       "party": "DEMOCRATA",
-      "covered": true,
-      "status": "covered",
-      "status_message": null,
-      "statements": [
-        {
-          "candidate": "wilson-grassi",
-          "text": "Veterinário Wilson Grassi propõe criar carreira federal de pesquisador com ingresso por processo seletivo público de base curricular e de produção.",
-          "citations": [
-            {
-              "chunk_id": "f2ec699b72c88d3e",
-              "literal_excerpt": "Carreira federal de pesquisador, com ingresso por processo seletivo público de base curricular e de produção, e não apenas por prova escrita, porque produção científica não se mede em múltipla escolha"
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "f2ec699b72c88d3e",
-          "page": 36,
-          "end_page": 37,
-          "section": "**Eixo 8 — Educação e formação** > **8.3 A PEC da Pesquisa**",
-          "text": "**8.3 A PEC da Pesquisa**\nO Brasil forma pesquisador com dinheiro público e entrega o resultado de graça para quem paga melhor. Doutor formado aqui, com anos de bolsa bancada pelo contribuinte, recebe proposta lá fora e vai — porque aqui ele vive de bolsa de valor que não sustenta uma família e sem nenhuma perspectiva de carreira. O país paga a formação e o exterior colhe a produção. É o pior negócio que o Estado brasileiro faz de forma sistemática.\n\nBolsa não é salário. Não gera vínculo, não gera previdência, não gera progressão e acaba quando acaba o edital. Enquanto pesquisa for tratada como estágio prolongado, o país vai continuar exportando cérebro formado com o nosso imposto.\n\nO governo enviará ao Congresso a Proposta de Emenda à Constituição da Pesquisa, com um objetivo simples de enunciar: pesquisador que cumprir os requisitos deixa de ser bolsista e passa a ser servidor público, com carreira, com vínculo e com salário compatível com a qualificação que ele tem.\n\n- Carreira federal de pesquisador, com ingresso por processo seletivo público de base curricular e de produção, e não apenas por prova escrita, porque produção científica não se mede em múltipla escolha.\n\n- Requisitos objetivos de ingresso e de permanência, fixados na regulamentação: titulação, produção verificável, orientação de novos pesquisadores e metas periódicas avaliadas por pares.\n\n- Vinculação da carreira à instituição de pesquisa e à universidade, com o pesquisador podendo também lecionar, de modo que quem produz conhecimento forme a geração seguinte.\n\n- Remuneração de entrada compatível com a de carreiras federais de nível equivalente. O parâmetro é essa comparação, e não o valor histórico da bolsa.\n\n- Fomento em todas as áreas, sem lista de temas privilegiados por conveniência política do momento. Ciência básica também entra, porque ninguém sabe de antemão qual descoberta vira vacina.\n\n- Cláusula de contrapartida: quem ingressar na carreira com financiamento público de formação assume compromisso de permanência por prazo determinado, com regras claras de desligamento — sem transformar isso em prisão profissional."
-        }
-      ],
+      "covered": false,
+      "status": "model_found_no_basis",
+      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
+      "statements": [],
+      "sources": [],
       "discard_reasons": {},
-      "attempts": 1,
-      "best_rerank_score": 0.0316
+      "attempts": 2,
+      "best_rerank_score": 0.0236,
+      "diagnostics": {
+        "pool_size": 34,
+        "retrieved": [
+          {
+            "chunk_id": "f2ec699b72c88d3e",
+            "page": 36,
+            "rerank_score": 0.0236
+          },
+          {
+            "chunk_id": "62822620e572ce3f",
+            "page": 37,
+            "rerank_score": 0.022
+          },
+          {
+            "chunk_id": "c10a9f64f3dac943",
+            "page": 56,
+            "rerank_score": 0.019
+          },
+          {
+            "chunk_id": "c2ef8a8084e258a9",
+            "page": 37,
+            "rerank_score": 0.0155
+          },
+          {
+            "chunk_id": "3df014d4c7a9f71f",
+            "page": 57,
+            "rerank_score": 0.0118
+          },
+          {
+            "chunk_id": "1b3c91b908da27ee",
+            "page": 44,
+            "rerank_score": 0.0062
+          },
+          {
+            "chunk_id": "3b6bfa56cb1d42b2",
+            "page": 45,
+            "rerank_score": 0.0039
+          },
+          {
+            "chunk_id": "9da4475c12ac7318",
+            "page": 55,
+            "rerank_score": 0.0034
+          },
+          {
+            "chunk_id": "bddc75ca1928873a",
+            "page": 44,
+            "rerank_score": 0.0032
+          },
+          {
+            "chunk_id": "33619af73015631a",
+            "page": 7,
+            "rerank_score": 0.002
+          },
+          {
+            "chunk_id": "f58ac89f515ad76b",
+            "page": 20,
+            "rerank_score": 0.0016
+          },
+          {
+            "chunk_id": "4d2d6e4d197fdb29",
+            "page": 36,
+            "rerank_score": 0.0011
+          },
+          {
+            "chunk_id": "26072c4790f1a57e",
+            "page": 52,
+            "rerank_score": 0.001
+          },
+          {
+            "chunk_id": "35adad0e5bcb1e5e",
+            "page": 26,
+            "rerank_score": 0.001
+          },
+          {
+            "chunk_id": "0b18998163c94ef9",
+            "page": 56,
+            "rerank_score": 0.0008
+          },
+          {
+            "chunk_id": "19f55d74acbf6356",
+            "page": 51,
+            "rerank_score": 0.0008
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "f2ec699b72c88d3e",
+              "62822620e572ce3f",
+              "c10a9f64f3dac943",
+              "c2ef8a8084e258a9"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          },
+          {
+            "chunk_ids": [
+              "1b3c91b908da27ee",
+              "9da4475c12ac7318",
+              "bddc75ca1928873a",
+              "f58ac89f515ad76b"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "augusto-cury": {
       "candidate_name": "Escritor Augusto Cury",
@@ -766,7 +893,7 @@
       ],
       "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.9593
+      "best_rerank_score": 0.9594
     }
   }
 }

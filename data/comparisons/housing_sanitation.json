@@ -2,12 +2,12 @@
   "theme": "housing_sanitation",
   "theme_name": "Habitação e Saneamento",
   "description": "Moradia popular, regularização fundiária urbana, planejamento urbano, abastecimento de água, coleta e tratamento de esgoto.",
-  "generated_at": "2026-11-19T00:17:24",
+  "generated_at": "2026-11-27T02:34:30",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "2.1.0",
   "gate_threshold": null,
-  "index_fingerprint": "ea37da457b96",
-  "build_key": "e61016eed6e1",
+  "index_fingerprint": "4b4303b9e350",
+  "build_key": "894263108928",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -16,16 +16,6 @@
       "status": "covered",
       "status_message": null,
       "statements": [
-        {
-          "candidate": "lula",
-          "text": "Lula se compromete a manter e ampliar o Minha Casa Minha Vida para todas as faixas de renda, com foco nas famílias de baixa renda.",
-          "citations": [
-            {
-              "chunk_id": "afa857f2a8a2f840",
-              "literal_excerpt": "O MCMV será mantido e ampliado no próximo mandato, para todas as faixas de renda e preservando seu foco nas famílias de mais baixa renda"
-            }
-          ]
-        },
         {
           "candidate": "lula",
           "text": "Lula propõe investir em saneamento, buscando universalizar o acesso à água tratada e ao esgotamento sanitário, priorizando periferias historicamente negligenciadas.",
@@ -39,13 +29,6 @@
       ],
       "sources": [
         {
-          "chunk_id": "afa857f2a8a2f840",
-          "page": 45,
-          "end_page": 46,
-          "section": "**Esporte** > **7. Fortalecer o direito à cidade**",
-          "text": "Os resultados foram extraordinários. O programa alcançou sua meta de contratar 2 milhões de moradias com um ano de antecedência, o que nos levou a elevar esta meta para 3 milhões até o final de 2026. Mais de 80% das obras que estavam paralisadas já foram retomadas. Um milhão de moradias foram quitadas para beneficiários do Bolsa Família e BPC. Mais importante, dinamizamos o mercado imobiliário, fazendo com que, pela primeira vez na história, o crédito imobiliário ultrapassasse a barreira dos 10% do PIB.\n\nEsta equação bem-sucedida continuará. O MCMV será mantido e ampliado no próximo mandato, para todas as faixas de renda e preservando seu foco nas famílias de mais baixa renda. Serão mobilizados novos instrumentos para ampliar o acesso à moradia, como o Compra Assistida, que, em situações excepcionais, permite a aquisição de imóveis já prontos. Continuaremos melhorando o padrão construtivo, simplificando processos, apoiando os movimentos sociais a participarem do programa. Daremos sequência também à iniciativa, que se mostrou bem-sucedida, de utilizar áreas da União, algumas em regiões centrais e valorizadas das cidades, para construir moradias do MCMV, inclusive com novos instrumentos, como o Fundo Imobiliário da União. Aprimoraremos e ampliaremos o Reforma Casa Brasil.\n\nCom o Periferia Viva, voltamos a investir em urbanização de favelas e em regularização fundiária, abandonados no governo anterior. Retomamos 85 obras que estavam paralisadas ou em ritmo muito lento e selecionamos outras 59\n\npropostas, que envolvem provimento de infraestrutura, moradia digna, equipamentos e serviços públicos. No próximo mandato, todas estas obras terão recursos assegurados para sua conclusão, para garantir melhores condições de vida às periferias por elas atendidas. Faremos novas rodadas de seleção, visando apoiar mais projetos e persistir em nosso compromisso de garantir que as periferias sejam parte do nosso projeto de desenvolvimento urbano sustentável."
-        },
-        {
           "chunk_id": "b194ff10c0357bc1",
           "page": 46,
           "end_page": 46,
@@ -55,73 +38,260 @@
       ],
       "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.8263
+      "best_rerank_score": 0.8263,
+      "off_theme_dropped": 1
     },
     "flavio-bolsonaro": {
       "candidate_name": "Flávio Bolsonaro",
       "party": "PL",
-      "covered": true,
-      "status": "covered",
-      "status_message": null,
-      "statements": [
-        {
-          "candidate": "flavio-bolsonaro",
-          "text": "Flávio Bolsonaro se compromete a garantir a plena aplicação do Marco Legal do Saneamento e acelerar as concessões e parcerias para universalizar o acesso à água tratada e ao esgoto, com atenção especial ao saneamento rural.",
-          "citations": [
-            {
-              "chunk_id": "2988309d1227de24",
-              "literal_excerpt": "vamos garantir sua plena aplicação e acelerar as concessões e parcerias para universalizar o acesso à água tratada e ao esgoto , com atenção especial ao saneamento rural"
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "2988309d1227de24",
-          "page": 47,
-          "end_page": 47,
-          "section": "**BRASIL QUE PROSPERA** > **A casa própria**",
-          "text": "Moradia digna **tem água e esgoto** . O maior avanço do país nessa área tem nome e sobrenome: foi o **Marco Legal do Saneamento, sancionado pelo governo Bolsonaro em 2020** , que abriu o setor ao investimento privado e fixou a meta de levar água e esgoto a praticamente toda a população até 2033. Foi também uma das maiores agendas ambientais da nossa história — porque esgoto tratado é rio limpo, é praia sem contaminação, é criança que não adoece. O governo do PT tentou desarticulá-lo por decreto; nós vamos garantir sua **plena aplicação** e **acelerar as concessões e parcerias para universalizar o acesso à água tratada e ao esgoto** , com atenção especial ao **saneamento rural** . Água encanada e esgoto tratado são a forma mais barata de evitar doença que existe.\n\nA esse esforço somamos um compromisso social direto: **nenhuma escola sem água até 2030** , e a meta do **Programa Lixão Zero** , acabando com os lixões a"
-        }
-      ],
+      "covered": false,
+      "status": "no_verified_statements",
+      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
+      "statements": [],
+      "sources": [],
       "discard_reasons": {
+        "unsupported_statement": 1,
         "topic_drift": 1
       },
-      "attempts": 1,
-      "best_rerank_score": 0.8347
+      "attempts": 2,
+      "best_rerank_score": 0.8349,
+      "diagnostics": {
+        "pool_size": 26,
+        "retrieved": [
+          {
+            "chunk_id": "2988309d1227de24",
+            "page": 47,
+            "rerank_score": 0.8349
+          },
+          {
+            "chunk_id": "1b593c0cf6b4b389",
+            "page": 47,
+            "rerank_score": 0.0151
+          },
+          {
+            "chunk_id": "d52b549382ccbc76",
+            "page": 51,
+            "rerank_score": 0.0123
+          },
+          {
+            "chunk_id": "86e7eaaea6750f82",
+            "page": 57,
+            "rerank_score": 0.0111
+          },
+          {
+            "chunk_id": "4d609cf226c03a99",
+            "page": 52,
+            "rerank_score": 0.0109
+          },
+          {
+            "chunk_id": "03e77653710b7a10",
+            "page": 10,
+            "rerank_score": 0.0093
+          },
+          {
+            "chunk_id": "306e5c073c820599",
+            "page": 60,
+            "rerank_score": 0.0088
+          },
+          {
+            "chunk_id": "cd977ffb67b0c36a",
+            "page": 46,
+            "rerank_score": 0.0045
+          },
+          {
+            "chunk_id": "f10e99d5d7fa70aa",
+            "page": 42,
+            "rerank_score": 0.0044
+          },
+          {
+            "chunk_id": "b9ba71bd8cbeeb2d",
+            "page": 50,
+            "rerank_score": 0.0024
+          },
+          {
+            "chunk_id": "39d5b84e2746180e",
+            "page": 8,
+            "rerank_score": 0.0022
+          },
+          {
+            "chunk_id": "90b95ecebacb5c9e",
+            "page": 24,
+            "rerank_score": 0.0021
+          },
+          {
+            "chunk_id": "eb48c86f29467305",
+            "page": 54,
+            "rerank_score": 0.002
+          },
+          {
+            "chunk_id": "67af228a129e19a2",
+            "page": 58,
+            "rerank_score": 0.001
+          },
+          {
+            "chunk_id": "8585b47cd8d4485c",
+            "page": 53,
+            "rerank_score": 0.0009
+          },
+          {
+            "chunk_id": "607cbeab9313ca61",
+            "page": 17,
+            "rerank_score": 0.0008
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "2988309d1227de24",
+              "1b593c0cf6b4b389",
+              "d52b549382ccbc76",
+              "86e7eaaea6750f82"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {
+              "unsupported_statement": 1,
+              "topic_drift": 1
+            }
+          },
+          {
+            "chunk_ids": [
+              "4d609cf226c03a99",
+              "306e5c073c820599",
+              "cd977ffb67b0c36a",
+              "eb48c86f29467305"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "zema": {
       "candidate_name": "Romeu Zema",
       "party": "NOVO",
-      "covered": true,
-      "status": "covered",
-      "status_message": null,
-      "statements": [
-        {
-          "candidate": "zema",
-          "text": "Romeu Zema propõe reformular o Minha Casa, Minha Vida para priorizar investimentos em áreas com infraestrutura e serviços públicos já instalados.",
-          "citations": [
-            {
-              "chunk_id": "da94622fa4fc0787",
-              "literal_excerpt": "Melhorar a qualidade e localização das casas entregues no Minha Casa, Minha Vida"
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "da94622fa4fc0787",
-          "page": 65,
-          "end_page": 65,
-          "section": "**_ROMEU ZEMA_** > DESENVOLVIMENTO SOCIAL > **Aprimorar os dados cadastrados no CadÚnico:**",
-          "text": "Apoiar municípios na revisão de seus Planos Diretores, removendo restrições de zoneamento que impedem o adensamento urbano em áreas centrais já estruturadas, reduzindo o custo das moradias e aproximando as famílias de empregos e serviços públicos.\n\n**Regularizar os títulos de propriedade em todas as regiões brasileiras:**\n\nEstruturar um programa federal de apoio técnico aos estados e municípios para a regularização fundiária urbana e rural, garantindo a entrega de títulos de propriedade às famílias que vivem em residências ainda sem documentação por excesso de burocracia.\n\n**Melhorar a qualidade e localização das casas entregues no Minha Casa, Minha Vida:**\n\nReformular o Minha Casa, Minha Vida para priorizar investimentos em áreas com infraestrutura e serviços públicos já instalados, superando o modelo atual que entrega moradias de baixa qualidade em regiões isoladas, longe de escolas, postos de saúde e transporte público."
-        }
-      ],
+      "covered": false,
+      "status": "no_verified_statements",
+      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
+      "statements": [],
+      "sources": [],
       "discard_reasons": {
-        "unverified_citation": 1
+        "unverified_citation": 2,
+        "unsupported_statement": 1
       },
-      "attempts": 1,
-      "best_rerank_score": 0.1625
+      "attempts": 2,
+      "best_rerank_score": 0.1625,
+      "diagnostics": {
+        "pool_size": 28,
+        "retrieved": [
+          {
+            "chunk_id": "da94622fa4fc0787",
+            "page": 65,
+            "rerank_score": 0.1625
+          },
+          {
+            "chunk_id": "09e9ae93af3ab73c",
+            "page": 26,
+            "rerank_score": 0.1059
+          },
+          {
+            "chunk_id": "52f9cff4e610ab44",
+            "page": 29,
+            "rerank_score": 0.0988
+          },
+          {
+            "chunk_id": "0d8fa8b0e47f84dc",
+            "page": 62,
+            "rerank_score": 0.0912
+          },
+          {
+            "chunk_id": "5bec441e47bf1e4f",
+            "page": 31,
+            "rerank_score": 0.0459
+          },
+          {
+            "chunk_id": "b93f790637734306",
+            "page": 79,
+            "rerank_score": 0.0196
+          },
+          {
+            "chunk_id": "6cffa48599a36fc7",
+            "page": 48,
+            "rerank_score": 0.0141
+          },
+          {
+            "chunk_id": "0e7a20507bac8a9a",
+            "page": 47,
+            "rerank_score": 0.0066
+          },
+          {
+            "chunk_id": "a17abbfe79382bca",
+            "page": 64,
+            "rerank_score": 0.0064
+          },
+          {
+            "chunk_id": "ae6927507917ac5f",
+            "page": 47,
+            "rerank_score": 0.0035
+          },
+          {
+            "chunk_id": "e39e70bdb36a3a75",
+            "page": 26,
+            "rerank_score": 0.003
+          },
+          {
+            "chunk_id": "94be09dab986f7be",
+            "page": 28,
+            "rerank_score": 0.0025
+          },
+          {
+            "chunk_id": "ce5926460fdf60d3",
+            "page": 63,
+            "rerank_score": 0.0025
+          },
+          {
+            "chunk_id": "7d7bc548ef20ea3d",
+            "page": 35,
+            "rerank_score": 0.0024
+          },
+          {
+            "chunk_id": "9b481cb81eb3683c",
+            "page": 27,
+            "rerank_score": 0.0019
+          },
+          {
+            "chunk_id": "dec10ddbafaff33e",
+            "page": 45,
+            "rerank_score": 0.0016
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "da94622fa4fc0787",
+              "09e9ae93af3ab73c",
+              "52f9cff4e610ab44",
+              "0d8fa8b0e47f84dc"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {
+              "unverified_citation": 1,
+              "unsupported_statement": 1
+            }
+          },
+          {
+            "chunk_ids": [
+              "6cffa48599a36fc7",
+              "ae6927507917ac5f",
+              "5bec441e47bf1e4f",
+              "b93f790637734306"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {
+              "unverified_citation": 1
+            }
+          }
+        ]
+      }
     },
     "ronaldo-caiado": {
       "candidate_name": "Ronaldo Caiado",
@@ -157,33 +327,125 @@
     "renan-santos": {
       "candidate_name": "Renan Santos",
       "party": "MISSÃO",
-      "covered": true,
-      "status": "covered",
-      "status_message": null,
-      "statements": [
-        {
-          "candidate": "renan-santos",
-          "text": "Renan Santos propõe o Marco Nacional da Desfavelização, que inclui a criação do título de desfavelização, o Cadastro Fundiário Unificado Nacional, a tipificação penal do ‘crime de favelização’, a Iniciativa Sentinela e a reforma do Minha Casa Minha Vida.",
-          "citations": [
-            {
-              "chunk_id": "907431e9dc210fee",
-              "literal_excerpt": "Marco Nacional da Desfavelização , lei federal que amplia e acelera a REURB (Lei 13.465/2017), articulando cinco instrumentos centrais"
+      "covered": false,
+      "status": "no_verified_statements",
+      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
+      "statements": [],
+      "sources": [],
+      "discard_reasons": {
+        "unsupported_statement": 1
+      },
+      "attempts": 2,
+      "best_rerank_score": 0.2596,
+      "diagnostics": {
+        "pool_size": 34,
+        "retrieved": [
+          {
+            "chunk_id": "907431e9dc210fee",
+            "page": 49,
+            "rerank_score": 0.2596
+          },
+          {
+            "chunk_id": "193c412166299c08",
+            "page": 48,
+            "rerank_score": 0.2458
+          },
+          {
+            "chunk_id": "3e399b1b231b9ae8",
+            "page": 48,
+            "rerank_score": 0.0781
+          },
+          {
+            "chunk_id": "95e898e9b5f4621a",
+            "page": 11,
+            "rerank_score": 0.023
+          },
+          {
+            "chunk_id": "d1b1fa1cdf2321f9",
+            "page": 50,
+            "rerank_score": 0.0198
+          },
+          {
+            "chunk_id": "ed43594378473040",
+            "page": 49,
+            "rerank_score": 0.0163
+          },
+          {
+            "chunk_id": "7c115dab4615f1fe",
+            "page": 41,
+            "rerank_score": 0.0121
+          },
+          {
+            "chunk_id": "c6ac3adc0f7bad37",
+            "page": 14,
+            "rerank_score": 0.0112
+          },
+          {
+            "chunk_id": "e252c3eaf9f32935",
+            "page": 24,
+            "rerank_score": 0.0081
+          },
+          {
+            "chunk_id": "8ef14930d21545bd",
+            "page": 14,
+            "rerank_score": 0.0068
+          },
+          {
+            "chunk_id": "01a04625d2bac1da",
+            "page": 15,
+            "rerank_score": 0.0066
+          },
+          {
+            "chunk_id": "bef991e251583a87",
+            "page": 18,
+            "rerank_score": 0.0063
+          },
+          {
+            "chunk_id": "f2d8f699573298bf",
+            "page": 3,
+            "rerank_score": 0.0048
+          },
+          {
+            "chunk_id": "68c2b39e08d87d2a",
+            "page": 35,
+            "rerank_score": 0.0042
+          },
+          {
+            "chunk_id": "df4da32fe74e50ef",
+            "page": 24,
+            "rerank_score": 0.0041
+          },
+          {
+            "chunk_id": "289d169d35be4703",
+            "page": 6,
+            "rerank_score": 0.0031
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "907431e9dc210fee",
+              "193c412166299c08",
+              "3e399b1b231b9ae8",
+              "95e898e9b5f4621a"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {
+              "unsupported_statement": 1
             }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "907431e9dc210fee",
-          "page": 49,
-          "end_page": 49,
-          "section": "**PARTE 2: MARCO BRASILEIRO DA INTELIGÊNCIA ARTIFICIAL** > **PROPOSTAS E SOLUÇÕES DA MISSÃO**",
-          "text": "**PROPOSTAS E SOLUÇÕES DA MISSÃO**\nNossa proposta é a **desfavelização integral do Brasil em dez anos** , transformando as 12.348 favelas em bairros formais, com títulos de propriedade, regras urbanísticas, presença do Estado e mistura de classes sociais. Essa não é uma agenda de “urbanização de favela”, como foi o Favela-Bairro: é o **fim da favela como modalidade de moradia popular no Brasil** .\n\nPara executar esse programa em escala nacional, propomos o **Marco Nacional da Desfavelização** , lei federal que amplia e acelera a REURB (Lei 13.465/2017), articulando cinco instrumentos centrais:\n\n- Título de desfavelização _, instrumento jurídico novo na forma de_ mortgage de 50 anos com juros subsidiados (parcelas de R$ 200 a R$ 500 mensais), securitizável para antecipar receita ao programa;\n\n- Cadastro Fundiário Unificado Nacional, integrando bases municipais, cartoriais e ambientais com uso de drones e georreferenciamento para emissão online de certificados de regularização;\n\n- _Tipificação penal do “crime de favelização”_ , dirigida a quem organiza a ocupação ilegal (loteadores, grileiros, milícias), com demolição administrativa em 48 horas das construções não habitadas, em área pública ou de risco, e remoção de moradia consolidada só por ordem judicial; o objetivo final, a demolição de toda construção ilegal, depende de nova ordem constitucional;\n\n- Iniciativa Sentinela, monitoramento mensal por satélite das áreas urbanas e periurbanas, adaptando para o problema urbano a mesma tecnologia que o INPE já utiliza para combater o desmatamento;\n\n- Reforma do Minha Casa Minha Vida, redirecionando recursos historicamente destinados à construção periférica para a aquisição de imóveis em áreas já estruturadas e para o financiamento da desfavelização propriamente dita."
-        }
-      ],
-      "discard_reasons": {},
-      "attempts": 1,
-      "best_rerank_score": 0.2596
+          },
+          {
+            "chunk_ids": [
+              "ed43594378473040",
+              "7c115dab4615f1fe",
+              "c6ac3adc0f7bad37",
+              "8ef14930d21545bd"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "pablo-marcal": {
       "candidate_name": "Pablo Marçal",
@@ -197,7 +459,7 @@
       "attempts": 2,
       "best_rerank_score": 0.0082,
       "diagnostics": {
-        "pool_size": 29,
+        "pool_size": 28,
         "retrieved": [
           {
             "chunk_id": "e5244198bbd4d72f",
@@ -210,6 +472,11 @@
             "rerank_score": 0.0063
           },
           {
+            "chunk_id": "a3c5b7d876ba3005",
+            "page": 17,
+            "rerank_score": 0.0046
+          },
+          {
             "chunk_id": "6e18479bfcd8bf7a",
             "page": 12,
             "rerank_score": 0.0043
@@ -218,11 +485,6 @@
             "chunk_id": "10a113b8d5287544",
             "page": 21,
             "rerank_score": 0.0038
-          },
-          {
-            "chunk_id": "c50cb02578852124",
-            "page": 17,
-            "rerank_score": 0.0022
           },
           {
             "chunk_id": "bd3f0caf1a60d8d1",
@@ -250,11 +512,6 @@
             "rerank_score": 0.0011
           },
           {
-            "chunk_id": "0241d0b0a9ee52ec",
-            "page": 17,
-            "rerank_score": 0.001
-          },
-          {
             "chunk_id": "a926ef7fe7bff001",
             "page": 5,
             "rerank_score": 0.0008
@@ -265,9 +522,9 @@
             "rerank_score": 0.0008
           },
           {
-            "chunk_id": "eb4b9b577962431f",
+            "chunk_id": "e1c544aa88607a9e",
             "page": 26,
-            "rerank_score": 0.0006
+            "rerank_score": 0.0007
           },
           {
             "chunk_id": "9ceb935a72f6652e",
@@ -278,6 +535,11 @@
             "chunk_id": "b4d47fd490a12408",
             "page": 18,
             "rerank_score": 0.0005
+          },
+          {
+            "chunk_id": "30333f8ed519724c",
+            "page": 3,
+            "rerank_score": 0.0005
           }
         ],
         "attempts": [
@@ -285,8 +547,8 @@
             "chunk_ids": [
               "e5244198bbd4d72f",
               "b72f4d524dc8e631",
-              "6e18479bfcd8bf7a",
-              "10a113b8d5287544"
+              "a3c5b7d876ba3005",
+              "6e18479bfcd8bf7a"
             ],
             "outcome": "no_base",
             "discard_reasons": {}
@@ -295,7 +557,7 @@
             "chunk_ids": [
               "c2eef028f4e9d92d",
               "a926ef7fe7bff001",
-              "c50cb02578852124",
+              "10a113b8d5287544",
               "bd3f0caf1a60d8d1"
             ],
             "outcome": "no_base",
@@ -355,15 +617,10 @@
       "sources": [],
       "discard_reasons": {},
       "attempts": 2,
-      "best_rerank_score": 0.0082,
+      "best_rerank_score": 0.002,
       "diagnostics": {
         "pool_size": 27,
         "retrieved": [
-          {
-            "chunk_id": "c2dc52a48e94b41c",
-            "page": 15,
-            "rerank_score": 0.0082
-          },
           {
             "chunk_id": "ab3d10e6df59806f",
             "page": 2,
@@ -438,25 +695,30 @@
             "chunk_id": "a81cd2f4855e79a6",
             "page": 3,
             "rerank_score": 0.0002
+          },
+          {
+            "chunk_id": "411ab66bc4d23109",
+            "page": 12,
+            "rerank_score": 0.0002
           }
         ],
         "attempts": [
           {
             "chunk_ids": [
-              "c2dc52a48e94b41c",
               "ab3d10e6df59806f",
               "308e18d5a43fe89f",
-              "703ae5df95628e15"
+              "703ae5df95628e15",
+              "346026d1f9b185ef"
             ],
             "outcome": "no_base",
             "discard_reasons": {}
           },
           {
             "chunk_ids": [
-              "346026d1f9b185ef",
               "dc975d0329d89796",
               "33054ae444ae2d9a",
-              "496d641011d1eb7f"
+              "496d641011d1eb7f",
+              "96f98d76cffd07f0"
             ],
             "outcome": "no_base",
             "discard_reasons": {}
@@ -473,7 +735,7 @@
       "statements": [
         {
           "candidate": "edmilson-costa",
-          "text": "Edmilson Costa propõe moradia digna para toda a população, partindo da utilização imediata dos imóveis e terrenos da União.",
+          "text": "Edmilson Costa propõe moradia digna para toda a população, partindo da utilização imediata dos imóveis e terrenos da União para ajudar a suprir essa demanda.",
           "citations": [
             {
               "chunk_id": "9517f38d9bee9232",
@@ -483,7 +745,7 @@
         },
         {
           "candidate": "edmilson-costa",
-          "text": "Edmilson Costa se compromete a federalizar empresas de tratamento de água e esgoto e implantar o monopólio estatal nos setores de gás, energia e saneamento.",
+          "text": "Edmilson Costa se compromete a revogar o marco legal do saneamento básico, federalizando empresas de tratamento de água e esgoto e implantando o monopólio estatal nos setores de gás, energia e saneamento.",
           "citations": [
             {
               "chunk_id": "9517f38d9bee9232",
@@ -575,7 +837,7 @@
       ],
       "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.0466
+      "best_rerank_score": 0.0465
     },
     "samara-martins": {
       "candidate_name": "Samara Martins",
@@ -608,7 +870,7 @@
         "unverified_citation": 1
       },
       "attempts": 1,
-      "best_rerank_score": 0.4641
+      "best_rerank_score": 0.4642
     },
     "wilson-grassi": {
       "candidate_name": "Veterinário Wilson Grassi",
@@ -657,16 +919,6 @@
               "literal_excerpt": "Fazer cumprir o Marco Legal do Saneamento Básico como prioridade nacional por representar uma das políticas públicas de maior impacto sobre a saúde, a qualidade de vida, a preservação ambiental e a redução dos gastos públicos com doenças evitáveis"
             }
           ]
-        },
-        {
-          "candidate": "augusto-cury",
-          "text": "Escritor Augusto Cury se compromete a garantir saneamento básico, água potável, drenagem, pavimentação, iluminação pública, conectividade digital e outras melhorias em cada território, adaptadas às necessidades locais.",
-          "citations": [
-            {
-              "chunk_id": "e86d4f2ab37e1a27",
-              "literal_excerpt": "Os projetos poderão envolver - Saneamento básico; - Água potável; - Drenagem; - Pavimentação; - Iluminação pública"
-            }
-          ]
         }
       ],
       "sources": [
@@ -676,18 +928,13 @@
           "end_page": 50,
           "section": "**INTRODUÇÃO** > **d) Saneamento básico para todos**",
           "text": "**d) Saneamento básico para todos**\nMilhões de brasileiros ainda vivem sem acesso à água tratada e ao tratamento adequado de esgoto. Fazer cumprir o Marco Legal do Saneamento Básico como prioridade nacional por representar uma das políticas públicas de maior impacto sobre a saúde, a qualidade de vida, a preservação ambiental e a redução dos gastos públicos com doenças evitáveis."
-        },
-        {
-          "chunk_id": "e86d4f2ab37e1a27",
-          "page": 109,
-          "end_page": 109,
-          "section": "**INTRODUÇÃO** > **6. COMUNIDADE 4.0** > Os projetos poderão envolver",
-          "text": "Os projetos poderão envolver\n- Saneamento básico;\n\n- Água potável;\n\n- Drenagem;\n\n- Pavimentação;\n\n- Iluminação pública;\n\n- Contenção de encostas;\n\n- Prevenção de enchentes;\n\n- Conectividade digital;\n\n- Melhoria habitacional;\n\n- Recuperação ambiental;\n\n- Mobilidade e acessibilidade;\n\n- Espaços comunitários.\n\nCada território receberá um diagnóstico próprio. Uma pequena comunidade consolidada não pode receber o mesmo tratamento de um enorme complexo urbano."
         }
       ],
-      "discard_reasons": {},
+      "discard_reasons": {
+        "unverified_citation": 1
+      },
       "attempts": 1,
-      "best_rerank_score": 0.3085
+      "best_rerank_score": 0.3087
     }
   }
 }

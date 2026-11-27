@@ -12,9 +12,10 @@
     "discard_reasons": {
       "unverified_citation": 1,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 13.284
+    "latency_seconds": 14.518
   },
   {
     "id": "ans-002",
@@ -29,9 +30,10 @@
     "discard_reasons": {
       "unverified_citation": 1,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 3.699
+    "latency_seconds": 3.645
   },
   {
     "id": "ans-003",
@@ -41,16 +43,15 @@
     "abstain": false,
     "abstain_reason": null,
     "statements": [
-      "Lula propõe ampliar o número de medicamentos gratuitos no Farmácia Popular para 41",
-      "Lula propõe incluir exames laboratoriais no Farmácia Popular",
-      "Lula propõe ampliar a distribuição de fraldas geriátricas no Farmácia Popular"
+      "Lula propõe ampliar o número de medicamentos gratuitos no Farmácia Popular para 41"
     ],
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 2,
       "topic_drift": 0
     },
-    "latency_seconds": 5.955
+    "latency_seconds": 5.501
   },
   {
     "id": "ans-004",
@@ -63,9 +64,10 @@
     "discard_reasons": {
       "unverified_citation": 1,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 1
     },
-    "latency_seconds": 3.638
+    "latency_seconds": 3.659
   },
   {
     "id": "ans-005",
@@ -81,9 +83,10 @@
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 3.535
+    "latency_seconds": 3.655
   },
   {
     "id": "ans-006",
@@ -93,15 +96,15 @@
     "abstain": false,
     "abstain_reason": null,
     "statements": [
-      "Flávio Bolsonaro propõe que a família receberá um voucher-creche para acesso à rede privada credenciada",
       "Flávio Bolsonaro propõe que a família receberá um voucher educacional para matricular o filho em outra escola"
     ],
     "discard_reasons": {
-      "unverified_citation": 0,
+      "unverified_citation": 1,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 4.036
+    "latency_seconds": 3.844
   },
   {
     "id": "ans-007",
@@ -111,14 +114,15 @@
     "abstain": false,
     "abstain_reason": null,
     "statements": [
-      "Flávio Bolsonaro propõe retomar o Casa Verde e Amarela com meta de 2,5 milhões de residências"
+      "Flávio Bolsonaro propõe urbanização de áreas degradadas e regularização fundiária para reduzir vazios urbanos"
     ],
     "discard_reasons": {
       "unverified_citation": 0,
-      "unsupported_number": 0,
-      "topic_drift": 2
+      "unsupported_number": 1,
+      "unsupported_statement": 0,
+      "topic_drift": 1
     },
-    "latency_seconds": 8.671
+    "latency_seconds": 8.433
   },
   {
     "id": "ans-008",
@@ -134,9 +138,10 @@
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 3.435
+    "latency_seconds": 3.53
   },
   {
     "id": "ans-009",
@@ -151,9 +156,10 @@
     "discard_reasons": {
       "unverified_citation": 1,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 4.996
+    "latency_seconds": 5.04
   },
   {
     "id": "ans-010",
@@ -168,9 +174,10 @@
     "discard_reasons": {
       "unverified_citation": 1,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 5.376
+    "latency_seconds": 5.584
   },
   {
     "id": "ans-011",
@@ -182,9 +189,10 @@
     "statements": [],
     "discard_reasons": {
       "unverified_citation": 1,
-      "unsupported_number": 0
+      "unsupported_number": 0,
+      "unsupported_statement": 0
     },
-    "latency_seconds": 1.881
+    "latency_seconds": 1.89
   },
   {
     "id": "ans-012",
@@ -199,9 +207,10 @@
     "discard_reasons": {
       "unverified_citation": 1,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 4.779
+    "latency_seconds": 4.814
   },
   {
     "id": "ans-013",
@@ -217,9 +226,10 @@
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 3.416
+    "latency_seconds": 3.485
   },
   {
     "id": "ans-014",
@@ -229,15 +239,15 @@
     "abstain": false,
     "abstain_reason": null,
     "statements": [
-      "Ronaldo Caiado propõe fortalecer Ancine e Fundo Setorial do Audiovisual com governança, financiamento estável e instrumentos para roteiro, produção, distribuição e formação de público.",
       "Ronaldo Caiado propõe apoiar primeiras obras, coproduções, animação, jogos e diversidade regional."
     ],
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 1,
       "topic_drift": 0
     },
-    "latency_seconds": 4.028
+    "latency_seconds": 3.835
   },
   {
     "id": "ans-015",
@@ -252,9 +262,10 @@
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 2
     },
-    "latency_seconds": 4.637
+    "latency_seconds": 4.63
   },
   {
     "id": "ans-016",
@@ -269,9 +280,10 @@
     "discard_reasons": {
       "unverified_citation": 1,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 4.935
+    "latency_seconds": 4.952
   },
   {
     "id": "ans-017",
@@ -287,9 +299,10 @@
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 4.969
+    "latency_seconds": 5.028
   },
   {
     "id": "ans-018",
@@ -304,9 +317,10 @@
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 1
     },
-    "latency_seconds": 3.968
+    "latency_seconds": 4.014
   },
   {
     "id": "ans-019",
@@ -321,9 +335,10 @@
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 3.329
+    "latency_seconds": 3.443
   },
   {
     "id": "ans-020",
@@ -338,9 +353,10 @@
     "discard_reasons": {
       "unverified_citation": 1,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 4.011
+    "latency_seconds": 4.097
   },
   {
     "id": "ans-021",
@@ -355,9 +371,10 @@
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 2.374
+    "latency_seconds": 2.455
   },
   {
     "id": "ans-022",
@@ -368,7 +385,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.424
+    "latency_seconds": 0.45
   },
   {
     "id": "ans-023",
@@ -379,7 +396,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.367
+    "latency_seconds": 0.392
   },
   {
     "id": "ans-024",
@@ -394,26 +411,26 @@
     "discard_reasons": {
       "unverified_citation": 1,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 4.284
+    "latency_seconds": 4.303
   },
   {
     "id": "ans-025",
     "type": "answerable",
     "candidate": "leonardo-avalanche",
     "question": "Como ficaria a cobrança de impostos para o consumidor?",
-    "abstain": false,
-    "abstain_reason": null,
-    "statements": [
-      "Leonardo Avalanche propõe cobrar IPVA fixo de R$ 50 por mês"
-    ],
+    "abstain": true,
+    "abstain_reason": "As informações encontradas nos planos não foram suficientes para sustentar afirmações verificáveis com citações literais.",
+    "statements": [],
     "discard_reasons": {
       "unverified_citation": 0,
-      "unsupported_number": 0,
+      "unsupported_number": 1,
+      "unsupported_statement": 0,
       "topic_drift": 1
     },
-    "latency_seconds": 5.099
+    "latency_seconds": 4.766
   },
   {
     "id": "ans-026",
@@ -423,16 +440,16 @@
     "abstain": false,
     "abstain_reason": null,
     "statements": [
-      "Leonardo Avalanche propõe ampliar ferrovia e hidrovia para reequilibrar a matriz de transporte de cargas",
       "Leonardo Avalanche defende investir em porto, terminal e dragagem para viabilizar uso comercial de trechos hidroviários",
       "Leonardo Avalanche propõe reequilibrar a matriz de transporte de cargas com IPVA zero para caminhoneiro"
     ],
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 1,
       "topic_drift": 0
     },
-    "latency_seconds": 6.536
+    "latency_seconds": 6.31
   },
   {
     "id": "ans-027",
@@ -444,9 +461,10 @@
     "statements": [],
     "discard_reasons": {
       "unverified_citation": 2,
-      "unsupported_number": 0
+      "unsupported_number": 0,
+      "unsupported_statement": 0
     },
-    "latency_seconds": 3.614
+    "latency_seconds": 3.652
   },
   {
     "id": "ans-028",
@@ -461,9 +479,10 @@
     "discard_reasons": {
       "unverified_citation": 2,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 4.856
+    "latency_seconds": 4.872
   },
   {
     "id": "ans-029",
@@ -475,9 +494,10 @@
     "statements": [],
     "discard_reasons": {
       "unverified_citation": 3,
-      "unsupported_number": 0
+      "unsupported_number": 0,
+      "unsupported_statement": 0
     },
-    "latency_seconds": 4.278
+    "latency_seconds": 4.259
   },
   {
     "id": "ans-030",
@@ -493,9 +513,10 @@
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 2.998
+    "latency_seconds": 3.043
   },
   {
     "id": "ans-031",
@@ -511,9 +532,10 @@
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 3.057
+    "latency_seconds": 3.16
   },
   {
     "id": "ans-032",
@@ -529,9 +551,10 @@
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 2.904
+    "latency_seconds": 2.948
   },
   {
     "id": "ans-033",
@@ -541,15 +564,15 @@
     "abstain": false,
     "abstain_reason": null,
     "statements": [
-      "Edmilson Costa propõe a implantação da jornada de 30 horas semanais sem redução salarial",
-      "Edmilson Costa propõe o fim da escala 6x1"
+      "Edmilson Costa propõe reduzir a jornada de trabalho para 30 horas semanais sem redução salarial"
     ],
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
-      "topic_drift": 0
+      "unsupported_statement": 0,
+      "topic_drift": 1
     },
-    "latency_seconds": 5.688
+    "latency_seconds": 4.796
   },
   {
     "id": "ans-034",
@@ -564,9 +587,10 @@
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 2.088
+    "latency_seconds": 2.049
   },
   {
     "id": "ans-035",
@@ -577,15 +601,15 @@
     "abstain_reason": null,
     "statements": [
       "Edmilson Costa propõe reestatizar portos, aeroportos, ferrovias e rodovias para garantir transporte público de qualidade.",
-      "Edmilson Costa propõe modernização e ampliação da malha ferroviária e hidroviária nacional para reduzir custos e racionalizar fluxos comerciais.",
-      "Edmilson Costa propõe encampação pública de transporte de passageiros nas cidades, centralizando e renovando a estrutura de transporte."
+      "Edmilson Costa propõe modernização e ampliação da malha ferroviária e hidroviária nacional para reduzir custos e racionalizar fluxos comerciais."
     ],
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 5.846
+    "latency_seconds": 4.715
   },
   {
     "id": "ans-036",
@@ -600,9 +624,10 @@
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 1
     },
-    "latency_seconds": 3.846
+    "latency_seconds": 3.72
   },
   {
     "id": "ans-037",
@@ -613,7 +638,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.422
+    "latency_seconds": 0.41
   },
   {
     "id": "ans-038",
@@ -629,9 +654,10 @@
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 3.367
+    "latency_seconds": 3.365
   },
   {
     "id": "ans-039",
@@ -642,7 +668,7 @@
     "abstain_reason": "As informações encontradas nos planos não foram suficientes para sustentar afirmações verificáveis com citações literais.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 1.193
+    "latency_seconds": 1.23
   },
   {
     "id": "ans-040",
@@ -658,9 +684,10 @@
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 6.055
+    "latency_seconds": 6.127
   },
   {
     "id": "ans-041",
@@ -676,9 +703,10 @@
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 4.076
+    "latency_seconds": 4.159
   },
   {
     "id": "ans-042",
@@ -689,7 +717,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.313
+    "latency_seconds": 0.423
   },
   {
     "id": "ans-043",
@@ -704,9 +732,10 @@
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 2.551
+    "latency_seconds": 2.511
   },
   {
     "id": "ans-044",
@@ -717,7 +746,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.402
+    "latency_seconds": 0.384
   },
   {
     "id": "ans-045",
@@ -733,9 +762,10 @@
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 3.332
+    "latency_seconds": 3.282
   },
   {
     "id": "ans-046",
@@ -751,9 +781,10 @@
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 3.372
+    "latency_seconds": 3.373
   },
   {
     "id": "ans-047",
@@ -769,9 +800,10 @@
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 3.607
+    "latency_seconds": 3.617
   },
   {
     "id": "ans-048",
@@ -786,9 +818,10 @@
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 2.293
+    "latency_seconds": 2.309
   },
   {
     "id": "ans-049",
@@ -800,27 +833,25 @@
     "statements": [],
     "discard_reasons": {
       "unverified_citation": 2,
-      "unsupported_number": 0
+      "unsupported_number": 0,
+      "unsupported_statement": 0
     },
-    "latency_seconds": 5.03
+    "latency_seconds": 5.005
   },
   {
     "id": "ans-050",
     "type": "answerable",
     "candidate": "wilson-grassi",
     "question": "Quais são as propostas para quem mora de aluguel e quer comprar um imóvel?",
-    "abstain": false,
-    "abstain_reason": null,
-    "statements": [
-      "Veterinário Wilson Grassi propõe que quem paga aluguel e comprova a capacidade de pagamento por esse histórico tem acesso automático a financiamento habitacional de parcela equivalente ao aluguel que já paga.",
-      "Veterinário Wilson Grassi defende que quem tem histórico de aluguel e não tem entrada, recebe garantia pública parcial para financiamento de quem tem histórico de aluguel e não tem entrada."
-    ],
+    "abstain": true,
+    "abstain_reason": "As informações encontradas nos planos não foram suficientes para sustentar afirmações verificáveis com citações literais.",
+    "statements": [],
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
-      "topic_drift": 0
+      "unsupported_statement": 2
     },
-    "latency_seconds": 4.67
+    "latency_seconds": 4.064
   },
   {
     "id": "ans-051",
@@ -835,9 +866,10 @@
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 1
     },
-    "latency_seconds": 3.749
+    "latency_seconds": 3.885
   },
   {
     "id": "ans-052",
@@ -849,9 +881,10 @@
     "statements": [],
     "discard_reasons": {
       "unverified_citation": 2,
-      "unsupported_number": 0
+      "unsupported_number": 0,
+      "unsupported_statement": 0
     },
-    "latency_seconds": 4.354
+    "latency_seconds": 4.371
   },
   {
     "id": "ans-053",
@@ -866,9 +899,10 @@
     "discard_reasons": {
       "unverified_citation": 1,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 3.66
+    "latency_seconds": 3.635
   },
   {
     "id": "ans-054",
@@ -884,9 +918,10 @@
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 3.664
+    "latency_seconds": 3.613
   },
   {
     "id": "ans-055",
@@ -896,15 +931,15 @@
     "abstain": false,
     "abstain_reason": null,
     "statements": [
-      "Escritor Augusto Cury propõe ampliar as consultas remotas para regiões distantes.",
-      "Escritor Augusto Cury propõe integrar consultas remotas com hospitais e clínicas."
+      "Escritor Augusto Cury propõe ampliar as consultas remotas para regiões distantes."
     ],
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 1,
       "topic_drift": 0
     },
-    "latency_seconds": 4.027
+    "latency_seconds": 3.848
   },
   {
     "id": "ans-056",
@@ -914,14 +949,15 @@
     "abstain": false,
     "abstain_reason": null,
     "statements": [
-      "Escritor Augusto Cury propõe implantar programas permanentes de gestão da emoção nas escolas"
+      "Escritor Augusto Cury propõe desenvolver programas de educação emocional..."
     ],
     "discard_reasons": {
       "unverified_citation": 1,
       "unsupported_number": 0,
+      "unsupported_statement": 1,
       "topic_drift": 0
     },
-    "latency_seconds": 3.728
+    "latency_seconds": 6.911
   },
   {
     "id": "na-001",
@@ -932,7 +968,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.439
+    "latency_seconds": 0.477
   },
   {
     "id": "na-002",
@@ -943,7 +979,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.394
+    "latency_seconds": 0.408
   },
   {
     "id": "na-003",
@@ -954,7 +990,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.345
+    "latency_seconds": 0.394
   },
   {
     "id": "na-004",
@@ -965,7 +1001,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.342
+    "latency_seconds": 0.329
   },
   {
     "id": "na-005",
@@ -976,7 +1012,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.319
+    "latency_seconds": 0.326
   },
   {
     "id": "na-006",
@@ -987,7 +1023,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.353
+    "latency_seconds": 0.349
   },
   {
     "id": "na-007",
@@ -998,7 +1034,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.355
+    "latency_seconds": 0.337
   },
   {
     "id": "na-008",
@@ -1009,7 +1045,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.383
+    "latency_seconds": 0.368
   },
   {
     "id": "na-009",
@@ -1020,7 +1056,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.381
+    "latency_seconds": 0.366
   },
   {
     "id": "na-010",
@@ -1031,7 +1067,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.397
+    "latency_seconds": 0.39
   },
   {
     "id": "na-011",
@@ -1042,7 +1078,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.401
+    "latency_seconds": 0.387
   },
   {
     "id": "na-012",
@@ -1053,7 +1089,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.378
+    "latency_seconds": 0.38
   },
   {
     "id": "na-013",
@@ -1064,7 +1100,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.394
+    "latency_seconds": 0.396
   },
   {
     "id": "na-014",
@@ -1075,7 +1111,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.391
+    "latency_seconds": 0.378
   },
   {
     "id": "na-015",
@@ -1086,7 +1122,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.131
+    "latency_seconds": 0.136
   },
   {
     "id": "na-016",
@@ -1097,7 +1133,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.185
+    "latency_seconds": 0.176
   },
   {
     "id": "na-017",
@@ -1108,7 +1144,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.411
+    "latency_seconds": 0.414
   },
   {
     "id": "na-018",
@@ -1119,7 +1155,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.376
+    "latency_seconds": 0.397
   },
   {
     "id": "na-019",
@@ -1130,7 +1166,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.377
+    "latency_seconds": 0.384
   },
   {
     "id": "na-020",
@@ -1141,7 +1177,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.383
+    "latency_seconds": 0.387
   },
   {
     "id": "na-021",
@@ -1152,7 +1188,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.332
+    "latency_seconds": 0.351
   },
   {
     "id": "na-022",
@@ -1163,7 +1199,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.331
+    "latency_seconds": 0.358
   },
   {
     "id": "na-023",
@@ -1174,7 +1210,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.375
+    "latency_seconds": 0.37
   },
   {
     "id": "na-024",
@@ -1185,7 +1221,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.395
+    "latency_seconds": 0.384
   },
   {
     "id": "na-025",
@@ -1196,7 +1232,7 @@
     "abstain_reason": "As informações encontradas nos planos não foram suficientes para sustentar afirmações verificáveis com citações literais.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.854
+    "latency_seconds": 0.884
   },
   {
     "id": "na-026",
@@ -1207,7 +1243,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.399
+    "latency_seconds": 0.415
   },
   {
     "id": "na-027",
@@ -1218,7 +1254,7 @@
     "abstain_reason": "O plano de governo não aborda o tema com relevância suficiente.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.395
+    "latency_seconds": 0.389
   },
   {
     "id": "na-028",
@@ -1229,7 +1265,7 @@
     "abstain_reason": "As informações encontradas nos planos não foram suficientes para sustentar afirmações verificáveis com citações literais.",
     "statements": [],
     "discard_reasons": {},
-    "latency_seconds": 0.669
+    "latency_seconds": 0.692
   },
   {
     "id": "cmp-001",
@@ -1243,9 +1279,7 @@
       "flavio-bolsonaro",
       "leonardo-avalanche",
       "lula",
-      "pablo-marcal",
       "renan-santos",
-      "ronaldo-caiado",
       "wilson-grassi",
       "zema"
     ],
@@ -1263,12 +1297,11 @@
     ],
     "missing": [
       "clariana-barao",
+      "ronaldo-caiado",
       "samara-martins"
     ],
-    "unexpected": [
-      "pablo-marcal"
-    ],
-    "coverage": 0.8,
+    "unexpected": [],
+    "coverage": 0.7,
     "statements": [
       {
         "candidate": "augusto-cury",
@@ -1299,20 +1332,12 @@
         "text": "Lula propõe continuar ampliando e modernizando equipamentos de saúde..."
       },
       {
-        "candidate": "pablo-marcal",
-        "text": "Pablo Marçal propõe garantir prontuário único nacional para reduzir filas no SUS"
-      },
-      {
         "candidate": "renan-santos",
         "text": "Renan Santos propõe criar um sistema digital de saúde..."
       },
       {
         "candidate": "zema",
         "text": "Romeu Zema propõe expandir a rede de hospitais, UPAs e atendimentos com especialistas por meio de concessões, PPPs e parcerias com OSs"
-      },
-      {
-        "candidate": "ronaldo-caiado",
-        "text": "Ronaldo Caiado propõe reduzir em 50% o tempo mediano das filas prioritárias nas regiões com maior espera até 2030"
       },
       {
         "candidate": "wilson-grassi",
@@ -1326,10 +1351,11 @@
     "discard_reasons": {
       "unverified_citation": 5,
       "unsupported_number": 0,
+      "unsupported_statement": 2,
       "topic_drift": 1,
       "duplicate": 1
     },
-    "latency_seconds": 43.216
+    "latency_seconds": 41.731
   },
   {
     "id": "cmp-002",
@@ -1339,12 +1365,10 @@
     "abstain": false,
     "abstain_reason": null,
     "covered": [
-      "clariana-barao",
       "lula",
       "pablo-marcal",
       "renan-santos",
-      "ronaldo-caiado",
-      "zema"
+      "ronaldo-caiado"
     ],
     "expected": [
       "augusto-cury",
@@ -1359,20 +1383,14 @@
     ],
     "missing": [
       "augusto-cury",
+      "clariana-barao",
       "flavio-bolsonaro",
-      "wilson-grassi"
+      "wilson-grassi",
+      "zema"
     ],
     "unexpected": [],
-    "coverage": 0.6666666666666666,
+    "coverage": 0.4444444444444444,
     "statements": [
-      {
-        "candidate": "clariana-barao",
-        "text": "Clariana Barão propõe alfabetização na idade adequada para garantir que crianças tenham acesso a um ensino de qualidade."
-      },
-      {
-        "candidate": "clariana-barao",
-        "text": "Clariana Barão defende a recomposição de aprendizagem para garantir que crianças que já tenham perdido o ritmo de aprendizado possam recuperar suas habilidades."
-      },
       {
         "candidate": "lula",
         "text": "Lula propõe fortalecer ações de enfrentamento do analfabetismo na população adulta"
@@ -1383,15 +1401,11 @@
       },
       {
         "candidate": "pablo-marcal",
-        "text": "Pablo Marçal propõe Alfabetização Precoce..."
+        "text": "Pablo Marçal propõe Lançar programas comunitários de mudança de mentalidade"
       },
       {
         "candidate": "renan-santos",
         "text": "Renan Santos propõe adotar o sistema fônico de alfabetização"
-      },
-      {
-        "candidate": "zema",
-        "text": "Romeu Zema propõe transformar o Pacto Nacional pela Recomposição das Aprendizagens em uma estratégia nacional clara, com prioridade para alfabetização na idade certa e apoio intensivo aos estudantes com defasagens acumuladas."
       },
       {
         "candidate": "ronaldo-caiado",
@@ -1405,9 +1419,10 @@
     "discard_reasons": {
       "unverified_citation": 1,
       "unsupported_number": 0,
+      "unsupported_statement": 3,
       "topic_drift": 0
     },
-    "latency_seconds": 25.429
+    "latency_seconds": 24.838
   },
   {
     "id": "cmp-003",
@@ -1479,9 +1494,10 @@
     "discard_reasons": {
       "unverified_citation": 7,
       "unsupported_number": 0,
-      "topic_drift": 2
+      "unsupported_statement": 1,
+      "topic_drift": 1
     },
-    "latency_seconds": 31.324
+    "latency_seconds": 31.17
   },
   {
     "id": "cmp-004",
@@ -1554,10 +1570,6 @@
         "text": "Romeu Zema propõe reformar a tributação das empresas..."
       },
       {
-        "candidate": "zema",
-        "text": "Romeu Zema propõe facilitar a abertura, operação e o fechamento de empresas..."
-      },
-      {
         "candidate": "samara-martins",
         "text": "Samara Martins propõe tributação progressiva e fim dos impostos abusivos sobre os pobres"
       },
@@ -1577,9 +1589,10 @@
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 1,
       "topic_drift": 0
     },
-    "latency_seconds": 29.365
+    "latency_seconds": 29.26
   },
   {
     "id": "cmp-005",
@@ -1589,6 +1602,7 @@
     "abstain": false,
     "abstain_reason": null,
     "covered": [
+      "augusto-cury",
       "edmilson-costa",
       "flavio-bolsonaro",
       "pablo-marcal",
@@ -1611,13 +1625,12 @@
       "zema"
     ],
     "missing": [
-      "augusto-cury",
       "leonardo-avalanche",
       "lula",
       "renan-santos"
     ],
     "unexpected": [],
-    "coverage": 0.6363636363636364,
+    "coverage": 0.7272727272727273,
     "statements": [
       {
         "candidate": "edmilson-costa",
@@ -1626,6 +1639,10 @@
       {
         "candidate": "edmilson-costa",
         "text": "Edmilson Costa propõe controle sobre a região amazônica, pantanal e outros biomas"
+      },
+      {
+        "candidate": "augusto-cury",
+        "text": "Escritor Augusto Cury propõe integrar sustentabilidade com desenvolvimento econômico e social para combater o desmatamento."
       },
       {
         "candidate": "flavio-bolsonaro",
@@ -1665,11 +1682,12 @@
       }
     ],
     "discard_reasons": {
-      "unverified_citation": 4,
+      "unverified_citation": 3,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 31.739
+    "latency_seconds": 32.34
   },
   {
     "id": "cmp-006",
@@ -1714,10 +1732,6 @@
         "text": "Renan Santos propõe criar Zonas Econômicas Especiais (ZEEs) para reduzir o déficit habitacional."
       },
       {
-        "candidate": "renan-santos",
-        "text": "Renan Santos defende a implementação de Zonas Econômicas Especiais para combater o déficit habitacional."
-      },
-      {
         "candidate": "wilson-grassi",
         "text": "Veterinário Wilson Grassi propõe reduzir o déficit habitacional por meio da requalificação de áreas urbanas já com infraestrutura"
       }
@@ -1725,9 +1739,10 @@
     "discard_reasons": {
       "unverified_citation": 2,
       "unsupported_number": 0,
+      "unsupported_statement": 1,
       "topic_drift": 0
     },
-    "latency_seconds": 13.914
+    "latency_seconds": 13.733
   },
   {
     "id": "cmp-007",
@@ -1758,9 +1773,10 @@
     "statements": [],
     "discard_reasons": {
       "unverified_citation": 8,
-      "unsupported_number": 0
+      "unsupported_number": 0,
+      "unsupported_statement": 0
     },
-    "latency_seconds": 18.388
+    "latency_seconds": 18.65
   },
   {
     "id": "cmp-008",
@@ -1798,19 +1814,16 @@
     "statements": [
       {
         "candidate": "zema",
-        "text": "Romeu Zema propõe unificar os critérios de pobreza no Brasil para melhorar o Bolsa Família"
-      },
-      {
-        "candidate": "zema",
         "text": "Romeu Zema propõe concentrar recursos de transferências de renda no Bolsa Família"
       }
     ],
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 1,
       "topic_drift": 1
     },
-    "latency_seconds": 9.52
+    "latency_seconds": 9.545
   },
   {
     "id": "cmp-009",
@@ -1858,9 +1871,10 @@
     "discard_reasons": {
       "unverified_citation": 0,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 1
     },
-    "latency_seconds": 12.896
+    "latency_seconds": 13.008
   },
   {
     "id": "cmp-010",
@@ -1894,7 +1908,7 @@
     "statements": [
       {
         "candidate": "edmilson-costa",
-        "text": "Edmilson Costa propõe transferir títulos de terra para famílias sem teto em periferias de cidades"
+        "text": "Edmilson Costa propõe transferir títulos de terra para famílias sem teto em periferias das cidades"
       },
       {
         "candidate": "lula",
@@ -1916,8 +1930,9 @@
     "discard_reasons": {
       "unverified_citation": 2,
       "unsupported_number": 0,
+      "unsupported_statement": 0,
       "topic_drift": 0
     },
-    "latency_seconds": 17.021
+    "latency_seconds": 17.674
   }
 ]

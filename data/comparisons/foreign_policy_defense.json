@@ -2,12 +2,12 @@
   "theme": "foreign_policy_defense",
   "theme_name": "Política Externa e Defesa",
   "description": "Relações internacionais, diplomacia, comércio exterior, soberania nacional e modernização das Forças Armadas.",
-  "generated_at": "2026-11-19T00:27:54",
+  "generated_at": "2026-11-27T02:44:01",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "2.1.0",
   "gate_threshold": null,
-  "index_fingerprint": "ea37da457b96",
-  "build_key": "dde389d1320e",
+  "index_fingerprint": "4b4303b9e350",
+  "build_key": "2cf83389e0a9",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -18,7 +18,7 @@
       "statements": [
         {
           "candidate": "lula",
-          "text": "Lula propõe aprofundar o Mercosul e consolidá-lo como principal plataforma de integração econômica da América do Sul.",
+          "text": "Lula propõe aprofundar o Mercosul e consolidá-lo como principal plataforma de integração econômica, produtiva, política e social da América do Sul.",
           "citations": [
             {
               "chunk_id": "960c998655ec942b",
@@ -45,35 +45,130 @@
     "flavio-bolsonaro": {
       "candidate_name": "Flávio Bolsonaro",
       "party": "PL",
-      "covered": true,
-      "status": "covered",
-      "status_message": null,
-      "statements": [
-        {
-          "candidate": "flavio-bolsonaro",
-          "text": "Flávio Bolsonaro se compromete a fortalecer as multinacionais brasileiras, ampliando sua presença internacional pela abertura econômica e acordos comerciais de ganho mútuo.",
-          "citations": [
-            {
-              "chunk_id": "ababa2fdf6d33922",
-              "literal_excerpt": "fortalecer as multinacionais brasileiras , ampliando sua presença internacional pela abertura econômica, pela adesão às regras da OCDE e por acordos comerciais de ganho mútuo"
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "ababa2fdf6d33922",
-          "page": 63,
-          "end_page": 63,
-          "section": "**BRASIL QUE CRESCE** > **Brasil no mundo**",
-          "text": "o **Brasil entre os principais destinos mundiais de investimento em transição energética** , tendo os biocombustíveis, a energia solar, a eólica e o hidrogênio verde como alavancas e a diplomacia como instrumento permanente. E vamos **fortalecer as multinacionais brasileiras** , ampliando sua presença internacional pela abertura econômica, pela adesão às regras da OCDE e por acordos comerciais de ganho mútuo. País integrado ao mundo é país que atrai investimento, e investimento é emprego que chega à ponta.\n\nNossas ações concentrarão esforços no combate ao crime organizado e outras ameaças à **segurança e defesa nacional** . Incentivaremos amplo espectro de tecnologias disponíveis, com foco em inovação como drones e inteligência artificial. Os investimentos nas Forças Armadas devem ser condizentes com a inserção de um país que é membro de diferentes blocos e grupos de nações, voltados ao enfrentamento de desafios políticos e econômicos globais."
-        }
-      ],
+      "covered": false,
+      "status": "no_verified_statements",
+      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
+      "statements": [],
+      "sources": [],
       "discard_reasons": {
-        "unverified_citation": 1
+        "unverified_citation": 1,
+        "topic_drift": 2
       },
-      "attempts": 1,
-      "best_rerank_score": 0.941
+      "attempts": 2,
+      "best_rerank_score": 0.941,
+      "off_theme_dropped": 1,
+      "uncovered_reason": "off_theme_excerpt",
+      "diagnostics": {
+        "pool_size": 35,
+        "retrieved": [
+          {
+            "chunk_id": "ecc19010db7644d0",
+            "page": 61,
+            "rerank_score": 0.941
+          },
+          {
+            "chunk_id": "8c7053dd4462fadb",
+            "page": 62,
+            "rerank_score": 0.3272
+          },
+          {
+            "chunk_id": "ababa2fdf6d33922",
+            "page": 63,
+            "rerank_score": 0.2931
+          },
+          {
+            "chunk_id": "b8fce8c8ff1fbd5f",
+            "page": 13,
+            "rerank_score": 0.0202
+          },
+          {
+            "chunk_id": "67af228a129e19a2",
+            "page": 58,
+            "rerank_score": 0.0055
+          },
+          {
+            "chunk_id": "08f4595ec6bbbd66",
+            "page": 13,
+            "rerank_score": 0.0038
+          },
+          {
+            "chunk_id": "facb5e35af5ddaab",
+            "page": 13,
+            "rerank_score": 0.0031
+          },
+          {
+            "chunk_id": "5c3265aa56bd2a8a",
+            "page": 62,
+            "rerank_score": 0.0024
+          },
+          {
+            "chunk_id": "09f2872d31112226",
+            "page": 1,
+            "rerank_score": 0.0011
+          },
+          {
+            "chunk_id": "c3292388677d5f7b",
+            "page": 66,
+            "rerank_score": 0.0009
+          },
+          {
+            "chunk_id": "8441e7b1e331f46f",
+            "page": 15,
+            "rerank_score": 0.0009
+          },
+          {
+            "chunk_id": "88abd676df4bfd4d",
+            "page": 75,
+            "rerank_score": 0.0006
+          },
+          {
+            "chunk_id": "4d31125d9285d432",
+            "page": 35,
+            "rerank_score": 0.0006
+          },
+          {
+            "chunk_id": "e5e12b786f1327a6",
+            "page": 57,
+            "rerank_score": 0.0004
+          },
+          {
+            "chunk_id": "02b022be435b2911",
+            "page": 68,
+            "rerank_score": 0.0003
+          },
+          {
+            "chunk_id": "3ca9b025a45aaea8",
+            "page": 15,
+            "rerank_score": 0.0003
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "ecc19010db7644d0",
+              "8c7053dd4462fadb",
+              "ababa2fdf6d33922",
+              "b8fce8c8ff1fbd5f"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {
+              "unverified_citation": 1
+            }
+          },
+          {
+            "chunk_ids": [
+              "67af228a129e19a2",
+              "5c3265aa56bd2a8a",
+              "08f4595ec6bbbd66",
+              "facb5e35af5ddaab"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {
+              "topic_drift": 2
+            }
+          }
+        ]
+      }
     },
     "zema": {
       "candidate_name": "Romeu Zema",
@@ -82,16 +177,6 @@
       "status": "covered",
       "status_message": null,
       "statements": [
-        {
-          "candidate": "zema",
-          "text": "Romeu Zema propõe recuperar o protagonismo regional do Brasil na América do Sul.",
-          "citations": [
-            {
-              "chunk_id": "c5c39bb21bdf9892",
-              "literal_excerpt": "Restabelecer parcerias estratégicas com os países do Mercosul, em especial a Argentina, e aproximar-se dos países da bacia do Pacífico e da Amazônia, devolvendo ao Brasil a influência que perdeu na região e transformando a vizinhança em plataforma de comércio, integração de infraestrutura e segurança comum"
-            }
-          ]
-        },
         {
           "candidate": "zema",
           "text": "Romeu Zema se compromete a adotar uma política de vistos e imigração de um país aberto ao mundo.",
@@ -112,7 +197,9 @@
           "text": "RECUPERAR A CREDIBILIDADE E A INFLUÊNCIA DO BRASIL NO MUNDO\n**Recuperar o protagonismo regional do Brasil na América do Sul:**\n\nRestabelecer parcerias estratégicas com os países do Mercosul, em especial a Argentina, e aproximar-se dos países da bacia do Pacífico e da Amazônia, devolvendo ao Brasil a influência que perdeu na região e transformando a vizinhança em plataforma de comércio, integração de infraestrutura e segurança comum.\n\n**Orientar a política externa como instrumento de promoção dos interesses nacionais:**\n\nColocar a política externa a serviço do desenvolvimento do país, e não de alinhamentos ideológicos, orientando cada iniciativa por seu retorno em mercados, investimentos e tecnologia e trazendo o setor produtivo para o centro da atuação diplomática.\n\n**Recuperar o prestígio e a credibilidade da diplomacia brasileira, preservando a nossa independência para mediar disputas e conflitos que ameaçam a ordem e a paz internacional:**\n\nResgatar a tradição de um Brasil respeitado e independente, capaz de auxiliar na mediação de disputas e conflitos, sobretudo no entorno regional, que ameaçam a ordem e a paz internacional.\n\n**Adotar uma política de vistos e imigração de um país aberto ao mundo:**\n\nIsentar de visto os turistas de países seguros e abrir caminhos legais à imigração de talentos e profissionais qualificados, reafirmando a tradição brasileira de ser um país aberto ao mundo.\n\n**Retomar o compromisso do Brasil com a condenação do antissemitismo:**\n\nReafirmar o compromisso do Brasil com o combate ao antissemitismo no mundo, retomando a participação do país na Aliança Internacional para a Memória do Holocausto (IHRA) como parte do resgate de uma tradição diplomática de defesa da liberdade e da dignidade humana.\n\n**Assumir o protagonismo do Brasil no meio ambiente, segurança alimentar e transição energética:**\n\nEstreitar a cooperação com os países da bacia amazônica para que o Brasil volte a liderar as agendas de meio ambiente, segurança alimentar e transição energética, setores nos quais o país tem competitividade inquestionável, transformando nossos ativos naturais em poder diplomático.\n\nALINHAR O BRASIL ÀS DEMOCRACIAS E AOS MERCADOS GLOBAIS"
         }
       ],
-      "discard_reasons": {},
+      "discard_reasons": {
+        "unsupported_statement": 1
+      },
       "attempts": 1,
       "best_rerank_score": 0.786
     },
@@ -132,16 +219,6 @@
               "literal_excerpt": "Ampliar as capacidades do Programa Estratégico do Exército de Defesa Cibernética para detectar e responder a ameaças contra sistemas militares, telecomunicações e infraestruturas digitais estratégicas"
             }
           ]
-        },
-        {
-          "candidate": "ronaldo-caiado",
-          "text": "Ronaldo Caiado se compromete a integrar Defesa, ciência, tecnologia e indústria.",
-          "citations": [
-            {
-              "chunk_id": "5d2ef9a52865a4c2",
-              "literal_excerpt": "Articular as necessidades das Forças Armadas às políticas industrial e de ciência e tecnologia, fortalecendo empresas, universidades e centros de pesquisa brasileiros"
-            }
-          ]
         }
       ],
       "sources": [
@@ -153,7 +230,9 @@
           "text": "**4. Fortalecer a Defesa Cibernética**\nAmpliar as capacidades do Programa Estratégico do Exército de Defesa Cibernética para detectar e responder a ameaças contra sistemas militares, telecomunicações e infraestruturas digitais estratégicas. Promover cooperação técnica e compartilhamento legal de informações com os órgãos civis responsáveis por infraestruturas críticas, crimes e fraudes digitais, preservando as atribuições de cada instituição.\n\n**5. Integrar Defesa, ciência, tecnologia e indústria**\n\nArticular as necessidades das Forças Armadas às políticas industrial e de ciência e tecnologia, fortalecendo empresas, universidades e centros de pesquisa brasileiros. Utilizar pesquisa, encomendas tecnológicas e compras públicas para desenvolver sistemas estratégicos e tecnologias de uso militar e civil, reduzir dependências externas e assegurar capacidade nacional de operação e manutenção.\n\n**6. Valorizar o papel nacional das Forças Armadas**\n\nManter Forças Armadas profissionais, preparadas e submetidas à Constituição e ao poder civil, preservando como missão principal a Defesa da Pátria e a garantia da soberania. Organizar suas atribuições subsidiárias em logística, engenharia, saúde, defesa civil e atendimento a populações isoladas. Na Amazônia, ampliar a cooperação com o SUS, estados, municípios e universidades para alcançar comunidades indígenas, ribeirinhas e remotas.\n\n**7. Ampliar a cooperação internacional em Defesa**\n\nDiversificar parcerias de formação, pesquisa, desenvolvimento tecnológico, vigilância e proteção marítima, evitando dependência excessiva de um único país ou fornecedor. Aprofundar a cooperação com países da América do Sul, do Atlântico Sul e da costa ocidental africana, preservando a autonomia brasileira e a vocação pacífica da política externa."
         }
       ],
-      "discard_reasons": {},
+      "discard_reasons": {
+        "unsupported_statement": 1
+      },
       "attempts": 1,
       "best_rerank_score": 0.8814
     },
@@ -164,16 +243,6 @@
       "status": "covered",
       "status_message": null,
       "statements": [
-        {
-          "candidate": "renan-santos",
-          "text": "Renan Santos propõe se comprometer a adotar uma estratégia pragmática no BRICS+.",
-          "citations": [
-            {
-              "chunk_id": "7d43e1ccd27ee0c7",
-              "literal_excerpt": "Estratégia pragmática no BRICS+ reconhece a dominação crescente chinesa dentro do bloco e propõe que o Brasil extraia benefícios concretos, por meio dos mercados, investimentos e cooperação tecnológica, enquanto evita ser subordinado aos objetivos geopolíticos de Pequim, mantendo autonomia decisória"
-            }
-          ]
-        },
         {
           "candidate": "renan-santos",
           "text": "Renan Santos propõe se comprometer a fortalecer a Base Industrial de Defesa (BID).",
@@ -198,89 +267,256 @@
         "unverified_citation": 1
       },
       "attempts": 1,
-      "best_rerank_score": 0.6386
+      "best_rerank_score": 0.6386,
+      "off_theme_dropped": 1
     },
     "pablo-marcal": {
       "candidate_name": "Pablo Marçal",
       "party": "PRTB",
-      "covered": true,
-      "status": "covered",
-      "status_message": null,
-      "statements": [
-        {
-          "candidate": "pablo-marcal",
-          "text": "Pablo Marçal propõe ressignificar o relacionamento do Brasil com seus vizinhos.",
-          "citations": [
-            {
-              "chunk_id": "eb4b9b577962431f",
-              "literal_excerpt": "Ressignificar relacionamento do: Brasil com seus vizinhos"
+      "covered": false,
+      "status": "no_verified_statements",
+      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
+      "statements": [],
+      "sources": [],
+      "discard_reasons": {
+        "unsupported_statement": 1
+      },
+      "attempts": 2,
+      "best_rerank_score": 0.0466,
+      "off_theme_dropped": 2,
+      "uncovered_reason": "off_theme_excerpt",
+      "diagnostics": {
+        "pool_size": 28,
+        "retrieved": [
+          {
+            "chunk_id": "da912c5e6bb67984",
+            "page": 26,
+            "rerank_score": 0.0466
+          },
+          {
+            "chunk_id": "e1c544aa88607a9e",
+            "page": 26,
+            "rerank_score": 0.0285
+          },
+          {
+            "chunk_id": "b72f4d524dc8e631",
+            "page": 23,
+            "rerank_score": 0.01
+          },
+          {
+            "chunk_id": "10a113b8d5287544",
+            "page": 21,
+            "rerank_score": 0.005
+          },
+          {
+            "chunk_id": "3a437c4bba54b0a1",
+            "page": 10,
+            "rerank_score": 0.0036
+          },
+          {
+            "chunk_id": "9ceb935a72f6652e",
+            "page": 25,
+            "rerank_score": 0.0034
+          },
+          {
+            "chunk_id": "e5244198bbd4d72f",
+            "page": 24,
+            "rerank_score": 0.003
+          },
+          {
+            "chunk_id": "bd3f0caf1a60d8d1",
+            "page": 21,
+            "rerank_score": 0.0022
+          },
+          {
+            "chunk_id": "317e78d26ab371b5",
+            "page": 10,
+            "rerank_score": 0.0019
+          },
+          {
+            "chunk_id": "93255ecd922b9403",
+            "page": 10,
+            "rerank_score": 0.0014
+          },
+          {
+            "chunk_id": "c510123bfb2e22f2",
+            "page": 20,
+            "rerank_score": 0.0013
+          },
+          {
+            "chunk_id": "38a53ce4b08bb7f1",
+            "page": 21,
+            "rerank_score": 0.0013
+          },
+          {
+            "chunk_id": "c2eef028f4e9d92d",
+            "page": 10,
+            "rerank_score": 0.0012
+          },
+          {
+            "chunk_id": "9fb1f3279421c18f",
+            "page": 19,
+            "rerank_score": 0.0012
+          },
+          {
+            "chunk_id": "8736ff4a7a490a08",
+            "page": 3,
+            "rerank_score": 0.001
+          },
+          {
+            "chunk_id": "2f324e120091b815",
+            "page": 7,
+            "rerank_score": 0.0006
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "da912c5e6bb67984",
+              "e1c544aa88607a9e",
+              "b72f4d524dc8e631",
+              "10a113b8d5287544"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {}
+          },
+          {
+            "chunk_ids": [
+              "3a437c4bba54b0a1",
+              "9ceb935a72f6652e",
+              "e5244198bbd4d72f",
+              "bd3f0caf1a60d8d1"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {
+              "unsupported_statement": 1
             }
-          ]
-        },
-        {
-          "candidate": "pablo-marcal",
-          "text": "Pablo Marçal se compromete a dobrar o fluxo comercial na região.",
-          "citations": [
-            {
-              "chunk_id": "eb4b9b577962431f",
-              "literal_excerpt": "Ressignificar relacionamento do: Dobrar fluxo comercial na região"
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "eb4b9b577962431f",
-          "page": 26,
-          "end_page": 26,
-          "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES** > **MISSÃO 3:** Reconstruir o governo brasileiro > **Ásia** **Estados Unidos** **América Latina**",
-          "text": "|Ressignificar relacionamento do|Retomada do convívio diplomático|Diversificação de mercados|\n|---|---|---|\n|Brasil com seus vizinhos|e de colaboração|Desenhar estratégia Brasil-Índia|\n|Dobrar fluxo comercial na região<br>|Cooperação em IA e<br>semicondutores|<br>Ampliação do comércio com ASEAN|\n|Harmonização regulatória regional|Ampliação de investimentos|Atração de cadeias produtivas|\n|Reconhecimento mútuo de|<br>produtivos|deslocadas da China|\n|certificações|Expansão de P&D conjunto|Atualizar modelo de relacionamento|\n|Integração logística regional|Desenvolvimento de uma agenda|diplomático e comercial com a China|\n|Apoio a cadeia do turismo|estratégica para minerais raros,<br>energia limpa, tecnologia e|**África**|\n|Trocas culturais e diplomáticas|agronegócio||\n|entre os países|||\n|Fortalecer o papel da América|**Europa**|Criar novo eixo geopolitico Sul-Sul|\n|Latina no arranjo global||Implementar novo modelo|\n|Integração industrial<br>Estratégia de complementariedade<br>comercial|Destravar o potencial do Acordo<br>Mercosul-Uniao Europeia<br>Cooperação em hidrogênio verde|estratégico de integração Brasil –<br>África|\n||Parcerias industriais avançadas||"
-        }
-      ],
-      "discard_reasons": {},
-      "attempts": 1,
-      "best_rerank_score": 0.0466
+          }
+        ]
+      }
     },
     "leonardo-avalanche": {
       "candidate_name": "Leonardo Avalanche",
       "party": "PRTB",
-      "covered": true,
-      "status": "covered",
-      "status_message": null,
-      "statements": [
-        {
-          "candidate": "leonardo-avalanche",
-          "text": "Leonardo Avalanche se compromete a aumentar o orçamento de defesa real e substancialmente equipar as Forças Armadas com armamento moderno.",
-          "citations": [
-            {
-              "chunk_id": "1626ef5d7791f532",
-              "literal_excerpt": "aumento real e substancial do orçamento de defesa, com equipamento moderno pras três Forças"
+      "covered": false,
+      "status": "no_verified_statements",
+      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
+      "statements": [],
+      "sources": [],
+      "discard_reasons": {
+        "unsupported_statement": 2
+      },
+      "attempts": 2,
+      "best_rerank_score": 0.4086,
+      "diagnostics": {
+        "pool_size": 38,
+        "retrieved": [
+          {
+            "chunk_id": "9b08dd38152ed2c4",
+            "page": 28,
+            "rerank_score": 0.4086
+          },
+          {
+            "chunk_id": "e059b2c3e0742416",
+            "page": 29,
+            "rerank_score": 0.4049
+          },
+          {
+            "chunk_id": "1626ef5d7791f532",
+            "page": 29,
+            "rerank_score": 0.1103
+          },
+          {
+            "chunk_id": "257f9d3b658bb9b6",
+            "page": 21,
+            "rerank_score": 0.0052
+          },
+          {
+            "chunk_id": "80f45e54daa85adb",
+            "page": 2,
+            "rerank_score": 0.003
+          },
+          {
+            "chunk_id": "6e99ad69bc48ec89",
+            "page": 1,
+            "rerank_score": 0.0025
+          },
+          {
+            "chunk_id": "61527b5718fc0b5b",
+            "page": 48,
+            "rerank_score": 0.0013
+          },
+          {
+            "chunk_id": "b1e0eb7794e144eb",
+            "page": 1,
+            "rerank_score": 0.0006
+          },
+          {
+            "chunk_id": "6cf2d93399695912",
+            "page": 22,
+            "rerank_score": 0.0005
+          },
+          {
+            "chunk_id": "a55823e4f3320c7e",
+            "page": 21,
+            "rerank_score": 0.0005
+          },
+          {
+            "chunk_id": "9e7367e9f58f95c7",
+            "page": 28,
+            "rerank_score": 0.0004
+          },
+          {
+            "chunk_id": "efeecece93c18052",
+            "page": 5,
+            "rerank_score": 0.0002
+          },
+          {
+            "chunk_id": "fa711c76964da21f",
+            "page": 32,
+            "rerank_score": 0.0002
+          },
+          {
+            "chunk_id": "cc409428ab83f4d9",
+            "page": 40,
+            "rerank_score": 0.0002
+          },
+          {
+            "chunk_id": "727d9e6e653a9a08",
+            "page": 14,
+            "rerank_score": 0.0002
+          },
+          {
+            "chunk_id": "d88f6c437b35a267",
+            "page": 21,
+            "rerank_score": 0.0002
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "9b08dd38152ed2c4",
+              "e059b2c3e0742416",
+              "1626ef5d7791f532",
+              "257f9d3b658bb9b6"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {
+              "unsupported_statement": 2
             }
-          ]
-        },
-        {
-          "candidate": "leonardo-avalanche",
-          "text": "Leonardo Avalanche defende a modernização tecnológica das Forças Armadas e a valorização dos profissionais militares.",
-          "citations": [
-            {
-              "chunk_id": "1626ef5d7791f532",
-              "literal_excerpt": "modernização tecnológica —, além de valorização de quem serve o país fardado e mais investimento na carreira militar como profissão"
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "1626ef5d7791f532",
-          "page": 29,
-          "end_page": 29,
-          "section": "**IPVA de R$ 50 por Mês** > **Equipar as Forças Armadas**",
-          "text": "marítima de onde vêm 85% do petróleo e 75% do gás natural do país, e por onde passa 95% do comércio exterior brasileiro. Tem 12% de toda a água doce disponível no planeta. Tem a maior reserva mundial de nióbio, além de terras raras, lítio e outros minerais estratégicos essenciais pra tecnologia de ponta. Tem a maior biodiversidade do mundo, com potencial farmacêutico e biotecnológico ainda pouco explorado. Nenhum desses patrimônios se protege sozinho — proteger riqueza estratégica é, também, capacidade de defesa real.\n\n**_Pra quem não é da área:_** _nióbio é um metal usado em aço de alta resistência, eletrônico e componente aeroespacial. Terras raras são um grupo de minerais essenciais pra celular, bateria de carro elétrico e equipamento militar de precisão. Lítio é a matéria-prima central das baterias modernas, da bateria de celular ao carro elétrico._\n\n**Na prática:** aumento real e substancial do orçamento de defesa, com **equipamento moderno pras três Forças** — substituição de armamento e frota defasados, ampliação de capacidade de vigilância de fronteira e da Amazônia Azul, e modernização tecnológica —, além de valorização de quem serve o país fardado e mais investimento na carreira militar como profissão. Na prática, isso muda três coisas concretas pro Brasil: (1) **poder de negociação internacional** — país que não pode se defender negocia em desvantagem em qualquer mesa, de comércio a fronteira; (2) **proteção de ativo econômico real** — petróleo da Amazônia Azul, mineral estratégico e riqueza pesqueira só rendem receita ao Brasil se o Brasil conseguir de fato monitorar e proteger essas áreas; (3) **indústria nacional de defesa** — modernizar Forças Armadas com produção própria (não só compra no exterior) gera emprego qualificado e tecnologia que se espalha pra outros setores da economia, do mesmo jeito que aconteceu historicamente em todo país que investiu pesado nisso."
-        }
-      ],
-      "discard_reasons": {},
-      "attempts": 1,
-      "best_rerank_score": 0.4086
+          },
+          {
+            "chunk_ids": [
+              "80f45e54daa85adb",
+              "6e99ad69bc48ec89",
+              "61527b5718fc0b5b",
+              "b1e0eb7794e144eb"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "clariana-barao": {
       "candidate_name": "Clariana Barão",
@@ -302,14 +538,14 @@
             "rerank_score": 0.0025
           },
           {
-            "chunk_id": "c2dc52a48e94b41c",
-            "page": 15,
-            "rerank_score": 0.0023
-          },
-          {
             "chunk_id": "701082e29c1f5292",
             "page": 1,
             "rerank_score": 0.0016
+          },
+          {
+            "chunk_id": "8b37cb4da5c75107",
+            "page": 15,
+            "rerank_score": 0.0014
           },
           {
             "chunk_id": "976a65644cf54546",
@@ -342,13 +578,13 @@
             "rerank_score": 0.0004
           },
           {
-            "chunk_id": "28f81a42d6ddce3b",
-            "page": 3,
+            "chunk_id": "569eb8621f5fb780",
+            "page": 9,
             "rerank_score": 0.0001
           },
           {
-            "chunk_id": "569eb8621f5fb780",
-            "page": 9,
+            "chunk_id": "28f81a42d6ddce3b",
+            "page": 3,
             "rerank_score": 0.0001
           },
           {
@@ -372,8 +608,8 @@
             "rerank_score": 0.0
           },
           {
-            "chunk_id": "b81d5e0a0b3ffdb3",
-            "page": 13,
+            "chunk_id": "10b8be2f9869f5ef",
+            "page": 3,
             "rerank_score": 0.0
           }
         ],
@@ -381,8 +617,8 @@
           {
             "chunk_ids": [
               "33054ae444ae2d9a",
-              "c2dc52a48e94b41c",
               "701082e29c1f5292",
+              "8b37cb4da5c75107",
               "976a65644cf54546"
             ],
             "outcome": "no_base",
@@ -430,11 +666,11 @@
         },
         {
           "candidate": "edmilson-costa",
-          "text": "Edmilson Costa se compromete a rompimento imediato de todas as relações econômicas e diplomáticas com o estado sionista de Israel.",
+          "text": "Edmilson Costa propõe o fim do serviço militar obrigatório.",
           "citations": [
             {
-              "chunk_id": "e9ed124a7508f253",
-              "literal_excerpt": "Rompimento imediato de todas as relações econômicas e diplomáticas com o estado sionista de Israel"
+              "chunk_id": "1531f5c56370e9b6",
+              "literal_excerpt": "Fim do serviço militar obrigatório"
             }
           ]
         }
@@ -446,13 +682,6 @@
           "end_page": 15,
           "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **19 – Uma nova política de Defesa**",
           "text": "**19 – Uma nova política de Defesa**\nAs Forças Armadas têm se constituído num bastião das classes dominantes e dos interesses do imperialismo, com uma formação antipopular e antidemocrática, voltada muito mais para o combate ao chamado “inimigo interno” do que para a defesa da soberania nacional. Por isso, nosso programa propõe uma reestruturação profunda nos comandos hierárquicos das três forças e uma nova política de formação militar, com uma nova orientação para as escolas de formação de oficiais e sargentos, voltada para os interesses nacionais e populares. Estatização de toda indústria bélica brasileira, começando pela Avibrás e pela Taurus, pois trata-se de ativos estratégicos. Retomada da base de Alcântara e revogação do contrato de entrega das terras raras, com monopólio estatal das terras raras e minerais críticos. Fim de todos os acordos militares com os EUA. Fim do serviço militar obrigatório. A prioridade de atuação das forças armadas será na defesa das fronteiras no apoio aos programas de infraestrutura e indústria, utilizando a força de trabalho do ITA e instituições semelhantes. Fim dos concursos para oficiais, ingresso único na carreira militar, diminuindo as diferenças de classe. Redução da discrepância de contingente entre o exército e as duas outras forças. Fim da Justiça Militar (estará ativa somente em tempos de guerra)."
-        },
-        {
-          "chunk_id": "e9ed124a7508f253",
-          "page": 15,
-          "end_page": 16,
-          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **21 - Solidariedade internacional e combate ao imperialismo**",
-          "text": "**21 - Solidariedade internacional e combate ao imperialismo**\nPromoveremos o forte combate e a denúncia às investidas imperialistas da OTAN, OEA e Cúpula das Américas contra os povos. Defendemos: o estabelecimento de relações diplomáticas plenas com Estados de fato: Autoridade Nacional Palestina, Frente Polisário, etc; a defesa do fim da OTAN em todos os fóruns internacionais; relações diplomáticas e econômicas com os países em África levando em conta as vantagens mútuas, trabalhando para quebrar a relação subimperialista da burguesia brasileira com esses países; a criação de uma organização de Países Exportadores de Energia, Petróleo e Riquezas Minerais em âmbito latino-americano e africano, para proteger os interesses dessas regiões frente às investidas imperialistas. Rompimento imediato de todas as relações econômicas e diplomáticas com o estado sionista de Israel. Defenderemos o\n\nfim da OTAN, do conselho de segurança da ONU e demais instituições imperialistas em todos os fóruns internacionais."
         }
       ],
       "discard_reasons": {},
@@ -468,16 +697,6 @@
       "statements": [
         {
           "candidate": "hertz-dias",
-          "text": "Hertz Dias se compromete a enfrentar os capitalistas e o imperialismo em defesa da soberania nacional.",
-          "citations": [
-            {
-              "chunk_id": "d160442f9536f9a5",
-              "literal_excerpt": "NÃO É POSSÍVEL UMA REAL SOBERANIA SEM ROMPER COM O IMPERIALISMO"
-            }
-          ]
-        },
-        {
-          "candidate": "hertz-dias",
           "text": "Hertz Dias defende que a soberania do Brasil implica garantir que as riquezas produzidas no país permaneçam sob controle nacional.",
           "citations": [
             {
@@ -489,13 +708,6 @@
       ],
       "sources": [
         {
-          "chunk_id": "d160442f9536f9a5",
-          "page": 4,
-          "end_page": 5,
-          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > Enfrentar os capitalistas e o imperialismo em defesa da soberania nacional",
-          "text": "A candidatura de Flávio Bolsonaro, assim como as outras alternativas de extrema direita, tem como projeto acelerar essa entrega do país. Flávio Bolsonaro, junto com sua família, articulou o tarifaço contra o Brasil em Washington, pediu ajuda a Trump nas eleições e chegou ao cúmulo de oferecer uma equipe de transição com o governo estadunidense caso vença as eleições. Ou seja, numa ação sem precedentes, ofereceu entregar formalmente a administração do Brasil a uma potência estrangeira imperialista. Ele não quer só aprofundar a dominação imperialista no Brasil, mas passar formalmente a administração do país às mãos do imperialismo.\n\nSeu programa é, desta forma, a entrega do Brasil aos EUA, sem abrir mão de um projeto autoritário que caracteriza o bolsonarismo.\n\nMas também é preciso dizer a verdade: o governo Lula não representa uma alternativa para romper com esse sistema. Apesar do discurso social, governa em aliança com grandes empresários, bancos, o grande agronegócio e centrão, mantendo a total submissão do país à rapina imperialista. Mantém o arcabouço fiscal e a agiotagem escandalosa do pagamento da dívida, preserva os lucros dos bilionários, concede subsídios às multinacionais e submete o país às exigências do imperialismo. Administra, assim, a crise do capitalismo brasileiro e a tremenda decadência do país sem enfrentar suas causas estruturais.\n\nEnquanto o bolsonarismo promete entregar o Brasil aos EUA, o governo Lula negocia com Trump, como na questão das terras raras, mas mantém um leque de possibilidades para negociar nossas riquezas com outras potências, abrindo mão da soberania. Como o decadente imperialismo europeu, como vimos recentemente com o acordo Mercosul e União Europeia, em que o país acessa o mercado europeu com produtos primários, e se abre aos automóveis e demais produtos de alto valor agregado de países como Alemanha e França. Ou mesmo a China, uma potência em ascensão que avança sobre parte cada vez maior de nossa economia.\n\nNÃO É POSSÍVEL UMA REAL SOBERANIA SEM ROMPER COM O IMPERIALISMO"
-        },
-        {
           "chunk_id": "5efba9e862b88f1e",
           "page": 5,
           "end_page": 5,
@@ -503,7 +715,9 @@
           "text": "Não é possível falar em um país soberano sem problematizar uma ruptura com o imperialismo, isto é, com os países dominantes na atual divisão internacional do trabalho.\n\nOs Estados Unidos e os países europeus, que dominam a cadeia de produção com maior valor agregado existente no Brasil, há décadas apenas extraem a riqueza produzida pela classe trabalhadora brasileira sem realizar nenhum investimento de maior monta. Parasitam nossos recursos e alimentam suas matrizes: eis a fuga de capitais que constantemente desvaloriza nossa moeda, exigindo que se queimem os royalties do petróleo e da mineração, bem como os excedentes do agronegócio e outros setores exportadores em meras operações cambiais.\n\nTampouco a China é uma alternativa. O gigante asiático tem priorizado adquirir empresas brasileiras em vez de construir novas, isto é, realizar a compra de ativos já existentes – fusões e aquisições –, sobretudo em setores como energia, mineração e infraestrutura. Nesses casos, o investimento estrangeiro entra no país apenas para trocar a propriedade do capital: nem uma nova unidade produtiva é criada, nem um emprego adicional surge, e a produção nacional não aumenta um só centavo. Mesmo quando novas instalações são abertas, como no caso da BYD, grande parte da cadeia produtiva permanece na China, cabendo ao Brasil apenas a etapa final de montagem. O resultado é que, à medida que empresas chinesas substituem outras no mercado automobilístico brasileiro, definham as empresas nacionais de autopeças, siderúrgicas e químicas que até então abasteciam as montadoras instaladas no país.\n\nDefender a soberania do Brasil, neste marco, significa garantir que as riquezas produzidas no país permaneçam sob controle nacional e sejam direcionadas às necessidades da população. Isso implica enfrentar os interesses do grande capital e dos monopólios estratégicos, inclusive por meio da retomada e do controle de setores fundamentais hoje privatizados."
         }
       ],
-      "discard_reasons": {},
+      "discard_reasons": {
+        "unsupported_statement": 1
+      },
       "attempts": 1,
       "best_rerank_score": 0.8314
     },
@@ -536,7 +750,7 @@
       ],
       "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.4562
+      "best_rerank_score": 0.4565
     },
     "samara-martins": {
       "candidate_name": "Samara Martins",
@@ -547,7 +761,7 @@
       "statements": [
         {
           "candidate": "samara-martins",
-          "text": "Samara Martins propõe rompimento de relações diplomáticas, militares e comerciais com o Estado Sionista de Israel enquanto perdurar o genocídio do povo palestino e o regime de Apartheid em Israel.",
+          "text": "Samara Martins se compromete a rompimento de relações diplomáticas, militares e comerciais com o Estado Sionista de Israel enquanto perdurar o genocídio do povo palestino e o regime de Apartheid em Israel.",
           "citations": [
             {
               "chunk_id": "8cf3f09293eb2d2f",
@@ -595,29 +809,29 @@
       "statements": [
         {
           "candidate": "wilson-grassi",
-          "text": "Veterinário Wilson Grassi se compromete a determinar o emprego permanente das Forças Armadas nos trechos críticos de fronteira, com poder de polícia da Lei Complementar no 97/1999.",
+          "text": "Veterinário Wilson Grassi se compromete a empregar as Forças Armadas na forma da Lei Complementar no 97/1999, com prazo e área definidos.",
           "citations": [
             {
-              "chunk_id": "ffe041ad80cf2559",
-              "literal_excerpt": "Determinação de emprego permanente das Forças Armadas nos trechos críticos de fronteira, com poder de polícia da LC no 97/1999"
+              "chunk_id": "427ef5ddc7d769a3",
+              "literal_excerpt": "emprego das Forças Armadas na forma da Lei Complementar no 97/1999; decreto de Garantia da Lei e da Ordem com prazo e área definidos"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "ffe041ad80cf2559",
-          "page": 55,
-          "end_page": 55,
-          "section": "**Eixo 14 — Pacto institucional e superação da polarização** > **15. Os primeiros cem dias**",
-          "text": "|**Prazo**||**Entrega**|**Base**|\n|---|---|---|---|\n|Dias<br>100|60 a|Regra de aproveitamento do histórico de aluguel como<br>comprovação de capacidade de pagamento aprovada e|Resolução<br>do<br>Conselho|\n|||cadastro público de locação em operação.|Curador<br>do<br>FGTS e decreto|\n|Dias<br>100|60 a|Envio ao Congresso da PEC da Pesquisa e do projeto de<br>regulamentação do art. 231, §3o, da Constituição.|PEC e projeto de<br>lei|\n|Dias 3|0 a 60|Determinação de emprego permanente das Forças Armadas<br>nos trechos críticos de fronteira, com poder de polícia da LC no<br>97/1999.|Decreto<br>e<br>diretriz<br>ministerial|\n|Dias|60 a|Envio do projeto de recomposição do soldo com prioridade para|Projeto de lei|\n|100||a base da pirâmide e piso não inferior ao salário mínimo.||"
+          "chunk_id": "427ef5ddc7d769a3",
+          "page": 52,
+          "end_page": 52,
+          "section": "**Eixo 13 — Defesa nacional e guerra ao crime organizado** > **13.3 Fronteira com presença permanente**",
+          "text": "|**INSTRUMENTO**|Apoio à PEC no 55/2023; lei de reestruturação do soldo alterando a Lei no 15.167/2025; emprego das Forças Armadas na forma da Lei Complementar no 97/1999; decreto de Garantia da Lei e da Ordem com prazo e área definidos; contratos plurianuais de projetos estratégicos.|\n|---|---|\n|**COMO MEDIR**|Orçamento de defesa em percentual do PIB e percentual efetivamente aplicado em modernização; razão entre o menor e o maior soldo; taxa de evasão de praças; apreensões de arma e droga na faixa de fronteira; índice de disponibilidade de meios por Força.|\n|**PRAZO**|Projeto de recomposição do soldo no primeiro ano; bases permanentes de fronteira em dois anos; trajetória de 2% do PIB concluída até o fim do mandato.|"
         }
       ],
       "discard_reasons": {
         "unverified_citation": 1
       },
-      "attempts": 2,
-      "best_rerank_score": 0.1184
+      "attempts": 1,
+      "best_rerank_score": 0.1188
     },
     "augusto-cury": {
       "candidate_name": "Escritor Augusto Cury",
@@ -635,16 +849,6 @@
               "literal_excerpt": "A representação diplomática brasileira será modernizada para atuar simultaneamente na defesa dos interesses do país e na promoção concreta de negócios"
             }
           ]
-        },
-        {
-          "candidate": "augusto-cury",
-          "text": "Escritor Augusto Cury propõe criar uma unidade de agrointeligência exportadora em cada embaixada estratégica para abrir mercados para produtos agrícolas.",
-          "citations": [
-            {
-              "chunk_id": "21e3af174167f9e2",
-              "literal_excerpt": "Em cada embaixada estratégica, eu criaria uma unidade de agrointeligência exportadora para abrir mercados para frutas, proteínas, cafés especiais, cacau e agroindústria tropical"
-            }
-          ]
         }
       ],
       "sources": [
@@ -654,18 +858,11 @@
           "end_page": 59,
           "section": "**INTRODUÇÃO** > **a) Brasil como potência diplomática global**",
           "text": "**a) Brasil como potência diplomática global**\nO Brasil adotará uma política externa ativa, equilibrada e pragmática, baseada no diálogo, na cooperação internacional e na defesa dos interesses nacionais. Buscaremos ampliar nossa influência em fóruns globais e fortalecer nossa posição como potência emergente.\n\n**b) Embaixada 4.0 — diplomacia com resultados**\n\nA representação diplomática brasileira será modernizada para atuar simultaneamente na defesa dos interesses do país e na promoção concreta de negócios. Implantaremos o modelo Embaixada 4.0, com metas anuais de abertura de mercados, atração de investimentos e apoio a exportadores, medidas por indicadores objetivos e divulgadas publicamente, na mesma lógica de gestão por resultados aplicada a todo o Estado. Cada posto prioritário contará com um núcleo executivo de comércio e investimentos, integrando o Itamaraty, as agências de promoção comercial, os ministérios setoriais e o setor produtivo, com capacidade técnica para destravar barreiras tarifárias, sanitárias e regulatórias. Os recursos da rede diplomática serão realocados segundo o potencial estratégico de cada mercado, ampliando a presença brasileira onde ela gera mais retorno para o país."
-        },
-        {
-          "chunk_id": "21e3af174167f9e2",
-          "page": 117,
-          "end_page": 117,
-          "section": "**INTRODUÇÃO** > ➢ **BRASIL — COMUNIDADE-URBANIZAÇÃO** > OPORTUNIDADES PARA TODOS",
-          "text": "**Sétima revolução é diplomática e comercial.** As embaixadas brasileiras precisam se tornar braços ativos de vendas, inteligência comercial, abertura sanitária, promoção da marca país e atração de investidores. O Itamaraty deve continuar sendo Ministério das Relações Exteriores, mas com musculatura de Ministério de Conexão Comercial do Brasil com o mundo. Em cada embaixada estratégica, eu criaria uma unidade de agrointeligência exportadora para abrir mercados para frutas, proteínas, cafés especiais, cacau e agroindústria tropical."
         }
       ],
       "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.8179
+      "best_rerank_score": 0.8177
     }
   }
 }

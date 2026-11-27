@@ -2,12 +2,12 @@
   "theme": "public_security",
   "theme_name": "Segurança Pública",
   "description": "Forças policiais, prevenção e combate ao crime organizado, sistema prisional, controle de fronteiras e redução da violência.",
-  "generated_at": "2026-11-19T00:00:40",
+  "generated_at": "2026-11-27T02:19:55",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "2.1.0",
   "gate_threshold": null,
-  "index_fingerprint": "ea37da457b96",
-  "build_key": "e9655d4a8375",
+  "index_fingerprint": "4b4303b9e350",
+  "build_key": "738425ea1b39",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -78,21 +78,25 @@
         },
         {
           "candidate": "flavio-bolsonaro",
-          "text": "Flávio Bolsonaro se compromete a criar o Sistema Nacional de Fronteira, uma tropa de elite do Exército, da Marinha e da Força Aérea Brasileira, responsável por criar um paredão na fronteira.",
+          "text": "Flávio Bolsonaro se compromete a criar o Sistema Nacional de Fronteira, uma tropa de elite do Exército, da Marinha e da Força Aérea Brasileira, equipada com armas de guerra, inteligência e tecnologia, responsável por criar um paredão na fronteira.",
           "citations": [
             {
               "chunk_id": "facb5e35af5ddaab",
-              "literal_excerpt": "Vamos criar o Sistema Nacional de Fronteira , uma tropa de elite do Exército, da Marinha e da Força Aérea Brasileira, equipada com armas de guerra, inteligência e tecnologia, responsável por criar um paredão na fronteira"
+              "literal_excerpt": "Vamos criar o Sistema Nacional de Fronteira, uma tropa de elite do Exército, da Marinha e da Força Aérea Brasileira, equipada com armas de guerra, inteligência e tecnologia, responsável por criar um paredão na fronteira"
             }
           ]
         },
         {
           "candidate": "flavio-bolsonaro",
-          "text": "Flávio Bolsonaro se compromete a criar 5 novos presídios de segurança máxima no modelo adotado por El Salvador, formando o Complexo Federal de Segurança Máxima.",
+          "text": "Flávio Bolsonaro se compromete a criar 5 novos presídios de segurança máxima no modelo adotado por El Salvador, formando o Complexo Federal de Segurança Máxima, e a criar meio milhão de novas vagas no sistema prisional em 4 anos.",
           "citations": [
             {
               "chunk_id": "f7d094aa8c8dc07d",
               "literal_excerpt": "O Brasil terá 5 novos presídios de segurança máxima no modelo adotado por El Salvador. Junto com os atuais 5 presídios federais, eles formarão o Complexo Federal de Segurança Máxima"
+            },
+            {
+              "chunk_id": "f7d094aa8c8dc07d",
+              "literal_excerpt": "vamos criar meio milhão de novas vagas no sistema prisional em 4 anos"
             }
           ]
         }
@@ -201,35 +205,130 @@
     "renan-santos": {
       "candidate_name": "Renan Santos",
       "party": "MISSÃO",
-      "covered": true,
-      "status": "covered",
-      "status_message": null,
-      "statements": [
-        {
-          "candidate": "renan-santos",
-          "text": "Renan Santos se compromete a implementar a Lei Antifacção que determinará o poder da polícia de peticionar o banimento judicial de organizações criminosas mediante dossiês comprobatórios.",
-          "citations": [
-            {
-              "chunk_id": "7db3abd7afd01594",
-              "literal_excerpt": "A implementação prática do DPI no Brasil se daria por sucessivos decretos de Estado de Defesa em áreas sob comando das facções para realização de operações de retomada territorial, que seriam em seguida amparadas por uma Lei Antifacção que determinaria"
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "7db3abd7afd01594",
-          "page": 12,
-          "end_page": 12,
-          "section": "**ESTADO NOVO** > **PROPOSTAS E SOLUÇÕES DA MISSÃO**",
-          "text": "**PROPOSTAS E SOLUÇÕES DA MISSÃO**\nNesse contexto, surgiu o lema “Prendeu, Matou”, que dá título ao presente capítulo. Naturalmente, não consiste em prender _e_ matar os criminosos, mas simplesmente em permitir que as forças de segurança tratem como inimigos aqueles que ameaçam a segurança dos cidadãos e a soberania do Estado Brasileiro. Policiais devem capturar todos os líderes desses grupos anômalos e, quando houver perigo ou resistência, neutralizá-los da maneira mais eficiente.\n\nNa contramão do garantismo penal, o governo da Missão vai declarar no primeiro dia de mandato uma grande **Guerra ao Crime** , visando à adoção imediata do Direito Penal do Inimigo (DPI) como framework jurídico para o combate ao crime organizado no Brasil. Essa doutrina, formulada pelo jurista alemão Günter Jakobs, distingue entre dois regimes penais: o direito penal do cidadão, que preserva garantias plenas, e o direito penal do inimigo, que aplica medidas preventivas e penas desproporcionais àqueles que demonstram não aceitar o pacto social mediante participação duradoura em organizações criminosas.\n\nA implementação prática do DPI no Brasil se daria por sucessivos decretos de Estado de Defesa em áreas sob comando das facções para realização de operações de retomada territorial, que seriam em seguida amparadas por uma Lei Antifacção que determinaria:\n\n- o poder da polícia de peticionar o banimento judicial de organizações criminosas mediante dossiês comprobatórios;\n\n- a proibição de símbolos e atuação coordenada de membros dessas organizações;\n\n- a dissolução de entidades públicas ou privadas infiltradas pelo crime organizado;\n\n- a retirada de direitos políticos, civis e a restrição de liberdade de locomoção para indivíduos comprovadamente associados às facções classificadas;\n\n- a concentração de competência em tribunais especializados com magistrados selecionados por critérios técnicos rigorosos e dotados de proteção especial;\n\n- a inversão do ônus da prova no confisco de bens, presumindo ilicitude até comprovação contrária por membros de facções."
-        }
-      ],
+      "covered": false,
+      "status": "no_verified_statements",
+      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
+      "statements": [],
+      "sources": [],
       "discard_reasons": {
-        "unverified_citation": 1
+        "unverified_citation": 2,
+        "unsupported_statement": 1
       },
-      "attempts": 1,
-      "best_rerank_score": 0.3468
+      "attempts": 2,
+      "best_rerank_score": 0.3468,
+      "off_theme_dropped": 1,
+      "uncovered_reason": "off_theme_excerpt",
+      "diagnostics": {
+        "pool_size": 30,
+        "retrieved": [
+          {
+            "chunk_id": "95e898e9b5f4621a",
+            "page": 11,
+            "rerank_score": 0.3468
+          },
+          {
+            "chunk_id": "9e3425f63347aa8d",
+            "page": 11,
+            "rerank_score": 0.2678
+          },
+          {
+            "chunk_id": "864a82277b80d4f0",
+            "page": 12,
+            "rerank_score": 0.1885
+          },
+          {
+            "chunk_id": "7db3abd7afd01594",
+            "page": 12,
+            "rerank_score": 0.1535
+          },
+          {
+            "chunk_id": "05b66f34418c6e24",
+            "page": 13,
+            "rerank_score": 0.0772
+          },
+          {
+            "chunk_id": "7d43e1ccd27ee0c7",
+            "page": 46,
+            "rerank_score": 0.0593
+          },
+          {
+            "chunk_id": "6311edb713efd8d0",
+            "page": 44,
+            "rerank_score": 0.0447
+          },
+          {
+            "chunk_id": "cc7f4be0f835716a",
+            "page": 11,
+            "rerank_score": 0.0399
+          },
+          {
+            "chunk_id": "4ab1a68b8f1b5256",
+            "page": 5,
+            "rerank_score": 0.0208
+          },
+          {
+            "chunk_id": "57ef3c78185705a7",
+            "page": 45,
+            "rerank_score": 0.0135
+          },
+          {
+            "chunk_id": "ba444d0ee8ad849b",
+            "page": 9,
+            "rerank_score": 0.0079
+          },
+          {
+            "chunk_id": "6c55e7326c63aca0",
+            "page": 38,
+            "rerank_score": 0.0033
+          },
+          {
+            "chunk_id": "7c115dab4615f1fe",
+            "page": 41,
+            "rerank_score": 0.0027
+          },
+          {
+            "chunk_id": "6a0877f694c3befc",
+            "page": 45,
+            "rerank_score": 0.0023
+          },
+          {
+            "chunk_id": "bef991e251583a87",
+            "page": 18,
+            "rerank_score": 0.0014
+          },
+          {
+            "chunk_id": "c8e1ddd5ef40d313",
+            "page": 10,
+            "rerank_score": 0.0012
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "95e898e9b5f4621a",
+              "9e3425f63347aa8d",
+              "864a82277b80d4f0",
+              "7db3abd7afd01594"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {
+              "unsupported_statement": 1
+            }
+          },
+          {
+            "chunk_ids": [
+              "7d43e1ccd27ee0c7",
+              "cc7f4be0f835716a",
+              "4ab1a68b8f1b5256",
+              "57ef3c78185705a7"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {
+              "unverified_citation": 2
+            }
+          }
+        ]
+      }
     },
     "pablo-marcal": {
       "candidate_name": "Pablo Marçal",
@@ -270,7 +369,7 @@
       ],
       "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.137
+      "best_rerank_score": 0.1367
     },
     "leonardo-avalanche": {
       "candidate_name": "Leonardo Avalanche",
@@ -295,7 +394,7 @@
           "citations": [
             {
               "chunk_id": "2062f5a762eb8e33",
-              "literal_excerpt": "No nosso governo, vamos ir muito além da certidão : vamos construir um Sistema Único Nacional de Segurança , integrando em tempo real todas as bases policiais do país — antecedente criminal, mandado de prisão em aberto, registro de arma, veículo e medida protetiva —, pra que a informação certa esteja disponível na hora certa, em qualquer cidade do Brasil, e nenhum criminoso perigoso escape só porque o sistema não conversa entre si"
+              "literal_excerpt": "No nosso governo, vamos ir muito além da certidão: vamos construir um Sistema Único Nacional de Segurança, integrando em tempo real todas as bases policiais do país — antecedente criminal, mandado de prisão em aberto, registro de arma, veículo e medida protetiva —, pra que a informação certa esteja disponível na hora certa, em qualquer cidade do Brasil, e nenhum criminoso perigoso escape só porque o sistema não conversa entre si"
             }
           ]
         }
@@ -338,26 +437,6 @@
               "literal_excerpt": "Sensores, radares e monitoramento remoto"
             }
           ]
-        },
-        {
-          "candidate": "clariana-barao",
-          "text": "Clariana Barão se compromete a implementar policiamento baseado em evidências e integração de informações para segurança urbana orientada por dados.",
-          "citations": [
-            {
-              "chunk_id": "496d641011d1eb7f",
-              "literal_excerpt": "Policiamento baseado em evidências"
-            }
-          ]
-        },
-        {
-          "candidate": "clariana-barao",
-          "text": "Clariana Barão defende a criação de uma rede nacional de proteção e resposta à violência para mulheres e crianças.",
-          "citations": [
-            {
-              "chunk_id": "28f81a42d6ddce3b",
-              "literal_excerpt": "Atendimento integrado e humanizado"
-            }
-          ]
         }
       ],
       "sources": [
@@ -367,23 +446,11 @@
           "end_page": 9,
           "section": "**PLANO DE GOVERNO** > **4. Segurança - proteger a vida e garantir liberdade** > **4.1 Fronteiras inteligentes e integradas**",
           "text": "**4. Segurança - proteger a vida e garantir liberdade**\n**4.1 Fronteiras inteligentes e integradas**\n- Sensores, radares e monitoramento remoto\n\n- Drones e análise de imagens dentro do marco legal\n\n- Centros integrados de comando e compartilhamento de dados\n\nIndicadores sugeridos: cobertura monitorada; apreensões qualificadas; tempo de resposta; operações integradas."
-        },
-        {
-          "chunk_id": "496d641011d1eb7f",
-          "page": 9,
-          "end_page": 9,
-          "section": "**PLANO DE GOVERNO** > **4. Segurança - proteger a vida e garantir liberdade** > **4.4 Segurança urbana orientada por dados**",
-          "text": "**4.4 Segurança urbana orientada por dados**\n- Policiamento baseado em evidências\n\n- Integração de informações e mapas de risco\n\n- Proteção específica a mulheres, escolas e áreas vulneráveis\n\nIndicadores sugeridos: homicídios; roubos; violência contra mulheres; tempo de resposta; percepção de segurança."
-        },
-        {
-          "chunk_id": "28f81a42d6ddce3b",
-          "page": 3,
-          "end_page": 3,
-          "section": "**PLANO DE GOVERNO** > **1. Mulheres e crianças em primeiro lugar** > **1.1 Rede nacional de proteção e resposta à violência**",
-          "text": "**1. Mulheres e crianças em primeiro lugar**\n**1.1 Rede nacional de proteção e resposta à violência**\n- Atendimento integrado e humanizado\n\n- Integração entre saúde, assistência, segurança e justiça\n\n- Protocolos de risco e acompanhamento de reincidência\n\nIndicadores sugeridos: tempo médio de atendimento; cobertura territorial da rede; reincidência de violência; medidas protetivas acompanhadas."
         }
       ],
-      "discard_reasons": {},
+      "discard_reasons": {
+        "unsupported_statement": 2
+      },
       "attempts": 1,
       "best_rerank_score": 0.0525
     },
@@ -473,7 +540,7 @@
       "attempts": 2,
       "best_rerank_score": 0.0027,
       "diagnostics": {
-        "pool_size": 18,
+        "pool_size": 17,
         "retrieved": [
           {
             "chunk_id": "695c621047bee6e6",
@@ -501,11 +568,6 @@
             "rerank_score": 0.001
           },
           {
-            "chunk_id": "3b06757d55a6bc3e",
-            "page": 1,
-            "rerank_score": 0.0008
-          },
-          {
             "chunk_id": "251d2bd2edd9f88c",
             "page": 7,
             "rerank_score": 0.0006
@@ -526,6 +588,11 @@
             "rerank_score": 0.0004
           },
           {
+            "chunk_id": "a18d55247364b438",
+            "page": 1,
+            "rerank_score": 0.0002
+          },
+          {
             "chunk_id": "04f4ff9a626cbef5",
             "page": 3,
             "rerank_score": 0.0002
@@ -541,11 +608,6 @@
             "rerank_score": 0.0001
           },
           {
-            "chunk_id": "6333db4cc848e22a",
-            "page": 1,
-            "rerank_score": 0.0001
-          },
-          {
             "chunk_id": "85c85e63f8aceb8d",
             "page": 7,
             "rerank_score": 0.0001
@@ -553,6 +615,11 @@
           {
             "chunk_id": "c87e3b75d926cb4e",
             "page": 5,
+            "rerank_score": 0.0001
+          },
+          {
+            "chunk_id": "20b58f7975d9081e",
+            "page": 7,
             "rerank_score": 0.0001
           }
         ],
@@ -570,9 +637,9 @@
           {
             "chunk_ids": [
               "fd7d8b6b4c8c1d75",
-              "3b06757d55a6bc3e",
               "251d2bd2edd9f88c",
-              "c842c5c3ff118e9d"
+              "c842c5c3ff118e9d",
+              "761dbb1c7d990cec"
             ],
             "outcome": "no_base",
             "discard_reasons": {}
@@ -596,16 +663,6 @@
               "literal_excerpt": "Desmilitarização das Polícias: Unificação das polícias sob uma estrutura civil, preventiva, comunitária e humanizada, treinada na defesa dos direitos humanos da população trabalhadora e periférica"
             }
           ]
-        },
-        {
-          "candidate": "samara-martins",
-          "text": "Samara Martins defende a desmilitarização da polícia, que deve proteger a população, respeitar direitos fundamentais e estar submetida a mecanismos efetivos de controle e responsabilização.",
-          "citations": [
-            {
-              "chunk_id": "426841441f5fac0c",
-              "literal_excerpt": "Desmilitarização das Polícias: Unificação das polícias sob uma estrutura civil, preventiva, comunitária e humanizada, treinada na defesa dos direitos humanos da população trabalhadora e periférica"
-            }
-          ]
         }
       ],
       "sources": [
@@ -617,7 +674,9 @@
           "text": "**humanos, e não por uma lógica de guerra contra determinados territórios e grupos sociais.**\n\n**Hoje, a população pobre e negra das periferias sofre simultaneamente com a violência criminal e com a violência estatal. Em muitos locais, a presença do Estado se dá apenas através do braço armado, da prisão e da repressão.**\n\n**Por isso, defendemos a desmilitarização da polícia, que deve proteger a população, respeitar direitos fundamentais e estar submetida a mecanismos efetivos de controle e responsabilização. Nossas propostas:**\n\n**• Desmilitarização das Polícias: Unificação das polícias sob uma estrutura civil, preventiva, comunitária e humanizada, treinada na defesa dos direitos humanos da população trabalhadora e periférica.**\n\n**• Reorganização das carreiras policiais, superando estruturas autoritárias e garantindo direitos e formação permanente, com enfoque nos direitos humanos, não letalidade, antirracismo e feminismo. Adoção de mecanismos transparentes de promoção.**\n\n**• Fim da Lógica de Guerra nas Periferias: Combate ao genocídio da juventude negra e periférica. Fim das operações policiais truculentas e sem inteligência preventiva, substituindoas por ações de inteligência, com forte fiscalização e controle das armas e munições em controle do governo;**\n\n**• Fim da Política de “Guerra às Drogas”: Transição do paradigma penal para o paradigma de saúde pública e prevenção, atacando a lavagem de dinheiro das grandes organizações criminosas no sistema financeiro.**\n\n- **Reformulação dos atuais**\n\n- **CCS (Conselhos Comunitários de Segurança) em assembleias populares dedicadas à Segurança Popular.**\n\n- **Articular segurança com**\n\n- **emprego, educação, cultura, esporte, assistência social, moradia e urbanização das periferias**"
         }
       ],
-      "discard_reasons": {},
+      "discard_reasons": {
+        "unsupported_statement": 1
+      },
       "attempts": 1,
       "best_rerank_score": 0.8184
     },
@@ -688,11 +747,21 @@
         },
         {
           "candidate": "augusto-cury",
+          "text": "Escritor Augusto Cury se compromete a promover integração plena entre as forças de segurança.",
+          "citations": [
+            {
+              "chunk_id": "4f1530e7744db7e6",
+              "literal_excerpt": "Promoveremos integração plena entre Polícia Federal, Polícias Civis, Polícias Militares, Guardas Municipais (polícia FOCO - Força de Combate Preventivo), onde 5% dos colaboradores dos municípios devem ser convertidos na polícia FOCO, sem aumento, portanto, do efetivo municipal), Ministério Público, Poder Judiciário e órgãos de inteligência, compartilhando informações em tempo real e fortalecendo operações conjuntas"
+            }
+          ]
+        },
+        {
+          "candidate": "augusto-cury",
           "text": "Escritor Augusto Cury propõe implementação efetiva do Sistema Único de Segurança Pública (SUSP) para garantir o compartilhamento de inteligência e recursos entre União, Estados e Municípios.",
           "citations": [
             {
               "chunk_id": "5b1ddcb54aa468ce",
-              "literal_excerpt": "Sistema Único de Segurança Pública (SUSP), garantindo o compartilhamento de inteligência e recursos entre União, Estados e Municípios, com atuação integrada"
+              "literal_excerpt": "Para isso, será fundamental a implementação efetiva do Sistema Único de Segurança Pública (SUSP), garantindo o compartilhamento de inteligência e recursos entre União, Estados e Municípios, com atuação integrada da Receita Federal, do Conselho de Controle de Atividades Financeiras (COAF) e dos demais órgãos de inteligência, focando não apenas no confronto físico, mas no corte das vias financeiras que sustentam as facções"
             }
           ]
         }
@@ -713,9 +782,7 @@
           "text": "**b) Combate às facções criminosas**\nAs organizações criminosas representam uma das maiores ameaças ao Estado brasileiro. Atuaremos para enfraquecer suas estruturas financeiras, logísticas e operacionais, intensificando o combate ao tráfico de drogas, armas, lavagem de dinheiro e crimes cibernéticos, com atenção em especial, no combate aos golpistas que cometem crimes contra idosos e demais cidadãos. Para isso, será fundamental a implementação efetiva do Sistema Único de Segurança Pública (SUSP), garantindo o compartilhamento de inteligência e recursos entre União, Estados e Municípios, com atuação integrada da Receita Federal, do Conselho de Controle de Atividades\n\nFinanceiras (COAF) e dos demais órgãos de inteligência, focando não apenas no confronto físico, mas no corte das vias financeiras que sustentam as facções."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 1
-      },
+      "discard_reasons": {},
       "attempts": 1,
       "best_rerank_score": 0.4501
     }

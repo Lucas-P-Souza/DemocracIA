@@ -2,12 +2,12 @@
   "theme": "health",
   "theme_name": "Saúde",
   "description": "Políticas públicas de saúde, Sistema Único de Saúde (SUS), hospitais, atenção primária, vacinação e profissionais de saúde.",
-  "generated_at": "2026-11-18T23:53:08",
+  "generated_at": "2026-11-27T02:13:10",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "2.1.0",
   "gate_threshold": null,
-  "index_fingerprint": "ea37da457b96",
-  "build_key": "9aaaa959a057",
+  "index_fingerprint": "4b4303b9e350",
+  "build_key": "0ff9c3153592",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -61,11 +61,11 @@
         },
         {
           "candidate": "flavio-bolsonaro",
-          "text": "Flávio Bolsonaro se compromete a ampliar a Estratégia Saúde da Família.",
+          "text": "Flávio Bolsonaro propõe ampliar a Estratégia Saúde da Família.",
           "citations": [
             {
               "chunk_id": "82cbb5c97deec42f",
-              "literal_excerpt": "Vamos ampliar a Estratégia Saúde da Família , levando o cuidado para perto de casa"
+              "literal_excerpt": "Vamos ampliar a Estratégia Saúde da Família, levando o cuidado para perto de casa"
             }
           ]
         }
@@ -80,7 +80,7 @@
         }
       ],
       "discard_reasons": {
-        "topic_drift": 1
+        "unverified_citation": 1
       },
       "attempts": 1,
       "best_rerank_score": 0.3598
@@ -92,16 +92,6 @@
       "status": "covered",
       "status_message": null,
       "statements": [
-        {
-          "candidate": "zema",
-          "text": "Romeu Zema propõe investir em infraestrutura e capacitação dos profissionais para atendimento por telemedicina.",
-          "citations": [
-            {
-              "chunk_id": "5c917d66147d3a14",
-              "literal_excerpt": "Investir em infraestrutura e capacitação dos profissionais para atendimento por telemedicina"
-            }
-          ]
-        },
         {
           "candidate": "zema",
           "text": "Romeu Zema se compromete a centralizar o histórico clínico de todos os pacientes em um registro nacional de saúde, com controle dos dados pelo cidadão.",
@@ -118,7 +108,7 @@
           "citations": [
             {
               "chunk_id": "5217d4a6c9124b5e",
-              "literal_excerpt": "Reduzir o tempo das filas dos atendimentos por meio de integração com clínicas e hospitais privados"
+              "literal_excerpt": "Reduzir as filas e o tempo de espera no SUS por meio de parcerias com clínicas e hospitais privados para realização de consultas, exames e cirurgias, com metas claras de atendimentos e qualidade dos serviços, aproveitando a capacidade ociosa dessas unidades de saúde privadas"
             }
           ]
         }
@@ -139,7 +129,9 @@
           "text": "UTILIZAR O SETOR PRIVADO PARA AMPLIAR O ATENDIMENTO E APRIMORAR A QUALIDADE DA SAÚDE PÚBLICA\n**Reduzir o tempo das filas dos atendimentos por meio de integração com clínicas e hospitais privados:**\n\nReduzir as filas e o tempo de espera no SUS por meio de parcerias com clínicas e hospitais privados para realização de consultas, exames e cirurgias, com metas claras de atendimentos e qualidade dos serviços, aproveitando a capacidade ociosa dessas unidades de saúde privadas.\n\n**Expandir a rede de hospitais, UPAs e atendimentos com especialistas por meio de concessões, PPPs e parcerias com OSs:**\n\nAmpliar o uso de parcerias público-privadas para construir e gerir as unidades de saúde, garantindo maior eficiência operacional, melhor experiência para o paciente e controle rigoroso de resultados por parte do poder público.\n\n**Ampliar a inovação no setor público de saúde com o apoio de empresas:**\n\nConectar startups e empresas inovadoras do setor da saúde aos hospitais universitários para facilitar o desenvolvimento de inovações e melhorias nos serviços prestados.\n\n**Facilitar a integração entre empresas do setor da saúde e universidades:**\n\nFacilitar a conexão entre universidades e empresas dos setores médico e farmacêutico para fortalecer a inovação e desenvolver soluções de mercado que atendam às necessidades da saúde brasileira e diminuam a dependência externa de insumos e equipamentos.\n\n**Ampliar a integração com o setor privado nas ações de cuidados a pessoas com TEA:**\n\nExpandir o credenciamento de clínicas e profissionais especializados no atendimento a pessoas com TEA, permitindo seu financiamento com recursos públicos e ampliando o acesso aos tratamentos, sem depender exclusivamente da oferta estatal."
         }
       ],
-      "discard_reasons": {},
+      "discard_reasons": {
+        "unsupported_statement": 1
+      },
       "attempts": 1,
       "best_rerank_score": 0.3705
     },
@@ -152,39 +144,54 @@
       "statements": [
         {
           "candidate": "ronaldo-caiado",
-          "text": "Ronaldo Caiado se compromete a reduzir em ≥50% o tempo mediano nas regiões de maior espera para filas prioritárias de atenção primária.",
+          "text": "Ronaldo Caiado se compromete a construir uma agenda nacional de transformação da saúde brasileira para 2027–2030.",
           "citations": [
             {
-              "chunk_id": "82ab68a9ef0497c2",
-              "literal_excerpt": "Reduzir em ≥50% o tempo mediano nas regiões de maior espera"
+              "chunk_id": "a9c7f6187e2e5a67",
+              "literal_excerpt": "Vamos construir uma agenda nacional de transformação da saúde brasileira para 2027–2030"
             }
           ]
         },
         {
           "candidate": "ronaldo-caiado",
-          "text": "Ronaldo Caiado se compromete a garantir 100% das filas estratégicas com prioridade clínica e rastreabilidade para filas prioritárias de atenção primária.",
+          "text": "Ronaldo Caiado propõe transformar o Brasil de grande comprador de tecnologia em desenvolvedor, produtor e parceiro estratégico em saúde.",
           "citations": [
             {
-              "chunk_id": "82ab68a9ef0497c2",
-              "literal_excerpt": "100% das filas estratégicas com prioridade clínica e rastreabilidade"
+              "chunk_id": "b9e5bd9bf9a4fb82",
+              "literal_excerpt": "transformar o país de grande comprador de tecnologia em desenvolvedor, produtor e parceiro estratégico"
+            }
+          ]
+        },
+        {
+          "candidate": "ronaldo-caiado",
+          "text": "Ronaldo Caiado defende a criação de uma rede permanente de pesquisa, desenvolvimento, ensaio clínico, produção e escalonamento industrial.",
+          "citations": [
+            {
+              "chunk_id": "b9e5bd9bf9a4fb82",
+              "literal_excerpt": "Conectar universidades públicas, hospitais universitários, Fiocruz/Bio-Manguinhos, Instituto Butantan, laboratórios farmacêuticos oficiais, institutos de ciência e tecnologia, Embrapii, CNPEM, empresas nacionais e parceiros privados em uma rede permanente de pesquisa, desenvolvimento, ensaio clínico, produção e escalonamento industrial"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "82ab68a9ef0497c2",
-          "page": 95,
-          "end_page": 95,
-          "section": "**TEMA 25 · SAÚDE** > **Metas nacionais para 2030**",
-          "text": "|**#**<br>1|**META**<br>**Filas prioritárias**|**RESULTADO 2030**<br>Reduzir em ≥50% o tempo mediano nas regiões de maior espera; 100% das filas estratégicas com<br>prioridade clínica e rastreabilidade.|\n|---|---|---|\n|2|**Atenção Primária**|Reduzir em 20% internações por condições sensíveis à APS; 100% das equipes com estratificação<br>de risco e teleconsultoria.|\n|3|**Cardiovascular**|Meta indicativa de redução de 30% da mortalidade cardiovascular prematura; rotas regionais<br>formais para infarto e AVC em 100% das regiões.|\n|4|**Câncer**|100% dos casos suspeitos prioritários com relógio assistencial; redução mensurável do diagnóstico<br>tardio dos tumores prioritários.|\n|5|**Saúde da mulher**|Meta indicativa de redução de 30% da mortalidade materna; referência de alto risco e linhas de<br>endometriose/climatério em todas as regiões.|\n|6|**Infância**|Seguimento de 100% dos prematuros de maior risco; redução sustentada da mortalidade infantil e<br>desigualdade territorial.|\n|7|**Vacinação**|≥95% de cobertura nas vacinas prioritárias para as quais essa meta é indicada, com busca ativa<br>nominal.|\n|8|**Saúde mental**|RAPS organizada em 100% das regiões; 90% dos pacientes de alto risco pós-emergência com<br>seguimento estruturado.|\n|9|**Idosos**|90% dos idosos acompanhados na APS com avaliação funcional; plano de cuidado para 100% dos<br>frágeis/alto risco.|\n|10|**Saúde indígena**|100% dos DSEIs com plano assistencial/logístico, referência de média/alta complexidade e painel<br>de indicadores territoriais.|\n|11|**SAMU e UTI**|100% de cobertura populacional do SAMU; reduzir em ≥50% espera mediana por UTI nas regiões<br>mais críticas.|\n|12|**Dados em saúde**|Histórico clínico digital essencial interoperável disponível progressivamente para 100% dos<br>cidadãos.|\n|13|**Hospitais inteligentes**|100% dos hospitais estratégicos do SUS integrados a gestão digital, indicadores de qualidade e<br>segurança.|"
+          "chunk_id": "a9c7f6187e2e5a67",
+          "page": 75,
+          "end_page": 75,
+          "section": "**TEMA 25 · SAÚDE** > **Uma nova agenda para a saúde do Brasil**",
+          "text": "**Uma nova agenda para a saúde do Brasil**\nO Brasil construiu um dos maiores sistemas universais de saúde do mundo. O SUS é patrimônio nacional, expressão concreta do direito à saúde e uma infraestrutura estratégica que alcança todos os brasileiros. Preservá-lo é indispensável. Modernizá-lo é urgente. Vamos construir uma agenda nacional de transformação da saúde brasileira para 2027–2030: capaz de cuidar melhor das pessoas, reduzir desigualdades, incorporar inovação e preparar o SUS para o Brasil que já está surgindo.\n\nO Brasil vive uma das mais profundas transições demográficas e epidemiológicas de sua história. Em 2022, já éramos mais de 32 milhões de brasileiros com 60 anos ou mais. Nas próximas décadas, o envelhecimento populacional se acelerará e transformará definitivamente as necessidades de saúde da população. Em 2070, quase quatro em cada dez brasileiros terão 60 anos ou mais.\n\nEnvelhecer é uma conquista civilizatória. Mas viver mais precisa significar viver melhor, com autonomia, qualidade de vida e acesso ao cuidado quando necessário. Um país mais longevo terá de enfrentar, em escala crescente, doenças cardiovasculares, câncer, hipertensão, diabetes, obesidade, doenças renais, transtornos de saúde mental, doenças neurodegenerativas e demências. Terá mais pessoas convivendo simultaneamente com diferentes doenças crônicas e necessitando de acompanhamento contínuo, reabilitação e cuidados de longa duração.\n\nNão podemos enfrentar o Brasil de amanhã com um sistema de saúde desenhado para o Brasil de ontem. Durante décadas, organizamos grande parte da assistência para agir quando a doença já estava instalada: quando o paciente chegava ao pronto-socorro, precisava ser internado ou apresentava uma complicação. Precisamos inverter essa lógica. A saúde deve começar antes da doença. É preciso identificar riscos, prevenir, diagnosticar precocemente, acompanhar continuamente e garantir que cada cidadão percorra uma jornada integrada entre atenção primária, especialistas, diagnóstico, hospitais, reabilitação e cuidados de longa duração. Essa transformação não significa simplesmente gastar mais. Significa gastar melhor."
+        },
+        {
+          "chunk_id": "b9e5bd9bf9a4fb82",
+          "page": 90,
+          "end_page": 90,
+          "section": "**TEMA 25 · SAÚDE** > **Propostas para 2027–2030** > **Todas as ações a seguir propostas demandam articulação e coordenação entre União, Estados e Municípios.** > _Hospitais públicos inteligentes_",
+          "text": "**Ação 13 — Soberania sanitária, medicamentos de alto custo e tecnologias de fronteira**\n\nSaúde é também soberania, ciência, emprego qualificado e capacidade industrial. O Brasil precisa usar a escala do SUS e a força de suas instituições científicas para reduzir dependência externa, garantir abastecimento e participar das novas fronteiras da medicina. A política 2027–2030 deve transformar o país de grande comprador de tecnologia em desenvolvedor, produtor e parceiro estratégico.\n\n_Aliança Nacional de Ciência e Produção em Saúde_\n\n- Conectar universidades públicas, hospitais universitários, Fiocruz/Bio-Manguinhos, Instituto Butantan, laboratórios farmacêuticos oficiais, institutos de ciência e tecnologia, Embrapii, CNPEM, empresas nacionais e parceiros privados em uma rede permanente de pesquisa, desenvolvimento, ensaio clínico, produção e escalonamento industrial.\n\n- Criar chamadas e missões tecnológicas nacionais com problema definido pelo SUS: vacina, anticorpo monoclonal, biossimilar, terapia celular, terapia gênica, diagnóstico molecular, radiofármaco, dispositivo, software médico ou insumo crítico.\n\n- Financiar a travessia entre bancada e fábrica: prova de conceito, desenvolvimento pré-clínico, lotes piloto, ensaio clínico, registro, escalonamento e incorporação.\n\n- Compartilhar infraestrutura de alto custo entre instituições, inclusive biobancos, plataformas ômicas, vetores virais, produção celular, caracterização de biológicos, manufatura avançada e computação de alto desempenho.\n\n_Medicamentos de alto custo: produzir, negociar e pagar melhor_\n\n- Definir lista nacional de produtos estratégicos de alto impacto orçamentário e alto risco de desabastecimento, priorizando produção local e diversificação de fornecedores.\n\n- Ampliar parcerias para desenvolvimento produtivo, encomendas tecnológicas e acordos de transferência de tecnologia com cláusulas verificáveis de domínio produtivo, capacitação nacional, cronograma e entrega de Insumo Farmacêutico Ativo (IFA) ou etapas críticas no país.\n\n- Fortalecer biossimilares e biofármacos nacionais, incluindo anticorpos monoclonais, proteínas recombinantes e medicamentos para oncologia, doenças raras, autoimunes e transplantes."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 1
-      },
+      "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.5713
+      "best_rerank_score": 0.5714
     },
     "renan-santos": {
       "candidate_name": "Renan Santos",
@@ -199,13 +206,13 @@
           "citations": [
             {
               "chunk_id": "2a90438cf272f717",
-              "literal_excerpt": "1 Criação de um sistema digital de saúde , que combine telemedicina, diagnósticos por IA, monitoramento clínico e histórico permanente, inspirado no DoctorSV, de El Salvador"
+              "literal_excerpt": "1 Criação de um sistema digital de saúde, que combine telemedicina, diagnósticos por IA, monitoramento clínico e histórico permanente, inspirado no DoctorSV, de El Salvador"
             }
           ]
         },
         {
           "candidate": "renan-santos",
-          "text": "Renan Santos se compromete a criar o PRONTO (Prontuário Eletrônico Nacional Interoperável), que irá conectar a atenção primária, os serviços especializados, os hospitais públicos e privados, laboratórios e farmácias, servindo de repositório para todas as informações do paciente acessíveis a qualquer tempo.",
+          "text": "Renan Santos se compromete a criar o PRONTO (Prontuário Eletrônico Nacional Interoperável) que irá conectar a atenção primária, os serviços especializados, os hospitais públicos e privados, laboratórios e farmácias, servindo de repositório para todas as informações do paciente acessíveis a qualquer tempo.",
           "citations": [
             {
               "chunk_id": "68fc7e3b14939fd1",
@@ -237,125 +244,33 @@
     "pablo-marcal": {
       "candidate_name": "Pablo Marçal",
       "party": "PRTB",
-      "covered": false,
-      "status": "no_verified_statements",
-      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {
-        "topic_drift": 1
-      },
-      "attempts": 2,
-      "best_rerank_score": 0.0375,
-      "diagnostics": {
-        "pool_size": 34,
-        "retrieved": [
-          {
-            "chunk_id": "c50cb02578852124",
-            "page": 17,
-            "rerank_score": 0.0375
-          },
-          {
-            "chunk_id": "0241d0b0a9ee52ec",
-            "page": 17,
-            "rerank_score": 0.0236
-          },
-          {
-            "chunk_id": "ebda6bcc780d3625",
-            "page": 21,
-            "rerank_score": 0.0044
-          },
-          {
-            "chunk_id": "0c02994df84e7b3f",
-            "page": 25,
-            "rerank_score": 0.0043
-          },
-          {
-            "chunk_id": "10a113b8d5287544",
-            "page": 21,
-            "rerank_score": 0.0042
-          },
-          {
-            "chunk_id": "93255ecd922b9403",
-            "page": 10,
-            "rerank_score": 0.0033
-          },
-          {
-            "chunk_id": "e5244198bbd4d72f",
-            "page": 24,
-            "rerank_score": 0.0031
-          },
-          {
-            "chunk_id": "bd3f0caf1a60d8d1",
-            "page": 21,
-            "rerank_score": 0.003
-          },
-          {
-            "chunk_id": "c2eef028f4e9d92d",
-            "page": 10,
-            "rerank_score": 0.0027
-          },
-          {
-            "chunk_id": "b4fdd85af39b81cf",
-            "page": 20,
-            "rerank_score": 0.0024
-          },
-          {
-            "chunk_id": "6e18479bfcd8bf7a",
-            "page": 12,
-            "rerank_score": 0.0022
-          },
-          {
-            "chunk_id": "9ceb935a72f6652e",
-            "page": 25,
-            "rerank_score": 0.0022
-          },
-          {
-            "chunk_id": "b72f4d524dc8e631",
-            "page": 23,
-            "rerank_score": 0.0019
-          },
-          {
-            "chunk_id": "9dd204e50cd75a99",
-            "page": 17,
-            "rerank_score": 0.0013
-          },
-          {
-            "chunk_id": "eb4b9b577962431f",
-            "page": 26,
-            "rerank_score": 0.001
-          },
-          {
-            "chunk_id": "64e03d84ff3e1f4a",
-            "page": 25,
-            "rerank_score": 0.0008
-          }
-        ],
-        "attempts": [
-          {
-            "chunk_ids": [
-              "c50cb02578852124",
-              "0241d0b0a9ee52ec",
-              "ebda6bcc780d3625",
-              "0c02994df84e7b3f"
-            ],
-            "outcome": "statements",
-            "discard_reasons": {
-              "topic_drift": 1
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "pablo-marcal",
+          "text": "Pablo Marçal propõe garantir prontuário único nacional.",
+          "citations": [
+            {
+              "chunk_id": "a3c5b7d876ba3005",
+              "literal_excerpt": "Saúde: Garantir prontuário único nacional"
             }
-          },
-          {
-            "chunk_ids": [
-              "10a113b8d5287544",
-              "9ceb935a72f6652e",
-              "93255ecd922b9403",
-              "e5244198bbd4d72f"
-            ],
-            "outcome": "no_base",
-            "discard_reasons": {}
-          }
-        ]
-      }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "a3c5b7d876ba3005",
+          "page": 17,
+          "end_page": 17,
+          "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES**",
+          "text": "|**Família**|**Saúde**|**Educação**|**Educação**|\n|---|---|---|---|\n|Fortalecer a família como núcleo central da sociedade|Reduzir filas e ampliar acesso à atenção básica|Implantar educação sobre a vida, trabalho e empreendedorismo|Crédito Mirim: Criação de programa de bonificação para |\n|Lançar o Programa Nacional de|Garantir prontuário único nacional|Letrar empreendedorismo e|alunos da rede publica|\n|Fortalecimento da Família|ldii il id|educação financeira desde o|Universidade Federal Digital|\n|Lançar o Programa Nacional de Combate à Violência Domestica Ampliar a mediação familiar pré- judicial|Teemecna nacona ntegraa ao SUS Lançar o Programa Nacional de Saúde Mental Programa para prevenção de |ensino fundamental Alphabyte: Fortalecer ensino de computação e IA nas escolas Garantir a alfabetização plena até o 2o ano|(UFD) Graduação, Virtualização e Empresarização (GVE) Incentivo à troca de conhecimento e experiências|\n|Inaugurar o Programa Nacional de Paternidade Responsável|doenças, mediante o incentivo da prática de hábitos saudáveis|Bolsa de estudo para engenharia, ciências, matemática e TIC| entre empresas e academia|\n|**Primeira infância**|Pró-Saúde: Programa destinado a conferir maior eficiência à rede de saúde pública e atendimento|ForSuper: Programa de formação para superdotados |**Tríade V.E.M.**|\n||respeitoso aos usuários|Valorização dos professores:||\n|Universalização de creches para famílias vulneráveis Monitoramento nacional do desenvolvimento infantil| Polos Tecnológicos de Saúde - PTS: Promoveremos a criação de polos tecnológicos de saúde com|salario, segurança e capacitação Alfabetização Precoce: Programa que visa estimular o |Virtualização da interface cidadão-Estado Empresarização da periferia|\n| Expandir visitação domiciliar na primeira infância|infraestrutura para o atendimento aos usuários|desenvolvimento cognitivo da criança|Lançar programas comunitários de mudança de mentalidade|"
+        }
+      ],
+      "discard_reasons": {},
+      "attempts": 1,
+      "best_rerank_score": 0.0589
     },
     "leonardo-avalanche": {
       "candidate_name": "Leonardo Avalanche",
@@ -414,16 +329,6 @@
               "literal_excerpt": "Vacinação e rastreamento baseado em evidências"
             }
           ]
-        },
-        {
-          "candidate": "clariana-barao",
-          "text": "Clariana Barão se compromete a explicitar impactos esperados sobre mulheres, crianças e famílias em cada política de saúde.",
-          "citations": [
-            {
-              "chunk_id": "c91fa8ca038728aa",
-              "literal_excerpt": "Critério transversal: cada política deverá explicitar impactos esperados sobre mulheres, crianças e famílias"
-            }
-          ]
         }
       ],
       "sources": [
@@ -433,18 +338,12 @@
           "end_page": 11,
           "section": "**PLANO DE GOVERNO** > **5. Saúde - cuidar antes da doença** > **5.2 Prevenção e diagnóstico precoce**",
           "text": "**5.2 Prevenção e diagnóstico precoce**\n- Vacinação e rastreamento baseado em evidências\n\n- Saúde da mulher e da criança\n\n- Promoção de alimentação, sono e hábitos saudáveis\n\nIndicadores sugeridos: cobertura vacinal; rastreamento adequado; mortalidade materna/infantil; fatores de risco populacionais."
-        },
-        {
-          "chunk_id": "c91fa8ca038728aa",
-          "page": 15,
-          "end_page": 15,
-          "section": "**PLANO DE GOVERNO** > **Matriz de implementação**",
-          "text": "**Matriz de implementação**\nCritério transversal: cada política deverá explicitar impactos esperados sobre mulheres, crianças e famílias, custo fiscal, responsabilidade institucional, riscos, salvaguardas de direitos e método de avaliação.\n\nObservação sobre saúde e inovação: o documento não presume a incorporação de uma substância específica ao SUS. Peptídeos e demais terapias inovadoras devem seguir avaliação regulatória e técnico-científica antes de qualquer oferta pública."
         }
       ],
       "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.032
+      "best_rerank_score": 0.032,
+      "off_theme_dropped": 1
     },
     "edmilson-costa": {
       "candidate_name": "Edmilson Costa",
@@ -462,16 +361,6 @@
               "literal_excerpt": "tornará público todo o sistema de saúde, integrado com assistência (hospitais, serviços ambulatoriais, de apoio diagnóstico e terapêutico), pesquisa, produção de medicamentos, vacinas e equipamentos, com fortalecimento da atenção básica em todos os bairros"
             }
           ]
-        },
-        {
-          "candidate": "edmilson-costa",
-          "text": "Edmilson Costa propõe a criação de Conselhos Populares de Saúde, eleitos pelos trabalhadores, para o controle do sistema de saúde em todos os níveis.",
-          "citations": [
-            {
-              "chunk_id": "53773c37601bbcda",
-              "literal_excerpt": "Serão reforçados os programas de distribuição de medicamentos pelo SUS, com a ampliação da diversificação dos medicamentos oferecidos. Será criado um programa de contratação de médicos e pessoal de saúde para as regiões menos assistidas do país e para as regiões periféricas aos grandes centros urbanos"
-            }
-          ]
         }
       ],
       "sources": [
@@ -483,7 +372,9 @@
           "text": "**4. NOS SERVIÇOS PÚBLICOS E NO MEIO AMBIENTE:**\nA quarta das grandes transformações do governo do poder popular universaliza os direitos essenciais e busca garantir serviços públicos de qualidade para o povo trabalhador. **_Na saúde_** o governo do poder popular tornará público todo o sistema de saúde, integrado com assistência (hospitais, serviços ambulatoriais, de apoio diagnóstico e terapêutico), pesquisa, produção de medicamentos, vacinas e equipamentos, com fortalecimento da atenção básica em todos os bairros, visando garantir atendimento à saúde a todas as pessoas o mais próximo possível de seus locais de moradia ou trabalho.\n\nUsaremos o BNDES e demais ferramentas públicas de financiamento para ampliação dos investimentos no Complexo Econômico-Industrial da Saúde (CEIS), vetor importante para a criação de empregos qualificados, para a produção de medicamentos, insumos, material médico-hospitalar e equipamentos, contribuindo para o desenvolvimento de ciência e tecnologia públicas e soberanas. Um SUS forte, público, gratuito e de qualidade só será possível com um CEIS planejado, forte e soberano. A integração do SUS se dará a partir da atenção primária à saúde, evoluindo até os níveis de maior complexidade, processo que deverá ser conjugado com ações de promoção, prevenção, cura e reabilitação dos pacientes. Criaremos os Conselhos Populares de Saúde, eleitos pelos trabalhadores, para o controle do sistema de saúde em todos os níveis. Serão reforçados os programas de distribuição de medicamentos pelo SUS, com a ampliação da diversificação dos medicamentos oferecidos. Será criado um programa\n\nde contratação de médicos e pessoal de saúde para as regiões menos assistidas do país e para as regiões periféricas aos grandes centros urbanos."
         }
       ],
-      "discard_reasons": {},
+      "discard_reasons": {
+        "unsupported_statement": 1
+      },
       "attempts": 1,
       "best_rerank_score": 0.6297
     },
@@ -588,7 +479,7 @@
       "statements": [
         {
           "candidate": "samara-martins",
-          "text": "Samara Martins propõe garantir a saúde pública e gratuita para todos, fim da exploração dos planos de saúde privados.",
+          "text": "Samara Martins propõe garantia de saúde pública e gratuita para todos; fim da exploração dos planos de saúde privados.",
           "citations": [
             {
               "chunk_id": "2ad15499a7578090",
@@ -626,6 +517,16 @@
               "literal_excerpt": "Expandir a cobertura de equipes de saúde da família com meta por município e cofinanciamento federal estável, previsível e fora da barganha política"
             }
           ]
+        },
+        {
+          "candidate": "wilson-grassi",
+          "text": "Veterinário Wilson Grassi se compromete a implementar um programa nacional permanente de vigilância de zoonoses, com financiamento federal pactuado e meta de cobertura por município.",
+          "citations": [
+            {
+              "chunk_id": "35adad0e5bcb1e5e",
+              "literal_excerpt": "Programa nacional permanente de vigilância de zoonoses, com financiamento federal pactuado e meta de cobertura por município, começando pelas áreas de maior incidência histórica"
+            }
+          ]
         }
       ],
       "sources": [
@@ -635,11 +536,16 @@
           "end_page": 34,
           "section": "**Eixo 7 — Saúde: atenção primária e o fim da fila**",
           "text": "**Eixo 7 — Saúde: atenção primária e o fim da fila**\nO SUS não precisa ser reinventado. Precisa funcionar na ponta, onde é barato, em vez de funcionar só no hospital, onde é caro e quase sempre tarde.\n\n**7.1 Atenção primária como prioridade orçamentária declarada**\n\n- Expandir a cobertura de equipes de saúde da família com meta por município e cofinanciamento federal estável, previsível e fora da barganha política.\n\n- Levar profissional para região de difícil fixação com carreira, e não com contrato precário renovado a cada crise.\n\n- Integrar o prontuário eletrônico entre os níveis de atenção, de modo que o dado acompanhe o paciente e não o estabelecimento."
+        },
+        {
+          "chunk_id": "35adad0e5bcb1e5e",
+          "page": 26,
+          "end_page": 26,
+          "section": "**Eixo 4 — Saúde Única**",
+          "text": "**Eixo 4 — Saúde Única**\nSaúde humana, saúde animal e saúde ambiental são o mesmo problema visto de ângulos diferentes. A ideia não nasceu em campanha: é a base do trabalho da Organização Mundial da Saúde Animal e da Organização Mundial da Saúde há anos, e organiza a política sanitária de vários países.\n\nA vantagem de um veterinário na Presidência, neste tema específico, é técnica e não simbólica. A maior parte das emergências sanitárias que atingiram pessoas começou em animal.\n\n**4.1 Zoonoses: atacar onde a doença nasce**\n\nRaiva, leishmaniose visceral, leptospirose, febre maculosa, febre amarela silvestre. Todas circulam entre animal e pessoa. Todas são evitáveis. E todas custam ao SUS muito mais no leito hospitalar do que custariam no território.\n\nO caso mais caro dessa lista não está nela. A pandemia de covid-19 parou o país, matou centenas de milhares de brasileiros e custou ao Estado uma cifra que nenhuma política de vigilância chegaria perto de gastar em um século.\n\nSobre a origem, é preciso precisão em vez de slogan. O grupo consultivo da Organização Mundial da Saúde para as origens de novos patógenos concluiu que não há determinação definitiva, mas que a origem zoonótica, com transmissão de animal para humano, permanece a hipótese mais bem sustentada pela evidência disponível. Agências de inteligência norte-americanas divergem e parte delas favorece a hipótese de acidente laboratorial, sem apresentar evidência científica publicada que a sustente. Não há prova conclusiva de nenhum dos dois lados.\n\nDo ponto de vista de política pública, a divergência muda menos do que parece. As três emergências sanitárias globais mais recentes antes da covid — H1N1, ebola e zika — têm origem animal estabelecida, e a próxima virá do mesmo lugar, com ou sem o desfecho do debate sobre Wuhan. País que não vigia a interface entre animal e gente descobre a epidemia no pronto-socorro.\n\n- Programa nacional permanente de vigilância de zoonoses, com financiamento federal pactuado e meta de cobertura por município, começando pelas áreas de maior incidência histórica."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 1
-      },
+      "discard_reasons": {},
       "attempts": 1,
       "best_rerank_score": 0.1266
     },
@@ -662,7 +568,7 @@
         },
         {
           "candidate": "augusto-cury",
-          "text": "Escritor Augusto Cury se compromete a modernizar o Sistema Único de Saúde por meio da digitalização dos prontuários e da integração dos sistemas.",
+          "text": "Escritor Augusto Cury se compromete a modernizar o Sistema Único de Saúde por meio da digitalização dos prontuários e integração dos sistemas.",
           "citations": [
             {
               "chunk_id": "686c3bd328fbf46a",
@@ -676,7 +582,7 @@
           "citations": [
             {
               "chunk_id": "221c89cdf9ab6dce",
-              "literal_excerpt": "A inteligência artificial, a telemedicina e as plataformas digitais inauguram uma oportunidade histórica para transformar esse cenário. Nosso objetivo é fazer do Brasil a maior plataforma pública de medicina digital do mundo, democratizando o acesso à saúde, reduzindo desigualdades e aproximando médicos e pacientes por meio da tecnologia, sem perder aquilo que nenhuma máquina poderá substituir: o cuidado humano"
+              "literal_excerpt": "Nosso objetivo é fazer do Brasil a maior plataforma pública de medicina digital do mundo, democratizando o acesso à saúde, reduzindo desigualdades e aproximando médicos e pacientes por meio da tecnologia, sem perder aquilo que nenhuma máquina poderá substituir: o cuidado humano"
             }
           ]
         }
@@ -706,7 +612,7 @@
       ],
       "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.1956
+      "best_rerank_score": 0.1959
     }
   }
 }
