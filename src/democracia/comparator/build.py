@@ -143,14 +143,21 @@ def guardrail_code_version() -> str:
 
 
 def retrieval_files_fingerprint() -> str:
-    """Hash of the BM25 pickles and the dense vector store, which chunk IDs alone do not cover."""
-    files = sorted(settings.index_dir.glob("bm25_*.pkl"))
-    vector_store = settings.index_dir / "chroma" / "chroma.sqlite3"
-    if vector_store.exists():
-        files.append(vector_store)
+    """Hash of the files written by indexing, which chunk IDs alone do not cover.
+
+    Chroma's `chroma.sqlite3` is left out: the client rewrites it whenever the store is opened,
+    so its bytes change after every build. Its contents come from `chunks.jsonl`, and the dense
+    vectors live in the HNSW segment files, which only indexing writes.
+    """
+    index_dir = settings.index_dir
+    files = sorted(index_dir.glob("bm25_*.pkl"))
+    files += sorted(p for p in (index_dir / "chroma").glob("*/*") if p.is_file())
+    chunks_file = index_dir / "chunks.jsonl"
+    if chunks_file.exists():
+        files.append(chunks_file)
     digest = hashlib.sha1()
     for path in files:
-        digest.update(path.name.encode("utf-8"))
+        digest.update(path.relative_to(index_dir).as_posix().encode("utf-8"))
         with path.open("rb") as f:
             while block := f.read(1 << 20):
                 digest.update(block)
