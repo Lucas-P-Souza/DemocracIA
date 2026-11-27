@@ -10,7 +10,7 @@ import numpy as np
 import pytest
 
 from democracia.comparator import build_comparisons, load_comparison
-from democracia.comparator.build import StaleComparisonError
+from democracia.comparator.build import StaleComparisonError, retrieval_files_fingerprint
 from democracia.comparator.extraction import drop_off_theme, theme_terms
 from democracia.generation.llm_client import FakeLLMClient
 from democracia.schemas import Chunk, Citation, GeneratedAnswer, RetrievedChunk, Statement
@@ -375,6 +375,24 @@ def test_build_skips_current_files_and_rebuilds_stale_ones(comparator_env: _Sear
     reindexed = FakeLLMClient(responses=[_lula_answer()])
     _build(reindexed)
     assert len(reindexed.calls) == 2
+
+
+def test_retrieval_fingerprint_ignores_the_vector_store_database(tmp_path: Path) -> None:
+    segment = tmp_path / "chroma" / "segment"
+    segment.mkdir(parents=True)
+    (segment / "data_level0.bin").write_bytes(b"vectors")
+    (tmp_path / "bm25_lula.pkl").write_bytes(b"bm25")
+    (tmp_path / "chunks.jsonl").write_text('{"chunk_id": "a"}\n', encoding="utf-8")
+    database = tmp_path / "chroma" / "chroma.sqlite3"
+    database.write_bytes(b"opened once")
+
+    with patch.object(type(settings), "index_dir", property(lambda self: tmp_path)):
+        before = retrieval_files_fingerprint()
+        database.write_bytes(b"opened twice")
+        assert retrieval_files_fingerprint() == before
+
+        (segment / "data_level0.bin").write_bytes(b"reindexed vectors")
+        assert retrieval_files_fingerprint() != before
 
 
 @pytest.mark.parametrize(
