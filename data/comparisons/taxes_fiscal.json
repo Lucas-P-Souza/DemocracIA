@@ -2,12 +2,12 @@
   "theme": "taxes_fiscal",
   "theme_name": "Tributos e Política Fiscal",
   "description": "Reforma tributária, equilíbrio das contas públicas, dívida pública, responsabilidade fiscal, impostos e privatizações.",
-  "generated_at": "2026-11-27T00:54:03",
+  "generated_at": "2026-11-27T02:25:53",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "2.1.0",
   "gate_threshold": null,
   "index_fingerprint": "4b4303b9e350",
-  "build_key": "802ee2e2cfaf",
+  "build_key": "2c2821934f58",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -25,7 +25,7 @@
       "off_theme_dropped": 1,
       "uncovered_reason": "off_theme_excerpt",
       "diagnostics": {
-        "pool_size": 36,
+        "pool_size": 37,
         "retrieved": [
           {
             "chunk_id": "00d954a770056503",

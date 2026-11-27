@@ -2,12 +2,12 @@
   "theme": "agriculture_agrarian",
   "theme_name": "Agricultura e Questão Agrária",
   "description": "Agronegócio, agricultura familiar, crédito rural, segurança alimentar, assistência técnica e regularização fundiária rural.",
-  "generated_at": "2026-11-27T01:17:59",
+  "generated_at": "2026-11-27T02:49:42",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "2.1.0",
   "gate_threshold": null,
   "index_fingerprint": "4b4303b9e350",
-  "build_key": "b7e3ac8f3a5c",
+  "build_key": "0548f5219182",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -667,7 +667,7 @@
       ],
       "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.3147
+      "best_rerank_score": 0.3154
     },
     "rui-costa-pimenta": {
       "candidate_name": "Rui Costa Pimenta",

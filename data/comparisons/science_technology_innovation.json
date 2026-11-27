@@ -2,12 +2,12 @@
   "theme": "science_technology_innovation",
   "theme_name": "Ciência, Tecnologia e Inovação",
   "description": "Pesquisa científica, transformação digital, inteligência artificial, inclusão digital, conectividade e apoio a startups.",
-  "generated_at": "2026-11-27T01:07:15",
+  "generated_at": "2026-11-27T02:38:59",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "2.1.0",
   "gate_threshold": null,
   "index_fingerprint": "4b4303b9e350",
-  "build_key": "3b6f2cf9c30d",
+  "build_key": "62fd4e831ba9",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -230,7 +230,7 @@
       "attempts": 2,
       "best_rerank_score": 0.4144,
       "diagnostics": {
-        "pool_size": 25,
+        "pool_size": 26,
         "retrieved": [
           {
             "chunk_id": "171294ebc912e065",
@@ -305,7 +305,7 @@
           {
             "chunk_id": "b4d47fd490a12408",
             "page": 18,
-            "rerank_score": 0.0024
+            "rerank_score": 0.0025
           },
           {
             "chunk_id": "b4fdd85af39b81cf",

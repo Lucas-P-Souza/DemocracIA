@@ -2,12 +2,12 @@
   "theme": "foreign_policy_defense",
   "theme_name": "Política Externa e Defesa",
   "description": "Relações internacionais, diplomacia, comércio exterior, soberania nacional e modernização das Forças Armadas.",
-  "generated_at": "2026-11-27T01:12:18",
+  "generated_at": "2026-11-27T02:44:01",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "2.1.0",
   "gate_threshold": null,
   "index_fingerprint": "4b4303b9e350",
-  "build_key": "402d5464d598",
+  "build_key": "2cf83389e0a9",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -59,7 +59,7 @@
       "off_theme_dropped": 1,
       "uncovered_reason": "off_theme_excerpt",
       "diagnostics": {
-        "pool_size": 34,
+        "pool_size": 35,
         "retrieved": [
           {
             "chunk_id": "ecc19010db7644d0",
@@ -117,6 +117,11 @@
             "rerank_score": 0.0009
           },
           {
+            "chunk_id": "88abd676df4bfd4d",
+            "page": 75,
+            "rerank_score": 0.0006
+          },
+          {
             "chunk_id": "4d31125d9285d432",
             "page": 35,
             "rerank_score": 0.0006
@@ -134,11 +139,6 @@
           {
             "chunk_id": "3ca9b025a45aaea8",
             "page": 15,
-            "rerank_score": 0.0003
-          },
-          {
-            "chunk_id": "cf6222e364238261",
-            "page": 59,
             "rerank_score": 0.0003
           }
         ],
@@ -409,7 +409,7 @@
       "attempts": 2,
       "best_rerank_score": 0.4086,
       "diagnostics": {
-        "pool_size": 39,
+        "pool_size": 38,
         "retrieved": [
           {
             "chunk_id": "9b08dd38152ed2c4",
@@ -862,7 +862,7 @@
       ],
       "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.8179
+      "best_rerank_score": 0.8177
     }
   }
 }

@@ -2,12 +2,12 @@
   "theme": "social_assistance_poverty",
   "theme_name": "Assistência Social e Combate à Pobreza",
   "description": "Programas de transferência de renda, combate à fome, erradicação da pobreza e proteção a famílias em vulnerabilidade social.",
-  "generated_at": "2026-11-27T01:04:32",
+  "generated_at": "2026-11-27T02:36:20",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "2.1.0",
   "gate_threshold": null,
   "index_fingerprint": "4b4303b9e350",
-  "build_key": "a997de43744b",
+  "build_key": "47fced41f3be",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -954,7 +954,7 @@
       "attempts": 2,
       "best_rerank_score": 0.0327,
       "diagnostics": {
-        "pool_size": 40,
+        "pool_size": 39,
         "retrieved": [
           {
             "chunk_id": "befbcc4ccb9f623f",
@@ -964,7 +964,7 @@
           {
             "chunk_id": "2f36abdf14084215",
             "page": 33,
-            "rerank_score": 0.0169
+            "rerank_score": 0.0168
           },
           {
             "chunk_id": "fb8d0fd6cb91c0ed",
@@ -1007,11 +1007,6 @@
             "rerank_score": 0.0044
           },
           {
-            "chunk_id": "775faf81150cf282",
-            "page": 16,
-            "rerank_score": 0.0034
-          },
-          {
             "chunk_id": "5f98d789531edba1",
             "page": 20,
             "rerank_score": 0.0032
@@ -1035,6 +1030,11 @@
             "chunk_id": "af92e071c091e5f4",
             "page": 33,
             "rerank_score": 0.0014
+          },
+          {
+            "chunk_id": "c2ef8a8084e258a9",
+            "page": 37,
+            "rerank_score": 0.0014
           }
         ],
         "attempts": [
@@ -1052,8 +1052,8 @@
             "chunk_ids": [
               "f1389321dcbd59bc",
               "c70608c1926ebd71",
-              "775faf81150cf282",
-              "139866c937331334"
+              "139866c937331334",
+              "b09ad696d69f9079"
             ],
             "outcome": "no_base",
             "discard_reasons": {}

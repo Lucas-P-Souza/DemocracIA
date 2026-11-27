@@ -2,12 +2,12 @@
   "theme": "public_security",
   "theme_name": "Segurança Pública",
   "description": "Forças policiais, prevenção e combate ao crime organizado, sistema prisional, controle de fronteiras e redução da violência.",
-  "generated_at": "2026-11-27T00:48:04",
+  "generated_at": "2026-11-27T02:19:55",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "2.1.0",
   "gate_threshold": null,
   "index_fingerprint": "4b4303b9e350",
-  "build_key": "5e645ae31781",
+  "build_key": "738425ea1b39",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -219,7 +219,7 @@
       "off_theme_dropped": 1,
       "uncovered_reason": "off_theme_excerpt",
       "diagnostics": {
-        "pool_size": 31,
+        "pool_size": 30,
         "retrieved": [
           {
             "chunk_id": "95e898e9b5f4621a",

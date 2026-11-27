@@ -2,12 +2,12 @@
   "theme": "economy_employment",
   "theme_name": "Economia e Emprego",
   "description": "Geração de empregos, crescimento econômico, controle da inflação, indústria, comércio, empreendedorismo e crédito.",
-  "generated_at": "2026-11-27T00:51:22",
+  "generated_at": "2026-11-27T02:23:12",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "2.1.0",
   "gate_threshold": null,
   "index_fingerprint": "4b4303b9e350",
-  "build_key": "d6621bfcc2cf",
+  "build_key": "e1e36f47eb93",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",

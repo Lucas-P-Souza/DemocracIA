@@ -2,12 +2,12 @@
   "theme": "environment_climate",
   "theme_name": "Meio Ambiente e Clima",
   "description": "Mudanças climáticas, combate ao desmatamento, preservação da Amazônia, transição energética e desenvolvimento sustentável.",
-  "generated_at": "2026-11-27T00:57:23",
+  "generated_at": "2026-11-27T02:29:12",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "2.1.0",
   "gate_threshold": null,
   "index_fingerprint": "4b4303b9e350",
-  "build_key": "46fdfd46c780",
+  "build_key": "71c7559063aa",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -202,7 +202,7 @@
       "attempts": 2,
       "best_rerank_score": 0.0234,
       "diagnostics": {
-        "pool_size": 40,
+        "pool_size": 41,
         "retrieved": [
           {
             "chunk_id": "da89ab24c2d009ea",
@@ -218,11 +218,6 @@
             "chunk_id": "1b7039cfbd14eb48",
             "page": 23,
             "rerank_score": 0.0207
-          },
-          {
-            "chunk_id": "907431e9dc210fee",
-            "page": 49,
-            "rerank_score": 0.0174
           },
           {
             "chunk_id": "c10d105021bb9616",
@@ -283,6 +278,11 @@
             "chunk_id": "7d43e1ccd27ee0c7",
             "page": 46,
             "rerank_score": 0.0011
+          },
+          {
+            "chunk_id": "38f218a53680514b",
+            "page": 23,
+            "rerank_score": 0.0008
           }
         ],
         "attempts": [
@@ -291,7 +291,7 @@
               "da89ab24c2d009ea",
               "768aac5d28db3ad2",
               "1b7039cfbd14eb48",
-              "907431e9dc210fee"
+              "c10d105021bb9616"
             ],
             "outcome": "no_base",
             "discard_reasons": {}

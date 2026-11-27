@@ -2,12 +2,12 @@
   "theme": "infrastructure_transport",
   "theme_name": "Infraestrutura e Transporte",
   "description": "Rodovias, ferrovias, portos, aeroportos, mobilidade urbana, logística e obras de infraestrutura energética e de comunicações.",
-  "generated_at": "2026-11-27T01:00:21",
+  "generated_at": "2026-11-27T02:32:09",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "2.1.0",
   "gate_threshold": null,
   "index_fingerprint": "4b4303b9e350",
-  "build_key": "3d8bd10129b4",
+  "build_key": "d65d5ca7f31c",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",

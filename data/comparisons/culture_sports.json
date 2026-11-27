@@ -2,12 +2,12 @@
   "theme": "culture_sports",
   "theme_name": "Cultura e Esporte",
   "description": "Fomento à produção cultural, patrimônio histórico, economia criativa, incentivo ao esporte de base e de alto rendimento e lazer.",
-  "generated_at": "2026-11-27T01:09:36",
+  "generated_at": "2026-11-27T02:41:20",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "2.1.0",
   "gate_threshold": null,
   "index_fingerprint": "4b4303b9e350",
-  "build_key": "b120774c8e32",
+  "build_key": "75fbd7d47a79",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -187,7 +187,7 @@
       "off_theme_dropped": 2,
       "uncovered_reason": "off_theme_excerpt",
       "diagnostics": {
-        "pool_size": 42,
+        "pool_size": 40,
         "retrieved": [
           {
             "chunk_id": "dcff65e1d3622465",
@@ -260,14 +260,14 @@
             "rerank_score": 0.0008
           },
           {
-            "chunk_id": "24a8cef1fa5f55e1",
-            "page": 30,
-            "rerank_score": 0.0006
-          },
-          {
             "chunk_id": "be09623006e965a0",
             "page": 28,
             "rerank_score": 0.0006
+          },
+          {
+            "chunk_id": "ba444d0ee8ad849b",
+            "page": 9,
+            "rerank_score": 0.0005
           }
         ],
         "attempts": [

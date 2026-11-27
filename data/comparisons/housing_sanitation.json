@@ -2,12 +2,12 @@
   "theme": "housing_sanitation",
   "theme_name": "Habitação e Saneamento",
   "description": "Moradia popular, regularização fundiária urbana, planejamento urbano, abastecimento de água, coleta e tratamento de esgoto.",
-  "generated_at": "2026-11-27T01:02:43",
+  "generated_at": "2026-11-27T02:34:30",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "2.1.0",
   "gate_threshold": null,
   "index_fingerprint": "4b4303b9e350",
-  "build_key": "d083518c4d04",
+  "build_key": "894263108928",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -338,7 +338,7 @@
       "attempts": 2,
       "best_rerank_score": 0.2596,
       "diagnostics": {
-        "pool_size": 33,
+        "pool_size": 34,
         "retrieved": [
           {
             "chunk_id": "907431e9dc210fee",
@@ -870,7 +870,7 @@
         "unverified_citation": 1
       },
       "attempts": 1,
-      "best_rerank_score": 0.4641
+      "best_rerank_score": 0.4642
     },
     "wilson-grassi": {
       "candidate_name": "Veterinário Wilson Grassi",

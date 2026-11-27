@@ -2,12 +2,12 @@
   "theme": "political_institutional_reform",
   "theme_name": "Reforma Política e Institucional",
   "description": "Reforma administrativa, combate à corrupção, transparência governamental, digitalização de serviços públicos e gestão de estado.",
-  "generated_at": "2026-11-27T01:20:03",
+  "generated_at": "2026-11-27T02:51:46",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "2.1.0",
   "gate_threshold": null,
   "index_fingerprint": "4b4303b9e350",
-  "build_key": "80fead84463b",
+  "build_key": "922a8c277318",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -216,7 +216,7 @@
       "attempts": 2,
       "best_rerank_score": 0.0171,
       "diagnostics": {
-        "pool_size": 37,
+        "pool_size": 36,
         "retrieved": [
           {
             "chunk_id": "fa711c76964da21f",
@@ -236,7 +236,7 @@
           {
             "chunk_id": "61527b5718fc0b5b",
             "page": 48,
-            "rerank_score": 0.0087
+            "rerank_score": 0.0086
           },
           {
             "chunk_id": "6e99ad69bc48ec89",

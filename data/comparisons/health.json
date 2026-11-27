@@ -2,12 +2,12 @@
   "theme": "health",
   "theme_name": "Saúde",
   "description": "Políticas públicas de saúde, Sistema Único de Saúde (SUS), hospitais, atenção primária, vacinação e profissionais de saúde.",
-  "generated_at": "2026-11-27T00:41:18",
+  "generated_at": "2026-11-27T02:13:10",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "2.1.0",
   "gate_threshold": null,
   "index_fingerprint": "4b4303b9e350",
-  "build_key": "1f2f2a01d143",
+  "build_key": "0ff9c3153592",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
