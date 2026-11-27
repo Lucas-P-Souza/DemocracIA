@@ -20,7 +20,7 @@ they were filed with the TSE, and the interfaces show their status next to every
 
 ## 2. Ingestion
 
-`democracia ingest` (pipeline version `1.2.0`) runs three stages per plan and skips a plan when
+`democracia ingest` (pipeline version `1.3.0`) runs three stages per plan and skips a plan when
 neither its PDF hash nor the pipeline version changed.
 
 **Extraction** (`ingestion/extract.py`). `pymupdf4llm` converts each page to Markdown, keeping
@@ -59,7 +59,7 @@ table-of-contents sections are detected and do not leak into the section path.
 - Chunk IDs are derived from candidate, page, section and text, so re-indexing an unchanged
   plan keeps its IDs.
 
-The current index holds 1,686 chunks for the 14 plans.
+The current index holds 1,616 chunks for the 14 plans.
 
 ## 4. Retrieval
 
@@ -242,7 +242,7 @@ indexed chunks, with no LLM involved:
   deepest section heading.
 - Each candidate gets up to 12 questions (`DEFAULT_MAX_PER_CANDIDATE` in
   `game/build_questions.py`), fewer when its plan yields fewer eligible excerpts, chosen across
-  themes. The committed bank (`data/game/questions.json`, 151 questions) holds between 4 and 12
+  themes. The committed bank (`data/game/questions.json`, 150 questions) holds between 4 and 12
   questions per candidate, so pool sizes differ. A round picks a candidate uniformly, then one of
   its remaining questions, so a plan with a small pool is not less likely to be the answer. A game
   draws 10 distinct questions in total; a candidate can appear more than once across rounds, and
@@ -272,15 +272,18 @@ matching, not by reading every plan in full.
 `eval/run_retrieval_eval.py` runs four configurations (dense, BM25, hybrid RRF, hybrid RRF with
 reranking), restricted to the question's candidate.
 
-- **Hit:** a retrieved chunk is a hit for an answerable question if its page range overlaps the
-  expected pages or its normalized text contains the key excerpt.
+- **Hit:** a retrieved chunk is a hit for an answerable question if it belongs to the question's
+  candidate and its normalized text contains the key excerpt. Page-overlap hits are reported
+  apart as Page Recall@5.
 - **Recall@k (k = 3, 5, 10):** fraction of answerable questions with at least one hit among the
   top k chunks.
 - **MRR:** mean of 1 / rank of the first hit, 0 when no hit is retrieved in the top 10.
+- **nDCG@10:** binary-relevance nDCG over the top 10 chunks.
 
 The report also contains a per-candidate breakdown and the gate calibration of section 5: the
-calibrated threshold, the configured threshold with its pass and block rates, and a threshold
-sweep. The `--chunk-sizes` option rebuilds isolated indexes to compare chunk sizes.
+calibrated threshold, the configured threshold with its pass and block rates, a two-fold
+held-out check and a threshold sweep. The `--chunk-sizes` option rebuilds isolated indexes to
+compare chunk sizes.
 
 ### 11.3 Generation metrics
 
@@ -309,7 +312,8 @@ file to `eval/reports/`, stamped with date, commit and configuration.
 - The golden set is small: four answerable questions and two traps per candidate. Differences of
   one or two questions move per-candidate rates by 25 to 50 points.
 - The gate threshold is calibrated on the same questions used to report gate performance, so the
-  reported pass and block rates are optimistic; there is no held-out split.
+  reported pass and block rates are optimistic; the two-fold held-out check uses halves of 28
+  answerable questions and 14 traps.
 - Questions were written and checked by one author with automated validation; there is no
   inter-annotator agreement.
 - The valid citation rate measures literal grounding of excerpts, not the faithfulness of the

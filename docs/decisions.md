@@ -32,7 +32,7 @@ described in more detail in [`methodology.md`](methodology.md).
   Chunks under 35 tokens are merged into a same-section neighbor. Only the embedded text gets the
   `[ballot name | section path]` prefix; the stored text is plan text, because it is what BM25,
   the reranker, the prompt and citation verification work on.
-- **Consequences:** 1,686 chunks for the 14 plans, each within one section. Chunk size is a
+- **Consequences:** 1,616 chunks for the 14 plans, each within one section. Chunk size is a
   setting, and `eval/run_retrieval_eval.py --chunk-sizes` rebuilds isolated indexes to compare
   alternatives.
 
