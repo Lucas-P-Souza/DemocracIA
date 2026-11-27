@@ -266,7 +266,8 @@ Known limitations of the evaluation:
 
 - The golden set is small (four answerable questions and two traps per candidate), so
   per-candidate rates move in steps of 25 to 50 points.
-- The gate threshold is calibrated on the same questions used to report gate performance.
+- The gate threshold is calibrated on the same questions used to report gate performance; a
+  two-fold held-out check is reported alongside.
 - Trap absence and comparative expectations come from keyword matching, not from a full manual
   reading of every plan.
 - The valid citation rate measures whether excerpts exist in the plan, not whether statements

@@ -156,10 +156,10 @@ described in more detail in [`methodology.md`](methodology.md).
 - **Context:** The project runs on a single workstation, and answers are regenerated often during
   evaluation. Hosted APIs add cost, rate limits and a dependency on network access.
 - **Decision:** Call models through the `LLMClient` protocol. The default provider is Ollama with
-  `qwen2.5:7b-instruct` for the chat and the offline comparator. The 3B model is faster but missed the
-  generation targets on golden set v2 (valid citation rate and false abstention), so it is not the
-  default; both are evaluated in `eval/reports`. Output uses JSON schema
-  output, temperature 0, a fixed seed and an 8,192-token context. A Gemini client with an
+  `qwen2.5:7b-instruct` for the chat and the offline comparator. The 3B model is faster but misses
+  two of the three generation targets on golden set v2 (valid citation rate and false abstention),
+  so it is not the default; the 7B misses only false abstention (17.9% against at most 15%). Both
+  are evaluated in `eval/reports`. Output uses JSON schema output, temperature 0, a fixed seed and an 8,192-token context. A Gemini client with an
   on-disk response cache can be selected globally or per component through settings. Each chat
   request has a 150-second budget; candidates not reached in time are reported as skipped.
 - **Consequences:** Everything runs locally, with deterministic decoding. Small local models
