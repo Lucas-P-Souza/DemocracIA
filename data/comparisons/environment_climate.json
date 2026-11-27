@@ -2,12 +2,12 @@
   "theme": "environment_climate",
   "theme_name": "Meio Ambiente e Clima",
   "description": "Mudanças climáticas, combate ao desmatamento, preservação da Amazônia, transição energética e desenvolvimento sustentável.",
-  "generated_at": "2026-11-19T00:11:08",
+  "generated_at": "2026-11-27T00:57:23",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "2.1.0",
   "gate_threshold": null,
-  "index_fingerprint": "ea37da457b96",
-  "build_key": "fcb3dd6099e0",
+  "index_fingerprint": "4b4303b9e350",
+  "build_key": "46fdfd46c780",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -73,7 +73,7 @@
           "citations": [
             {
               "chunk_id": "86e7eaaea6750f82",
-              "literal_excerpt": "Vamos criar mecanismos de incentivo econômico à preservação , ampliando o pagamento por serviços ambientais"
+              "literal_excerpt": "Vamos criar mecanismos de incentivo econômico à preservação, ampliando o pagamento por serviços ambientais"
             }
           ]
         },
@@ -106,7 +106,7 @@
       ],
       "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.7157
+      "best_rerank_score": 0.7153
     },
     "zema": {
       "candidate_name": "Romeu Zema",
@@ -202,7 +202,7 @@
       "attempts": 2,
       "best_rerank_score": 0.0234,
       "diagnostics": {
-        "pool_size": 41,
+        "pool_size": 40,
         "retrieved": [
           {
             "chunk_id": "da89ab24c2d009ea",
@@ -218,6 +218,11 @@
             "chunk_id": "1b7039cfbd14eb48",
             "page": 23,
             "rerank_score": 0.0207
+          },
+          {
+            "chunk_id": "907431e9dc210fee",
+            "page": 49,
+            "rerank_score": 0.0174
           },
           {
             "chunk_id": "c10d105021bb9616",
@@ -270,11 +275,6 @@
             "rerank_score": 0.0015
           },
           {
-            "chunk_id": "b0e7dfdce9c5d6e6",
-            "page": 10,
-            "rerank_score": 0.0014
-          },
-          {
             "chunk_id": "8460c1de5a041051",
             "page": 38,
             "rerank_score": 0.0014
@@ -291,7 +291,7 @@
               "da89ab24c2d009ea",
               "768aac5d28db3ad2",
               "1b7039cfbd14eb48",
-              "c10d105021bb9616"
+              "907431e9dc210fee"
             ],
             "outcome": "no_base",
             "discard_reasons": {}
@@ -369,7 +369,7 @@
       "statements": [
         {
           "candidate": "leonardo-avalanche",
-          "text": "Leonardo Avalanche se compromete a instalar rede de drones de vigilância cobrindo a Amazônia inteira, monitorando em tempo real desmatamento ilegal, garimpo clandestino, contaminação de rio e qualquer exploração estrangeira irregular.",
+          "text": "Leonardo Avalanche propõe instalar rede de drones de vigilância cobrindo a Amazônia inteira, monitorando em tempo real desmatamento ilegal, garimpo clandestino, contaminação de rio e qualquer exploração estrangeira irregular.",
           "citations": [
             {
               "chunk_id": "9e7367e9f58f95c7",
@@ -401,15 +401,10 @@
       "sources": [],
       "discard_reasons": {},
       "attempts": 2,
-      "best_rerank_score": 0.0043,
+      "best_rerank_score": 0.0039,
       "diagnostics": {
-        "pool_size": 29,
+        "pool_size": 28,
         "retrieved": [
-          {
-            "chunk_id": "c2dc52a48e94b41c",
-            "page": 15,
-            "rerank_score": 0.0043
-          },
           {
             "chunk_id": "cbdb9942eb1fa9dc",
             "page": 5,
@@ -463,7 +458,7 @@
           {
             "chunk_id": "b81d5e0a0b3ffdb3",
             "page": 13,
-            "rerank_score": 0.0001
+            "rerank_score": 0.0
           },
           {
             "chunk_id": "a81cd2f4855e79a6",
@@ -484,25 +479,30 @@
             "chunk_id": "e49991ba76068730",
             "page": 7,
             "rerank_score": 0.0
+          },
+          {
+            "chunk_id": "fbfc1f629738a05e",
+            "page": 5,
+            "rerank_score": 0.0
           }
         ],
         "attempts": [
           {
             "chunk_ids": [
-              "c2dc52a48e94b41c",
               "cbdb9942eb1fa9dc",
               "701082e29c1f5292",
-              "308e18d5a43fe89f"
+              "308e18d5a43fe89f",
+              "ff079a5297da33ed"
             ],
             "outcome": "no_base",
             "discard_reasons": {}
           },
           {
             "chunk_ids": [
-              "ff079a5297da33ed",
               "52b52c901a765d4f",
               "346026d1f9b185ef",
-              "33054ae444ae2d9a"
+              "33054ae444ae2d9a",
+              "c91fa8ca038728aa"
             ],
             "outcome": "no_base",
             "discard_reasons": {}
@@ -522,7 +522,7 @@
           "text": "Edmilson Costa propõe combate rigoroso ao desmatamento em todos os ecossistemas, com uma profunda revisão nos processos de produção mineral.",
           "citations": [
             {
-              "chunk_id": "b8cd7ba7572e3a43",
+              "chunk_id": "bf42a6a2ed72a2cb",
               "literal_excerpt": "Combate rigoroso ao desmatamento em todos os ecossistemas, à mineração ilegal, com uma profunda revisão nos processos de produção mineral em curso"
             }
           ]
@@ -532,7 +532,7 @@
           "text": "Edmilson Costa se compromete a proteção, titulação, demarcação e expansão das terras indígenas, quilombolas e populações tradicionais.",
           "citations": [
             {
-              "chunk_id": "b8cd7ba7572e3a43",
+              "chunk_id": "bf42a6a2ed72a2cb",
               "literal_excerpt": "Proteção, titulação, demarcação e expansão das terras indígenas, quilombolas e populações tradicionais, dotando esses segmentos de efetiva tutela e condições de permanência e vivência em seus territórios"
             }
           ]
@@ -542,7 +542,7 @@
           "text": "Edmilson Costa defende a expansão de parques nacionais e reservas florestais, bem como a construção de uma empresa pública para gerir e produzir de forma sustentável bens e serviços ambientais.",
           "citations": [
             {
-              "chunk_id": "b8cd7ba7572e3a43",
+              "chunk_id": "bf42a6a2ed72a2cb",
               "literal_excerpt": "Programas de reflorestamento com espécies nativas e incentivo à produção agroflorestal, com base no conhecimento empírico de povos e comunidades, além da ampliação dos parques nacionais e das reservas florestais"
             }
           ]
@@ -550,16 +550,16 @@
       ],
       "sources": [
         {
-          "chunk_id": "b8cd7ba7572e3a43",
+          "chunk_id": "bf42a6a2ed72a2cb",
           "page": 11,
           "end_page": 11,
-          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **<mark>9 – Preservação do meio ambiente</mark>**",
-          "text": "**<mark>9 – Preservação do meio ambiente</mark>**\nCombate rigoroso ao desmatamento em todos os ecossistemas, à mineração ilegal, com uma profunda revisão nos processos de produção mineral em curso. Proteção, titulação, demarcação e expansão das terras indígenas, quilombolas e populações tradicionais, dotando esses segmentos de efetiva tutela e condições de permanência e vivência em seus territórios. Programas de reflorestamento com espécies nativas e incentivo à produção agroflorestal, com base no conhecimento empírico de povos e comunidades, além da ampliação dos parques nacionais e das reservas florestais. Controle sobre a região amazônica, pantanal e outros biomas, visando a eliminação do desmatamento e do garimpo ilegal, garantindo plena proteção aos povos originários. Defesa dos recursos naturais da biodiversidade e todos os biomas do país, bem como a construção de uma empresa pública para gerir e produzir de forma sustentável bens e serviços ambientais. Proteção aos aquíferos em território brasileiro e negociação com os países vizinhos para a utilização sustentável dessa imensa fonte de água. Investimentos em energias alternativas (solar, eólica, biomassa, de maré) e biocombustíveis, aumentando a diversificação, soberania e segurança energética e diminuindo os impactos ambientais, através de destinação de percentual do lucro da produção para este fim."
+          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **9 – Preservação do meio ambiente**",
+          "text": "**9 – Preservação do meio ambiente**\nCombate rigoroso ao desmatamento em todos os ecossistemas, à mineração ilegal, com uma profunda revisão nos processos de produção mineral em curso. Proteção, titulação, demarcação e expansão das terras indígenas, quilombolas e populações tradicionais, dotando esses segmentos de efetiva tutela e condições de permanência e vivência em seus territórios. Programas de reflorestamento com espécies nativas e incentivo à produção agroflorestal, com base no conhecimento empírico de povos e comunidades, além da ampliação dos parques nacionais e das reservas florestais. Controle sobre a região amazônica, pantanal e outros biomas, visando a eliminação do desmatamento e do garimpo ilegal, garantindo plena proteção aos povos originários. Defesa dos recursos naturais da biodiversidade e todos os biomas do país, bem como a construção de uma empresa pública para gerir e produzir de forma sustentável bens e serviços ambientais. Proteção aos aquíferos em território brasileiro e negociação com os países vizinhos para a utilização sustentável dessa imensa fonte de água. Investimentos em energias alternativas (solar, eólica, biomassa, de maré) e biocombustíveis, aumentando a diversificação, soberania e segurança energética e diminuindo os impactos ambientais, através de destinação de percentual do lucro da produção para este fim."
         }
       ],
       "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.8601
+      "best_rerank_score": 0.8223
     },
     "hertz-dias": {
       "candidate_name": "Hertz Dias",
@@ -577,16 +577,6 @@
               "literal_excerpt": "Fim dos créditos públicos e dos subsídios estatais ao grande agronegócio"
             }
           ]
-        },
-        {
-          "candidate": "hertz-dias",
-          "text": "Hertz Dias se compromete a recuperação das áreas desmatadas e dos biomas devastados pelo agronegócio.",
-          "citations": [
-            {
-              "chunk_id": "ad1af245ebc15918",
-              "literal_excerpt": "Recuperação das áreas desmatadas e dos biomas devastados pelo agronegócio"
-            }
-          ]
         }
       ],
       "sources": [
@@ -598,7 +588,9 @@
           "text": "É preciso enfrentar o agronegócio e os governos capitalistas e defender medidas visando o fim do uso de agrotóxicos, a recuperação de áreas degradadas, a promoção da agroecologia e a aceleração da demarcação de terras indígenas e territórios quilombolas:\n\nFim dos créditos públicos e dos subsídios estatais ao grande agronegócio\n\nRecuperação das áreas desmatadas e dos biomas devastados pelo agronegócio.\n\nReparação e demarcação imediata das terras indígenas, titulação dos territórios quilombolas e proteção das comunidades tradicionais\n\nReconhecimento e reparação das populações atingidas por crimes ambientais\n\nGarantia do direito à autodefesa de todas as comunidades e militantes que lutam em defesa do meio ambiente diante da violência patronal e estatal.\n\nNão à exploração do petróleo da Margem Equatorial!\n\nNão à privatização dos rios da Amazônia das hidrovias!\n\nPlanos de prevenção contra os efeitos do aquecimento global, tais como: prevenção contra enchentes; prevenção contra deslizamentos de áreas de risco, que atingem as moradias mais precárias.\n\nPlanos de emergência e defesa civil: alertas e evacuação, com participação comunitária\n\nImpedir que a ocupação do solo seja feita pela especulação imobiliária.\n\nReflorestamento urbano\n\nDefesa dos rios e recursos hídricos que foram privatizados.\n\nÉ preciso superar o modelo do grande agronegócio e construir formas de produção que respeitem os territórios, os povos e os limites ecológicos da Terra. Também para garantir soberania alimentar, acabar com a fome no Brasil e produzir uma agricultura livre de agrotóxicos.\n\nÉ crescente a incompatibilidade entre a expansão do agronegócio e a preservação da Amazônia em um contexto de crise climática global.\n\nDiante do colapso ambiental em curso, torna-se cada vez mais evidente que não é possível continuar apostando em um modelo agrícola baseado na destruição de florestas, na exportação de commodities e na apropriação de territórios tradicionais. Em um planeta que já enfrenta eventos climáticos extremos cada vez mais frequentes, insistir nesse caminho significa aprofundar uma crise que ameaça tanto a natureza quanto a própria sobrevivência humana."
         }
       ],
-      "discard_reasons": {},
+      "discard_reasons": {
+        "topic_drift": 1
+      },
       "attempts": 1,
       "best_rerank_score": 0.6127
     },
@@ -612,14 +604,14 @@
       "sources": [],
       "discard_reasons": {},
       "attempts": 2,
-      "best_rerank_score": 0.0572,
+      "best_rerank_score": 0.0573,
       "diagnostics": {
-        "pool_size": 18,
+        "pool_size": 17,
         "retrieved": [
           {
             "chunk_id": "251d2bd2edd9f88c",
             "page": 7,
-            "rerank_score": 0.0572
+            "rerank_score": 0.0573
           },
           {
             "chunk_id": "423abca20860947d",
@@ -632,13 +624,13 @@
             "rerank_score": 0.0007
           },
           {
-            "chunk_id": "20b58f7975d9081e",
-            "page": 7,
+            "chunk_id": "a18d55247364b438",
+            "page": 1,
             "rerank_score": 0.0002
           },
           {
-            "chunk_id": "6333db4cc848e22a",
-            "page": 1,
+            "chunk_id": "20b58f7975d9081e",
+            "page": 7,
             "rerank_score": 0.0002
           },
           {
@@ -654,11 +646,6 @@
           {
             "chunk_id": "f62d1af39f4eaa0b",
             "page": 3,
-            "rerank_score": 0.0001
-          },
-          {
-            "chunk_id": "3b06757d55a6bc3e",
-            "page": 1,
             "rerank_score": 0.0001
           },
           {
@@ -695,6 +682,11 @@
             "chunk_id": "f3225c92d3723dc8",
             "page": 2,
             "rerank_score": 0.0
+          },
+          {
+            "chunk_id": "85c85e63f8aceb8d",
+            "page": 7,
+            "rerank_score": 0.0
           }
         ],
         "attempts": [
@@ -703,14 +695,14 @@
               "251d2bd2edd9f88c",
               "423abca20860947d",
               "04f4ff9a626cbef5",
-              "20b58f7975d9081e"
+              "a18d55247364b438"
             ],
             "outcome": "no_base",
             "discard_reasons": {}
           },
           {
             "chunk_ids": [
-              "6333db4cc848e22a",
+              "20b58f7975d9081e",
               "fd7d8b6b4c8c1d75",
               "c842c5c3ff118e9d",
               "f62d1af39f4eaa0b"
@@ -811,7 +803,7 @@
       ],
       "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.0745
+      "best_rerank_score": 0.0746
     },
     "augusto-cury": {
       "candidate_name": "Escritor Augusto Cury",
@@ -822,21 +814,35 @@
       "statements": [
         {
           "candidate": "augusto-cury",
-          "text": "Escritor Augusto Cury defende um modelo de desenvolvimento sustentável que reconheça a importância da Amazônia e da biodiversidade como ativos estratégicos do país.",
+          "text": "Escritor Augusto Cury se compromete a transformar o Brasil na maior potência mundial em energia limpa, com protagonismo em hidrogênio verde, solar, eólica e energia oceânica.",
           "citations": [
             {
-              "chunk_id": "764eaf08344024b0",
-              "literal_excerpt": "O Brasil terá papel central nas negociações globais sobre clima e meio ambiente, defendendo um modelo de desenvolvimento sustentável que reconheça a importância da Amazônia e da biodiversidade como ativos estratégicos do país"
+              "chunk_id": "5ed73e012001b096",
+              "literal_excerpt": "Transformar o Brasil na maior potência mundial em energia limpa, com protagonismo em hidrogênio verde, solar, eólica e energia oceânica"
             }
           ]
         },
         {
           "candidate": "augusto-cury",
-          "text": "Escritor Augusto Cury se compromete a transformar o Brasil na maior potência mundial em energia limpa, com protagonismo em hidrogênio verde, solar, eólica e energia oceânica.",
+          "text": "Escritor Augusto Cury se compromete a resgatar milhões de brasileiros de condições sub-humanas e integrar dignidade humana com preservação ambiental.",
           "citations": [
             {
-              "chunk_id": "5ed73e012001b096",
-              "literal_excerpt": "Transformar o Brasil na maior potência mundial em energia limpa, com protagonismo em hidrogênio verde, solar, eólica e energia oceânica — convertendo abundância natural em riqueza, tecnologia e liderança global"
+              "chunk_id": "57c491455ff1be0c",
+              "literal_excerpt": "Resgatar milhões de brasileiros de condições sub-humanas"
+            },
+            {
+              "chunk_id": "57c491455ff1be0c",
+              "literal_excerpt": "Integrar dignidade humana com preservação ambiental"
+            }
+          ]
+        },
+        {
+          "candidate": "augusto-cury",
+          "text": "Escritor Augusto Cury defende que o Brasil terá papel central nas negociações globais sobre clima e meio ambiente, defendendo um modelo de desenvolvimento sustentável que reconheça a importância da Amazônia e da biodiversidade como ativos estratégicos do país.",
+          "citations": [
+            {
+              "chunk_id": "764eaf08344024b0",
+              "literal_excerpt": "O Brasil terá papel central nas negociações globais sobre clima e meio ambiente, defendendo um modelo de desenvolvimento sustentável que reconheça a importância da Amazônia e da biodiversidade como ativos estratégicos do país"
             }
           ]
         }
@@ -855,11 +861,16 @@
           "end_page": 175,
           "section": "**PROJETO 11 - EMBAIXADAS EMPREENDEDORAS: PEE** > **Energia limpa. Futuro sustentável**",
           "text": "**PROJETO 15 - ENERGIAS RENOVÁVEIS DO BRASIL: PENER-BR**\n**Energia limpa. Futuro sustentável**\nTransformar o Brasil na maior potência mundial em energia limpa, com protagonismo em hidrogênio verde, solar, eólica e energia oceânica — convertendo abundância natural em riqueza, tecnologia e liderança global."
+        },
+        {
+          "chunk_id": "57c491455ff1be0c",
+          "page": 184,
+          "end_page": 184,
+          "section": "**PROJETO 11 - EMBAIXADAS EMPREENDEDORAS: PEE** > **8.5 META SOCIAL E AMBIENTAL**",
+          "text": "**8.5 META SOCIAL E AMBIENTAL**\n- Resgatar milhões de brasileiros de condições sub-humanas.\n\n- Reduzir pressão sobre o desmatamento.\n\n- Integrar dignidade humana com preservação ambiental.\n\n- Redução drástica de incêndios florestais.\n\n- Transformar o Brasil em referência global em proteção ambiental com tecnologia.\n\n- Integrar sustentabilidade com desenvolvimento econômico e social."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 1
-      },
+      "discard_reasons": {},
       "attempts": 1,
       "best_rerank_score": 0.7313
     }

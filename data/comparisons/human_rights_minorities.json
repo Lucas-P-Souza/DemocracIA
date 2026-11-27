@@ -2,124 +2,381 @@
   "theme": "human_rights_minorities",
   "theme_name": "Direitos Humanos e Minorias",
   "description": "Promoção da igualdade, combate ao racismo e à violência contra a mulher, direitos de povos indígenas e pessoas com deficiência.",
-  "generated_at": "2026-11-19T00:30:29",
+  "generated_at": "2026-11-27T01:15:20",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "2.1.0",
   "gate_threshold": null,
-  "index_fingerprint": "ea37da457b96",
-  "build_key": "5011f4165d0d",
+  "index_fingerprint": "4b4303b9e350",
+  "build_key": "bd43a60e08d4",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
       "party": "PT",
-      "covered": true,
-      "status": "covered",
-      "status_message": null,
-      "statements": [
-        {
-          "candidate": "lula",
-          "text": "Lula propõe assegurar a defesa da vida, garantindo segurança para a população brasileira.",
-          "citations": [
-            {
-              "chunk_id": "be5b7785c45fad28",
-              "literal_excerpt": "Precisa assegurar a defesa da vida, garantindo segurança para a população brasileira"
-            }
-          ]
-        },
-        {
-          "candidate": "lula",
-          "text": "Lula se compromete a manter e aperfeiçoar as políticas de proteção social para quem mais necessita.",
-          "citations": [
-            {
-              "chunk_id": "76c64a95e852609d",
-              "literal_excerpt": "Reinstituímos a política de valorização do salário-mínimo, que assegurou ganhos reais para trabalhadores, aposentados e beneficiários do BPC. Reorganizamos o Estado para que segmentos historicamente excluídos voltassem a ter canais de interlocução"
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "76c64a95e852609d",
-          "page": 18,
-          "end_page": 19,
-          "section": "**Gestão e Modernização do Estado** > **2. Combater as desigualdades**",
-          "text": "**2. Combater as desigualdades**\nO combate às desigualdades requer justiça tributária, fortalecimento do Estado de bem-estar social, valorização do salário-mínimo, inclusão produtiva, educação, saúde, programas eficientes de transferência de renda. Por isso, devemos manter, aperfeiçoar e ampliar as políticas de proteção social para quem mais necessita.\n\nEsse processo exige políticas públicas transversais e intersetoriais que enfrentem suas causas estruturais. Desde 2023, avançamos muito na reconstrução e criação de políticas para combater as desigualdades. Recriamos e expandimos o Bolsa Família. Reinstituímos a política de valorização do salário-mínimo, que assegurou ganhos reais para trabalhadores, aposentados e beneficiários do BPC. Reorganizamos o Estado para que segmentos historicamente excluídos voltassem a ter canais de interlocução. Voltamos a assegurar aos povos e comunidades tradicionais – indígenas, quilombolas e ribeirinhos – seus direitos, inclusive em relação a seus territórios. Reorganizamos as redes de proteção para enfrentar a violência contra as mulheres e de fomento à autonomia das mulheres. Aprovamos a reforma tributária do consumo e isentamos de imposto de renda todos os que ganham até R$ 5.000, compromisso assumido na campanha de 2022, marcos do início do processo de redução da regressividade do sistema tributário brasileiro.\n\nOs indicadores mostram que avançamos. O índice de Gini, que mede o grau de desigualdade de renda, chegou ao menor patamar histórico. O Brasil alcançou, pela primeira vez na história, o nível de muito alto desenvolvimento humano, segundo o PNUD, e saímos do Mapa da Fome, segundo a FAO. Fizemos muito, mas há muito ainda a fazer para alcançarmos um Brasil mais igualitário.\n\nManteremos o combate ao racismo no centro de nossa estratégia de desenvolvimento, pois não é possível compreender nem superar as desigualdades brasileiras sem enfrentar a questão racial como dimensão estruturante da sociedade."
-        },
-        {
-          "chunk_id": "be5b7785c45fad28",
-          "page": 14,
-          "end_page": 14,
-          "section": "**COMPROMISSO COM O PROJETO DE NAÇÃO**",
-          "text": "Poucos países têm a riqueza cultural, a diversidade étnica, racial, as reservas hídricas, os biomas, os recursos minerais, a capacidade agroalimentar, a matriz energética limpa, o soft power e o potencial científico e tecnológico do Brasil. Hoje acumulamos capacidade de execução, implementação e entrega. E, como em pouco momentos de nossa história, reunimos as condições necessárias para dar um salto qualitativo de desenvolvimento, inclusão, sustentabilidade e soberania.\n\nPara produzir desenvolvimento, essas potencialidades precisam ser articuladas com planejamento democrático, inteligência estratégica e soberania nacional. Precisam estar integradas ao combate às discriminações, condição essencial para o desenvolvimento democrático do Brasil. Precisam caminhar junto com a reafirmação de nossa luta pela redução de todas as dimensões da desigualdade. Precisa assegurar a defesa da vida, garantindo segurança para a população brasileira.\n\nFizemos muito, e é preciso fazer ainda mais. E é por isso que queremos continuar governando o Brasil, porque a tarefa de realizar as reformas estruturais necessárias para o país atingir um novo patamar de civilidade e implementar um verdadeiro projeto nacional de desenvolvimento segue em curso."
-        }
-      ],
+      "covered": false,
+      "status": "no_verified_statements",
+      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
+      "statements": [],
+      "sources": [],
       "discard_reasons": {
         "unverified_citation": 1
       },
-      "attempts": 1,
-      "best_rerank_score": 0.7048
+      "attempts": 2,
+      "best_rerank_score": 0.7048,
+      "diagnostics": {
+        "pool_size": 24,
+        "retrieved": [
+          {
+            "chunk_id": "a600092302c1fc8d",
+            "page": 26,
+            "rerank_score": 0.7048
+          },
+          {
+            "chunk_id": "76c64a95e852609d",
+            "page": 18,
+            "rerank_score": 0.3385
+          },
+          {
+            "chunk_id": "be5b7785c45fad28",
+            "page": 14,
+            "rerank_score": 0.0784
+          },
+          {
+            "chunk_id": "0c1ccf461d17055a",
+            "page": 20,
+            "rerank_score": 0.0719
+          },
+          {
+            "chunk_id": "2b883730e30613a9",
+            "page": 79,
+            "rerank_score": 0.048
+          },
+          {
+            "chunk_id": "85f03732cab1b851",
+            "page": 81,
+            "rerank_score": 0.0355
+          },
+          {
+            "chunk_id": "7bc779a275ab4cc2",
+            "page": 75,
+            "rerank_score": 0.0181
+          },
+          {
+            "chunk_id": "743e65c4e4ca7b3e",
+            "page": 19,
+            "rerank_score": 0.0174
+          },
+          {
+            "chunk_id": "fe2dd159c114a563",
+            "page": 22,
+            "rerank_score": 0.0099
+          },
+          {
+            "chunk_id": "e22f9793f78885a7",
+            "page": 23,
+            "rerank_score": 0.0097
+          },
+          {
+            "chunk_id": "304ea6fa6e6b8e26",
+            "page": 21,
+            "rerank_score": 0.0039
+          },
+          {
+            "chunk_id": "da30c64762d60a40",
+            "page": 33,
+            "rerank_score": 0.0022
+          },
+          {
+            "chunk_id": "9d7879d31d2abec3",
+            "page": 29,
+            "rerank_score": 0.0022
+          },
+          {
+            "chunk_id": "e7a1653356b536ef",
+            "page": 28,
+            "rerank_score": 0.002
+          },
+          {
+            "chunk_id": "5d7ec61745aff304",
+            "page": 40,
+            "rerank_score": 0.0016
+          },
+          {
+            "chunk_id": "b1bade77fad34694",
+            "page": 24,
+            "rerank_score": 0.0013
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "a600092302c1fc8d",
+              "76c64a95e852609d",
+              "be5b7785c45fad28",
+              "0c1ccf461d17055a"
+            ],
+            "outcome": "invalid",
+            "discard_reasons": {}
+          },
+          {
+            "chunk_ids": [
+              "2b883730e30613a9",
+              "85f03732cab1b851",
+              "7bc779a275ab4cc2",
+              "743e65c4e4ca7b3e"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {
+              "unverified_citation": 1
+            }
+          }
+        ]
+      }
     },
     "flavio-bolsonaro": {
       "candidate_name": "Flávio Bolsonaro",
       "party": "PL",
-      "covered": true,
-      "status": "covered",
-      "status_message": null,
-      "statements": [
-        {
-          "candidate": "flavio-bolsonaro",
-          "text": "Flávio Bolsonaro se compromete a promover a inclusão social de pessoas com deficiência e doenças raras.",
-          "citations": [
-            {
-              "chunk_id": "0b0f49f588e2ba4f",
-              "literal_excerpt": "Nossas políticas serão transversais, atravessando todas as áreas do governo, voltadas a ações concretas de garantia de direitos, inclusão e integração social, entre elas a implantação de Centros de Referência em Transtorno do Espectro Autista"
+      "covered": false,
+      "status": "no_verified_statements",
+      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
+      "statements": [],
+      "sources": [],
+      "discard_reasons": {
+        "unsupported_statement": 1
+      },
+      "attempts": 2,
+      "best_rerank_score": 0.0346,
+      "diagnostics": {
+        "pool_size": 36,
+        "retrieved": [
+          {
+            "chunk_id": "0b0f49f588e2ba4f",
+            "page": 39,
+            "rerank_score": 0.0346
+          },
+          {
+            "chunk_id": "607cbeab9313ca61",
+            "page": 17,
+            "rerank_score": 0.0051
+          },
+          {
+            "chunk_id": "f393038ddbeb7c40",
+            "page": 20,
+            "rerank_score": 0.0027
+          },
+          {
+            "chunk_id": "d5267bdcc616a03b",
+            "page": 17,
+            "rerank_score": 0.0027
+          },
+          {
+            "chunk_id": "5b43ca2b01dd73e1",
+            "page": 40,
+            "rerank_score": 0.0026
+          },
+          {
+            "chunk_id": "f30a9a2d8a4a3796",
+            "page": 14,
+            "rerank_score": 0.0024
+          },
+          {
+            "chunk_id": "8b9590b7dc5a547d",
+            "page": 21,
+            "rerank_score": 0.0022
+          },
+          {
+            "chunk_id": "b9ba71bd8cbeeb2d",
+            "page": 50,
+            "rerank_score": 0.0015
+          },
+          {
+            "chunk_id": "21a3f47b1358ad2b",
+            "page": 21,
+            "rerank_score": 0.0015
+          },
+          {
+            "chunk_id": "4c51d5a919be9f11",
+            "page": 18,
+            "rerank_score": 0.0015
+          },
+          {
+            "chunk_id": "6915b4ae48d7caf2",
+            "page": 18,
+            "rerank_score": 0.0013
+          },
+          {
+            "chunk_id": "39d5b84e2746180e",
+            "page": 8,
+            "rerank_score": 0.0012
+          },
+          {
+            "chunk_id": "f90ac44f154ea417",
+            "page": 66,
+            "rerank_score": 0.0012
+          },
+          {
+            "chunk_id": "d9ddc2adc9f9de4f",
+            "page": 38,
+            "rerank_score": 0.001
+          },
+          {
+            "chunk_id": "ba8ae67555a22855",
+            "page": 14,
+            "rerank_score": 0.0008
+          },
+          {
+            "chunk_id": "ddd7182486b13625",
+            "page": 38,
+            "rerank_score": 0.0007
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "0b0f49f588e2ba4f",
+              "607cbeab9313ca61",
+              "f393038ddbeb7c40",
+              "d5267bdcc616a03b"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {
+              "unsupported_statement": 1
             }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "0b0f49f588e2ba4f",
-          "page": 39,
-          "end_page": 39,
-          "section": "**BRASIL QUE PREPARA** > **Cuidar de quem a gente ama**",
-          "text": "O mesmo cuidado vale para as pessoas com deficiência e com doenças raras, que enfrentam barreiras todos os dias e muitas vezes contam apenas com a própria família para tudo. Nossas políticas serão transversais, atravessando todas as áreas do governo, voltadas a ações concretas de garantia de direitos, inclusão e integração social, entre elas a implantação de Centros de Referência em Transtorno do Espectro Autista. Promover inclusão não é custo: é investimento com alto retorno social e econômico, porque cada pessoa que ganha autonomia é uma família inteira que ganha qualidade de vida.\n\nA saúde mental é outra face do cuidado, e hoje pesa sobre milhões de famílias, quase sempre em silêncio. Vamos **fortalecer e ampliar a atenção à saúde mental** , chegando às famílias que muitas vezes enfrentam tudo sozinhas: o diagnóstico precoce e o apoio às crianças com TDAH; a atenção à depressão e à ansiedade; e o cuidado com os idosos que enfrentam o Alzheimer e outras doenças neurológicas, e com quem cuida deles. Não se trata de rótulos nem de burocracia, e sim de garantir que quem precisa de ajuda encontre diagnóstico, tratamento e amparo perto de casa.\n\nCuidar bem de uma criança, de um idoso ou de uma pessoa com deficiência não é favor: é o que permite que o resto da família trabalhe, estude e viva. Uma sociedade que divide o cuidado é uma sociedade em que ninguém precisa escolher entre a família e o próprio futuro."
-        }
-      ],
-      "discard_reasons": {},
-      "attempts": 1,
-      "best_rerank_score": 0.0345
+          },
+          {
+            "chunk_ids": [
+              "8b9590b7dc5a547d",
+              "39d5b84e2746180e",
+              "18a4e3cb828e4091",
+              "5b43ca2b01dd73e1"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "zema": {
       "candidate_name": "Romeu Zema",
       "party": "NOVO",
-      "covered": true,
-      "status": "covered",
-      "status_message": null,
-      "statements": [
-        {
-          "candidate": "zema",
-          "text": "Romeu Zema se compromete a ampliar a educação inclusiva e de qualidade na rede pública.",
-          "citations": [
-            {
-              "chunk_id": "bef55d7137c02fdc",
-              "literal_excerpt": "Ampliar as opções de atendimento para estudantes com deficiências e transtorno do espectro autista"
+      "covered": false,
+      "status": "no_verified_statements",
+      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
+      "statements": [],
+      "sources": [],
+      "discard_reasons": {
+        "unsupported_statement": 1
+      },
+      "attempts": 2,
+      "best_rerank_score": 0.0059,
+      "diagnostics": {
+        "pool_size": 33,
+        "retrieved": [
+          {
+            "chunk_id": "0d8fa8b0e47f84dc",
+            "page": 62,
+            "rerank_score": 0.0059
+          },
+          {
+            "chunk_id": "1876ba083a40e26a",
+            "page": 24,
+            "rerank_score": 0.0046
+          },
+          {
+            "chunk_id": "bef55d7137c02fdc",
+            "page": 53,
+            "rerank_score": 0.0042
+          },
+          {
+            "chunk_id": "56d27ccf8e0137a9",
+            "page": 7,
+            "rerank_score": 0.0041
+          },
+          {
+            "chunk_id": "c5c39bb21bdf9892",
+            "page": 36,
+            "rerank_score": 0.0034
+          },
+          {
+            "chunk_id": "ce5926460fdf60d3",
+            "page": 63,
+            "rerank_score": 0.0023
+          },
+          {
+            "chunk_id": "da9fd700d0b30615",
+            "page": 65,
+            "rerank_score": 0.0023
+          },
+          {
+            "chunk_id": "f6755587dd1af6c2",
+            "page": 58,
+            "rerank_score": 0.0018
+          },
+          {
+            "chunk_id": "5bffdd4bcaf39061",
+            "page": 75,
+            "rerank_score": 0.0013
+          },
+          {
+            "chunk_id": "dd6373afd4472fc2",
+            "page": 50,
+            "rerank_score": 0.001
+          },
+          {
+            "chunk_id": "8911fd349615cc81",
+            "page": 73,
+            "rerank_score": 0.0009
+          },
+          {
+            "chunk_id": "09c8f24a2f6869c9",
+            "page": 53,
+            "rerank_score": 0.0009
+          },
+          {
+            "chunk_id": "e7e7cd716845b178",
+            "page": 9,
+            "rerank_score": 0.0006
+          },
+          {
+            "chunk_id": "cb449ef2f911f222",
+            "page": 6,
+            "rerank_score": 0.0006
+          },
+          {
+            "chunk_id": "f1202127b11b65c5",
+            "page": 59,
+            "rerank_score": 0.0005
+          },
+          {
+            "chunk_id": "002ae1367b205cf7",
+            "page": 8,
+            "rerank_score": 0.0004
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "0d8fa8b0e47f84dc",
+              "1876ba083a40e26a",
+              "bef55d7137c02fdc",
+              "56d27ccf8e0137a9"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {
+              "unsupported_statement": 1
             }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "bef55d7137c02fdc",
-          "page": 53,
-          "end_page": 53,
-          "section": "**_ROMEU ZEMA_** > EDUCAÇÃO BÁSICA > **Aprimorar a focalização do Pé-de-Meia:** > AMPLIAR A EDUCAÇÃO INCLUSIVA E DE QUALIDADE NA REDE PÚBLICA",
-          "text": "AMPLIAR A EDUCAÇÃO INCLUSIVA E DE QUALIDADE NA REDE PÚBLICA\n**Ampliar as opções de atendimento para estudantes com deficiências e transtorno do espectro autista:**\n\nAmpliar o acesso de estudantes com deficiência e TEA a atendimento adequado às suas necessidades em ambientes inclusivos, com professores e profissionais especializados capacitados, plano educacional individualizado obrigatório, autorização de matrícula em escolas especializadas e instrumentos específicos de avaliação da aprendizagem, assegurando a participação ativa das famílias na escolha do modelo mais adequado para cada estudante."
-        }
-      ],
-      "discard_reasons": {},
-      "attempts": 1,
-      "best_rerank_score": 0.0059
+          },
+          {
+            "chunk_ids": [
+              "ce5926460fdf60d3",
+              "f6755587dd1af6c2",
+              "9b481cb81eb3683c",
+              "39252386be7a284d"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "ronaldo-caiado": {
       "candidate_name": "Ronaldo Caiado",
@@ -166,7 +423,7 @@
       "attempts": 2,
       "best_rerank_score": 0.0021,
       "diagnostics": {
-        "pool_size": 39,
+        "pool_size": 40,
         "retrieved": [
           {
             "chunk_id": "f2778c679253e68a",
@@ -194,11 +451,6 @@
             "rerank_score": 0.0013
           },
           {
-            "chunk_id": "529c68c9971ffd73",
-            "page": 51,
-            "rerank_score": 0.0012
-          },
-          {
             "chunk_id": "e8900a409d669b20",
             "page": 15,
             "rerank_score": 0.001
@@ -216,6 +468,11 @@
           {
             "chunk_id": "e6ba1a50144e98ce",
             "page": 20,
+            "rerank_score": 0.0007
+          },
+          {
+            "chunk_id": "85e9335beab4f951",
+            "page": 50,
             "rerank_score": 0.0007
           },
           {
@@ -282,7 +539,7 @@
       "statements": [
         {
           "candidate": "pablo-marcal",
-          "text": "Pablo Marçal se compromete a proteger integralmente a vida e a dignidade da pessoa humana, mantendo o Programa Bolsa Família.",
+          "text": "Pablo Marçal se compromete a garantir proteção integral à vida e à dignidade da pessoa humana, mantendo o Programa Bolsa Família.",
           "citations": [
             {
               "chunk_id": "6e18479bfcd8bf7a",
@@ -292,11 +549,11 @@
         },
         {
           "candidate": "pablo-marcal",
-          "text": "Pablo Marçal se compromete a combater a pobreza por meio da emancipação econômica e não da dependência permanente.",
+          "text": "Pablo Marçal se compromete a respeitar aos direitos constitucionais dos povos indígenas, comunidades quilombolas e povos tradicionais.",
           "citations": [
             {
               "chunk_id": "6e18479bfcd8bf7a",
-              "literal_excerpt": "Combate à pobreza por meio da emancipação econômica e não da dependência permanente"
+              "literal_excerpt": "Respeito aos direitos constitucionais dos povos indígenas, comunidades quilombolas e povos tradicionais"
             }
           ]
         }
@@ -323,33 +580,16 @@
       "statements": [
         {
           "candidate": "leonardo-avalanche",
-          "text": "Leonardo Avalanche se compromete a fechar a brecha entre as leis Berenice Piana e Brasileira de Inclusão, garantindo profissionais com formação certificada para cuidar de crianças autistas.",
-          "citations": [
-            {
-              "chunk_id": "62cfffe4cedb5740",
-              "literal_excerpt": "Nosso governo vai fechar essa brecha : toda criança autista em escola vai ter direito a profissional com formação certificada, contratado de forma efetiva — não avulso, não terceirizado de passagem —, com número mínimo obrigatório desse profissional por escola"
-            }
-          ]
-        },
-        {
-          "candidate": "leonardo-avalanche",
-          "text": "Leonardo Avalanche se compromete a garantir segurança física, emocional e de saúde para as mulheres, com tolerância zero com violência doméstica e feminicídio.",
+          "text": "Leonardo Avalanche defende a garantia de segurança física, emocional e de saúde para mulheres, com tolerância zero para violência doméstica e feminicídio.",
           "citations": [
             {
               "chunk_id": "f59eb4752f15f28b",
-              "literal_excerpt": "Nosso governo terá tolerância zero com violência doméstica e feminicídio : fiscalização real de medida protetiva, resposta rápida da polícia em caso de descumprimento, e presença da rede de proteção à mulher também no interior do país, não só nas capitais"
+              "literal_excerpt": "Nosso governo terá tolerância zero com violência doméstica e feminicídio: fiscalização real de medida protetiva, resposta rápida da polícia em caso de descumprimento, e presença da rede de proteção à mulher também no interior do país, não só nas capitais"
             }
           ]
         }
       ],
       "sources": [
-        {
-          "chunk_id": "62cfffe4cedb5740",
-          "page": 34,
-          "end_page": 34,
-          "section": "**IPVA de R$ 50 por Mês** > **Abraço Azul: Apoio Real à Família Atípica**",
-          "text": "**Fechar a brecha da lei — chega de gente sem preparo cuidando de criança autista:** hoje, duas leis tratam desse tema, e a diferença entre elas é exatamente onde mora o problema: a Lei Berenice Piana (12.764/2012) garante à criança autista o direito a um \"acompanhante especializado\" em sala de aula, em caso de necessidade comprovada. Já a Lei Brasileira de Inclusão (13.146/2015), que também trata desse profissional de apoio escolar, **não exige formação específica** — ela define só a função (ajudar na alimentação, higiene, locomoção, atividades escolares), sem exigir diploma ou curso. É essa brecha entre as duas leis que muitas escolas usam hoje pra contratar estagiário, terceirizado ou adolescente sem nenhum preparo pra cuidar de uma criança que, muitas vezes, não tem como se defender ou contar o que aconteceu com ela — e essa brecha já é hoje uma das questões mais disputadas na Justiça brasileira, com família tendo que processar escola pra garantir um cuidado minimamente qualificado. **Nosso governo vai fechar essa brecha** : toda criança autista em escola vai ter direito a profissional com formação certificada, contratado de forma efetiva — não avulso, não terceirizado de passagem —, com número mínimo obrigatório desse profissional por escola. Segurança da criança não pode depender de brecha de interpretação jurídica entre duas leis diferentes."
-        },
         {
           "chunk_id": "f59eb4752f15f28b",
           "page": 36,
@@ -358,57 +598,136 @@
           "text": "**Segurança da Mulher**\n_Física, emocional e de saúde — proteção real, em todas as frentes_\n\n**A mulher brasileira sofre violência física, violência psicológica, e a violência da inércia do Estado nas pautas de segurança e de saúde. Um governo sério enfrenta tudo isso junto.**\n\nA mulher brasileira sofre violência física. Sofre violência psicológica. E sofre também a violência da inércia do Estado — na pauta de segurança pública que não protege ela no dia a dia, e na pauta de saúde que não olha pra ela com a atenção que merece. **Nosso governo entende que segurança física, emocional e de saúde caminham juntas** , e nenhuma dessas frentes pode ficar de fora de um plano de governo sério.\n\n**Violência doméstica e feminicídio: tolerância zero, sem exceção:** o Brasil bateu recorde histórico de feminicídio em 2025: **1.568 mulheres assassinadas por razão de gênero, um aumento de 4,7% em relação ao ano anterior** — em média, quase 6 mulheres mortas por dia no país, a maioria pelas mãos de parceiro ou ex-parceiro. Só em 2025, o Judiciário recebeu mais de 1 milhão de novos casos de violência doméstica. A Lei Maria da Penha, que completa 20 anos em 2026, foi um marco importante, mas os números mostram que a aplicação da lei ainda falha, principalmente no cumprimento efetivo de medida protetiva e na cobertura fora das grandes cidades. **Nosso governo terá tolerância zero com violência doméstica e feminicídio** : fiscalização real de medida protetiva, resposta rápida da polícia em caso de descumprimento, e presença da rede de proteção à mulher também no interior do país, não só nas capitais."
         }
       ],
-      "discard_reasons": {},
+      "discard_reasons": {
+        "unsupported_statement": 1
+      },
       "attempts": 1,
       "best_rerank_score": 0.0108
     },
     "clariana-barao": {
       "candidate_name": "Clariana Barão",
       "party": "CIDADANIA",
-      "covered": true,
-      "status": "covered",
-      "status_message": null,
-      "statements": [
-        {
-          "candidate": "clariana-barao",
-          "text": "Clariana Barão se compromete a garantir a proteção de mulheres e crianças por meio de um orçamento orientado a resultados e painéis de indicadores.",
-          "citations": [
-            {
-              "chunk_id": "52b52c901a765d4f",
-              "literal_excerpt": "Orçamento orientado a resultados - Painel público de indicadores"
+      "covered": false,
+      "status": "no_verified_statements",
+      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
+      "statements": [],
+      "sources": [],
+      "discard_reasons": {
+        "unverified_citation": 1,
+        "unsupported_statement": 1
+      },
+      "attempts": 2,
+      "best_rerank_score": 0.0123,
+      "diagnostics": {
+        "pool_size": 25,
+        "retrieved": [
+          {
+            "chunk_id": "ab3d10e6df59806f",
+            "page": 2,
+            "rerank_score": 0.0123
+          },
+          {
+            "chunk_id": "52b52c901a765d4f",
+            "page": 4,
+            "rerank_score": 0.0053
+          },
+          {
+            "chunk_id": "28f81a42d6ddce3b",
+            "page": 3,
+            "rerank_score": 0.0038
+          },
+          {
+            "chunk_id": "c91fa8ca038728aa",
+            "page": 15,
+            "rerank_score": 0.0025
+          },
+          {
+            "chunk_id": "10b8be2f9869f5ef",
+            "page": 3,
+            "rerank_score": 0.0021
+          },
+          {
+            "chunk_id": "ff079a5297da33ed",
+            "page": 14,
+            "rerank_score": 0.0013
+          },
+          {
+            "chunk_id": "0b0d174048786b0f",
+            "page": 3,
+            "rerank_score": 0.001
+          },
+          {
+            "chunk_id": "9c789e6aecd41967",
+            "page": 10,
+            "rerank_score": 0.0008
+          },
+          {
+            "chunk_id": "a81cd2f4855e79a6",
+            "page": 3,
+            "rerank_score": 0.0006
+          },
+          {
+            "chunk_id": "e49991ba76068730",
+            "page": 7,
+            "rerank_score": 0.0005
+          },
+          {
+            "chunk_id": "1443655aea9c788d",
+            "page": 13,
+            "rerank_score": 0.0003
+          },
+          {
+            "chunk_id": "308e18d5a43fe89f",
+            "page": 13,
+            "rerank_score": 0.0003
+          },
+          {
+            "chunk_id": "5f7af1070b4968b8",
+            "page": 7,
+            "rerank_score": 0.0003
+          },
+          {
+            "chunk_id": "496d641011d1eb7f",
+            "page": 9,
+            "rerank_score": 0.0003
+          },
+          {
+            "chunk_id": "976a65644cf54546",
+            "page": 9,
+            "rerank_score": 0.0003
+          },
+          {
+            "chunk_id": "524d2c37e6b22b07",
+            "page": 7,
+            "rerank_score": 0.0002
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "ab3d10e6df59806f",
+              "52b52c901a765d4f",
+              "28f81a42d6ddce3b",
+              "c91fa8ca038728aa"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {
+              "unverified_citation": 1,
+              "unsupported_statement": 1
             }
-          ]
-        },
-        {
-          "candidate": "clariana-barao",
-          "text": "Clariana Barão propõe a criação de uma rede nacional de proteção e resposta à violência, com atendimento integrado e humanizado.",
-          "citations": [
-            {
-              "chunk_id": "28f81a42d6ddce3b",
-              "literal_excerpt": "Atendimento integrado e humanizado"
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "52b52c901a765d4f",
-          "page": 4,
-          "end_page": 4,
-          "section": "**PLANO DE GOVERNO** > **1. Mulheres e crianças em primeiro lugar** > **1.5 Governança transversal de proteção**",
-          "text": "**1.5 Governança transversal de proteção**\n- Orçamento orientado a resultados\n\n- Painel público de indicadores\n\n- Avaliação de impacto sobre mulheres e crianças\n\nIndicadores sugeridos: execução orçamentária; indicadores publicados no prazo; políticas avaliadas; metas interministeriais cumpridas."
-        },
-        {
-          "chunk_id": "28f81a42d6ddce3b",
-          "page": 3,
-          "end_page": 3,
-          "section": "**PLANO DE GOVERNO** > **1. Mulheres e crianças em primeiro lugar** > **1.1 Rede nacional de proteção e resposta à violência**",
-          "text": "**1. Mulheres e crianças em primeiro lugar**\n**1.1 Rede nacional de proteção e resposta à violência**\n- Atendimento integrado e humanizado\n\n- Integração entre saúde, assistência, segurança e justiça\n\n- Protocolos de risco e acompanhamento de reincidência\n\nIndicadores sugeridos: tempo médio de atendimento; cobertura territorial da rede; reincidência de violência; medidas protetivas acompanhadas."
-        }
-      ],
-      "discard_reasons": {},
-      "attempts": 1,
-      "best_rerank_score": 0.0123
+          },
+          {
+            "chunk_ids": [
+              "6762a71611b7a3e1",
+              "10b8be2f9869f5ef",
+              "ff079a5297da33ed",
+              "0b0d174048786b0f"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "edmilson-costa": {
       "candidate_name": "Edmilson Costa",
@@ -429,7 +748,7 @@
         },
         {
           "candidate": "edmilson-costa",
-          "text": "Edmilson Costa defende a legalização do aborto com garantia de atendimento na rede pública de saúde.",
+          "text": "Edmilson Costa defende a legalização do aborto, com garantia de atendimento na rede pública de saúde.",
           "citations": [
             {
               "chunk_id": "e7cd6db014326114",
@@ -439,11 +758,11 @@
         },
         {
           "candidate": "edmilson-costa",
-          "text": "Edmilson Costa se compromete a revogar a lei antiterrorismo e implementar uma política de segurança dos direitos humanos.",
+          "text": "Edmilson Costa se compromete a revogar a Lei Antidrogas e fim da privatização dos presídios.",
           "citations": [
             {
-              "chunk_id": "2c94c4cb790b6385",
-              "literal_excerpt": "Será desenvolvida uma política de segurança dos direitos humanos , no lugar da segurança pública baseada na repressão à classe trabalhadora, à população pobre e aos moradores das periferias, com a criação de um ministério voltado à aplicação das medidas necessárias à garantia desses direitos e a revogação completa da lei antiterrorismo (12.850/2013)"
+              "chunk_id": "38ec8221bc01d75b",
+              "literal_excerpt": "Revogação da Lei Antidrogas e fim da privatização dos presídios"
             }
           ]
         }
@@ -457,11 +776,11 @@
           "text": "**10 – Combate às opressões, ao machismo e à violência contra as mulheres**\nO combate permanente a todas as formas de opressão (como o machismo, o racismo, a LGBTfobia) deve realizar-se não apenas em uma dimensão cultural e de valores, mas por meio da efetiva garantia dos direitos e condições dignas de vida desses grupos oprimidos. Ampliação da licença-maternidade e paternidade para um ano. Direito à estabilidade para as pessoas responsáveis legais dos recém-nascidos. Legalização do aborto, com garantia de atendimento na rede pública de saúde, bem como políticas públicas que possibilitem a emancipação da mulher dos trabalhos domésticos, zerando as filas de creches, ampliando a educação integral e efetuando a construção massiva de restaurantes e lavanderias populares. Criminalização da misoginia. Reestruturação dos currículos da educação básica para incluir o trabalho de reprodução e as tarefas domésticas, para meninos e meninas aprendam desde cedo as tarefas domésticas, reduzindo o impacto da divisão sexual do trabalho. Será uma prioridade do governo do Poder Popular acabar com baixíssima expectativa de vida da população Trans e Travesti, através de políticas de garantia de emprego, acesso a saúde pública, moradia e educação.\n\nUniversalização das cotas universitárias para a população Trans."
         },
         {
-          "chunk_id": "2c94c4cb790b6385",
-          "page": 6,
-          "end_page": 6,
-          "section": "**2. NA ECONOMIA:** > **3. NA ÁREA SOCIAL E NO MUNDO DO TRABALHO:**",
-          "text": "No campo, realizaremos a reforma agrária popular, e todos os latifúndios improdutivos, áreas de trabalho escravo ou as fazendas que não cumpram sua função social serão desapropriados sem indenização. Nossa proposta de reforma agrária também será para as periferias das cidades, com transferência de títulos da terra em pequenos lotes sem direito de revenda, fomento à organização de cooperativas com apoio de políticas públicas para a produção agroecológica, armazenamento e escoamento de gêneros para alimentação; implementação de políticas públicas de compras para fornecimento às redes escolares, hospitalares, restaurantes populares e outras redes semelhantes. Nas cidades, imóveis ociosos serão reformados e destinados à moradia popular, para ocupação imediata das famílias sem teto e vivendo de aluguel, processo que se complementará com a realização de um amplo programa de habitações populares até acabar com o déficit habitacional existente no Brasil.\n\nO governo do Poder Popular agirá com rigor no combate ao genocídio da população negra, pondo fim à política de “guerra às drogas”, para o que se faz necessária a completa desmilitarização da segurança pública, com unificação das polícias e instituição do ciclo completo junto com a desvinculação das forças de segurança do exército, sob bases curriculares e formativas completamente reestruturadas numa lógica democrática. Será desenvolvida uma **política de segurança dos direitos humanos** , no lugar da segurança pública baseada na repressão à classe trabalhadora, à população pobre e aos moradores das periferias, com a criação de um ministério voltado à aplicação das medidas necessárias à garantia desses direitos e a revogação completa da lei antiterrorismo (12.850/2013). Serão adotadas políticas públicas de combate radical ao machismo, à misoginia, ao racismo, à lgbtfobia, ao capacitismo, em defesa dos direitos das mulheres, da juventude, do povo negro, dos povos originários, quilombolas e das pessoas com deficiência."
+          "chunk_id": "38ec8221bc01d75b",
+          "page": 12,
+          "end_page": 12,
+          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **11 – Enfrentamento radical ao racismo e defesa dos povos originários**",
+          "text": "**11 – Enfrentamento radical ao racismo e defesa dos povos originários**\nDefesa da liberdade de culto religioso, com o combate ao preconceito e aos ataques às religiões de matriz africana e o fim do genocídio dos povos indígenas e do povo negro. Fim do vestibular nas universidades federais e ampliação das cotas (54% para a população negra, refletindo o censo do IBGE). Titulação imediata dos territórios quilombolas. Contra a criminalização das culturas periféricas e dos bailes funks, com a criação e destinação de espaços públicos para os bailes. Massificação de centros culturais, teatros, bibliotecas e outros equipamentos culturais nos bairros periféricos. Contra a redução da maioridade penal e ampliação das medidas socioeducativas. Revogação da Lei Antidrogas e fim da privatização dos presídios. Expropriação dos empregadores que estimulam e toleram racismo nos locais de trabalho. Apoio à carta aberta da FENATRAD, ampliação de direitos para as trabalhadoras domésticas. Demarcação e proteção integral de todos os territórios indígenas, que serão geridos por conselhos populares dos povos originários. Fim do Marco Temporal. No governo do Poder Popular, o Ministério dos Povos Indígenas terá orçamento robusto e poder decisório sobre a demarcação das terras indígenas. O Ministério por sua vez responderá a um conselho popular nacional dos povos indígenas, fruto de Encontros Nacionais dos Povos Indígenas."
         }
       ],
       "discard_reasons": {},
@@ -501,7 +820,7 @@
           "citations": [
             {
               "chunk_id": "0c2566f1e01eae6d",
-              "literal_excerpt": "legalização dos papéis de haitianos, bolivianos, venezuelanos, cubanos, angolanos e todos os africanos"
+              "literal_excerpt": "Direito imediato à nacionalidade: legalização dos papéis de haitianos, bolivianos, venezuelanos, cubanos, angolanos e todos os africanos"
             }
           ]
         }
@@ -524,7 +843,7 @@
       ],
       "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.1774
+      "best_rerank_score": 0.178
     },
     "rui-costa-pimenta": {
       "candidate_name": "Rui Costa Pimenta",
@@ -573,14 +892,14 @@
             "rerank_score": 0.0012
           },
           {
-            "chunk_id": "5e6b7d305b7d0861",
-            "page": 4,
+            "chunk_id": "a18d55247364b438",
+            "page": 1,
             "rerank_score": 0.001
           },
           {
-            "chunk_id": "3b06757d55a6bc3e",
-            "page": 1,
-            "rerank_score": 0.0008
+            "chunk_id": "5e6b7d305b7d0861",
+            "page": 4,
+            "rerank_score": 0.001
           },
           {
             "chunk_id": "f62d1af39f4eaa0b",
@@ -593,8 +912,8 @@
             "rerank_score": 0.0007
           },
           {
-            "chunk_id": "6333db4cc848e22a",
-            "page": 1,
+            "chunk_id": "c842c5c3ff118e9d",
+            "page": 6,
             "rerank_score": 0.0006
           },
           {
@@ -640,8 +959,8 @@
             "chunk_ids": [
               "e77084d5fcc12f42",
               "761dbb1c7d990cec",
-              "5e6b7d305b7d0861",
-              "3b06757d55a6bc3e"
+              "a18d55247364b438",
+              "5e6b7d305b7d0861"
             ],
             "outcome": "no_base",
             "discard_reasons": {}
@@ -701,15 +1020,17 @@
       "candidate_name": "Veterinário Wilson Grassi",
       "party": "DEMOCRATA",
       "covered": false,
-      "status": "model_found_no_basis",
-      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
+      "status": "no_verified_statements",
+      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
       "statements": [],
       "sources": [],
-      "discard_reasons": {},
+      "discard_reasons": {
+        "unverified_citation": 1
+      },
       "attempts": 2,
       "best_rerank_score": 0.006,
       "diagnostics": {
-        "pool_size": 32,
+        "pool_size": 38,
         "retrieved": [
           {
             "chunk_id": "effd09c9c0dda183",
@@ -717,19 +1038,14 @@
             "rerank_score": 0.006
           },
           {
-            "chunk_id": "f2086ffdc1abfa0a",
-            "page": 56,
-            "rerank_score": 0.0032
-          },
-          {
             "chunk_id": "e0b5e2bb34b45039",
             "page": 30,
             "rerank_score": 0.0032
           },
           {
-            "chunk_id": "fb32df75715556c8",
-            "page": 24,
-            "rerank_score": 0.0024
+            "chunk_id": "c10a9f64f3dac943",
+            "page": 56,
+            "rerank_score": 0.0028
           },
           {
             "chunk_id": "5b664a44d4f70634",
@@ -737,9 +1053,9 @@
             "rerank_score": 0.0024
           },
           {
-            "chunk_id": "2a3089c04aafbd1d",
-            "page": 57,
-            "rerank_score": 0.0023
+            "chunk_id": "fb32df75715556c8",
+            "page": 24,
+            "rerank_score": 0.0024
           },
           {
             "chunk_id": "1a23507c243f1730",
@@ -747,13 +1063,18 @@
             "rerank_score": 0.0017
           },
           {
+            "chunk_id": "0b18998163c94ef9",
+            "page": 56,
+            "rerank_score": 0.0016
+          },
+          {
             "chunk_id": "b34a843c37bc5b11",
             "page": 7,
             "rerank_score": 0.0013
           },
           {
-            "chunk_id": "74322b754bd0602b",
-            "page": 35,
+            "chunk_id": "3df014d4c7a9f71f",
+            "page": 57,
             "rerank_score": 0.0012
           },
           {
@@ -769,49 +1090,51 @@
           {
             "chunk_id": "c70608c1926ebd71",
             "page": 10,
+            "rerank_score": 0.0009
+          },
+          {
+            "chunk_id": "33619af73015631a",
+            "page": 7,
+            "rerank_score": 0.0008
+          },
+          {
+            "chunk_id": "fb8d0fd6cb91c0ed",
+            "page": 35,
+            "rerank_score": 0.0008
+          },
+          {
+            "chunk_id": "5cdd33ba120de296",
+            "page": 30,
             "rerank_score": 0.0008
           },
           {
             "chunk_id": "30d2e131ef22bf5b",
             "page": 36,
             "rerank_score": 0.0007
-          },
-          {
-            "chunk_id": "df48b3a51e8cf762",
-            "page": 15,
-            "rerank_score": 0.0007
-          },
-          {
-            "chunk_id": "01a53f313d7603de",
-            "page": 29,
-            "rerank_score": 0.0005
-          },
-          {
-            "chunk_id": "3d6693a4e11b04eb",
-            "page": 30,
-            "rerank_score": 0.0005
           }
         ],
         "attempts": [
           {
             "chunk_ids": [
               "effd09c9c0dda183",
-              "f2086ffdc1abfa0a",
               "e0b5e2bb34b45039",
-              "fb32df75715556c8"
+              "c10a9f64f3dac943",
+              "5b664a44d4f70634"
             ],
             "outcome": "no_base",
             "discard_reasons": {}
           },
           {
             "chunk_ids": [
+              "fb32df75715556c8",
               "1b277e6d1742fa2b",
-              "5b664a44d4f70634",
-              "2a3089c04aafbd1d",
-              "1a23507c243f1730"
+              "1a23507c243f1730",
+              "0b18998163c94ef9"
             ],
-            "outcome": "no_base",
-            "discard_reasons": {}
+            "outcome": "statements",
+            "discard_reasons": {
+              "unverified_citation": 1
+            }
           }
         ]
       }
@@ -825,27 +1148,30 @@
       "statements": [
         {
           "candidate": "augusto-cury",
-          "text": "Escritor Augusto Cury se compromete a proteger a vida, igualdade, autonomia econômica e saúde emocional das mulheres brasileiras.",
+          "text": "Escritor Augusto Cury se compromete a fortalecer o policiamento comunitário e a atuação das Guardas Municipais para prevenção de violência contra mulheres.",
           "citations": [
             {
-              "chunk_id": "c92b4b27feb3fc3f",
-              "literal_excerpt": "Proteção à vida, igualdade, autonomia econômica e saúde emocional das mulheres brasileiras"
+              "chunk_id": "b3a348235f7be982",
+              "literal_excerpt": "Fortaleceremos o policiamento comunitário e a atuação das Guardas Municipais"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "c92b4b27feb3fc3f",
-          "page": 85,
-          "end_page": 85,
-          "section": "**INTRODUÇÃO** > **7. META NACIONAL** > [E CT",
-          "text": "[E CT\n*\nProteção à vida, igualdade,\nautonomia econômica e\nsaúde emocional das mulheres brasileiras\na\n,\nE\ne\nSS\ne\nq —\nA\n/"
+          "chunk_id": "b3a348235f7be982",
+          "page": 87,
+          "end_page": 88,
+          "section": "**INTRODUÇÃO** > **PROJETO 3 - MULHERES VIVAS** > UM PAÍS QUE NÃO PROTEGE SUAS MULHERES NÃO PROTEGE O SEU FUTURO",
+          "text": "Não mata fisicamente como o feminicídio, mas pode asfixiar a saúde emocional, destruir a autoconfiança e fazer com que milhões de meninas e mulheres sintam que nunca são suficientemente bonitas, magras, jovens, perfeitas ou desejáveis. O Estado brasileiro precisa enfrentar essas diferentes formas de violência e desigualdade de maneira integrada. Por isso, criaremos o Projeto de Estado\n\nMulheres Vivas, fundamentado em três grandes compromissos:\n\n- Proteger a vida;\n\n- Garantir igualdade e autonomia;\n\n- Proteger a saúde emocional e a autoestima.\n\n**1. MULHERES VIVAS: PROTEÇÃO À VIDA E PREVENÇÃO DO FEMINICÍDIO**\n\nNenhuma mulher deveria viver sob o medo permanente de ser agredida ou assassinada.\n\nO Programa Mulheres Vivas constituirá uma política nacional integrada de prevenção ao feminicídio e enfrentamento da violência contra a mulher, articulando União, estados, municípios, forças de segurança, sistema de Justiça, assistência social e rede de saúde.\n\nUtilizaremos tecnologia, inteligência de segurança, atendimento psicológico, assistência jurídica e proteção social para identificar situações de alto risco e agir preventivamente.\n\nFortaleceremos o policiamento comunitário e a atuação das Guardas Municipais, respeitadas suas competências legais, desenvolvendo estratégias de acompanhamento preventivo e visitas às residências de mulheres em situação de risco.\n\nTambém ampliaremos a integração entre Delegacias Especializadas de Atendimento à Mulher, Ministério Público, Defensoria Pública, serviços de saúde, assistência social e Juizados de Violência Doméstica e Familiar contra a Mulher.\n\nO Estado não pode aparecer apenas para contabilizar mais uma vítima. Precisamos chegar antes do agressor.\n\n**2. RESPOSTA RÁPIDA: TECNOLOGIA PARA SALVAR VIDAS**\n\nEm uma situação de violência doméstica, minutos podem representar a diferença entre a vida e a morte.\n\nAmpliaremos o uso de botões de alerta com geolocalização, aplicativos de emergência, monitoramento eletrônico de agressores nos casos determinados judicialmente, centrais integradas e protocolos de resposta prioritária para mulheres ameaçadas.\n\nAs informações deverão ser compartilhadas, dentro dos limites legais e de proteção de dados, entre os órgãos responsáveis pela segurança e proteção da vítima. Mulheres classificadas como de alto risco deverão receber acompanhamento preventivo e prioritário."
         }
       ],
-      "discard_reasons": {},
-      "attempts": 1,
-      "best_rerank_score": 0.1071
+      "discard_reasons": {
+        "unverified_citation": 2
+      },
+      "attempts": 2,
+      "best_rerank_score": 0.1333,
+      "off_theme_dropped": 1
     }
   }
 }

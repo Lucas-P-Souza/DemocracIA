@@ -2,12 +2,12 @@
   "theme": "agriculture_agrarian",
   "theme_name": "Agricultura e Questão Agrária",
   "description": "Agronegócio, agricultura familiar, crédito rural, segurança alimentar, assistência técnica e regularização fundiária rural.",
-  "generated_at": "2026-11-19T00:33:33",
+  "generated_at": "2026-11-27T01:17:59",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "2.1.0",
   "gate_threshold": null,
-  "index_fingerprint": "ea37da457b96",
-  "build_key": "22bf194e2ec9",
+  "index_fingerprint": "4b4303b9e350",
+  "build_key": "b7e3ac8f3a5c",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -18,33 +18,16 @@
       "statements": [
         {
           "candidate": "lula",
-          "text": "Lula se compromete a ampliar o Plano Safra da Agricultura Familiar, com juros compatíveis e linhas de crédito específicas.",
-          "citations": [
-            {
-              "chunk_id": "8e0bd709cc8a7ba1",
-              "literal_excerpt": "vamos assegurar que quem alimenta o Brasil continue a ter condições adequadas para produzir e prosperar"
-            }
-          ]
-        },
-        {
-          "candidate": "lula",
-          "text": "Lula defende a ampliação do Programa Nacional de Educação na Reforma Agrária (PRONERA), garantindo acesso ao ensino técnico e superior às populações do campo.",
+          "text": "Lula propõe fortalecer a regularização fundiária, especialmente na região Norte, e acelerar a titulação dos territórios quilombola e das comunidades tradicionais.",
           "citations": [
             {
               "chunk_id": "b97f434ff712cb94",
-              "literal_excerpt": "Ampliaremos o Programa Nacional de Educação na Reforma Agrária (PRONERA), garantindo acesso ao ensino técnico e superior às populações do campo"
+              "literal_excerpt": "A regularização fundiária, especialmente na região Norte, também é essencial para a segurança jurídica dos produtores rurais e incentivo aos investimentos. Ao mesmo tempo, é crítico acelerar a titulação dos territórios quilombola e a regularização fundiária dos povos e comunidades tradicionais, promovendo a reparação histórica"
             }
           ]
         }
       ],
       "sources": [
-        {
-          "chunk_id": "8e0bd709cc8a7ba1",
-          "page": 59,
-          "end_page": 60,
-          "section": "**Micro, pequenas e médias empresas** > **9. Segurança alimentar e produção agrícola**",
-          "text": "A agricultura familiar contou, ao longo do atual mandato do Presidente Lula, com políticas consistentes com sua importância para o Brasil. O crédito disponibilizado por meio do Pronaf foi, ano após ano, recorde, e buscou atender às diferentes necessidades da agricultura familiar. No próximo mandato, vamos assegurar que quem alimenta o Brasil continue a ter condições adequadas para produzir e prosperar.\n\nQueremos um país que garanta segurança alimentar, fortaleça sua produção agropecuária e agroindustrial, promova a inclusão produtiva no meio rural, fortaleça a agricultura familiar, agregue valor às exportações, preserve o meio ambiente e assegure alimentos de qualidade a preços acessíveis. Um Brasil competitivo, inovador e sustentável, capaz de produzir riqueza, combater a fome e ampliar sua presença nos mercados internacionais.\n\nVamos continuar expandindo o Plano Safra da Agricultura Familiar, com juros compatíveis com o perfil do agricultor e tipo de produto, com prioridade para produção de alimentos da cesta básica. Reforçaremos ainda mais as linhas de crédito específicas para agroecologia, produção orgânica e sociobiodiversidade, a inovação e a introdução de tecnologias e máquinas adaptadas. Manteremos linhas de crédito diferenciadas para jovens agricultores, promovendo a sucessão familiar e reduzindo o êxodo rural; para mulheres agricultoras, e para cooperativas e associações. Simplificaremos o acesso ao crédito, escalando soluções digitais, como o aplicativo Meu Imóvel Rural, e tornando processos menos burocráticos.\n\nA ampliação do PAA será mantida, priorizando a compra de alimentos frescos e\n\ndiversificados da agricultura familiar e da sociobiodiversidade para equipamentos públicos e famílias vulneráveis. Continuaremos ampliando a oferta de Assistência Técnica e Extensão Rural (ATER). Avançaremos no aperfeiçoamento da segurança agropecuária para agroindústrias familiares, facilitando a comercialização interestadual.\n\nRetomamos o programa Mais Alimentos e o acesso da agricultura familiar à mecanização adaptada às pequenas propriedades voltou a receber apoio, estratégia fundamental para elevação da produtividade, que será fortalecida. Frente à maior frequência da ocorrência de eventos climáticos extremos, daremos especial atenção ao fortalecimento do Programa Garantia-Safra e à ampliação do acesso ao seguro rural da agricultura familiar."
-        },
         {
           "chunk_id": "b97f434ff712cb94",
           "page": 60,
@@ -54,7 +37,8 @@
         }
       ],
       "discard_reasons": {
-        "unverified_citation": 1
+        "unverified_citation": 1,
+        "unsupported_statement": 1
       },
       "attempts": 1,
       "best_rerank_score": 0.8002
@@ -85,16 +69,6 @@
               "literal_excerpt": "simplificar as outorgas de irrigação"
             }
           ]
-        },
-        {
-          "candidate": "flavio-bolsonaro",
-          "text": "Flávio Bolsonaro se compromete a retomar o ritmo de regularização fundiária e titulação do pequeno proprietário rural.",
-          "citations": [
-            {
-              "chunk_id": "473452c664cb118e",
-              "literal_excerpt": "retomando o ritmo de titulação que o governo Bolsonaro já havia acelerado"
-            }
-          ]
         }
       ],
       "sources": [
@@ -113,7 +87,9 @@
           "text": "**Menos burocracia no campo**\n_licença, outorga e título de propriedade sem espera_\n\nNo campo, a burocracia tem custo direto sobre a produção de alimentos. Uma outorga de irrigação leva hoje, em média, 24 meses para ser concedida: são dois anos em que a terra produz menos do que poderia. E o pequeno produtor que não tem o título da sua terra não consegue crédito, não pode investir e não tem a segurança de que aquilo que ele trabalha é dele.\n\nVamos **simplificar as outorgas de irrigação** e **acelerar a regularização fundiária e a titulação do pequeno proprietário rural** , retomando o ritmo de titulação que o governo Bolsonaro já havia acelerado, como detalhado no\n\nBrasil que Cresce. Quem trabalha a terra vai ter o papel que prova que ela é sua.\n\nVamos instituir a **rastreabilidade completa das cadeias produtivas** , integrando em um só sistema os cadastros fundiários e ambientais, as guias de trânsito animal, as autorizações de supressão vegetal e o monitoramento por satélite. Esse mesmo sistema identifica o pequeno produtor não para vigiá-lo, mas para reconhecê-lo: quem hoje é invisível para o poder público passa a ser visto, e quem é visto pode ser atendido, com acesso a crédito, a programas de apoio e à garantia de que a sua produção tem origem comprovada. Com isso, **separamos definitivamente o produtor que cumpre a lei daquele que a viola** — e quem produz corretamente deixa de pagar, em desconfiança e em papelada, pelo que o infrator faz. Em vez de prestar a mesma informação a vários órgãos, o produtor a presta uma vez só.\n\nMenos tempo na fila, menos papel, menos labirinto. Para o cidadão, é o dia de trabalho que não se perde. Para quem produz, é o investimento que sai do papel e o emprego que vem com ele."
         }
       ],
-      "discard_reasons": {},
+      "discard_reasons": {
+        "unsupported_statement": 1
+      },
       "attempts": 1,
       "best_rerank_score": 0.6257
     },
@@ -217,7 +193,7 @@
       "statements": [
         {
           "candidate": "renan-santos",
-          "text": "Renan Santos propõe reorganizar o Plano Safra para premiar produtores que invistam em processamento e verticalização.",
+          "text": "Renan Santos propõe se comprometer a reorganizar o Plano Safra para premiar produtores que invistam em processamento e verticalização.",
           "citations": [
             {
               "chunk_id": "2e9e2a2d76a40255",
@@ -242,81 +218,248 @@
     "pablo-marcal": {
       "candidate_name": "Pablo Marçal",
       "party": "PRTB",
-      "covered": true,
-      "status": "covered",
-      "status_message": null,
-      "statements": [
-        {
-          "candidate": "pablo-marcal",
-          "text": "Pablo Marçal propõe desenvolver tecnologia nas cadeias produtivas que contemplem características regionais e outros diferenciais competitivos dos micro e pequenos produtores rurais.",
-          "citations": [
-            {
-              "chunk_id": "e5244198bbd4d72f",
-              "literal_excerpt": "Desenvolvimento tecnológico das cadeias produtivas que contemplem características regionais e outros diferenciais competitivos dos micro e pequenos produtores rurais"
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "e5244198bbd4d72f",
-          "page": 24,
-          "end_page": 25,
-          "section": "**MARÇAL PRESIDENTE** > **PLANO DE GOVERNO. 7 MISSÕES** > **MISSÃO 3:** Reconstruir o governo brasileiro > **Turismo** **Indústria** **Portos**",
-          "text": "**Turismo** **Indústria** **Portos**\nLiderança global em segurança alimentar Integrar agronegócio a cadeia logística nacional Plano Nacional de Irrigação Seguro rural universal Expansão da armazenagem agrícola\n\n- Desenvolvimento tecnológico das cadeias produtivas que contemplem características regionais e outros diferenciais competitivos dos micro e pequenos produtores rurais\n\nDobrar fluxo turístico internacional Lançar a Nova Política Industrial Janela única portuária Brasileira Modernização dos corredores de Posicionar o Brasil como destino Adensar cadeia de suprimento de exportação preferencial do turismo global partes, pecas e componentes Isenção de visto para mercados Apoiar a competitividade de estratégicos industrias de forte capital e de Programa Nacional de Aviação mão de obra intensiva Regional **Habitação** Dobrar conectividade internacional Intensificar campanhas de marketing Programa de Liberdade para nacional e internacional para tornar Adquirir Residência (LAR) para as cinco regiões do país mais adequar e corrigir as imperfeições conhecidas e desejadas pelos visitantes dos programas habitacionais\n\n**MISSÃO 6:** Garantir paz, harmonia e convívio social\n\n**Objetivo:** Assegurar serviço de segurança pública eficiente para todos os brasileiros **Estratégia:** Garantir liberdade, propriedade e paz social"
-        }
-      ],
+      "covered": false,
+      "status": "no_verified_statements",
+      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
+      "statements": [],
+      "sources": [],
       "discard_reasons": {},
-      "attempts": 1,
-      "best_rerank_score": 0.0559
+      "attempts": 2,
+      "best_rerank_score": 0.0559,
+      "off_theme_dropped": 1,
+      "uncovered_reason": "off_theme_excerpt",
+      "diagnostics": {
+        "pool_size": 32,
+        "retrieved": [
+          {
+            "chunk_id": "b72f4d524dc8e631",
+            "page": 23,
+            "rerank_score": 0.0559
+          },
+          {
+            "chunk_id": "e5244198bbd4d72f",
+            "page": 24,
+            "rerank_score": 0.0433
+          },
+          {
+            "chunk_id": "93255ecd922b9403",
+            "page": 10,
+            "rerank_score": 0.0259
+          },
+          {
+            "chunk_id": "c2eef028f4e9d92d",
+            "page": 10,
+            "rerank_score": 0.0165
+          },
+          {
+            "chunk_id": "8bd87c4cf5643df4",
+            "page": 6,
+            "rerank_score": 0.016
+          },
+          {
+            "chunk_id": "e1c544aa88607a9e",
+            "page": 26,
+            "rerank_score": 0.0155
+          },
+          {
+            "chunk_id": "de2dfd917d9fa657",
+            "page": 19,
+            "rerank_score": 0.0117
+          },
+          {
+            "chunk_id": "6813d6fe9fb10aa0",
+            "page": 15,
+            "rerank_score": 0.0117
+          },
+          {
+            "chunk_id": "bd3f0caf1a60d8d1",
+            "page": 21,
+            "rerank_score": 0.0097
+          },
+          {
+            "chunk_id": "3a437c4bba54b0a1",
+            "page": 10,
+            "rerank_score": 0.0092
+          },
+          {
+            "chunk_id": "171294ebc912e065",
+            "page": 8,
+            "rerank_score": 0.0071
+          },
+          {
+            "chunk_id": "10a113b8d5287544",
+            "page": 21,
+            "rerank_score": 0.007
+          },
+          {
+            "chunk_id": "317e78d26ab371b5",
+            "page": 10,
+            "rerank_score": 0.0066
+          },
+          {
+            "chunk_id": "b4d47fd490a12408",
+            "page": 18,
+            "rerank_score": 0.0063
+          },
+          {
+            "chunk_id": "fafdfcc966bf994e",
+            "page": 15,
+            "rerank_score": 0.0059
+          },
+          {
+            "chunk_id": "da912c5e6bb67984",
+            "page": 26,
+            "rerank_score": 0.0058
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "b72f4d524dc8e631",
+              "e5244198bbd4d72f",
+              "93255ecd922b9403",
+              "c2eef028f4e9d92d"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {}
+          },
+          {
+            "chunk_ids": [
+              "e1c544aa88607a9e",
+              "8bd87c4cf5643df4",
+              "de2dfd917d9fa657",
+              "6813d6fe9fb10aa0"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "leonardo-avalanche": {
       "candidate_name": "Leonardo Avalanche",
       "party": "PRTB",
-      "covered": true,
-      "status": "covered",
-      "status_message": null,
-      "statements": [
-        {
-          "candidate": "leonardo-avalanche",
-          "text": "Leonardo Avalanche se compromete a investir pesado em fábricas nacionais de fertilizantes e insumos agrícolas, aproveitando as reservas minerais brasileiras.",
-          "citations": [
-            {
-              "chunk_id": "3d2be5f9cabaf7c7",
-              "literal_excerpt": "investimento pesado em fábricas nacionais de fertilizantes e insumos agrícolas , aproveitando as reservas minerais brasileiras"
+      "covered": false,
+      "status": "no_verified_statements",
+      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
+      "statements": [],
+      "sources": [],
+      "discard_reasons": {
+        "unsupported_statement": 1
+      },
+      "attempts": 2,
+      "best_rerank_score": 0.7293,
+      "off_theme_dropped": 1,
+      "uncovered_reason": "off_theme_excerpt",
+      "diagnostics": {
+        "pool_size": 35,
+        "retrieved": [
+          {
+            "chunk_id": "3d2be5f9cabaf7c7",
+            "page": 24,
+            "rerank_score": 0.7293
+          },
+          {
+            "chunk_id": "b6625324e43a0874",
+            "page": 25,
+            "rerank_score": 0.6697
+          },
+          {
+            "chunk_id": "892ce37214b9b356",
+            "page": 24,
+            "rerank_score": 0.2304
+          },
+          {
+            "chunk_id": "7b466f985fefd158",
+            "page": 25,
+            "rerank_score": 0.1968
+          },
+          {
+            "chunk_id": "a55823e4f3320c7e",
+            "page": 21,
+            "rerank_score": 0.0256
+          },
+          {
+            "chunk_id": "efeecece93c18052",
+            "page": 5,
+            "rerank_score": 0.0218
+          },
+          {
+            "chunk_id": "a9ac302cdb0fa5c3",
+            "page": 46,
+            "rerank_score": 0.0208
+          },
+          {
+            "chunk_id": "d88f6c437b35a267",
+            "page": 21,
+            "rerank_score": 0.0169
+          },
+          {
+            "chunk_id": "1763fb0713dd2997",
+            "page": 4,
+            "rerank_score": 0.0075
+          },
+          {
+            "chunk_id": "87b0e261d5f7408d",
+            "page": 26,
+            "rerank_score": 0.0055
+          },
+          {
+            "chunk_id": "257f9d3b658bb9b6",
+            "page": 21,
+            "rerank_score": 0.0054
+          },
+          {
+            "chunk_id": "9e7367e9f58f95c7",
+            "page": 28,
+            "rerank_score": 0.0052
+          },
+          {
+            "chunk_id": "2e2598b308d3ef63",
+            "page": 35,
+            "rerank_score": 0.0049
+          },
+          {
+            "chunk_id": "6cf2d93399695912",
+            "page": 22,
+            "rerank_score": 0.0036
+          },
+          {
+            "chunk_id": "b1e0eb7794e144eb",
+            "page": 1,
+            "rerank_score": 0.0031
+          },
+          {
+            "chunk_id": "472409083658926e",
+            "page": 27,
+            "rerank_score": 0.0023
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "3d2be5f9cabaf7c7",
+              "b6625324e43a0874",
+              "892ce37214b9b356",
+              "7b466f985fefd158"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {
+              "unsupported_statement": 1
             }
-          ]
-        },
-        {
-          "candidate": "leonardo-avalanche",
-          "text": "Leonardo Avalanche se compromete a criar o Crédito Raiz, que conecta a regularização da dívida antiga com o acesso a crédito novo, e a criar linhas específicas de crédito por porte do produtor.",
-          "citations": [
-            {
-              "chunk_id": "b6625324e43a0874",
-              "literal_excerpt": "conexão automática entre regularizar a dívida e ter acesso a crédito novo — quem quita ou renegocia a dívida antiga passa a ter direito garantido à nova linha, sem depender só do critério do banco"
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "3d2be5f9cabaf7c7",
-          "page": 24,
-          "end_page": 24,
-          "section": "**IPVA de R$ 50 por Mês** > **O Brasil do Agro: Fertilizantes e Insumos Nacionais**",
-          "text": "**O Brasil do Agro: Fertilizantes e Insumos Nacionais**\n_O governo do agro: um plano real pra tirar o produtor rural da pior crise financeira das últimas décadas_\n\n**O governo do agro, com olhos pra quem produz — porque o agro é quem move o Brasil, e um plano real pra tirar o produtor rural da pior crise financeira das últimas décadas.**\n\nO Brasil é celeiro do mundo, mas depende de fertilizante importado pra produzir sua própria comida. Isso encarece tudo — do produtor até o preço no supermercado — e deixa o agronegócio brasileiro **vulnerável a qualquer crise internacional** .\n\n**Na prática:** investimento pesado em **fábricas nacionais de fertilizantes e insumos agrícolas** , aproveitando as reservas minerais brasileiras.\n\n**O governo do agro:** o agro é quem move o Brasil, e por isso o agronegócio não vai ser só uma pauta a mais no nosso governo, vai ser prioridade de verdade — com um presidente que vem de Goiás, um dos estados que mais move o agro brasileiro, e entende o campo na prática. Porque hoje o produtor rural brasileiro está sofrendo como poucas vezes na história. Em estados como o Rio Grande do Sul, o produtor enfrenta uma tempestade perfeita: juro alto, crédito caro, clima instável e um cenário em que, muitas vezes, o custo pra produzir e escoar a safra fica maior do que o valor de venda do produto. Tem produtor que precisou jogar fora colheita inteira porque não compensava colher, transportar e vender. **A dívida do campo gaúcho já soma dezenas de bilhões de reais** , e o desespero chegou a um ponto em que representantes do setor foram ao Congresso alertar sobre casos de produtores tirando a própria vida por não aguentarem mais o peso dessa dívida. Isso é uma tragédia que nosso governo não vai ignorar."
-        },
-        {
-          "chunk_id": "b6625324e43a0874",
-          "page": 25,
-          "end_page": 25,
-          "section": "**IPVA de R$ 50 por Mês** > **O Brasil do Agro: Fertilizantes e Insumos Nacionais**",
-          "text": "mil agricultores atendidos e R$ 23 bilhões renegociados, segundo dados do próprio governo. É um paliativo, mas não resolve o problema de raiz: **limpar a dívida antiga não obriga nenhum banco a liberar crédito novo** pra quem acabou de regularizar a situação. O produtor sai do programa sem dívida, mas continua sendo visto pelo banco como cliente de risco — e sem crédito novo pra plantar a próxima safra, o ciclo de endividamento só se repete.\n\n**Crédito Raiz: o que muda de verdade em relação ao que já existe:** o governo atual tem hoje dois programas separados que não conversam entre si: o Desenrola Rural, que limpa dívida atrasada, e um fundo garantidor do agronegócio, anunciado recentemente, de apenas **R$ 2 bilhões** — valor incompatível com o tamanho do problema num país que depende tanto da agricultura quanto o Brasil. Só a dívida do campo gaúcho, sozinha, já soma dezenas de bilhões de reais: R$ 2 bilhões pra socorrer o agro do país inteiro é um investimento fraco demais. Hoje, o produtor pode até regularizar a dívida antiga, mas continua dependendo da decisão isolada do banco pra conseguir crédito novo — os dois programas não estão conectados.\n\n**As três diferenças do Crédito Raiz:** primeiro, **conexão automática entre regularizar a dívida e ter acesso a crédito novo** — quem quita ou renegocia a dívida antiga passa a ter direito garantido à nova linha, sem depender só do critério do banco. Segundo, **linhas específicas por porte** , com regra própria pro pequeno, médio e grande produtor, em vez de um fundo genérico igual pra todo mundo. Terceiro, **escala compatível com o tamanho real do problema** : vamos fazer um estudo técnico sério pra levantar quanto o Brasil realmente precisa investir pra tirar o agricultor da dívida e garantir crédito de produção decente — e esse valor vai aumentar o quanto for necessário pra que todo agricultor brasileiro consiga crédito de verdade e volte a produzir. O agricultor brasileiro sustenta a mesa do país inteiro; ele merece um governo que trate esse investimento como prioridade, não como linha de orçamento pequena.\n\n- **Pequeno produtor:** crédito com carência alinhada ao ciclo da safra — sem cobrança de parcela antes"
-        }
-      ],
-      "discard_reasons": {},
-      "attempts": 1,
-      "best_rerank_score": 0.7293
+          },
+          {
+            "chunk_ids": [
+              "78bb0b7dbd96d76b",
+              "a55823e4f3320c7e",
+              "efeecece93c18052",
+              "a9ac302cdb0fa5c3"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "clariana-barao": {
       "candidate_name": "Clariana Barão",
@@ -446,21 +589,21 @@
       "statements": [
         {
           "candidate": "edmilson-costa",
-          "text": "Edmilson Costa propõe a expropriação do agronegócio.",
+          "text": "Edmilson Costa propõe adotar políticas de infraestrutura, crédito, apoio técnico, armazenagem e transporte para a reforma agrária popular.",
           "citations": [
             {
               "chunk_id": "d5879f51b1d3b287",
-              "literal_excerpt": "Expropriação do agronegócio, não apenas para garantir comida na mesa do povo trabalhador brasileiro, mas também como necessidade humanitária, uma vez que o agronegócio é o principal destruidor do meio ambiente e um dos grandes financiadores do crime organizado e da violência no campo"
+              "literal_excerpt": "Adoção de políticas de infraestrutura, de crédito, de apoio técnico, de armazenagem e transporte de produtos para atendimento às necessidades da população"
             }
           ]
         },
         {
           "candidate": "edmilson-costa",
-          "text": "Edmilson Costa propõe a criação de uma rede de restaurantes e mercados populares nos municípios.",
+          "text": "Edmilson Costa propõe expropriação do agronegócio para garantir comida na mesa do povo trabalhador brasileiro e combater a destruição do meio ambiente.",
           "citations": [
             {
-              "chunk_id": "897034042bb72c53",
-              "literal_excerpt": "Criação de uma rede de restaurantes e mercados populares nos municípios, começando pelas áreas mais pobres do país, como forma de reduzir emergencialmente a fome e o preço dos alimentos, devendo o governo suprir essas instituições mediante a aquisição de grãos, verduras e legumes diretamente do produtor"
+              "chunk_id": "d5879f51b1d3b287",
+              "literal_excerpt": "Expropriação do agronegócio, não apenas para garantir comida na mesa do povo trabalhador brasileiro, mas também como necessidade humanitária, uma vez que o agronegócio é o principal destruidor do meio ambiente e um dos grandes financiadores do crime organizado e da violência no campo"
             }
           ]
         }
@@ -472,13 +615,6 @@
           "end_page": 9,
           "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **3 – Reforma Agrária Popular**",
           "text": "**3 – Reforma Agrária Popular**\nA reforma agrária popular tem perspectiva anticapitalista, respeitando os povos originários e quilombolas e buscando configurar uma nova relação campo-cidade, com ênfase nas formas coletiva e estatal de propriedade. Adoção de políticas de infraestrutura, de crédito, de apoio técnico, de armazenagem e transporte de produtos para atendimento às necessidades da população. Apoio às atividades agroecológicas que, por um lado, movimentam a ocupação do espaço rural com a recomposição de espécies nativas dos diversos biomas existentes em nosso território e, por outro, podem reocupar o espaço urbano com produção alimentar mais próxima do conjunto da população nacional (respectivamente, com as práticas agroflorestais e da permacultura). Expropriação do agronegócio, não apenas para garantir comida na mesa do povo trabalhador brasileiro, mas também como necessidade humanitária, uma vez que o agronegócio é o principal destruidor do meio ambiente e um dos grandes financiadores do crime organizado e da violência no campo. O Brasil carrega o agro nas costas e o governo do Poder Popular dará um basta nisso."
-        },
-        {
-          "chunk_id": "897034042bb72c53",
-          "page": 9,
-          "end_page": 9,
-          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **2 – Combate à fome e política de pleno emprego**",
-          "text": "**2 – Combate à fome e política de pleno emprego**\nCriação de uma rede de restaurantes e mercados populares nos municípios, começando pelas áreas mais pobres do país, como forma de reduzir emergencialmente a fome e o preço dos alimentos, devendo o governo suprir essas instituições mediante a aquisição de grãos, verduras e legumes diretamente do produtor. Fortalecimento e ampliação dos estoques reguladores através da Conab (Companhia Nacional de Abastecimento) e em parceria com os movimentos populares e a agricultura familiar. Criação em massa de empregos, controle de preços dos itens da cesta básica, recomposição completa dos estoques reguladores, restaurantes populares, dentre outros, visando a eliminação da fome e a resolução do problema das pessoas em situação de rua. Organização das frentes de trabalho urbanas e rurais nos bairros mais pobres, associadas a funções de zeladoria, obras de saneamento, habitação, de reforma de escolas e hospitais, privilegiando os desempregados e setores mais precários da classe trabalhadora, como as famílias inscritas no CadÚnico."
         }
       ],
       "discard_reasons": {},
@@ -573,16 +709,6 @@
       "statements": [
         {
           "candidate": "samara-martins",
-          "text": "Samara Martins propõe executar um amplo programa nacional de reforma agrária, destinando terras improdutivas que não cumpram a função social, terras públicas irregularmente apropriadas e áreas obtidas nos termos constitucionais e legais para assentamentos.",
-          "citations": [
-            {
-              "chunk_id": "a53c126bd9fd41f7",
-              "literal_excerpt": "Executar um amplo programa nacional de reforma agrária, destinando terras improdutivas que não cumpram a função social, terras públicas irregularmente apropriadas e áreas obtidas nos termos constitucionais e legais para assentamentos"
-            }
-          ]
-        },
-        {
-          "candidate": "samara-martins",
           "text": "Samara Martins se compromete a garantir crédito para os camponeses, fomentar pequenas culturas, agricultura urbana e agricultura familiar, para o povo produzir e comprar alimento saudável e barato.",
           "citations": [
             {
@@ -601,7 +727,9 @@
           "text": "**dos transgênicos, ou seja, pelo fim do controle privado do capital sobre a produção de alimentos. Em virtude da ameaça à vida e ao meio ambiente causada pela economia capitalista, é necessário ainda impedir a utilização abusiva de transgênicos e agrotóxicos na alimentação, garantindo de forma plena a segurança e a soberania alimentar.**\n\n**Além disso, a reforma agrária tem por objetivo a defesa da agroecologia e dos sistemas agroflorestais. A agricultura deve atender prioritariamente à soberania alimentar do povo brasileiro. Exportar pode integrar o desenvolvimento, mas não pode se sobrepor ao direito à alimentação, à preservação ambiental e à função social da terra.**\n\n**A Reforma Agrária que a UP defende prevê:**\n\n**• Executar um amplo programa nacional de reforma agrária, destinando terras improdutivas que não cumpram a função social, terras públicas irregularmente apropriadas e áreas obtidas nos termos constitucionais e legais para assentamentos.**\n\n**• Aplicar a expropriação prevista constitucionalmente para propriedades onde forem constatados trabalho escravo ou cultivo ilegal de plantas psicotrópicas, garantindo destinação social.**\n\n**• Intervenção e desapropriação das grandes terras controladas por empresas do agronegócio para que sirvam aos interesses do povo. • Garantia do acesso à terra com crédito para os camponeses. Fomento às pequenas culturas, à agricultura urbana e à agricultura familiar, para o povo produzir e comprar alimento saudável e barato.**\n\n**• Ampliar compras públicas da agricultura familiar para alimentação escolar, hospitais, Forças Armadas, universidades e demais equipamentos públicos.**\n\n**• Reforçar o funcionamento do INCRA visando encurtar o tempo dos processos de desapropriações e expropriações de imóveis que não cumprem a função social;**\n\n**• Que os projetos de pesquisa da EMBRAPA não sejam voltados ao agronegócio e sim que seus recursos técnicos, financeiros e humanos sejam direcionados para o atendimento das necessidades dos camponeses.**\n\n**• Proibição da exportação de alimentos de primeira necessidade sem antes atender a demanda interna da população a preços baixos** REFORMA URBANA PARA GARANTIR MORADIA DIGNA PARA O POVO E ACESSO À CIDADE"
         }
       ],
-      "discard_reasons": {},
+      "discard_reasons": {
+        "unverified_citation": 1
+      },
       "attempts": 1,
       "best_rerank_score": 0.5081
     },
@@ -619,6 +747,16 @@
             {
               "chunk_id": "2f36abdf14084215",
               "literal_excerpt": "Crédito simplificado para agricultura familiar, com redução drástica de exigência documental"
+            }
+          ]
+        },
+        {
+          "candidate": "wilson-grassi",
+          "text": "Veterinário Wilson Grassi se compromete a garantir cobertura por região para assistência técnica pública.",
+          "citations": [
+            {
+              "chunk_id": "2f36abdf14084215",
+              "literal_excerpt": "Assistência técnica pública com meta de cobertura por região, e não por edital"
             }
           ]
         }
@@ -645,22 +783,22 @@
       "statements": [
         {
           "candidate": "augusto-cury",
-          "text": "Escritor Augusto Cury se compromete a fortalecer o pequeno produtor rural, ampliando o acesso ao crédito, assistência técnica, seguro rural, mecanização e mercados consumidores, promovendo inclusão produtiva e desenvolvimento regional.",
+          "text": "Escritor Augusto Cury propõe o Raízes do Brasil, um programa nacional para turbinar os 3,9 milhões de estabelecimentos da agricultura familiar com crédito civilizado, assistência técnica, irrigação, cultivo protegido, cooperativismo e acesso a mercado.",
           "citations": [
             {
-              "chunk_id": "72407d60ea3534b6",
-              "literal_excerpt": "Os pequenos agricultores desempenham papel fundamental no abastecimento interno. Ampliaremos o acesso ao crédito, assistência técnica, seguro rural, mecanização e mercados consumidores, promovendo inclusão produtiva e desenvolvimento regional"
+              "chunk_id": "0253ecf1fa91cb07",
+              "literal_excerpt": "Raízes do Brasil - Programa nacional para turbinar os 3,9 milhões de estabelecimentos da agricultura familiar com crédito civilizado, assistência técnica, irrigação, cultivo protegido, cooperativismo e acesso a mercado"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "72407d60ea3534b6",
-          "page": 48,
-          "end_page": 48,
-          "section": "**INTRODUÇÃO** > **d) Fortalecimento do pequeno produtor**",
-          "text": "**d) Fortalecimento do pequeno produtor**\nOs pequenos agricultores desempenham papel fundamental no abastecimento interno. Ampliaremos o acesso ao crédito, assistência técnica, seguro rural, mecanização e mercados consumidores, promovendo inclusão produtiva e desenvolvimento regional. Também fortaleceremos programas de sucessão familiar no campo e de formação de jovens lideranças rurais, assegurando a continuidade da atividade agropecuária, o empreendedorismo e a permanência das novas gerações no meio rural."
+          "chunk_id": "0253ecf1fa91cb07",
+          "page": 114,
+          "end_page": 115,
+          "section": "**INTRODUÇÃO** > ➢ **BRASIL — COMUNIDADE-URBANIZAÇÃO** > OPORTUNIDADES PARA TODOS",
+          "text": "Há outro ponto essencial: Israel deve ser tratado como modelo de tecnologia, gestão da água e produtividade por gota, não como modelo de volume bruto de produção de alimentos. Mais de metade do território israelense é desértico, o país reutiliza mais de 87% do efluente tratado na agricultura e se tornou referência mundial em dessalinização, reuso e irrigação de precisão. Ao mesmo tempo, Israel continua sendo importador líquido de alimentos. A lição para o Brasil não é copiar a escala israelense, mas tropicalizar sua inteligência hídrica, sua fertirrigação, sua pesquisa aplicada e sua agricultura de altíssimo valor por hectare.\n\nAlém disso, o Brasil já possui base para dar esse salto. A ANA informa que o país tem aproximadamente 10 milhões de hectares equipados para irrigação e potencial de chegar a 55 milhões de hectares, desde que a expansão ocorra com segurança hídrica, energia, armazenagem e governança. Em outras palavras: há espaço real\n\npara expandir irrigação, mas ela precisa ser inteligente, regionalizada e casada com reservação, reuso, microaçudes, poços sustentáveis e monitoramento digital. **Quatro eixos com nomes fortes:**\n\n**1) Oásis do Semiárido -** Transformação hídrica, frutícola, hortícola e agroindustrial do Semiárido nordestino e do Norte de Minas.\n\n**2) Raízes do Brasil -** Programa nacional para turbinar os 3,9 milhões de estabelecimentos da agricultura familiar com crédito civilizado, assistência técnica, irrigação, cultivo protegido, cooperativismo e acesso a mercado.\n\n**3) Safra de Gigantes -** Frente de expansão da agricultura empresarial, irrigada e exportadora, com capital nacional e internacional, seguro rural robusto, juros competitivos e metas de dobrar a produção agropecuária em 8 a 10 anos.\n\n**4) Brasil Proteína 10.000 -** Plano nacional para instalar ou atrair 10 mil agroindústrias e clusters de proteína animal, leite, ovos, pescado e processamento regionalizado."
         }
       ],
       "discard_reasons": {

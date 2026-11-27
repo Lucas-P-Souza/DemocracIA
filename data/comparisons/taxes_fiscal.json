@@ -2,45 +2,137 @@
   "theme": "taxes_fiscal",
   "theme_name": "Tributos e Política Fiscal",
   "description": "Reforma tributária, equilíbrio das contas públicas, dívida pública, responsabilidade fiscal, impostos e privatizações.",
-  "generated_at": "2026-11-19T00:07:07",
+  "generated_at": "2026-11-27T00:54:03",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "2.1.0",
   "gate_threshold": null,
-  "index_fingerprint": "ea37da457b96",
-  "build_key": "b07fba00d609",
+  "index_fingerprint": "4b4303b9e350",
+  "build_key": "802ee2e2cfaf",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
       "party": "PT",
-      "covered": true,
-      "status": "covered",
-      "status_message": null,
-      "statements": [
-        {
-          "candidate": "lula",
-          "text": "Lula propõe a criação de uma Política Nacional de Letramento Digital.",
-          "citations": [
-            {
-              "chunk_id": "144ec1aeaf577973",
-              "literal_excerpt": "Propomos a criação de um Conselho Nacional pela Soberania Digital, com participação da sociedade"
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "144ec1aeaf577973",
-          "page": 16,
-          "end_page": 17,
-          "section": "**Gestão e Modernização do Estado**",
-          "text": "**Gestão e Modernização do Estado**\nO governo do presidente Lula adotou, desde 2023, políticas e medidas para promover uma gestão pública eficiente e inovadora, orientada para a geração de valor público e redução das desigualdades.\n\nHouve a maior reestruturação na gestão de pessoas do governo federal em um único mandato nas últimas três décadas e a retomada da política de valorização e diálogo com servidores. Vamos aprofundar este processo, a partir da Mesa Nacional de Negociação Permanente, que foi reaberta em nosso mandato.\n\nEstamos construindo “um governo para cada pessoa”, com serviços\n\npersonalizados para cada indivíduo. Com Lula, o governo passou a tratar os dados dos brasileiros e brasileiras como ativos estratégicos. A infraestrutura nacional de dados – a Base de Dados do Brasil – vem avançando na estruturação de ecossistemas de dados para tornar as políticas públicas mais eficazes e criar oportunidades de inovação e maior eficiência.\n\nVamos continuar investindo na universalização dos serviços públicos digitais de qualidade, e na construção de infraestruturas públicas digitais que deem suporte à personalização dos serviços. Vamos buscar alavancar novas iniciativas que melhorem e facilitem a experiência de uso de plataformas públicas, como o Gov. br, que já reúne mais de 5 mil serviços públicos federais.\n\nInstituiremos uma Política Nacional de Letramento Digital, estruturada para capacitar cidadãos de todas as idades a navegar criticamente na rede, combater a desinformação, proteger sua privacidade e transformar o ecossistema digital em um espaço de geração de renda, educação continuada e pleno exercício da cidadania. Propomos a criação de um Conselho Nacional pela Soberania Digital, com participação da sociedade.\n\nAprimoraremos o modelo de centralização e compartilhamento de serviços de suporte (gestão de pessoas, orçamento, contratações etc.) entre ministérios e órgãos do Executivo federal, que tanto contribui para racionalizar o uso dos recursos e conferir mais qualidade ao gasto público."
-        }
-      ],
+      "covered": false,
+      "status": "no_verified_statements",
+      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
+      "statements": [],
+      "sources": [],
       "discard_reasons": {
         "past_action": 1
       },
       "attempts": 2,
-      "best_rerank_score": 0.1578
+      "best_rerank_score": 0.1578,
+      "off_theme_dropped": 1,
+      "uncovered_reason": "off_theme_excerpt",
+      "diagnostics": {
+        "pool_size": 36,
+        "retrieved": [
+          {
+            "chunk_id": "00d954a770056503",
+            "page": 10,
+            "rerank_score": 0.1578
+          },
+          {
+            "chunk_id": "692f72b78be84c06",
+            "page": 48,
+            "rerank_score": 0.0478
+          },
+          {
+            "chunk_id": "02b3849f9eee0b59",
+            "page": 47,
+            "rerank_score": 0.0415
+          },
+          {
+            "chunk_id": "4cf73e6f7cc7c38b",
+            "page": 11,
+            "rerank_score": 0.0383
+          },
+          {
+            "chunk_id": "842f570a38c5390b",
+            "page": 8,
+            "rerank_score": 0.0196
+          },
+          {
+            "chunk_id": "144ec1aeaf577973",
+            "page": 16,
+            "rerank_score": 0.0071
+          },
+          {
+            "chunk_id": "deff385784716e01",
+            "page": 49,
+            "rerank_score": 0.007
+          },
+          {
+            "chunk_id": "76c64a95e852609d",
+            "page": 18,
+            "rerank_score": 0.005
+          },
+          {
+            "chunk_id": "2536222f040ab295",
+            "page": 57,
+            "rerank_score": 0.0036
+          },
+          {
+            "chunk_id": "a600092302c1fc8d",
+            "page": 26,
+            "rerank_score": 0.0035
+          },
+          {
+            "chunk_id": "2a36b5b0c77d13e7",
+            "page": 15,
+            "rerank_score": 0.0032
+          },
+          {
+            "chunk_id": "e4640ccf24a00ef5",
+            "page": 7,
+            "rerank_score": 0.0032
+          },
+          {
+            "chunk_id": "d42acbd8fd5e150c",
+            "page": 58,
+            "rerank_score": 0.003
+          },
+          {
+            "chunk_id": "1fd14efe22fb40ba",
+            "page": 55,
+            "rerank_score": 0.0028
+          },
+          {
+            "chunk_id": "7bc779a275ab4cc2",
+            "page": 75,
+            "rerank_score": 0.0024
+          },
+          {
+            "chunk_id": "6a436dec18195d2f",
+            "page": 76,
+            "rerank_score": 0.0023
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "00d954a770056503",
+              "692f72b78be84c06",
+              "02b3849f9eee0b59",
+              "4cf73e6f7cc7c38b"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {
+              "past_action": 1
+            }
+          },
+          {
+            "chunk_ids": [
+              "842f570a38c5390b",
+              "144ec1aeaf577973",
+              "76c64a95e852609d",
+              "2536222f040ab295"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "flavio-bolsonaro": {
       "candidate_name": "Flávio Bolsonaro",
@@ -51,17 +143,7 @@
       "statements": [
         {
           "candidate": "flavio-bolsonaro",
-          "text": "Flávio Bolsonaro propõe reformular as regras fiscais com foco na estabilização e redução da dívida pública.",
-          "citations": [
-            {
-              "chunk_id": "49a16d5897c84386",
-              "literal_excerpt": "Apresentaremos uma reformulação nas atuais regras fiscais , com regras claras focadas na estabilização e na redução da dívida pública conforme determina a Constituição"
-            }
-          ]
-        },
-        {
-          "candidate": "flavio-bolsonaro",
-          "text": "Flávio Bolsonaro se compromete a revisar e redimensionar a reforma tributária em curso, com o objetivo de reduzir a carga tributária sobre a produção e o consumo.",
+          "text": "Flávio Bolsonaro propõe revisar e redimensionar a reforma tributária em curso, com o objetivo de reduzir efetivamente a carga sobre a produção e o consumo.",
           "citations": [
             {
               "chunk_id": "c8d67abda2aebfba",
@@ -72,13 +154,6 @@
       ],
       "sources": [
         {
-          "chunk_id": "49a16d5897c84386",
-          "page": 70,
-          "end_page": 71,
-          "section": "**BRASIL QUE NÃO VOLTA ATRÁS** > **Contas em ordem para juros e inflação menores**",
-          "text": "**Contas em ordem para juros e inflação menores**\nO PT destruiu o teto de gastos tendo em mente, antes de tudo, um projeto de poder: retirou as sanções e as travas e projetou regras frágeis, que pudessem ser mudadas conforme a conveniência, sempre com foco na reeleição. Para implodir o teto, aprovou uma PEC da transição que tirou da Constituição as regras de controle da despesa e as jogou para lei complementar. Fingindo responsabilidade, criou na prática um gasto discricionário sempre crescente:\n\numa legislação que já nasceu cheia de exceções e teve as próprias regras furadas mais de uma dezena de vezes, abrindo novos gastos fora do limite e levando a dívida ao assombroso patamar atual.\n\nVamos fazer o oposto: faremos nossos gastos caberem no orçamento, o que permitirá cobrar menos impostos e não empurrará dívida para as próximas gerações. Apresentaremos uma **reformulação nas atuais regras fiscais** , com regras claras focadas na **estabilização e na redução da dívida pública** conforme determina a Constituição. Vamos construir o equilíbrio fiscal duradouro, entregando superávits primários e limitando o crédito subsidiado com recursos do Tesouro, mitigando pressões inflacionárias. E haverá uma regra clara de controle de gastos discricionários dos três Poderes da União. Regras claras trazem previsibilidade e credibilidade, tornando o país mais atrativo e competitivo. A meta é alcançar, no menor prazo possível, a estabilidade e depois a queda da relação Dívida/PIB, o que puxa os juros para a média internacional e leva a inflação ao centro da meta. Não é abstração de economista: é o que faz o crediário caber no bolso, o financiamento da casa ser possível e o salário parar de derreter no fim do mês."
-        },
-        {
           "chunk_id": "c8d67abda2aebfba",
           "page": 30,
           "end_page": 30,
@@ -86,9 +161,11 @@
           "text": "**Menos imposto no que você consome**\n_o preço na prateleira também é feito de tributo_\n\nBoa parte do que o brasileiro paga no supermercado não é comida: é imposto. E quem sente primeiro é quem tem menos, porque gasta quase tudo o que ganha justamente naquilo que é mais tributado. A comparação com outros países é dramática: com a atual reforma tributária, **o Brasil caminha para ter um dos maiores impostos sobre valor agregado (IVA) do mundo** , projetado em torno de 30%, contra uma média de 19% nos países da OCDE, e menos ainda em vários vizinhos.\n\nIsso porque a reforma tributária aprovada pela atual gestão foi entregue ao sabor dos lobbies. Toda a transição ficou para os mandatos seguintes, o que evitou desgaste político para quem a aprovou, permitiu que os mais fortes vencessem e deixou para a população um custo que se aproxima de R$ 1 trilhão, sem fonte orçamentária definida nos dois fundos criados pela reforma, além de mais de R$ 500 bilhões em exceções decorrentes dos lobbies, que passaram a ser permanentes.\n\nVamos promover a revisão e o redimensionamento da reforma tributária em curso e da majoração de impostos efetuada pelo atual governo, com o objetivo de reduzir efetivamente a carga sobre a produção e o consumo. Vamos corrigir suas distorções, reduzir o IVA, hoje projetado num dos patamares mais altos do mundo, e assegurar a não cumulatividade, para que não se cobre imposto sobre imposto. Assim a reforma fica mais equilibrada, preservando a simplificação e a aderência às melhores práticas internacionais. O esforço de simplificação continuará: menos impostos, legislação unificada, desoneração das exportações e dos investimentos e redução das exceções, para que grupos parecidos paguem impostos parecidos. O círculo virtuoso é claro: menos impostos, mais formalidade, mais crescimento.\n\nO resultado que o brasileiro precisa ver não é uma alíquota no papel: é o preço menor na prateleira, na bomba de combustível e na conta que chega todo mês."
         }
       ],
-      "discard_reasons": {},
+      "discard_reasons": {
+        "unsupported_statement": 1
+      },
       "attempts": 1,
-      "best_rerank_score": 0.0984
+      "best_rerank_score": 0.2418
     },
     "zema": {
       "candidate_name": "Romeu Zema",
@@ -104,16 +181,6 @@
             {
               "chunk_id": "7fdc2b2c8c6b2824",
               "literal_excerpt": "Privatizar todas as empresas estatais"
-            }
-          ]
-        },
-        {
-          "candidate": "zema",
-          "text": "Romeu Zema defende a redução de impostos que sufoquem o brasileiro.",
-          "citations": [
-            {
-              "chunk_id": "a9519e939a53ab27",
-              "literal_excerpt": "Reformar a tributação das empresas, em especial os impostos diretos"
             }
           ]
         },
@@ -142,16 +209,11 @@
           "end_page": 76,
           "section": "**_ROMEU ZEMA_** > REFORMA INSTITUCIONAL > DEVOLVER A POLÍTICA AO ELEITOR > **Racionalizar o uso das emendas parlamentares:**",
           "text": "**Racionalizar o uso das emendas parlamentares:**\nLimitar as emendas parlamentares a um percentual reduzido do orçamento discricionário e condicionar sua destinação ao cumprimento de critérios objetivos de interesse público e transparência, evitando a fragmentação do orçamento em projetos de baixo impacto ou com finalidade meramente eleitoral.\n\n**Reduzir os gastos com publicidade estatal, acabando com a promoção do governo na imprensa e mantendo apenas campanhas de interesse público:**\n\nRestringir a publicidade do governo apenas às campanhas essenciais de interesse público, como as de educação, saúde e segurança, para que o dinheiro do contribuinte deixe de financiar a autopromoção de quem governa.\n\n**Conter os gastos excessivos do legislativo e do judiciário:**\n\nEnxugar o custo do Legislativo e do Judiciário, atacando o excesso de pessoal e os salários acima da média que sustentam essas estruturas, além de moralizar despesas como verba de gabinete e cota parlamentar, devolvendo ao contribuinte recursos hoje gastos com o conforto dos ocupantes dos cargos."
-        },
-        {
-          "chunk_id": "a9519e939a53ab27",
-          "page": 19,
-          "end_page": 19,
-          "section": "**_ROMEU ZEMA_** > DESENVOLVIMENTO ECONÔMICO > **Reduzir os impostos dos empréstimos:** > AJUDAR AS FAMÍLIAS ENDIVIDADAS A SAIR DO ENDIVIDAMENTO",
-          "text": "Reformar a tributação das empresas, em especial os impostos diretos como o IRPJ, partindo do princípio de que é o Estado, e não o contribuinte, que deve calcular o imposto, com a Receita apurando o valor automaticamente a partir da nota fiscal eletrônica e eliminando anexos, faixas e obrigações acessórias, para que o empreendedor troque tempo e dinheiro gastos com burocracia por investimento, crescimento e geração de empregos.\n\n**Facilitar a abertura, operação e o fechamento de empresas:**\n\nPromover o diálogo com o setor produtivo por meio de mesas executivas com vários atores nas principais cadeias de suprimentos para eliminar todas as barreiras no Brasil e avançar com a integração dos municípios brasileiros à REDESIM, além de incentivar que todos os estados e municípios regulamentem a Lei de Liberdade Econômica, nos moldes da Lei Federal."
         }
       ],
-      "discard_reasons": {},
+      "discard_reasons": {
+        "unsupported_statement": 1
+      },
       "attempts": 1,
       "best_rerank_score": 0.4516
     },
@@ -168,7 +230,7 @@
           "citations": [
             {
               "chunk_id": "5a1bdc19d941ec62",
-              "literal_excerpt": "2. Adotar estratégia fiscal plurianual"
+              "literal_excerpt": "Adotar estratégia fiscal plurianual"
             }
           ]
         },
@@ -178,7 +240,7 @@
           "citations": [
             {
               "chunk_id": "5a1bdc19d941ec62",
-              "literal_excerpt": "4. Rever subsídios, subvenções e benefícios tributários"
+              "literal_excerpt": "Rever subsídios, subvenções e benefícios tributários"
             }
           ]
         },
@@ -188,7 +250,7 @@
           "citations": [
             {
               "chunk_id": "5a1bdc19d941ec62",
-              "literal_excerpt": "5. Combater supersalários e exceções ao teto"
+              "literal_excerpt": "Combater supersalários e exceções ao teto"
             }
           ]
         }
@@ -234,7 +296,7 @@
         }
       ],
       "discard_reasons": {
-        "unverified_citation": 1
+        "unsupported_statement": 1
       },
       "attempts": 1,
       "best_rerank_score": 0.2522
@@ -258,11 +320,11 @@
         },
         {
           "candidate": "pablo-marcal",
-          "text": "Pablo Marçal se compromete a fim dos subsídios e incentivos fiscais que não gerem retorno econômico ou social comprovado.",
+          "text": "Pablo Marçal se compromete a priorizar os investimentos públicos em infraestrutura, educação, segurança e tecnologia.",
           "citations": [
             {
               "chunk_id": "12eb678cc5d1b122",
-              "literal_excerpt": "Fim dos subsídios e incentivos fiscais que não gerem retorno econômico ou social comprovado"
+              "literal_excerpt": "Priorização dos investimentos públicos em infraestrutura, educação, segurança e tecnologia"
             }
           ]
         }
@@ -283,50 +345,129 @@
     "leonardo-avalanche": {
       "candidate_name": "Leonardo Avalanche",
       "party": "PRTB",
-      "covered": true,
-      "status": "covered",
-      "status_message": null,
-      "statements": [
-        {
-          "candidate": "leonardo-avalanche",
-          "text": "Leonardo Avalanche propõe um imposto único de 3,5% para substituir todos os tributos atuais.",
-          "citations": [
-            {
-              "chunk_id": "4c37b097975ad2ba",
-              "literal_excerpt": "um imposto só, pra tudo"
+      "covered": false,
+      "status": "no_verified_statements",
+      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
+      "statements": [],
+      "sources": [],
+      "discard_reasons": {
+        "unsupported_number": 2,
+        "unsupported_statement": 1
+      },
+      "attempts": 2,
+      "best_rerank_score": 0.1498,
+      "diagnostics": {
+        "pool_size": 33,
+        "retrieved": [
+          {
+            "chunk_id": "4c37b097975ad2ba",
+            "page": 4,
+            "rerank_score": 0.1498
+          },
+          {
+            "chunk_id": "efeecece93c18052",
+            "page": 5,
+            "rerank_score": 0.1091
+          },
+          {
+            "chunk_id": "35317eddfd6b81ef",
+            "page": 5,
+            "rerank_score": 0.0461
+          },
+          {
+            "chunk_id": "9f7cfa2243759c7a",
+            "page": 5,
+            "rerank_score": 0.0357
+          },
+          {
+            "chunk_id": "1763fb0713dd2997",
+            "page": 4,
+            "rerank_score": 0.0312
+          },
+          {
+            "chunk_id": "1c1c8d76fb12531d",
+            "page": 4,
+            "rerank_score": 0.0201
+          },
+          {
+            "chunk_id": "34bf8352653e07d9",
+            "page": 46,
+            "rerank_score": 0.0166
+          },
+          {
+            "chunk_id": "00f9b5503fddd81f",
+            "page": 30,
+            "rerank_score": 0.0075
+          },
+          {
+            "chunk_id": "eb97006b72c8f87e",
+            "page": 18,
+            "rerank_score": 0.0055
+          },
+          {
+            "chunk_id": "b6625324e43a0874",
+            "page": 25,
+            "rerank_score": 0.0054
+          },
+          {
+            "chunk_id": "840f37fad363e239",
+            "page": 30,
+            "rerank_score": 0.005
+          },
+          {
+            "chunk_id": "7b466f985fefd158",
+            "page": 25,
+            "rerank_score": 0.003
+          },
+          {
+            "chunk_id": "3d2be5f9cabaf7c7",
+            "page": 24,
+            "rerank_score": 0.0026
+          },
+          {
+            "chunk_id": "677ff23975dc65b6",
+            "page": 33,
+            "rerank_score": 0.0021
+          },
+          {
+            "chunk_id": "e5dc31d696bdb491",
+            "page": 45,
+            "rerank_score": 0.0021
+          },
+          {
+            "chunk_id": "61527b5718fc0b5b",
+            "page": 48,
+            "rerank_score": 0.0017
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "4c37b097975ad2ba",
+              "efeecece93c18052",
+              "35317eddfd6b81ef",
+              "9f7cfa2243759c7a"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {
+              "unsupported_number": 1,
+              "unsupported_statement": 1
             }
-          ]
-        },
-        {
-          "candidate": "leonardo-avalanche",
-          "text": "Leonardo Avalanche se compromete a simplificar a tributação para o pequeno empresário, eliminando a necessidade de um departamento fiscal especializado.",
-          "citations": [
-            {
-              "chunk_id": "9f7cfa2243759c7a",
-              "literal_excerpt": "sem departamento fiscal, sem letra miúda"
+          },
+          {
+            "chunk_ids": [
+              "b6625324e43a0874",
+              "840f37fad363e239",
+              "dec20e63d3abf406",
+              "1763fb0713dd2997"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {
+              "unsupported_number": 1
             }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "4c37b097975ad2ba",
-          "page": 4,
-          "end_page": 4,
-          "section": "**Imposto Único de 3,5%**",
-          "text": "**Imposto Único de 3,5%**\n_Simplicidade tributária e mais poder de compra pra todo brasileiro_\n\n**Chega dessa avalanche de impostos escondidos. Um imposto único de 3,5% pra tudo — simples, transparente, sem letra miúda.**\n\nNossa proposta é reduzir toda essa avalanche de impostos que pesa sobre o brasileiro pra uma alíquota única de **3,5%** . Nada de ICMS, ISS, PIS, Cofins, IPI, INSS, Imposto de Renda separados — um imposto só, pra tudo.\n\n**Na prática:** hoje, em boa parte do que você compra, quase metade do preço já é imposto. Um carro popular que custa **R$ 100 mil** tem cerca de **50% só de imposto embutido** (IPI, ICMS, PIS, Cofins etc) — segundo consultoria especializada no setor automotivo, de cada R$ 100 mil pagos por um carro, metade vai direto pro governo. Com o imposto único de 3,5%, esse mesmo carro passaria a custar cerca de **R$ 51.750** — uma economia de mais de R$ 48 mil, quase metade do preço de hoje.\n\n**Os tributos que hoje compõem essa avalanche:** ICMS, ISS, IPI, PIS, Cofins, IOF, IRPJ, CSLL, IRPF, INSS (patronal e do trabalhador), IPVA, ITBI, ITCMD e Imposto de Importação, entre outras taxas setoriais. Nenhum outro sistema tributário do mundo desenvolvido concentra tantos tributos simultâneos sobre a mesma cadeia produtiva."
-        },
-        {
-          "chunk_id": "9f7cfa2243759c7a",
-          "page": 5,
-          "end_page": 5,
-          "section": "**Imposto Único de 3,5%**",
-          "text": "**Pra quem empreende — a mudança que reabre o Brasil pra quem quer trabalhar:** hoje, o pequeno empresário enfrenta a mesma avalanche tributária do grande, só que sem a mesma estrutura pra lidar com ela — sem departamento jurídico, sem contador especializado, sem planejamento fiscal sofisticado. É o pequeno negócio, o microempreendedor, o prestador de serviço autônomo, quem mais sente o peso de um sistema desenhado pra quem tem estrutura pra navegar nele. A reforma tributária do governo atual promete simplificar, mas ainda assim vai cobrar do empresário uma alíquota que pode chegar a quase 27% a partir de 2027 — continuando a exigir profissional especializado só pra entender quanto se paga. No nosso governo, isso acaba: vira **3,5% pra todo empresário** , do pequeno ao grande, sem exceção, sem departamento fiscal, sem letra miúda. Além disso, contratar um funcionário custa hoje muito mais do que o salário que ele recebe — o INSS patronal, sozinho, representa 20% adicionais sobre a folha de pagamento. Com a substituição desse encargo pelo imposto único, o custo total de contratação cai de forma expressiva, permitindo tanto abrir mais vagas formais quanto pagar salários mais competitivos pra quem já trabalha na empresa. Empreender no Brasil deixa de ser um exercício de sobrevivência tributária e passa a ser, de novo, sobre construir um negócio."
-        }
-      ],
-      "discard_reasons": {},
-      "attempts": 1,
-      "best_rerank_score": 0.1498
+          }
+        ]
+      }
     },
     "clariana-barao": {
       "candidate_name": "Clariana Barão",
@@ -337,7 +478,7 @@
       "statements": [
         {
           "candidate": "clariana-barao",
-          "text": "Clariana Barão propõe revisão de gastos e subsídios.",
+          "text": "Clariana Barão propõe revisão de gastos e subsídios",
           "citations": [
             {
               "chunk_id": "dc975d0329d89796",
@@ -372,7 +513,7 @@
           "citations": [
             {
               "chunk_id": "72446d0cb2452174",
-              "literal_excerpt": "Reforma tributária : redução da tributação sobre o consumo, com cobrança progressiva de impostos, de acordo com o rendimento de cada contribuinte, além da criação de um imposto especial sobre lucros e dividendos, grandes fortunas, transações financeiras e heranças"
+              "literal_excerpt": "Reforma tributária: redução da tributação sobre o consumo, com cobrança progressiva de impostos, de acordo com o rendimento de cada contribuinte, além da criação de um imposto especial sobre lucros e dividendos, grandes fortunas, transações financeiras e heranças"
             }
           ]
         }
@@ -393,43 +534,123 @@
     "hertz-dias": {
       "candidate_name": "Hertz Dias",
       "party": "PSTU",
-      "covered": true,
-      "status": "covered",
-      "status_message": null,
-      "statements": [
-        {
-          "candidate": "hertz-dias",
-          "text": "Hertz Dias propõe tributação fortemente progressiva sobre lucros empresariais e taxação ampliada sobre remessas de capital ao exterior.",
-          "citations": [
-            {
-              "chunk_id": "582d30beaf55fdae",
-              "literal_excerpt": "Tributação fortemente progressiva sobre lucros empresariais e taxação ampliada sobre remessas de capital ao exterior, impedindo a evasão do excedente produzido pelos trabalhadores brasileiros"
-            }
-          ]
-        },
-        {
-          "candidate": "hertz-dias",
-          "text": "Hertz Dias propõe fim dos benefícios fiscais e tributários às grandes empresas.",
-          "citations": [
-            {
-              "chunk_id": "582d30beaf55fdae",
-              "literal_excerpt": "Fim dos benefícios fiscais e tributários às grandes empresas"
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "582d30beaf55fdae",
-          "page": 27,
-          "end_page": 28,
-          "section": "COM OS TRABALHADORES CONTRA O SISTEMA > O financiamento do plano dos trabalhadores",
-          "text": "O financiamento do plano dos trabalhadores\nO financiamento dessas medidas se dá ao interromper os mecanismos pelos quais a riqueza produzida é apropriada por uma minoria.\n\nTributação fortemente progressiva sobre lucros empresariais e taxação ampliada sobre remessas de capital ao exterior, impedindo a evasão do excedente produzido pelos trabalhadores brasileiros.\n\nImposto progressivo sobre as verdadeiras grandes fortunas, o topo da pirâmide, os que possuem de R$ 1 bilhão para cima.\n\nFim dos benefícios fiscais e tributários às grandes empresas\n\nIsenção de ir até dez salários mínimos, atualizando a tabela à 1996, a partir de quando deixou de ser corrigida pela inflação, fazendo cada vez mais pobres pagarem ir. A partir daí, alíquotas progressivas.\n\nCobrança da dívida ativa das grandes empresas com a União (entre elas, Vale, JBS, Coca-Cola, Raízen, Gerdau e tantas outras), sob pena de expropriação. A soma da dívida das grandes empresas ultrapassa R$ 1 trilhão, grande parte com INSS e FGTS.\n\nProibição das Bets, expropriação de seu capital e de seus proprietários e sua reversão a um fundo público de saúde para o tratamento de ludopatia, com a\n\nproibição aos bancos de realizarem transações financeiras a essas empresas.\n\nSuspensão do pagamento da dívida pública aos grandes investidores e auditoria Fim a Lei de Responsabilidade Fiscal\n\nA estatização do sistema financeiro e centralização do crédito em um banco único é essencial para planejar a economia e garantir o controle de capitais.\n\nO controle do sistema financeiro não aparece aqui como uma escolha isolada, mas como consequência necessária do enfrentamento com os mecanismos que bloqueiam o financiamento das demandas sociais."
-        }
-      ],
+      "covered": false,
+      "status": "no_verified_statements",
+      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
+      "statements": [],
+      "sources": [],
       "discard_reasons": {},
-      "attempts": 1,
-      "best_rerank_score": 0.1727
+      "attempts": 2,
+      "best_rerank_score": 0.1727,
+      "off_theme_dropped": 2,
+      "uncovered_reason": "off_theme_excerpt",
+      "diagnostics": {
+        "pool_size": 35,
+        "retrieved": [
+          {
+            "chunk_id": "d160442f9536f9a5",
+            "page": 4,
+            "rerank_score": 0.1727
+          },
+          {
+            "chunk_id": "582d30beaf55fdae",
+            "page": 27,
+            "rerank_score": 0.0422
+          },
+          {
+            "chunk_id": "3c9a3daecd5a25ce",
+            "page": 26,
+            "rerank_score": 0.031
+          },
+          {
+            "chunk_id": "63e5fcc6231d6b0f",
+            "page": 29,
+            "rerank_score": 0.0166
+          },
+          {
+            "chunk_id": "ad6e7ab0ffde5f6d",
+            "page": 3,
+            "rerank_score": 0.0125
+          },
+          {
+            "chunk_id": "dfba3c9b3781c7ec",
+            "page": 18,
+            "rerank_score": 0.0077
+          },
+          {
+            "chunk_id": "019a3577dd7faaac",
+            "page": 6,
+            "rerank_score": 0.0066
+          },
+          {
+            "chunk_id": "bb4aabf5d1056998",
+            "page": 11,
+            "rerank_score": 0.0056
+          },
+          {
+            "chunk_id": "4b482424dd51ce59",
+            "page": 30,
+            "rerank_score": 0.005
+          },
+          {
+            "chunk_id": "d9c4d65a02aaf6f1",
+            "page": 30,
+            "rerank_score": 0.0042
+          },
+          {
+            "chunk_id": "f2b0887fb73c3aa7",
+            "page": 2,
+            "rerank_score": 0.0036
+          },
+          {
+            "chunk_id": "9113566b37525d30",
+            "page": 14,
+            "rerank_score": 0.0029
+          },
+          {
+            "chunk_id": "a8f184032ebd802b",
+            "page": 21,
+            "rerank_score": 0.0029
+          },
+          {
+            "chunk_id": "ab70fb119328673e",
+            "page": 2,
+            "rerank_score": 0.0026
+          },
+          {
+            "chunk_id": "eafb1f98eed02c36",
+            "page": 31,
+            "rerank_score": 0.0024
+          },
+          {
+            "chunk_id": "d822b3defe1da20a",
+            "page": 4,
+            "rerank_score": 0.0023
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "d160442f9536f9a5",
+              "582d30beaf55fdae",
+              "3c9a3daecd5a25ce",
+              "63e5fcc6231d6b0f"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {}
+          },
+          {
+            "chunk_ids": [
+              "bb4aabf5d1056998",
+              "55ebb872a433a9cc",
+              "ad1af245ebc15918",
+              "6b0a214634535d4b"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "rui-costa-pimenta": {
       "candidate_name": "Rui Costa Pimenta",
@@ -440,31 +661,11 @@
       "statements": [
         {
           "candidate": "rui-costa-pimenta",
-          "text": "Rui Costa Pimenta propõe imediata redução das taxas de juros.",
-          "citations": [
-            {
-              "chunk_id": "c842c5c3ff118e9d",
-              "literal_excerpt": "Imediata redução das taxas de juros"
-            }
-          ]
-        },
-        {
-          "candidate": "rui-costa-pimenta",
           "text": "Rui Costa Pimenta se compromete a cancelar as dívidas externa e interna com os bancos e grandes credores.",
           "citations": [
             {
               "chunk_id": "c842c5c3ff118e9d",
               "literal_excerpt": "Cancelamento das dívidas externa e interna com os bancos e grandes credores"
-            }
-          ]
-        },
-        {
-          "candidate": "rui-costa-pimenta",
-          "text": "Rui Costa Pimenta defende fim dos impostos sobre o consumo e os salários.",
-          "citations": [
-            {
-              "chunk_id": "c842c5c3ff118e9d",
-              "literal_excerpt": "Fim dos impostos sobre o consumo e os salários. Imposto somente sobre os ganhos dos capitalistas e grandes fortunas"
             }
           ]
         }
@@ -480,7 +681,8 @@
       ],
       "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.1118
+      "best_rerank_score": 0.1116,
+      "off_theme_dropped": 1
     },
     "samara-martins": {
       "candidate_name": "Samara Martins",
@@ -541,7 +743,7 @@
       "statements": [
         {
           "candidate": "wilson-grassi",
-          "text": "Veterinário Wilson Grassi propõe substituir o conjunto de tributos federais que hoje incide sobre folha, faturamento e produção por um único tributo, cobrado automaticamente sobre a movimentação financeira.",
+          "text": "Veterinário Wilson Grassi propõe substituir o conjunto de tributos federais por um único tributo, cobrado automaticamente sobre a movimentação financeira.",
           "citations": [
             {
               "chunk_id": "d8bcd377f5720e33",
@@ -559,7 +761,9 @@
           "text": "**1.1 O que propomos**\nSubstituir o conjunto de tributos federais que hoje incide sobre folha, faturamento e produção por um único tributo, cobrado automaticamente sobre a movimentação financeira, incidindo em cada lançamento a débito e a crédito em conta.\n\nO mecanismo é fácil de descrever, e essa é a intenção. Quem movimenta dinheiro paga. Quem movimenta mais paga mais. Ninguém declara coisa alguma, porque a arrecadação acontece no instante da operação, dentro do sistema bancário, sem apuração, sem guia e sem contador para recolher.\n\n**1.2 O que sai e o que fica**\n\nSaem os tributos federais que hoje se empilham sobre a atividade produtiva. A contribuição previdenciária patronal sobre a folha, a Cofins, a CSLL, o IOF, o IPI, o salário-educação, a Cide sobre combustíveis e remessas, o ITR e as contribuições ao Sistema S. Somados, segundo o levantamento dos autores da proposta, esses tributos equivalem a algo em torno de 12% do produto interno bruto."
         }
       ],
-      "discard_reasons": {},
+      "discard_reasons": {
+        "unsupported_statement": 1
+      },
       "attempts": 1,
       "best_rerank_score": 0.1443
     },
@@ -579,16 +783,6 @@
               "literal_excerpt": "Portanto, apresentaremos proposta de revisão do pacto federativo no aspecto tributário, o ideal seria menos União Federal e mais municípios"
             }
           ]
-        },
-        {
-          "candidate": "augusto-cury",
-          "text": "Escritor Augusto Cury defende a transparência total da administração pública, permitindo controle social permanente.",
-          "citations": [
-            {
-              "chunk_id": "33a2e785c169f7ce",
-              "literal_excerpt": "Todo cidadão deverá acompanhar de forma simples e acessível como cada real dos impostos está sendo aplicado"
-            }
-          ]
         }
       ],
       "sources": [
@@ -598,17 +792,11 @@
           "end_page": 38,
           "section": "**INTRODUÇÃO** > **f) Simplificação tributária**",
           "text": "**f) Simplificação tributária**\nO sistema tributário brasileiro é um dos mais complexos do mundo. Iremos avaliar os impactos da reforma tributária sobre os diferentes setores da economia, com especial atenção às micro e pequenas empresas e aos segmentos estratégicos para o desenvolvimento e a geração de empregos. Caso sejam identificadas distorções ou prejuízos relevantes, serão propostos os ajustes necessários, respeitando os princípios constitucionais e a segurança jurídica.\n\nDefenderemos a simplificação dos tributos, a redução da burocracia, a unificação de procedimentos e a diminuição dos custos de conformidade para empresas e cidadãos. Um sistema tributário mais simples, transparente e eficiente aumenta a competitividade, reduz litígios, favorece o ambiente de negócios e estimula novos investimentos.\n\nSerá revisto o atual formato de divisão federativa dos tributos que, atualmente, favorece a União e os Estados desfavorecendo os Municípios. Entendemos que a dor humana, como a saúde, a educação, a segurança, ocorre, em destaque, nos\n\nmunicípios, que carregam a responsabilidade e o custo de lidar com essas dores. Portanto, apresentaremos proposta de revisão do pacto federativo no aspecto tributário, o ideal seria menos União Federal e mais municípios.\n\n**g) Compromisso com uma carga tributária menor ao fim da transição**\n\nA simplificação do sistema tributário já está em curso e será conduzida com responsabilidade até sua implantação plena. Nosso compromisso não será apenas administrar a transição, mas trabalhar para que ela resulte em carga menor para o cidadão e para o setor produtivo. Regimes específicos podem ser legítimos quando atendem a finalidades sociais ou econômicas relevantes, mas todos reduzem a base de incidência e influenciam a alíquota geral paga por todos. Por isso, cada tratamento diferenciado terá seu custo estimado e divulgado de forma clara, permitindo que a sociedade avalie seus benefícios e sua efetividade. Combinada ao controle rigoroso das despesas públicas e ao crescimento da economia, essa transparência permitirá que o Brasil conclua a reforma com uma alíquota-referência inferior à hoje projetada."
-        },
-        {
-          "chunk_id": "33a2e785c169f7ce",
-          "page": 53,
-          "end_page": 53,
-          "section": "**INTRODUÇÃO** > **d) Transparência total da administração pública**",
-          "text": "**d) Transparência total da administração pública**\nTodo cidadão deverá acompanhar de forma simples e acessível como cada real dos impostos está sendo aplicado. Os dados governamentais serão disponibilizados em plataformas digitais abertas, permitindo controle social permanente e fortalecendo a confiança da população nas instituições públicas."
         }
       ],
       "discard_reasons": {
-        "unverified_citation": 1
+        "unverified_citation": 1,
+        "unsupported_statement": 1
       },
       "attempts": 1,
       "best_rerank_score": 0.3581

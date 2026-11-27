@@ -2,12 +2,12 @@
   "theme": "economy_employment",
   "theme_name": "Economia e Emprego",
   "description": "Geração de empregos, crescimento econômico, controle da inflação, indústria, comércio, empreendedorismo e crédito.",
-  "generated_at": "2026-11-19T00:04:00",
+  "generated_at": "2026-11-27T00:51:22",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "2.1.0",
   "gate_threshold": null,
-  "index_fingerprint": "ea37da457b96",
-  "build_key": "e46e9d44da17",
+  "index_fingerprint": "4b4303b9e350",
+  "build_key": "d6621bfcc2cf",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -18,7 +18,7 @@
       "statements": [
         {
           "candidate": "lula",
-          "text": "Lula propõe aprimorar a política de comércio exterior para melhorar a inserção externa da economia brasileira, estimulando as exportações industriais e a presença em novos mercados.",
+          "text": "Lula propõe aprimorar a inserção externa da economia brasileira, estimulando as exportações industriais e a presença em novos mercados, com o objetivo de gerar empregos e promover o crescimento econômico.",
           "citations": [
             {
               "chunk_id": "fe4efa9a137dddda",
@@ -51,44 +51,31 @@
       "statements": [
         {
           "candidate": "flavio-bolsonaro",
-          "text": "Flávio Bolsonaro se compromete a estabelecer parcerias internacionais para o desenvolvimento do Nordeste.",
+          "text": "Flávio Bolsonaro propõe uma estratégia nacional de inteligência artificial para micro, pequenas e médias empresas.",
           "citations": [
             {
-              "chunk_id": "2c6ffe1f04c3db58",
-              "literal_excerpt": "Desenvolver o Norte é provar que"
-            }
-          ]
-        },
-        {
-          "candidate": "flavio-bolsonaro",
-          "text": "Flávio Bolsonaro propõe retomar o cronograma de adesão à OCDE para integrar o Brasil ao mundo e atrair investimento.",
-          "citations": [
-            {
-              "chunk_id": "5c3265aa56bd2a8a",
-              "literal_excerpt": "retomar o cronograma interrompido de adesão à OCDE"
+              "chunk_id": "257d75415a8bb18b",
+              "literal_excerpt": "A Estratégia Nacional de Inteligência Artificial vai difundir a IA para as micro, pequenas e médias empresas em larga escala, com prioridade para indústria, agronegócio, saúde e logística"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "2c6ffe1f04c3db58",
-          "page": 61,
-          "end_page": 61,
-          "section": "**BRASIL QUE CRESCE** > **Desenvolvimento regional: reduzir a distância entre as regiões**",
-          "text": "**tecnologia** . Tem as terras raras, matéria-prima sem a qual não existe a economia do século 21. O Nordeste tem tudo para oferecer ao nordestino a chance de prosperar na sua própria terra, atraindo investimento, talento e oportunidade.\n\nO **Norte** guarda o maior patrimônio natural do país, e seu futuro está em **transformar a floresta preservada em riqueza** . A **bioeconomia** é o caminho: gerar renda a partir da floresta em pé, com biotecnologia, fármacos, cosméticos e novos materiais a partir da biodiversidade, o manejo sustentável e a agregação de valor ao que a Amazônia produz, em vez de derrubá-la. Esse desenvolvimento respeita quem vive na região: os povos indígenas e as comunidades quilombolas terão autonomia para decidir sobre as atividades produtivas em suas terras, e o morador da floresta, o ribeirinho e o extrativista serão tratados como parceiros do desenvolvimento, não como obstáculo. A proteção da Amazônia contra o crime e a presença soberana do Estado, são detalhados no bloco sobre meio ambiente. **Desenvolver o Norte é provar que**"
-        },
-        {
-          "chunk_id": "5c3265aa56bd2a8a",
-          "page": 62,
-          "end_page": 63,
-          "section": "**BRASIL QUE CRESCE** > **Brasil no mundo**",
-          "text": "**Brasil no mundo**\n_país integrado ao mundo é país que atrai investimento e emprego_\n\nUm país que produz precisa vender ao mundo e atrair quem queira investir aqui, sem se tornar refém de ninguém. Nosso projeto equilibra a **abertura comercial** com o papel do Estado de **evitar a dependência excessiva em áreas críticas** , como as cadeias de suprimentos e de tecnologia. É uma diplomacia que reconhece o peso de atores que vão além dos Estados, e que trabalha para **aprofundar a inserção do Brasil junto aos principais polos econômicos e tecnológicos do mundo** e para **avançar em acordos que ampliem mercados e reduzam vulnerabilidades** .\n\nO passo mais urgente é **retomar o cronograma interrompido de adesão à OCDE** , incluindo o **fim gradual do IOF sobre o câmbio** , que é condição obrigatória do processo. A adesão à OCDE é mais do que um selo: ela exige **convergência das nossas normas aos padrões internacionais** , melhora a **governança das empresas estatais** , reduz a corrupção e integra o Brasil às melhores práticas globais. Retomar esse referencial permitirá, inclusive, **superar a relativização da Lei das Estatais** conduzida em 2023 por decisão judicial, devolvendo segurança e previsibilidade a quem investe. E vamos nos preparar para uma **abertura comercial** que dê ao setor produtivo acesso a **bens de capital, tecnologia e insumos importados** , num ambiente de concorrência que reduz preços e melhora a oferta ao consumidor.\n\nVamos executar um **plano nacional de integração às cadeias globais de valor** , com apoio real para o setor produtivo ganhar produtividade, tendo como prioridade a **agroindústria avançada, os minerais críticos, a saúde e a economia digital** , e apoiar a **internacionalização das pequenas e médias empresas via BNDES e Apex-Brasil** , para que o produto brasileiro chegue mais longe. Nossa **energia limpa e a sustentabilidade** são vantagens competitivas que sustentam essa projeção: nossa meta para 2030 é posicionar"
+          "chunk_id": "257d75415a8bb18b",
+          "page": 56,
+          "end_page": 57,
+          "section": "**BRASIL QUE CRESCE** > **Tecnologia e inovação**",
+          "text": "**Tecnologia e inovação**\n_a inovação que faz o pequeno vender mais e o jovem trabalhar sem sair do país_\n\nDaremos alta prioridade à pesquisa e ao desenvolvimento, que são a base da inovação. A tecnologia terá, ao mesmo tempo, duas funções: **modernizar o Estado e ser motor de produtividade da economia** . A primeira já foi tratada no Brasil sem Fila, com o Estado Digital que coloca todos os serviços públicos na palma da mão do cidadão. A segunda é a deste capítulo: usar a tecnologia para fazer a economia brasileira produzir mais e melhor.\n\nA tecnologia não é assunto de elite: é o que multiplica o valor do trabalho de todos. A **Estratégia Nacional de Inteligência Artificial** vai difundir a IA para as **micro, pequenas e médias empresas** em larga escala, com prioridade para indústria, agronegócio, saúde e logística.\n\nMais do que usar a inteligência artificial, o Brasil tem tudo para produzi-la. Podemos reunir o que poucos países têm ao mesmo tempo: energia limpa e barata para alimentar os data centers, os minerais críticos que são a matériaprima da tecnologia, e o talento de um povo criativo, que este Plano se compromete a formar. **Não seremos apenas consumidores de tecnologia: seremos também seus desenvolvedores e produtores** . Esses elementos, hoje tratados como peças soltas, formam uma única estratégia nacional para tornar o **Brasil protagonista da economia do século 21** .\n\nPara isso, o Estado atuará como indutor, pelas compras públicas, pelo GovTech e pelo investimento em pesquisa, e vamos elevar a participação brasileira nas patentes de inteligência artificial. Proporemos uma **legislação voltada à liberdade de criar e inovar** , inspirada nas melhores práticas internacionais, para que a tecnologia seja desenvolvida aqui sem entraves, em vez de\n\nsufocada por regras que afugentam o investimento. E vamos construir o ambiente onde a inovação nasce: **fortalecer os parques tecnológicos, expandir as incubadoras, apoiar as startups de base tecnológica e aproximar universidades e empresas** , com a gestão das universidades integrada à ciência e à tecnologia. É assim que o jovem encontra trabalho qualificado sem precisar deixar o país."
         }
       ],
-      "discard_reasons": {},
-      "attempts": 1,
-      "best_rerank_score": 0.473
+      "discard_reasons": {
+        "unverified_citation": 1,
+        "unsupported_statement": 1
+      },
+      "attempts": 2,
+      "best_rerank_score": 0.473,
+      "off_theme_dropped": 1
     },
     "zema": {
       "candidate_name": "Romeu Zema",
@@ -247,33 +234,127 @@
     "renan-santos": {
       "candidate_name": "Renan Santos",
       "party": "MISSÃO",
-      "covered": true,
-      "status": "covered",
-      "status_message": null,
-      "statements": [
-        {
-          "candidate": "renan-santos",
-          "text": "Renan Santos propõe se comprometer a estabelecer marcos legais e regulatórios permanentes para atrair investimentos em verticalização da cadeia de terras raras.",
-          "citations": [
-            {
-              "chunk_id": "6c55e7326c63aca0",
-              "literal_excerpt": "falta de marcos legais e regulatórios permanentes que estabeleçam previsibilidade suficiente para atrair investimentos de grande envergadura em verticalização da cadeia"
+      "covered": false,
+      "status": "no_verified_statements",
+      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
+      "statements": [],
+      "sources": [],
+      "discard_reasons": {
+        "topic_drift": 1
+      },
+      "attempts": 2,
+      "best_rerank_score": 0.6144,
+      "off_theme_dropped": 1,
+      "uncovered_reason": "off_theme_excerpt",
+      "diagnostics": {
+        "pool_size": 40,
+        "retrieved": [
+          {
+            "chunk_id": "fbf1c77447d8d61a",
+            "page": 37,
+            "rerank_score": 0.6144
+          },
+          {
+            "chunk_id": "6c55e7326c63aca0",
+            "page": 38,
+            "rerank_score": 0.5092
+          },
+          {
+            "chunk_id": "6916c942aadb077c",
+            "page": 34,
+            "rerank_score": 0.3372
+          },
+          {
+            "chunk_id": "f81954aaac90cb67",
+            "page": 37,
+            "rerank_score": 0.278
+          },
+          {
+            "chunk_id": "f10c15ab36769634",
+            "page": 37,
+            "rerank_score": 0.197
+          },
+          {
+            "chunk_id": "c10d105021bb9616",
+            "page": 39,
+            "rerank_score": 0.1206
+          },
+          {
+            "chunk_id": "8460c1de5a041051",
+            "page": 38,
+            "rerank_score": 0.1186
+          },
+          {
+            "chunk_id": "d7156ed2429edafd",
+            "page": 39,
+            "rerank_score": 0.1074
+          },
+          {
+            "chunk_id": "9b28d02651a4d3b8",
+            "page": 20,
+            "rerank_score": 0.0703
+          },
+          {
+            "chunk_id": "ab0a614b53b6f337",
+            "page": 33,
+            "rerank_score": 0.0682
+          },
+          {
+            "chunk_id": "20576c99b3aa8c86",
+            "page": 36,
+            "rerank_score": 0.053
+          },
+          {
+            "chunk_id": "7c115dab4615f1fe",
+            "page": 41,
+            "rerank_score": 0.0405
+          },
+          {
+            "chunk_id": "93cf0e91d18b8a02",
+            "page": 40,
+            "rerank_score": 0.0348
+          },
+          {
+            "chunk_id": "13138d7bd2392a67",
+            "page": 7,
+            "rerank_score": 0.0289
+          },
+          {
+            "chunk_id": "b0e7dfdce9c5d6e6",
+            "page": 10,
+            "rerank_score": 0.0184
+          },
+          {
+            "chunk_id": "f9b4444c559f43ef",
+            "page": 21,
+            "rerank_score": 0.0132
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "fbf1c77447d8d61a",
+              "6c55e7326c63aca0",
+              "6916c942aadb077c",
+              "f81954aaac90cb67"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {}
+          },
+          {
+            "chunk_ids": [
+              "f10c15ab36769634",
+              "c10d105021bb9616",
+              "8460c1de5a041051",
+              "d7156ed2429edafd"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {
+              "topic_drift": 1
             }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "6c55e7326c63aca0",
-          "page": 38,
-          "end_page": 38,
-          "section": "**REFORMAS DE BASE** > **PAÍS DO FUTURO** > **O PROBLEMA**",
-          "text": "O Brasil, ao manter-se como mero exportador de matéria-prima, coloca sua segurança nacional nas mãos de um poder antagônico, expondo-se a riscos de embargo, bloqueio de suprimentos ou retaliação econômica em contextos de conflito geopolítico. Por isso, a soberania brasileira em terras raras é uma questão fundamental de Estado: o direito de determinação própria em questões de defesa, energia e tecnologia. Identificam-se, portanto, os seguintes desafios críticos:\n\n- **1** falta de marcos legais e regulatórios permanentes que estabeleçam previsibilidade suficiente para atrair investimentos de grande envergadura em verticalização da cadeia;\n\n- **2** _inexistência de mecanismos de financiamento estatal robusto e dedicado,_ com dependência crônica de capital privado que foge sistematicamente do setor;\n\n- **3** ausência de parcerias estratégicas estruturadas com potências tecnológicas (Estados Unidos, União Europeia, Japão) capazes de transferir conhecimento e integrar o Brasil em cadeias de suprimento de defesa e tecnologia avançada;\n\n- **4** isolamento diplomático em foros multilaterais sobre segurança de minerais críticos, deixando o Brasil fora das discussões que moldam a geopolítica mineral global;\n\n- **5** _fragilidade institucional frente a ciclos políticos domésticos, que impedem a consolidação de agendas de longo prazo e deixam projetos estratégicos vulneráveis a descontinuidades administrativas._\n\nComplementarmente, identificam-se questões de governança e risco geopolítico que demandam resposta política integrada:\n\n- incapacidade de negociação geopolítica decorrente da fraqueza estrutural do Brasil como ator isolado, impedindo-o de exercer poder de barganha proporcional às suas reservas minerais;\n\n- risco de retaliação econômica coordenada por atores como China, que pode responder a iniciativas brasileiras de verticalização com dumping de preços, bloqueios de mercado ou embargo de tecnologias;\n\n- deficiência de inteligência estratégica e planejamento de longo prazo sobre cenários de conflito geopolítico envolvendo minerais críticos;\n\n- ausência de uma visão integrada que articule terras raras com soberania tecnológica, segurança de defesa e autonomia energética;"
-        }
-      ],
-      "discard_reasons": {},
-      "attempts": 1,
-      "best_rerank_score": 0.6144
+          }
+        ]
+      }
     },
     "pablo-marcal": {
       "candidate_name": "Pablo Marçal",
@@ -327,27 +408,25 @@
       "statements": [
         {
           "candidate": "leonardo-avalanche",
-          "text": "Leonardo Avalanche propõe investimento pesado em fábricas nacionais de fertilizantes e insumos agrícolas, aproveitando as reservas minerais brasileiras.",
+          "text": "Leonardo Avalanche se compromete a implementar um plano nacional de reindustrialização com desoneração e investimento direto do governo em indústria estratégica.",
           "citations": [
             {
-              "chunk_id": "3d2be5f9cabaf7c7",
-              "literal_excerpt": "investimento pesado em fábricas nacionais de fertilizantes e insumos agrícolas , aproveitando as reservas minerais brasileiras"
+              "chunk_id": "257f9d3b658bb9b6",
+              "literal_excerpt": "plano nacional de reindustrialização, com desoneração — ou seja, redução e isenção de imposto — especificamente pra quem produz e transforma matéria-prima dentro do Brasil, incentivo à instalação de indústrias de beneficiamento mineral com prioridade estratégica pra nióbio e terras raras, crédito facilitado pra indústria nacional crescer, e investimento direto do próprio governo em indústria estratégica, com capital público entrando de verdade na construção de fábrica, não só concedendo desconto de imposto"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "3d2be5f9cabaf7c7",
-          "page": 24,
-          "end_page": 24,
-          "section": "**IPVA de R$ 50 por Mês** > **O Brasil do Agro: Fertilizantes e Insumos Nacionais**",
-          "text": "**O Brasil do Agro: Fertilizantes e Insumos Nacionais**\n_O governo do agro: um plano real pra tirar o produtor rural da pior crise financeira das últimas décadas_\n\n**O governo do agro, com olhos pra quem produz — porque o agro é quem move o Brasil, e um plano real pra tirar o produtor rural da pior crise financeira das últimas décadas.**\n\nO Brasil é celeiro do mundo, mas depende de fertilizante importado pra produzir sua própria comida. Isso encarece tudo — do produtor até o preço no supermercado — e deixa o agronegócio brasileiro **vulnerável a qualquer crise internacional** .\n\n**Na prática:** investimento pesado em **fábricas nacionais de fertilizantes e insumos agrícolas** , aproveitando as reservas minerais brasileiras.\n\n**O governo do agro:** o agro é quem move o Brasil, e por isso o agronegócio não vai ser só uma pauta a mais no nosso governo, vai ser prioridade de verdade — com um presidente que vem de Goiás, um dos estados que mais move o agro brasileiro, e entende o campo na prática. Porque hoje o produtor rural brasileiro está sofrendo como poucas vezes na história. Em estados como o Rio Grande do Sul, o produtor enfrenta uma tempestade perfeita: juro alto, crédito caro, clima instável e um cenário em que, muitas vezes, o custo pra produzir e escoar a safra fica maior do que o valor de venda do produto. Tem produtor que precisou jogar fora colheita inteira porque não compensava colher, transportar e vender. **A dívida do campo gaúcho já soma dezenas de bilhões de reais** , e o desespero chegou a um ponto em que representantes do setor foram ao Congresso alertar sobre casos de produtores tirando a própria vida por não aguentarem mais o peso dessa dívida. Isso é uma tragédia que nosso governo não vai ignorar."
+          "chunk_id": "257f9d3b658bb9b6",
+          "page": 21,
+          "end_page": 22,
+          "section": "**IPVA de R$ 50 por Mês** > **Industrializar o Brasil: Produzir Aqui o Que É Nosso**",
+          "text": "**A mesma lógica vale pra tecnologia e defesa: nióbio e terras raras:** não é só café, carne e couro que o Brasil exporta cru e compra de volta caro — a mesma coisa acontece com minerais que movem a tecnologia mundial. Boa parte do celular, da bateria de carro elétrico, do componente de defesa e até de equipamento médico moderno depende de minerais que o Brasil tem em abundância — ferro, nióbio, terras raras, cobre. O Brasil é dono de algumas das maiores reservas minerais estratégicas do planeta, mas praticamente só extrai e vende esse material cru pra fora, quase de graça. Lá fora, ele é transformado em componente de altíssimo valor, usado até em tecnologia militar e de ponta — e o Brasil, que poderia ser protagonista dessa cadeia, fica de fora, dependente de importar de volta o que já era nosso. **Não adianta ter a maior reserva de nióbio do mundo** se, na hora de fabricar tecnologia de defesa ou\n\ncomponente de ponta, o Brasil precisa comprar de volta o que já era nosso, pagando o preço que o outro país quiser cobrar. Um país que não controla o processamento dos próprios minerais estratégicos fica refém de quem controla essa tecnologia — inclusive pra equipar as próprias Forças Armadas e sustentar o polo tecnológico que nosso governo quer construir no Brasil.\n\n**Na prática:** plano nacional de reindustrialização, com **desoneração** — ou seja, redução e isenção de imposto — especificamente pra quem produz e transforma matéria-prima dentro do Brasil, incentivo à instalação de indústrias de beneficiamento mineral com prioridade estratégica pra nióbio e terras raras, crédito facilitado pra indústria nacional crescer, e **investimento direto do próprio governo** em indústria estratégica, com capital público entrando de verdade na construção de fábrica, não só concedendo desconto de imposto. O objetivo é claro: o país deixar de só extrair e comece a processar, embalar e vender pronto o que já produz melhor do que qualquer outro lugar do mundo."
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 1
-      },
+      "discard_reasons": {},
       "attempts": 1,
       "best_rerank_score": 0.5164
     },
@@ -358,16 +437,6 @@
       "status": "covered",
       "status_message": null,
       "statements": [
-        {
-          "candidate": "clariana-barao",
-          "text": "Clariana Barão propõe qualificação e reinserção profissional para mulheres.",
-          "citations": [
-            {
-              "chunk_id": "10b8be2f9869f5ef",
-              "literal_excerpt": "Qualificação e reinserção profissional"
-            }
-          ]
-        },
         {
           "candidate": "clariana-barao",
           "text": "Clariana Barão se compromete a simplificar regulatórias e digitalizar o processo de abertura de empresas.",
@@ -381,13 +450,6 @@
       ],
       "sources": [
         {
-          "chunk_id": "10b8be2f9869f5ef",
-          "page": 3,
-          "end_page": 3,
-          "section": "**PLANO DE GOVERNO** > **1. Mulheres e crianças em primeiro lugar** > **1.3 Autonomia econômica das mulheres**",
-          "text": "**1.3 Autonomia econômica das mulheres**\n- Qualificação e reinserção profissional\n\n- Empreendedorismo e acesso a crédito responsável\n\n- Rede de cuidado para ampliar participação no trabalho\n\nIndicadores sugeridos: taxa de participação feminina; formalização; renda média; sobrevivência de negócios liderados por mulheres."
-        },
-        {
           "chunk_id": "fbfc1f629738a05e",
           "page": 5,
           "end_page": 5,
@@ -397,48 +459,127 @@
       ],
       "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.0048
+      "best_rerank_score": 0.0048,
+      "off_theme_dropped": 1
     },
     "edmilson-costa": {
       "candidate_name": "Edmilson Costa",
       "party": "PCB",
-      "covered": true,
-      "status": "covered",
-      "status_message": null,
-      "statements": [
-        {
-          "candidate": "edmilson-costa",
-          "text": "Edmilson Costa se compromete a revogar todas as contrarreformas neoliberais, como a previdenciária e a trabalhista, bem como o Arcabouço Fiscal, e revogar a autonomia do Banco Central.",
-          "citations": [
-            {
-              "chunk_id": "72446d0cb2452174",
-              "literal_excerpt": "Revogação de todas as contrarreformas neoliberais , como a previdenciária e a trabalhista e do Arcabouço Fiscal, bem como da autonomia do Banco Central"
-            }
-          ]
-        },
-        {
-          "candidate": "edmilson-costa",
-          "text": "Edmilson Costa propõe a reestruturação da dívida interna a partir da criação de uma Comissão Especial para analisar todo o processo de constituição da dívida, bem como suspensão do pagamento dos juros pelo período em estiver sendo realizada a investigação.",
-          "citations": [
-            {
-              "chunk_id": "72446d0cb2452174",
-              "literal_excerpt": "Revogação da Lei de Responsabilidade Fiscal. Restrição dos privilégios e vencimentos dos altos mandatários dos poderes civis e militares. Reestatização das empresas estratégicas, com a adoção de uma política de massivos investimentos públicos e ensino técnico de qualidade, visando a ampliação dos setores de tecnologia/informática e telecomunicações, com vistas à criação de empregos. Reestruturação da dívida interna a partir da criação de uma Comissão Especial para analisar todo o processo de constituição da dívida, bem como suspensão do pagamento dos juros pelo período em estiver sendo realizada a investigação"
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "72446d0cb2452174",
-          "page": 13,
-          "end_page": 14,
-          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **16 – Uma política econômica anticapitalista**",
-          "text": "**16 – Uma política econômica anticapitalista**\n**Revogação de todas as contrarreformas neoliberais** , como a previdenciária e a trabalhista e do Arcabouço Fiscal, bem como da autonomia do Banco Central. Fim das terceirizações, das privatizações e de todas as flexibilizações legais e tributárias em favor dos grandes capitalistas. Revogação de todos os cortes orçamentários nos setores de interesse social. **Criação da Lei de Responsabilidade Social** , que assegure recursos para educação, saúde, saneamento, programas sociais e investimentos públicos. Revogação da Lei de Responsabilidade Fiscal. Restrição dos privilégios e vencimentos dos altos mandatários dos poderes civis e militares. Reestatização das empresas estratégicas, com a adoção de uma política de massivos investimentos públicos e ensino técnico de qualidade, visando a ampliação dos setores de tecnologia/informática e telecomunicações, com vistas à criação de empregos. Reestruturação da dívida interna a partir da criação de uma Comissão Especial para analisar todo o processo de constituição da dívida, bem como suspensão do pagamento dos juros pelo período em estiver sendo realizada a investigação. Recuperar as prerrogativas do BNDES como\n\ninstrumento financiador do governo e supridor das necessidades de liquidez da economia. **Reforma tributária** : redução da tributação sobre o consumo, com cobrança progressiva de impostos, de acordo com o rendimento de cada contribuinte, além da criação de um imposto especial sobre lucros e dividendos, grandes fortunas, transações financeiras e heranças."
-        }
-      ],
+      "covered": false,
+      "status": "invalid_model_output",
+      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
+      "statements": [],
+      "sources": [],
       "discard_reasons": {},
-      "attempts": 1,
-      "best_rerank_score": 0.2085
+      "attempts": 2,
+      "best_rerank_score": 0.208,
+      "diagnostics": {
+        "pool_size": 32,
+        "retrieved": [
+          {
+            "chunk_id": "b3de248112ba7769",
+            "page": 3,
+            "rerank_score": 0.208
+          },
+          {
+            "chunk_id": "64f8fa6654201a06",
+            "page": 10,
+            "rerank_score": 0.1406
+          },
+          {
+            "chunk_id": "27bc7d53a1d32872",
+            "page": 4,
+            "rerank_score": 0.0357
+          },
+          {
+            "chunk_id": "72446d0cb2452174",
+            "page": 13,
+            "rerank_score": 0.0253
+          },
+          {
+            "chunk_id": "bf42a6a2ed72a2cb",
+            "page": 11,
+            "rerank_score": 0.0168
+          },
+          {
+            "chunk_id": "1e8ef3aefac06565",
+            "page": 14,
+            "rerank_score": 0.0045
+          },
+          {
+            "chunk_id": "21131296d030af67",
+            "page": 5,
+            "rerank_score": 0.0044
+          },
+          {
+            "chunk_id": "897034042bb72c53",
+            "page": 9,
+            "rerank_score": 0.0039
+          },
+          {
+            "chunk_id": "291247746829e4f4",
+            "page": 8,
+            "rerank_score": 0.0035
+          },
+          {
+            "chunk_id": "1531f5c56370e9b6",
+            "page": 15,
+            "rerank_score": 0.0027
+          },
+          {
+            "chunk_id": "f8f70a78537f5107",
+            "page": 14,
+            "rerank_score": 0.0025
+          },
+          {
+            "chunk_id": "d18916dfe3dee2fb",
+            "page": 2,
+            "rerank_score": 0.0024
+          },
+          {
+            "chunk_id": "d5879f51b1d3b287",
+            "page": 9,
+            "rerank_score": 0.0024
+          },
+          {
+            "chunk_id": "829273e79d05eef3",
+            "page": 7,
+            "rerank_score": 0.0022
+          },
+          {
+            "chunk_id": "cbe2cb9bed9f23bc",
+            "page": 5,
+            "rerank_score": 0.0021
+          },
+          {
+            "chunk_id": "d11dd67d42b004bf",
+            "page": 11,
+            "rerank_score": 0.0018
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "b3de248112ba7769",
+              "64f8fa6654201a06",
+              "27bc7d53a1d32872",
+              "72446d0cb2452174"
+            ],
+            "outcome": "invalid",
+            "discard_reasons": {}
+          },
+          {
+            "chunk_ids": [
+              "1531f5c56370e9b6",
+              "d9068d435ece9890",
+              "bf42a6a2ed72a2cb",
+              "1e8ef3aefac06565"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "hertz-dias": {
       "candidate_name": "Hertz Dias",
@@ -497,9 +638,26 @@
               "literal_excerpt": "Estatização do sistema financeiro; banco estatal único sob o controle dos trabalhadores"
             }
           ]
+        },
+        {
+          "candidate": "rui-costa-pimenta",
+          "text": "Rui Costa Pimenta propõe redução imediata do preço dos combustíveis em 50%.",
+          "citations": [
+            {
+              "chunk_id": "04f4ff9a626cbef5",
+              "literal_excerpt": "Redução imediata do preço dos combustíveis em 50%"
+            }
+          ]
         }
       ],
       "sources": [
+        {
+          "chunk_id": "04f4ff9a626cbef5",
+          "page": 3,
+          "end_page": 3,
+          "section": "**Por salário, trabalho e terra** > **04 Cancelar as privatizações e a destruição da economia nacional**",
+          "text": "**04 Cancelar as privatizações e a destruição da economia nacional**\nTodo o País sofre horrores por conta da entrega das empresas estatais ou do seu sucateamento, iniciada na famigerada era FHC. É preciso cancelar a venda do patrimônio do povo brasileiro e reestatizar todas as empresas entregues ao capital estrangeiro por verdadeiros lesa-pátria. E colocar toda a riqueza natural do Brasil e tudo o que foi construído com o suor dos trabalhadores a serviço do próprio povo.\n\n- Unificar os trabalhadores das estatais para barrar com greves e ocupações as privatizações dos Correios, Petrobrás, CEF etc.\n\n- Cancelamento de todas as privatizações realizadas (Eletrobrás, Vale, bancos, telefonia etc.)\n\n- Nacionalização do petróleo, Petrobrás 100% estatal, sob o controle dos trabalhadores, com eleição de todos os seus postos de direção pelos trabalhadores\n\n- Nacionalização e estatização, sem indenização, de todas as reservas minerais, refinarias etc. entregues aos tubarões internacionais\n\n- Colocar a riqueza do petróleo a serviço das necessidades do povo brasileiro, destinando-a à saúde e educação públicas, construção de moradias populares, obras de infraestrutura etc.\n\n- Redução imediata do preço dos combustíveis em 50%. Fim da política de paridade com o dólar\n\n- Não à entrega das terras raras: criação de empresa estatal que controle sua exploração, comandada pelos trabalhadores, para garantir o uso dessas riquezas em favor do povo."
+        },
         {
           "chunk_id": "c842c5c3ff118e9d",
           "page": 6,
@@ -510,7 +668,7 @@
       ],
       "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.3046
+      "best_rerank_score": 0.3051
     },
     "samara-martins": {
       "candidate_name": "Samara Martins",
@@ -524,25 +682,23 @@
           "text": "Samara Martins propõe implementação do regime de 30 horas sem redução salarial (escala 4x3 ou turnos de 6 horas diárias).",
           "citations": [
             {
-              "chunk_id": "2dc780c4798a7c62",
-              "literal_excerpt": "Fim da Escala 6x1 e Redução da Jornada para 30 Horas Semanais: Implementação do regime de 30 horas sem redução salarial (escala 4x3 ou turnos de 6 horas diárias)"
+              "chunk_id": "59e28854455797b8",
+              "literal_excerpt": "Fim da Escala 6x1 e Redução da Jornada para 30 Horas Semanais: Implementação do regime de 30 horas sem redução salarial (escala 4x3 ou turnos de 6 horas diárias), permitindo a criação de múltiplos turnos nas indústrias e serviços para gerar novos postos formais de trabalho"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "2dc780c4798a7c62",
+          "chunk_id": "59e28854455797b8",
           "page": 10,
           "end_page": 11,
           "section": "F I M I M E D I A T O D A E S C A L A 4 X 3 D A E S C A L A 6 X 1 E ESTABELECIMENTO",
-          "text": "**• Fim da Escala 6x1 e Redução da Jornada para 30 Horas Semanais: Implementação do regime de 30 horas sem redução salarial (escala 4x3 ou turnos de 6 horas diárias), permitindo a criação de múltiplos turnos nas indústrias e serviços para gerar novos postos formais de trabalho.**\n\nGARANTIA DE EMPREGO E TRABALHO OBRIGATÓRIOS PARA TODAS AS PESSOAS ADULTAS CAPAZES DE TRABALHAR; PROIBIÇÃO DO DA EXPLORAÇÃO T R A B A L H O I N F A N T I L\n\n**O sistema capitalista gera grandes massas de desempregados como resultado de sua contradição fundamental, que é a apropriação individual da riqueza frente à produção social pelas mãos da classe trabalhadora. A burguesia utiliza este fato como instrumento de rebaixamento dos salários, afinal de contas caso um trabalhador rejeite um baixo salário ou condições de contrato existirão outros que aceitem por necessidade urgente.**\n\n**Além disso, a burguesia busca valorizar seu capital em setores de bens ou serviços que possam utilizar os excedentes de pessoas sem trabalho para novas formas de empregálas sob condições precárias.**\n\n**Realizam um grande investimento em propaganda ideológica contra a Consolidação das Leis Trabalhistas (CLT), contra a Carteira de Trabalho**\n\n**e para difundir termos como “empreendedorismo”, buscando levar à ilusão de que trabalhadores e burgueses são a mesma coisa.**\n\n**As relações de trabalho constituídas pelas multinacionais de serviços por aplicativos (Uber, iFood,etc) demonstram o quanto a burguesia busca mecanismos que escondam a real origem da riqueza produzida na sociedade, ao mesmo tempo que lançam mão de práticas super exploratórias para garantir seus lucros.**\n\n**O domínio econômico e, consequentemente, político da burguesia sobre o trabalho social possibilita ataques inclusive a setores que historicamente obtiveram conquistas pela luta popular e nos quais as trabalhadoras e trabalhadores contam com estabilidade e condições mínimas de manutenção, como no serviço público.**"
+          "text": "**• Fim da Escala 6x1 e Redução da Jornada para 30 Horas Semanais: Implementação do regime de 30 horas sem redução salarial (escala 4x3 ou turnos de 6 horas diárias), permitindo a criação de múltiplos turnos nas indústrias e serviços para gerar novos postos formais de trabalho.**\n\n**O sistema capitalista gera grandes massas de desempregados como resultado de sua contradição fundamental, que é a apropriação individual da riqueza frente à produção social pelas mãos da classe trabalhadora. A burguesia utiliza este fato como instrumento de rebaixamento dos salários, afinal de contas caso um trabalhador rejeite um baixo salário ou condições de contrato existirão outros que aceitem por necessidade urgente.**\n\n**Além disso, a burguesia busca valorizar seu capital em setores de bens ou serviços que possam utilizar os excedentes de pessoas sem trabalho para novas formas de empregálas sob condições precárias.**\n\n**Realizam um grande investimento em propaganda ideológica contra a Consolidação das Leis Trabalhistas (CLT), contra a Carteira de Trabalho**\n\n**e para difundir termos como “empreendedorismo”, buscando levar à ilusão de que trabalhadores e burgueses são a mesma coisa.**\n\n**As relações de trabalho constituídas pelas multinacionais de serviços por aplicativos (Uber, iFood,etc) demonstram o quanto a burguesia busca mecanismos que escondam a real origem da riqueza produzida na sociedade, ao mesmo tempo que lançam mão de práticas super exploratórias para garantir seus lucros.**\n\n**O domínio econômico e, consequentemente, político da burguesia sobre o trabalho social possibilita ataques inclusive a setores que historicamente obtiveram conquistas pela luta popular e nos quais as trabalhadoras e trabalhadores contam com estabilidade e condições mínimas de manutenção, como no serviço público.**\n\n**Segundo o IBGE, 5,9 milhões de pessoas permanecem desempregadas no Brasil. Porém, este dado deve ser analisado junto ao número de trabalhadores informais que representam o maior contingente do país: quase 40 milhões (IBGE 2025).**"
         }
       ],
-      "discard_reasons": {
-        "unverified_citation": 1
-      },
-      "attempts": 2,
+      "discard_reasons": {},
+      "attempts": 1,
       "best_rerank_score": 0.0981
     },
     "wilson-grassi": {
@@ -554,26 +710,28 @@
       "statements": [
         {
           "candidate": "wilson-grassi",
-          "text": "Veterinário Wilson Grassi propõe zerar o custo tributário de contratar, incentivando a formalização do trabalho.",
+          "text": "Veterinário Wilson Grassi propõe substituir o conjunto de tributos federais que incide sobre folha, faturamento e produção por um único tributo, cobrado automaticamente sobre a movimentação financeira.",
           "citations": [
             {
-              "chunk_id": "667c5099b0345cdf",
-              "literal_excerpt": "Substituída a contribuição patronal sobre a folha, contratar com carteira assinada deixa de ser a forma mais cara de organizar trabalho"
+              "chunk_id": "d8bcd377f5720e33",
+              "literal_excerpt": "Substituir o conjunto de tributos federais que hoje incide sobre folha, faturamento e produção por um único tributo, cobrado automaticamente sobre a movimentação financeira, incidindo em cada lançamento a débito e a crédito em conta"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "667c5099b0345cdf",
-          "page": 19,
-          "end_page": 19,
-          "section": "**Eixo 2 — Trabalho, emprego e renda**",
-          "text": "**Eixo 2 — Trabalho, emprego e renda**\nSe o eixo anterior é a engenharia, este é o motivo dela. Desonerar a folha não é efeito colateral simpático da reforma tributária. É o objetivo.\n\n**2.1 Zerar o custo tributário de contratar**\n\nSubstituída a contribuição patronal sobre a folha, contratar com carteira assinada deixa de ser a forma mais cara de organizar trabalho. A aposta é que, caindo o preço do vínculo formal, boa parte da informalidade migra sozinha, sem programa, sem campanha publicitária e sem edital.\n\nÉ uma aposta. Por isso a exigência de medição trimestral publicada: se a formalização não responder, o país fica sabendo pelo próprio governo."
+          "chunk_id": "d8bcd377f5720e33",
+          "page": 8,
+          "end_page": 8,
+          "section": "**Eixo 1 — Reforma tributária: o Imposto Único Federal** > **1.1 O que propomos**",
+          "text": "**1.1 O que propomos**\nSubstituir o conjunto de tributos federais que hoje incide sobre folha, faturamento e produção por um único tributo, cobrado automaticamente sobre a movimentação financeira, incidindo em cada lançamento a débito e a crédito em conta.\n\nO mecanismo é fácil de descrever, e essa é a intenção. Quem movimenta dinheiro paga. Quem movimenta mais paga mais. Ninguém declara coisa alguma, porque a arrecadação acontece no instante da operação, dentro do sistema bancário, sem apuração, sem guia e sem contador para recolher.\n\n**1.2 O que sai e o que fica**\n\nSaem os tributos federais que hoje se empilham sobre a atividade produtiva. A contribuição previdenciária patronal sobre a folha, a Cofins, a CSLL, o IOF, o IPI, o salário-educação, a Cide sobre combustíveis e remessas, o ITR e as contribuições ao Sistema S. Somados, segundo o levantamento dos autores da proposta, esses tributos equivalem a algo em torno de 12% do produto interno bruto."
         }
       ],
-      "discard_reasons": {},
-      "attempts": 1,
+      "discard_reasons": {
+        "unsupported_statement": 1
+      },
+      "attempts": 2,
       "best_rerank_score": 0.0163
     },
     "augusto-cury": {
@@ -592,16 +750,6 @@
               "literal_excerpt": "Transformar o Brasil em uma potência global de minerais estratégicos, deixando de ser predominantemente fornecedor de matérias-primas para ampliar sua capacidade de processamento, industrialização e produção de bens de alto valor agregado"
             }
           ]
-        },
-        {
-          "candidate": "augusto-cury",
-          "text": "Escritor Augusto Cury se compromete a criar zonas estratégicas de industrialização ligadas aos minerais críticos, incentivando o processamento e a transformação desses recursos dentro do território nacional.",
-          "citations": [
-            {
-              "chunk_id": "3e659d4c8a23a904",
-              "literal_excerpt": "Implantação de polos industriais ligados aos minerais críticos"
-            }
-          ]
         }
       ],
       "sources": [
@@ -611,16 +759,11 @@
           "end_page": 178,
           "section": "**PROJETO 11 - EMBAIXADAS EMPREENDEDORAS: PEE** > **6. INTEGRAÇÃO COM O AGRO** > A ICI",
           "text": "A ICI\n**PROJETO 16 - PETRA BR: TERRAS RARAS E MINERAIS ESTRATÉGICOS DO BRASIL Transformar riqueza natural em riqueza nacional.**\n\nTransformar o Brasil em uma potência global de minerais estratégicos, deixando de ser predominantemente fornecedor de matérias-primas para ampliar sua capacidade de processamento, industrialização e produção de bens de alto valor agregado. O Brasil possui recursos minerais estratégicos para a nova economia mundial. O desafio será transformar essa riqueza geológica em tecnologia, indústria, empregos qualificados, pesquisa e desenvolvimento nacional."
-        },
-        {
-          "chunk_id": "3e659d4c8a23a904",
-          "page": 178,
-          "end_page": 179,
-          "section": "**PROJETO 11 - EMBAIXADAS EMPREENDEDORAS: PEE** > **2. MAPA DA DEMANDA GLOBAL**",
-          "text": "**2. MAPA DA DEMANDA GLOBAL**\nConstruir uma política mineral orientada não apenas pelo que o Brasil possui no\n\nsubsolo, mas pela demanda tecnológica das próximas décadas:\n\n- Semicondutores e componentes eletrônicos.\n\n- Baterias e armazenamento de energia.\n\n- Veículos elétricos e motores de alta eficiência.\n\n- Energia renovável.\n\n- Defesa e indústria aeroespacial.\n\n- Robótica e tecnologias avançadas.\n\n**3. REDUÇÃO GRADUAL DA DEPENDÊNCIA DA EXPORTAÇÃO BRUTA**\n\n- Estímulo ao processamento dos minerais dentro do Brasil.\n\n- Políticas tributárias e creditícias que favoreçam produtos de maior valor agregado.\n\n- Desenvolvimento das etapas de separação, refino e transformação industrial.\n\n- Ampliação progressiva da participação brasileira nas cadeias tecnológicas internacionais.\n\nO objetivo será claro: sempre que econômica, tecnológica e ambientalmente viável, agregar valor no Brasil antes de exportar.\n\n**4. CRIAÇÃO DE ZONAS ESTRATÉGICAS DE INDUSTRIALIZAÇÃO**\n\n- Implantação de polos industriais ligados aos minerais críticos.\n\n- Incentivos para processamento e transformação dentro do território nacional.\n\n- Atração de empresas nacionais e internacionais de alta tecnologia.\n\n- Formação de clusters envolvendo mineração, universidades, centros tecnológicos e indústrias.\n\n**5. PARCERIAS INTERNACIONAIS COM TRANSFERÊNCIA DE TECNOLOGIA**\n\n- Grandes acordos de exploração e industrialização deverão buscar contrapartidas para o desenvolvimento brasileiro:\n\n- Transferência e desenvolvimento conjunto de tecnologia.\n\n- Processamento e produção local.\n\n- Formação de pesquisadores e trabalhadores brasileiros.\n\n- Geração de empregos qualificados.\n\n- Instalação de centros de pesquisa e desenvolvimento no Brasil."
         }
       ],
-      "discard_reasons": {},
+      "discard_reasons": {
+        "unsupported_statement": 1
+      },
       "attempts": 1,
       "best_rerank_score": 0.669
     }

@@ -2,12 +2,12 @@
   "theme": "political_institutional_reform",
   "theme_name": "Reforma Política e Institucional",
   "description": "Reforma administrativa, combate à corrupção, transparência governamental, digitalização de serviços públicos e gestão de estado.",
-  "generated_at": "2026-11-19T00:36:05",
+  "generated_at": "2026-11-27T01:20:03",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "2.1.0",
   "gate_threshold": null,
-  "index_fingerprint": "ea37da457b96",
-  "build_key": "c02522629351",
+  "index_fingerprint": "4b4303b9e350",
+  "build_key": "80fead84463b",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -49,16 +49,6 @@
       "statements": [
         {
           "candidate": "flavio-bolsonaro",
-          "text": "Flávio Bolsonaro propõe o fim da reeleição para o cargo de Presidente da República.",
-          "citations": [
-            {
-              "chunk_id": "c3292388677d5f7b",
-              "literal_excerpt": "O foco deve ser a representatividade e a proximidade entre o eleitor e o eleito, superando o sistema atual em que a desconexão perdura ao longo de toda a legislatura de quatro anos"
-            }
-          ]
-        },
-        {
-          "candidate": "flavio-bolsonaro",
           "text": "Flávio Bolsonaro pretende retomar o Programa Nacional de Desestatização com critério.",
           "citations": [
             {
@@ -75,17 +65,10 @@
           "end_page": 70,
           "section": "**BRASIL QUE NÃO VOLTA ATRÁS** > **Enxugar a Máquina e Profissionalizar a Gestão Pública**",
           "text": "Nas empresas públicas, essa proteção tem nome: a **Lei das Estatais** , de 2016, criada depois da Lava Jato para **blindar as estatais da indicação política** , com exigência de qualificação técnica e quarentena para quem vem de campanha eleitoral. Tentaram enfraquecê-la; nós **vamos fortalecê-la** . E vamos além: sempre que possível, o comando das estatais e dos cargos de direção será preenchido por **recrutamento com regras de mercado, com busca ativa de profissionais qualificados** , como fazem as empresas privadas quando procuram seus executivos, escolhendo pela competência comprovada, e não pela conveniência política.\n\nVamos **blindar os fundos de pensão das estatais da indicação política** , porque a aposentadoria do trabalhador não pode virar cofre de projeto de poder. E vamos retomar o **Programa Nacional de Desestatização** com critério, avaliando caso a caso onde a presença do Estado deixou de fazer sentido. Estatal não é palanque nem cabide de apadrinhado: é patrimônio do brasileiro, e vai ser tratada como tal.\n\nÉ assim que se **combate a corrupção** de forma duradoura: organizando o Estado para preveni-la. Comando técnico no lugar do apadrinhamento, estatais e fundos de pensão protegidos da indicação política e transparência sobre cada gasto são medidas que fecham as portas ao desvio. Um Estado bem estruturado é a forma mais eficaz de combater a corrupção."
-        },
-        {
-          "chunk_id": "c3292388677d5f7b",
-          "page": 66,
-          "end_page": 66,
-          "section": "**BRASIL QUE CUMPRE A CONSTITUIÇÃO** > **Reforma política**",
-          "text": "**Reforma política**\nA reforma política é urgente e será prioridade. O modelo atual favorece a perpetuação de políticas de \"meia-entrada\", o capitalismo de compadrio e a falta de atenção às necessidades básicas da população. Houve, recentemente, uma queda importante no número de partidos com assento no parlamento, mas é preciso ir além, para que os partidos tenham de fato nitidez programática e densidade. O foco deve ser a representatividade e a proximidade entre o eleitor e o eleito, superando o sistema atual em que a desconexão perdura ao longo de toda a legislatura de quatro anos.\n\nE propomos o **fim da reeleição para o cargo de Presidente da República** . Ao contrário do PT, o nosso projeto é de país, não de poder. Já existe uma PEC protocolada no Senado Federal com essa proposta, de autoria do senador e futuro presidente do Brasil, **Flávio Bolsonaro** ."
         }
       ],
       "discard_reasons": {
-        "topic_drift": 1
+        "unsupported_statement": 2
       },
       "attempts": 1,
       "best_rerank_score": 0.7467
@@ -99,16 +82,6 @@
       "statements": [
         {
           "candidate": "zema",
-          "text": "Romeu Zema propõe garantir a efetiva proteção à liberdade de expressão no Brasil.",
-          "citations": [
-            {
-              "chunk_id": "8911fd349615cc81",
-              "literal_excerpt": "Descriminalizar a opinião e punir quem censura"
-            }
-          ]
-        },
-        {
-          "candidate": "zema",
           "text": "Romeu Zema se compromete a tornar a transparência a regra na gestão pública.",
           "citations": [
             {
@@ -120,13 +93,6 @@
       ],
       "sources": [
         {
-          "chunk_id": "8911fd349615cc81",
-          "page": 73,
-          "end_page": 74,
-          "section": "**_ROMEU ZEMA_** > REFORMA INSTITUCIONAL",
-          "text": "O resultado é um Estado em que o poder está longe do cidadão, o dinheiro público sustenta a própria classe política e as decisões que mais importam escapam do controle de quem deveria mandar: o eleitor. Reformar as instituições é reaproximar as pessoas do poder, devolver a política a quem vota, tornar o Congresso mais eficiente e transparente e garantir um ambiente de liberdade em que cada brasileiro possa pensar, falar e escrever sem medo. Por isso, apresentamos soluções em quatro eixos centrais:\n\nGARANTIR A EFETIVA PROTEÇÃO À LIBERDADE DE EXPRESSÃO NO BRASIL\n\n**Descriminalizar a opinião e punir quem censura:**\n\nDeslocar os crimes de injúria e difamação para a esfera cível, revogar o crime de desacato e tipificar como abuso de autoridade qualquer ato estatal de censura, remoção arbitrária de conteúdo ou restrição injustificada da expressão, para que nenhum brasileiro viva com medo de ser preso ou perseguido por aquilo que pensa, diz ou escreve."
-        },
-        {
           "chunk_id": "e7e7cd716845b178",
           "page": 9,
           "end_page": 10,
@@ -135,7 +101,8 @@
         }
       ],
       "discard_reasons": {
-        "unverified_citation": 1
+        "unverified_citation": 1,
+        "unsupported_statement": 1
       },
       "attempts": 1,
       "best_rerank_score": 0.5779
@@ -143,127 +110,35 @@
     "ronaldo-caiado": {
       "candidate_name": "Ronaldo Caiado",
       "party": "PSD",
-      "covered": false,
-      "status": "no_verified_statements",
-      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
-      "statements": [],
-      "sources": [],
-      "discard_reasons": {
-        "unverified_citation": 1,
-        "topic_drift": 1
-      },
-      "attempts": 2,
-      "best_rerank_score": 0.4065,
-      "diagnostics": {
-        "pool_size": 41,
-        "retrieved": [
-          {
-            "chunk_id": "3c1dbf920923aa1f",
-            "page": 9,
-            "rerank_score": 0.4065
-          },
-          {
-            "chunk_id": "1b07818246f26f05",
-            "page": 6,
-            "rerank_score": 0.2158
-          },
-          {
-            "chunk_id": "03264abba94d0aac",
-            "page": 10,
-            "rerank_score": 0.2023
-          },
-          {
-            "chunk_id": "d677b74e62eea29c",
-            "page": 10,
-            "rerank_score": 0.1509
-          },
-          {
-            "chunk_id": "8ad52d63ea185a8e",
-            "page": 20,
-            "rerank_score": 0.117
-          },
-          {
-            "chunk_id": "da73627d3a93d08f",
-            "page": 9,
-            "rerank_score": 0.1054
-          },
-          {
-            "chunk_id": "f6599919d7a66f42",
-            "page": 20,
-            "rerank_score": 0.0901
-          },
-          {
-            "chunk_id": "a19f3c967f5b1653",
-            "page": 5,
-            "rerank_score": 0.0868
-          },
-          {
-            "chunk_id": "bdccfcdf370c7651",
-            "page": 29,
-            "rerank_score": 0.0772
-          },
-          {
-            "chunk_id": "b30ca40a311b3209",
-            "page": 9,
-            "rerank_score": 0.0688
-          },
-          {
-            "chunk_id": "71db5c28a67b4d9e",
-            "page": 8,
-            "rerank_score": 0.0593
-          },
-          {
-            "chunk_id": "ff48b194d25f9fc7",
-            "page": 68,
-            "rerank_score": 0.0438
-          },
-          {
-            "chunk_id": "ed6024a0077a9e39",
-            "page": 47,
-            "rerank_score": 0.0426
-          },
-          {
-            "chunk_id": "205d3872838e3e07",
-            "page": 94,
-            "rerank_score": 0.0416
-          },
-          {
-            "chunk_id": "cd858ecba66417cd",
-            "page": 11,
-            "rerank_score": 0.031
-          },
-          {
-            "chunk_id": "4fdbcd760b0d4d03",
-            "page": 16,
-            "rerank_score": 0.0271
-          }
-        ],
-        "attempts": [
-          {
-            "chunk_ids": [
-              "3c1dbf920923aa1f",
-              "1b07818246f26f05",
-              "03264abba94d0aac",
-              "d677b74e62eea29c"
-            ],
-            "outcome": "statements",
-            "discard_reasons": {
-              "unverified_citation": 1,
-              "topic_drift": 1
+      "covered": true,
+      "status": "covered",
+      "status_message": null,
+      "statements": [
+        {
+          "candidate": "ronaldo-caiado",
+          "text": "Ronaldo Caiado propõe liderar a adoção do sistema distrital misto.",
+          "citations": [
+            {
+              "chunk_id": "d677b74e62eea29c",
+              "literal_excerpt": "Liderar a adoção do sistema distrital misto"
             }
-          },
-          {
-            "chunk_ids": [
-              "8ad52d63ea185a8e",
-              "f6599919d7a66f42",
-              "ed6024a0077a9e39",
-              "4fdbcd760b0d4d03"
-            ],
-            "outcome": "no_base",
-            "discard_reasons": {}
-          }
-        ]
-      }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "chunk_id": "d677b74e62eea29c",
+          "page": 10,
+          "end_page": 11,
+          "section": "**TEMA 3 · REFORMAR O SISTEMA POLÍTICO** > **Propostas para 2027–2030**",
+          "text": "**Propostas para 2027–2030**\n**1. Liderar a adoção do sistema distrital misto**\n\nPropor modelo em que parte dos representantes seja eleita em distritos territoriais e parte por listas partidárias, preservando a proporcionalidade e combinando vínculo local com representação das correntes de opinião.\n\n**2. Estabelecer transição segura e amplamente debatida**\n\nConstruir a reforma com o Congresso, Justiça Eleitoral, partidos, especialistas e sociedade, definindo desenho dos distritos, regras de listas, critérios de proporcionalidade, calendário de implantação e proteção à representação regional e de minorias.\n\n**3. Fortalecer a democracia interna dos partidos**\n\nExigir regras transparentes para convenções, escolha de dirigentes e candidatos, participação dos filiados, prestação de contas e solução de conflitos internos, respeitada a autonomia partidária prevista na Constituição.\n\n**4. Reduzir a fragmentação com representação legítima**\n\nAperfeiçoar cláusulas de desempenho, federações e incentivos à coerência programática, evitando legendas sem base social e preservando a possibilidade de novas forças políticas que demonstrem apoio eleitoral efetivo.\n\n**5. Tornar o financiamento político integralmente rastreável**\n\nPublicar em formato aberto receitas, despesas, fornecedores, beneficiários finais, transferências partidárias e critérios de distribuição dos fundos, com auditoria baseada em risco e responsabilização proporcional.\n\n**6. Dar transparência às emendas e à atuação parlamentar**\n\nCriar painel único com autoria, objeto, município, convenente, beneficiário final, licitação, execução física e resultado de cada emenda, permitindo que o eleitor acompanhe a atuação de seu representante.\n\n**7. Criar padrões de integridade para altas autoridades**\n\nInstituir verificação prévia de integridade e conflitos de interesse, quarentena quando necessária, agenda pública, declaração de interesses e acompanhamento de conduta para dirigentes superiores e empresas estatais.\n\n**8. Ampliar participação e controle do cidadão**\n\nModernizar consultas públicas, iniciativas digitais, dados legislativos e mecanismos de avaliação, garantindo acessibilidade e proteção contra manipulação, para que a sociedade participe de decisões sem substituir as instituições representativas."
+        }
+      ],
+      "discard_reasons": {
+        "unverified_citation": 1
+      },
+      "attempts": 1,
+      "best_rerank_score": 0.4065
     },
     "renan-santos": {
       "candidate_name": "Renan Santos",
@@ -281,16 +156,6 @@
               "literal_excerpt": "É preciso, portanto, revisar radicalmente um pacto federativo que hoje premia justamente os estados mais mal administrados do país"
             }
           ]
-        },
-        {
-          "candidate": "renan-santos",
-          "text": "Renan Santos propõe a Lei de Responsabilidade Gerencial, que condiciona recursos partidários e a elegibilidade dos políticos a metas objetivas de desempenho em indicadores econômicos e sociais.",
-          "citations": [
-            {
-              "chunk_id": "289d169d35be4703",
-              "literal_excerpt": "o segundo apresenta a Lei de Responsabilidade Gerencial, nosso projeto que condiciona recursos partidários e até a elegibilidade dos políticos a metas objetivas de desempenho em indicadores econômicos e sociais, como saneamento, saúde, educação e emprego"
-            }
-          ]
         }
       ],
       "sources": [
@@ -304,7 +169,8 @@
       ],
       "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.1166
+      "best_rerank_score": 0.1166,
+      "off_theme_dropped": 1
     },
     "pablo-marcal": {
       "candidate_name": "Pablo Marçal",
@@ -313,16 +179,6 @@
       "status": "covered",
       "status_message": null,
       "statements": [
-        {
-          "candidate": "pablo-marcal",
-          "text": "Pablo Marçal se compromete a adotar governança PDCA em toda a administração pública.",
-          "citations": [
-            {
-              "chunk_id": "b4fdd85af39b81cf",
-              "literal_excerpt": "Adotar governança PDCA em toda a administração pública"
-            }
-          ]
-        },
         {
           "candidate": "pablo-marcal",
           "text": "Pablo Marçal se compromete a digitalizar 100% dos serviços.",
@@ -345,7 +201,8 @@
       ],
       "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.1212
+      "best_rerank_score": 0.1212,
+      "off_theme_dropped": 1
     },
     "leonardo-avalanche": {
       "candidate_name": "Leonardo Avalanche",
@@ -359,7 +216,7 @@
       "attempts": 2,
       "best_rerank_score": 0.0171,
       "diagnostics": {
-        "pool_size": 36,
+        "pool_size": 37,
         "retrieved": [
           {
             "chunk_id": "fa711c76964da21f",
@@ -367,9 +224,9 @@
             "rerank_score": 0.0171
           },
           {
-            "chunk_id": "faa6a0330e0ad57f",
+            "chunk_id": "efeecece93c18052",
             "page": 5,
-            "rerank_score": 0.0151
+            "rerank_score": 0.011
           },
           {
             "chunk_id": "80f45e54daa85adb",
@@ -379,7 +236,7 @@
           {
             "chunk_id": "61527b5718fc0b5b",
             "page": 48,
-            "rerank_score": 0.0086
+            "rerank_score": 0.0087
           },
           {
             "chunk_id": "6e99ad69bc48ec89",
@@ -446,7 +303,7 @@
           {
             "chunk_ids": [
               "fa711c76964da21f",
-              "faa6a0330e0ad57f",
+              "efeecece93c18052",
               "80f45e54daa85adb",
               "61527b5718fc0b5b"
             ],
@@ -495,7 +352,7 @@
       ],
       "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.0147
+      "best_rerank_score": 0.0113
     },
     "edmilson-costa": {
       "candidate_name": "Edmilson Costa",
@@ -548,15 +405,10 @@
       "sources": [],
       "discard_reasons": {},
       "attempts": 2,
-      "best_rerank_score": 0.026,
+      "best_rerank_score": 0.0224,
       "diagnostics": {
         "pool_size": 32,
         "retrieved": [
-          {
-            "chunk_id": "2724be94c862e021",
-            "page": 1,
-            "rerank_score": 0.026
-          },
           {
             "chunk_id": "d9c4d65a02aaf6f1",
             "page": 30,
@@ -581,6 +433,11 @@
             "chunk_id": "f1f864d838d11321",
             "page": 32,
             "rerank_score": 0.0037
+          },
+          {
+            "chunk_id": "a8f184032ebd802b",
+            "page": 21,
+            "rerank_score": 0.0027
           },
           {
             "chunk_id": "f4871ac8a4a8bde1",
@@ -636,20 +493,20 @@
         "attempts": [
           {
             "chunk_ids": [
-              "2724be94c862e021",
               "d9c4d65a02aaf6f1",
               "63e5fcc6231d6b0f",
-              "b1f87fd7990fd4f1"
+              "b1f87fd7990fd4f1",
+              "de010f2351e2408b"
             ],
             "outcome": "no_base",
             "discard_reasons": {}
           },
           {
             "chunk_ids": [
-              "de010f2351e2408b",
               "f1f864d838d11321",
               "8435378404511bc5",
-              "61fb5450e066a7e2"
+              "61fb5450e066a7e2",
+              "aa7124cddeff8b9a"
             ],
             "outcome": "no_base",
             "discard_reasons": {}
@@ -660,66 +517,244 @@
     "rui-costa-pimenta": {
       "candidate_name": "Rui Costa Pimenta",
       "party": "PCO",
-      "covered": true,
-      "status": "covered",
-      "status_message": null,
-      "statements": [
-        {
-          "candidate": "rui-costa-pimenta",
-          "text": "Rui Costa Pimenta se compromete a acabar com a ditadura do Judiciário, que atua acima dos demais poderes e pisoteia a vontade popular e a Constituição.",
-          "citations": [
-            {
-              "chunk_id": "e77084d5fcc12f42",
-              "literal_excerpt": "Acabar com a ditadura do Judiciário, que atua acima dos demais poderes e pisoteia a vontade popular e a Constituição"
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "e77084d5fcc12f42",
-          "page": 6,
-          "end_page": 6,
-          "section": "**Por salário, trabalho e terra** > **12 Abaixo a ditadura do Judiciário e fim do regime antidemocrático**",
-          "text": "**12 Abaixo a ditadura do Judiciário e fim do regime antidemocrático**\nVivemos em uma ditadura. O povo, acuado sob a ameaça da violência policial e empresarial, não tem mais direito a se expressar nem a lutar por seus interesses.\n\n- Direito irrestrito de greve, contra todo tipo de intervenção do Estado nos sindicatos\n\n- Liberdade total de organização política e partidária. Partidos sob o exclusivo controle dos seus filiados; cancelamento das leis restritivas (\"ficha limpa\", \"cláusula de barreira\" etc.)\n\n- Acabar com a ditadura do Judiciário, que atua acima dos demais poderes e pisoteia a vontade popular e a Constituição\n\n- Fim do Supremo Tribunal Federal (STF); eleição de todos os juízes e procuradores pelo voto popular e com mandatos revogáveis."
-        }
-      ],
+      "covered": false,
+      "status": "model_found_no_basis",
+      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
+      "statements": [],
+      "sources": [],
       "discard_reasons": {},
       "attempts": 2,
-      "best_rerank_score": 0.0542
+      "best_rerank_score": 0.0542,
+      "diagnostics": {
+        "pool_size": 17,
+        "retrieved": [
+          {
+            "chunk_id": "5e6b7d305b7d0861",
+            "page": 4,
+            "rerank_score": 0.0542
+          },
+          {
+            "chunk_id": "f98c2e7f65503330",
+            "page": 5,
+            "rerank_score": 0.0251
+          },
+          {
+            "chunk_id": "c842c5c3ff118e9d",
+            "page": 6,
+            "rerank_score": 0.0192
+          },
+          {
+            "chunk_id": "f62d1af39f4eaa0b",
+            "page": 3,
+            "rerank_score": 0.0132
+          },
+          {
+            "chunk_id": "e77084d5fcc12f42",
+            "page": 6,
+            "rerank_score": 0.01
+          },
+          {
+            "chunk_id": "fd7d8b6b4c8c1d75",
+            "page": 7,
+            "rerank_score": 0.0052
+          },
+          {
+            "chunk_id": "695c621047bee6e6",
+            "page": 5,
+            "rerank_score": 0.0045
+          },
+          {
+            "chunk_id": "04f4ff9a626cbef5",
+            "page": 3,
+            "rerank_score": 0.004
+          },
+          {
+            "chunk_id": "423abca20860947d",
+            "page": 4,
+            "rerank_score": 0.0034
+          },
+          {
+            "chunk_id": "761dbb1c7d990cec",
+            "page": 2,
+            "rerank_score": 0.002
+          },
+          {
+            "chunk_id": "c87e3b75d926cb4e",
+            "page": 5,
+            "rerank_score": 0.0019
+          },
+          {
+            "chunk_id": "a18d55247364b438",
+            "page": 1,
+            "rerank_score": 0.0016
+          },
+          {
+            "chunk_id": "f3225c92d3723dc8",
+            "page": 2,
+            "rerank_score": 0.0012
+          },
+          {
+            "chunk_id": "251d2bd2edd9f88c",
+            "page": 7,
+            "rerank_score": 0.0004
+          },
+          {
+            "chunk_id": "85c85e63f8aceb8d",
+            "page": 7,
+            "rerank_score": 0.0002
+          },
+          {
+            "chunk_id": "20b58f7975d9081e",
+            "page": 7,
+            "rerank_score": 0.0002
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "5e6b7d305b7d0861",
+              "f98c2e7f65503330",
+              "c842c5c3ff118e9d",
+              "f62d1af39f4eaa0b"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          },
+          {
+            "chunk_ids": [
+              "e77084d5fcc12f42",
+              "fd7d8b6b4c8c1d75",
+              "695c621047bee6e6",
+              "04f4ff9a626cbef5"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "samara-martins": {
       "candidate_name": "Samara Martins",
       "party": "UP",
-      "covered": true,
-      "status": "covered",
-      "status_message": null,
-      "statements": [
-        {
-          "candidate": "samara-martins",
-          "text": "Samara Martins propõe fim dos altos salários dos altos executivos do Estado, juízes, parlamentares e generais, eliminando penduricalhos, verbas indenizatórias e emendas secretas.",
-          "citations": [
-            {
-              "chunk_id": "627f8c03f11d66e9",
-              "literal_excerpt": "Fim dos Altos salários dos altos executivos do Estado, juízes, parlamentares e generais, eliminando penduricalhos, verbas indenizatórias e emendas secretas"
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "627f8c03f11d66e9",
-          "page": 13,
-          "end_page": 13,
-          "section": "FRENTES EMERGENCIAIS DE TRABALHO > FIM DOS ALTOS E SALÁRIOS PRIVILÉGIOS NO SETOR PÚBLICO",
-          "text": "FIM DOS ALTOS E SALÁRIOS PRIVILÉGIOS NO SETOR PÚBLICO\n**Enquanto milhões de trabalhadores têm que manter suas famílias com salários baixos e dependem diariamente dos serviços públicos, uma parcela dos ocupantes dos altos cargos do Estado recebe remunerações imensamente superiores à realidade da população.**\n\n**Em 2026, por exemplo, deputados federais e senadores recebem R$ 46.366,19 mensais, valor que também corresponde ao atual teto constitucional do funcionalismo e ao subsídio dos ministros do STF.**\n\n**No Judiciário, o problema é agravado pelos chamados “supersalários” e penduricalhos. Levantamento divulgado em 2026, com dados referentes a 2025, apontou que 91,6% dos magistrados analisados receberam acima do teto constitucional e que os gastos extrateto examinados cresceram de R$ 5,5 bilhões em 2022 para R$ 17,5 bilhões em 2025. a 2025, apontou que 91,6% dos**\n\n**magistrados analisados receberam acima do teto constitucional e que os gastos extrateto examinados cresceram de R$5,5 bilhões em 2022 para R$17,5 bilhões em 2025.**\n\n**Reduzir os altos salários dos cargos políticos e da alta magistratura é, portanto, uma medida de combate aos privilégios e à enorme distância existente entre os representantes do Estado e a população trabalhadora.**\n\n**Da mesma forma, defendemos que governantes e legisladores utilizem a educação e a saúde pública. Quem governa e decide quanto será investido no SUS e nas escolas públicas deve conhecer diretamente esses serviços e ter interesse concreto em garantir que funcionem com qualidade.**\n\n**É absurdo que os governantes sigam usufruindo de serviços inacessíveis à maioria. Os políticos eleitos devem estar submetidos à mesma realidade e aos mesmos serviços que eles administram e destinam ao povo brasileiro.**\n\n**São nossas propostas:**\n\n- **Fim dos Altos salários dos altos executivos do Estado, juízes, parlamentares e generais, eliminando penduricalhos, verbas indenizatórias e emendas secretas.**"
-        }
-      ],
+      "covered": false,
+      "status": "no_verified_statements",
+      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
+      "statements": [],
+      "sources": [],
       "discard_reasons": {
         "unverified_citation": 1
       },
       "attempts": 2,
-      "best_rerank_score": 0.3266
+      "best_rerank_score": 0.3266,
+      "diagnostics": {
+        "pool_size": 37,
+        "retrieved": [
+          {
+            "chunk_id": "febee6e5ff01489f",
+            "page": 25,
+            "rerank_score": 0.3266
+          },
+          {
+            "chunk_id": "df2fef2a686a5a7d",
+            "page": 22,
+            "rerank_score": 0.0476
+          },
+          {
+            "chunk_id": "903a1f0a7074dd8d",
+            "page": 24,
+            "rerank_score": 0.0402
+          },
+          {
+            "chunk_id": "1bd55ad25da2f2a4",
+            "page": 22,
+            "rerank_score": 0.0397
+          },
+          {
+            "chunk_id": "5b9614ff7650fec7",
+            "page": 49,
+            "rerank_score": 0.03
+          },
+          {
+            "chunk_id": "26b567efa397402b",
+            "page": 12,
+            "rerank_score": 0.0269
+          },
+          {
+            "chunk_id": "827fa788b32f344d",
+            "page": 11,
+            "rerank_score": 0.0247
+          },
+          {
+            "chunk_id": "fe97c55b2c4b40f0",
+            "page": 23,
+            "rerank_score": 0.0231
+          },
+          {
+            "chunk_id": "0cc3647b08be80dd",
+            "page": 24,
+            "rerank_score": 0.0176
+          },
+          {
+            "chunk_id": "320ac9819586353b",
+            "page": 45,
+            "rerank_score": 0.0169
+          },
+          {
+            "chunk_id": "7f7e121f2e7d9343",
+            "page": 13,
+            "rerank_score": 0.0148
+          },
+          {
+            "chunk_id": "627f8c03f11d66e9",
+            "page": 13,
+            "rerank_score": 0.0128
+          },
+          {
+            "chunk_id": "a53c126bd9fd41f7",
+            "page": 44,
+            "rerank_score": 0.0113
+          },
+          {
+            "chunk_id": "7b00b3b91e2d539d",
+            "page": 18,
+            "rerank_score": 0.0096
+          },
+          {
+            "chunk_id": "b58931cd388c1628",
+            "page": 36,
+            "rerank_score": 0.009
+          },
+          {
+            "chunk_id": "8c7c02fbb169eedf",
+            "page": 15,
+            "rerank_score": 0.0087
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "febee6e5ff01489f",
+              "df2fef2a686a5a7d",
+              "903a1f0a7074dd8d",
+              "1bd55ad25da2f2a4"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {
+              "unverified_citation": 1
+            }
+          },
+          {
+            "chunk_ids": [
+              "26b567efa397402b",
+              "95b4118a8795c815",
+              "5b9614ff7650fec7",
+              "827fa788b32f344d"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "wilson-grassi": {
       "candidate_name": "Veterinário Wilson Grassi",
@@ -760,7 +795,7 @@
       ],
       "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.1385
+      "best_rerank_score": 0.1154
     },
     "augusto-cury": {
       "candidate_name": "Escritor Augusto Cury",
@@ -771,27 +806,30 @@
       "statements": [
         {
           "candidate": "augusto-cury",
-          "text": "Escritor Augusto Cury propõe a adoção de um modelo semipresidencialista.",
+          "text": "Escritor Augusto Cury propõe implantar uma ampla rede nacional de controle social denominada Sociedade Está de Olho (SEO).",
           "citations": [
             {
-              "chunk_id": "e0b8ff56731e6d71",
-              "literal_excerpt": "Propomos a adoção de um modelo semipresidencialista, no qual o Presidente da República compartilha a condução do governo com um Primeiro-Ministro escolhido a partir da maioria parlamentar"
+              "chunk_id": "38a22a5834ba1133",
+              "literal_excerpt": "Implantaremos uma ampla rede nacional de controle social denominada Sociedade Está de Olho (SEO)"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "e0b8ff56731e6d71",
-          "page": 60,
-          "end_page": 60,
-          "section": "**INTRODUÇÃO** > **a) Implantação do semipresidencialismo**",
-          "text": "**16. REFORMA POLÍTICA E INSTITUCIONAL**\n**a) Implantação do semipresidencialismo**\nPropomos a adoção de um modelo semipresidencialista, no qual o Presidente da República compartilha a condução do governo com um Primeiro-Ministro escolhido a partir da maioria parlamentar. Esse modelo busca maior estabilidade política, eficiência administrativa e redução de crises institucionais."
+          "chunk_id": "38a22a5834ba1133",
+          "page": 52,
+          "end_page": 52,
+          "section": "**INTRODUÇÃO** > **11. COMBATE À CORRUPÇÃO E TRANSPARÊNCIA**",
+          "text": "**11. COMBATE À CORRUPÇÃO E TRANSPARÊNCIA**\n**a) Programa SEO — Sociedade Está de Olho**\n\nImplantaremos uma ampla rede nacional de controle social denominada Sociedade Está de Olho (SEO), envolvendo cidadãos, universidades, entidades da sociedade civil, órgãos de controle e tecnologias inteligentes para acompanhar a aplicação dos recursos públicos. A transparência deixará de ser apenas um princípio legal para tornar-se um instrumento permanente de participação da sociedade.\n\n**b) Inteligência Artificial no controle dos gastos públicos**\n\nUtilizaremos sistemas avançados de Inteligência Artificial para cruzar milhões de informações, identificar sobrepreços, pagamentos indevidos, fraudes em licitações, conflitos de interesse e outras irregularidades. Quanto mais tecnologia houver na fiscalização, menor será o espaço para a corrupção."
         }
       ],
-      "discard_reasons": {},
-      "attempts": 1,
-      "best_rerank_score": 0.9078
+      "discard_reasons": {
+        "unverified_citation": 1
+      },
+      "attempts": 2,
+      "best_rerank_score": 0.9078,
+      "off_theme_dropped": 1
     }
   }
 }

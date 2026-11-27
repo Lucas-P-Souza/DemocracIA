@@ -2,12 +2,12 @@
   "theme": "social_assistance_poverty",
   "theme_name": "Assistência Social e Combate à Pobreza",
   "description": "Programas de transferência de renda, combate à fome, erradicação da pobreza e proteção a famílias em vulnerabilidade social.",
-  "generated_at": "2026-11-19T00:19:19",
+  "generated_at": "2026-11-27T01:04:32",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "2.1.0",
   "gate_threshold": null,
-  "index_fingerprint": "ea37da457b96",
-  "build_key": "33552681c6fb",
+  "index_fingerprint": "4b4303b9e350",
+  "build_key": "a997de43744b",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -141,7 +141,7 @@
           "citations": [
             {
               "chunk_id": "38ed81a2454dd9b1",
-              "literal_excerpt": "vamos manter os programas sociais existentes , com aperfeiçoamento da gestão, correção de distorções e combate às fraudes"
+              "literal_excerpt": "vamos manter os programas sociais existentes, com aperfeiçoamento da gestão, correção de distorções e combate às fraudes"
             }
           ]
         },
@@ -151,7 +151,7 @@
           "citations": [
             {
               "chunk_id": "38ed81a2454dd9b1",
-              "literal_excerpt": "garantiremos o retorno imediato e sem fila ao benefício após o seguro-desemprego , mantidas as condições de elegibilidade, para que ninguém tenha medo de tentar um emprego e acabar desamparado se não der certo"
+              "literal_excerpt": "garantiremos o retorno imediato e sem fila ao benefício após o seguro-desemprego, mantidas as condições de elegibilidade, para que ninguém tenha medo de tentar um emprego e acabar desamparado se não der certo"
             }
           ]
         }
@@ -185,16 +185,6 @@
               "literal_excerpt": "Criar o programa Casas da Cidadania"
             }
           ]
-        },
-        {
-          "candidate": "zema",
-          "text": "Romeu Zema se compromete a premiar as famílias que conseguirem deixar a dependência dos programas sociais.",
-          "citations": [
-            {
-              "chunk_id": "ce5926460fdf60d3",
-              "literal_excerpt": "Premiar as famílias que conseguirem deixar a dependência dos programas sociais"
-            }
-          ]
         }
       ],
       "sources": [
@@ -206,7 +196,9 @@
           "text": "**Criar o programa Casas da Cidadania:**\nReestruturar os esforços do governo na superação da pobreza, oferecendo a cada família em situação de vulnerabilidade um programa de apoio baseado em um Plano de Desenvolvimento Social familiar integrando ações de capacitação, inclusão no mercado de trabalho, incremento de renda, acesso à moradia e acesso a outros serviços e programas sociais a partir de diagnósticos individualizados que considerem as competências, interesses e trajetórias de cada pessoa.\n\n**Impedir que adultos saudáveis permaneçam no Bolsa Família se recusarem trabalho ou não estiverem cursando EJA ou cursos profissionalizantes:**\n\nPermitir que adultos saudáveis e aptos ao trabalho permaneçam no Bolsa Família apenas enquanto estiverem buscando emprego, estudando ou se qualificando profissionalmente, com possibilidade de suspensão do benefício para quem, sem justificativa, recusar ofertas formais de trabalho intermediadas pelo poder público, exceto os brasileiros responsáveis pelos cuidados de crianças pequenas, idosos e pessoas com deficiência em situação de dependência.\n\n**Premiar as famílias que conseguirem deixar a dependência dos programas sociais:**\n\nConceder um prêmio de R$5 mil às famílias que deixarem o Bolsa Família após superar o limite de renda, premiando quem aceita uma oportunidade, entra na formalidade, começa a empreender e conquista sua própria autonomia."
         }
       ],
-      "discard_reasons": {},
+      "discard_reasons": {
+        "unverified_citation": 1
+      },
       "attempts": 1,
       "best_rerank_score": 0.9131
     },
@@ -252,11 +244,11 @@
       "statements": [
         {
           "candidate": "renan-santos",
-          "text": "Renan Santos se compromete a substituir o Bolsa Família por um programa de Frentes Cidadãs que incentive a inserção dos beneficiários ao mercado formal de trabalho.",
+          "text": "Renan Santos se compromete a substituir o Bolsa Família por um programa de Frentes Cidadãs.",
           "citations": [
             {
               "chunk_id": "e6ba1a50144e98ce",
-              "literal_excerpt": "Frentes Cidadas 4 eixos de reforma substituem o Bolsa Família: trabalho remunerado em prol da justiça tributária, legislação trabalhista, regulação financeira e comunidade governança"
+              "literal_excerpt": "Frentes Cidadas 4 eixos de reforma substituem o Bolsa Família"
             }
           ]
         }
@@ -283,11 +275,11 @@
       "statements": [
         {
           "candidate": "pablo-marcal",
-          "text": "Pablo Marçal se compromete a manter o Programa Bolsa Família.",
+          "text": "Pablo Marçal se compromete a combater a pobreza por meio da emancipação econômica e não da dependência permanente.",
           "citations": [
             {
               "chunk_id": "6e18479bfcd8bf7a",
-              "literal_excerpt": "Proteção integral à vida e à dignidade da pessoa humana, mantendo o Programa Bolsa Família"
+              "literal_excerpt": "Combate à pobreza por meio da emancipação econômica e não da dependência permanente"
             }
           ]
         }
@@ -308,33 +300,123 @@
     "leonardo-avalanche": {
       "candidate_name": "Leonardo Avalanche",
       "party": "PRTB",
-      "covered": true,
-      "status": "covered",
-      "status_message": null,
-      "statements": [
-        {
-          "candidate": "leonardo-avalanche",
-          "text": "Leonardo Avalanche se compromete a criar o Abraço Azul, uma rede de apoio real à família atípica.",
-          "citations": [
-            {
-              "chunk_id": "05b86feaab86fd93",
-              "literal_excerpt": "Nosso governo vai criar o Abraço Azul , uma rede nacional presente nas principais cidades do país"
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "05b86feaab86fd93",
-          "page": 34,
-          "end_page": 35,
-          "section": "**IPVA de R$ 50 por Mês** > **Abraço Azul: Apoio Real à Família Atípica**",
-          "text": "**Abraço Azul: uma rede de apoio de verdade, não só um benefício em dinheiro:** o Brasil já oferece o BPC, benefício em dinheiro pra pessoa com deficiência de baixa renda — mas isso não resolve o problema real: a mãe atípica não consegue trabalhar, não tem tempo pra si mesma, e frequentemente enfrenta tudo isso sozinha depois do abandono do parceiro. **Nosso governo vai criar o Abraço Azul** , uma rede nacional presente nas principais cidades do país, oferecendo: apoio jurídico gratuito pra mãe que precisa garantir direito do filho; apoio psicológico gratuito pra mãe, não só pra criança; e espaço de cuidado qualificado — uma espécie de creche especializada em criança atípica — pra que a mãe consiga, finalmente, sair de casa, trabalhar ou simplesmente descansar, sabendo que o filho está em boas mãos. Isso vale pra criança pequena e também mais velha: o cuidado de uma pessoa autista não tem prazo de validade, e o apoio do Estado também não deveria ter.\n\n**Escola e creche especializada, pensada pra atender de verdade:** além de exigir profissional qualificado nas escolas regulares, **nosso governo vai investir em creche e escola com estrutura própria pra**\n\n**atender criança atípica** , em rede com o Abraço Azul — pra que existir uma opção de cuidado especializado deixe de ser privilégio de quem pode pagar clínica particular, e passe a ser direito de qualquer família brasileira."
-        }
-      ],
+      "covered": false,
+      "status": "no_verified_statements",
+      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
+      "statements": [],
+      "sources": [],
       "discard_reasons": {},
-      "attempts": 1,
-      "best_rerank_score": 0.1284
+      "attempts": 2,
+      "best_rerank_score": 0.1284,
+      "off_theme_dropped": 1,
+      "uncovered_reason": "off_theme_excerpt",
+      "diagnostics": {
+        "pool_size": 34,
+        "retrieved": [
+          {
+            "chunk_id": "2e2598b308d3ef63",
+            "page": 35,
+            "rerank_score": 0.1284
+          },
+          {
+            "chunk_id": "f79ce25c5bcf5438",
+            "page": 7,
+            "rerank_score": 0.0321
+          },
+          {
+            "chunk_id": "05b86feaab86fd93",
+            "page": 34,
+            "rerank_score": 0.0165
+          },
+          {
+            "chunk_id": "80f45e54daa85adb",
+            "page": 2,
+            "rerank_score": 0.0112
+          },
+          {
+            "chunk_id": "e164261d58ffed72",
+            "page": 8,
+            "rerank_score": 0.0088
+          },
+          {
+            "chunk_id": "34bf8352653e07d9",
+            "page": 46,
+            "rerank_score": 0.0055
+          },
+          {
+            "chunk_id": "68542a16bd0b1e06",
+            "page": 35,
+            "rerank_score": 0.0051
+          },
+          {
+            "chunk_id": "0e0e0e1bb388d9cc",
+            "page": 10,
+            "rerank_score": 0.0043
+          },
+          {
+            "chunk_id": "7730f5cb26306c04",
+            "page": 42,
+            "rerank_score": 0.0032
+          },
+          {
+            "chunk_id": "799560be6af4b565",
+            "page": 7,
+            "rerank_score": 0.0021
+          },
+          {
+            "chunk_id": "61527b5718fc0b5b",
+            "page": 48,
+            "rerank_score": 0.002
+          },
+          {
+            "chunk_id": "6b81288bc4baf891",
+            "page": 9,
+            "rerank_score": 0.0018
+          },
+          {
+            "chunk_id": "b44e0934f2fd0916",
+            "page": 37,
+            "rerank_score": 0.0018
+          },
+          {
+            "chunk_id": "a9ac302cdb0fa5c3",
+            "page": 46,
+            "rerank_score": 0.0015
+          },
+          {
+            "chunk_id": "460321bdaed234a8",
+            "page": 42,
+            "rerank_score": 0.0014
+          },
+          {
+            "chunk_id": "62cfffe4cedb5740",
+            "page": 34,
+            "rerank_score": 0.0014
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "2e2598b308d3ef63",
+              "f79ce25c5bcf5438",
+              "05b86feaab86fd93",
+              "80f45e54daa85adb"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {}
+          },
+          {
+            "chunk_ids": [
+              "e164261d58ffed72",
+              "68542a16bd0b1e06",
+              "799560be6af4b565",
+              "460321bdaed234a8"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "clariana-barao": {
       "candidate_name": "Clariana Barão",
@@ -477,7 +559,7 @@
           "text": "Edmilson Costa se compromete a garantir a recuperação gradual do poder de compra dos salários, especialmente do salário-mínimo, visando alcançar o piso do salário-mínimo do Dieese.",
           "citations": [
             {
-              "chunk_id": "363f5d02da51dd7f",
+              "chunk_id": "1e8ef3aefac06565",
               "literal_excerpt": "Recuperação gradual do poder de compra dos salários, especialmente do salário-mínimo, visando alcançar o piso do salário-mínimo do Dieese"
             }
           ]
@@ -492,11 +574,11 @@
           "text": "**2 – Combate à fome e política de pleno emprego**\nCriação de uma rede de restaurantes e mercados populares nos municípios, começando pelas áreas mais pobres do país, como forma de reduzir emergencialmente a fome e o preço dos alimentos, devendo o governo suprir essas instituições mediante a aquisição de grãos, verduras e legumes diretamente do produtor. Fortalecimento e ampliação dos estoques reguladores através da Conab (Companhia Nacional de Abastecimento) e em parceria com os movimentos populares e a agricultura familiar. Criação em massa de empregos, controle de preços dos itens da cesta básica, recomposição completa dos estoques reguladores, restaurantes populares, dentre outros, visando a eliminação da fome e a resolução do problema das pessoas em situação de rua. Organização das frentes de trabalho urbanas e rurais nos bairros mais pobres, associadas a funções de zeladoria, obras de saneamento, habitação, de reforma de escolas e hospitais, privilegiando os desempregados e setores mais precários da classe trabalhadora, como as famílias inscritas no CadÚnico."
         },
         {
-          "chunk_id": "363f5d02da51dd7f",
+          "chunk_id": "1e8ef3aefac06565",
           "page": 14,
           "end_page": 14,
-          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **<mark>17 – Direitos Sociais e Trabalhistas, Previdência e Assistência Social</mark>**",
-          "text": "**<mark>17 – Direitos Sociais e Trabalhistas, Previdência e Assistência Social</mark>**\n<mark>Recuperação gradual do poder de compra dos salários, especialmente do salário-mínimo, visando alcançar o piso do salário-mínimo do Dieese. Garantia do direito ao trabalho para todos, com redução da jornada de trabalho para 30 horas sem redução de salário e o fim da escala 6x1. Expansão da previdência pública para a universalidade, com a garantia da cobertura de aposentadorias, pensões e benefícios para todos e todas. Ampliação dos serviços de assistência para a infância, com o fortalecimento e a expansão dos conselhos tutelares, creches e orfanatos, o incentivo à adoção e o combate à exploração do trabalho infantil. Maior atenção aos adolescentes e adultos, com o fortalecimento e a expansão dos Caps e dos abrigos para pessoas em condição de rua, para mulheres vítimas de violência, além de abrigos e de serviço de acompanhamento para idosos e idosas. Será reforçado e ampliado o seguro-desemprego e garantido o provimento de auxílios emergenciais e outras formas de cobertura para situações de vulnerabilidade.</mark>"
+          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **17 – Direitos Sociais e Trabalhistas, Previdência e Assistência Social**",
+          "text": "**17 – Direitos Sociais e Trabalhistas, Previdência e Assistência Social**\nRecuperação gradual do poder de compra dos salários, especialmente do salário-mínimo, visando alcançar o piso do salário-mínimo do Dieese. Garantia do direito ao trabalho para todos, com redução da jornada de trabalho para 30 horas sem redução de salário e o fim da escala 6x1. Expansão da previdência pública para a universalidade, com a garantia da cobertura de aposentadorias, pensões e benefícios para todos e todas. Ampliação dos serviços de assistência para a infância, com o fortalecimento e a expansão dos conselhos tutelares, creches e orfanatos, o incentivo à adoção e o combate à exploração do trabalho infantil. Maior atenção aos adolescentes e adultos, com o fortalecimento e a expansão dos Caps e dos abrigos para pessoas em condição de rua, para mulheres vítimas de violência, além de abrigos e de serviço de acompanhamento para idosos e idosas. Será reforçado e ampliado o seguro-desemprego e garantido o provimento de auxílios emergenciais e outras formas de cobertura para situações de vulnerabilidade."
         }
       ],
       "discard_reasons": {},
@@ -634,7 +716,7 @@
       "attempts": 2,
       "best_rerank_score": 0.0396,
       "diagnostics": {
-        "pool_size": 18,
+        "pool_size": 17,
         "retrieved": [
           {
             "chunk_id": "761dbb1c7d990cec",
@@ -645,11 +727,6 @@
             "chunk_id": "423abca20860947d",
             "page": 4,
             "rerank_score": 0.0082
-          },
-          {
-            "chunk_id": "3b06757d55a6bc3e",
-            "page": 1,
-            "rerank_score": 0.0058
           },
           {
             "chunk_id": "fd7d8b6b4c8c1d75",
@@ -687,6 +764,11 @@
             "rerank_score": 0.0016
           },
           {
+            "chunk_id": "a18d55247364b438",
+            "page": 1,
+            "rerank_score": 0.0014
+          },
+          {
             "chunk_id": "251d2bd2edd9f88c",
             "page": 7,
             "rerank_score": 0.0011
@@ -702,11 +784,6 @@
             "rerank_score": 0.0007
           },
           {
-            "chunk_id": "6333db4cc848e22a",
-            "page": 1,
-            "rerank_score": 0.0006
-          },
-          {
             "chunk_id": "e77084d5fcc12f42",
             "page": 6,
             "rerank_score": 0.0005
@@ -715,6 +792,11 @@
             "chunk_id": "20b58f7975d9081e",
             "page": 7,
             "rerank_score": 0.0004
+          },
+          {
+            "chunk_id": "1b0936f33f8f465d",
+            "page": 4,
+            "rerank_score": 0.0004
           }
         ],
         "attempts": [
@@ -722,8 +804,8 @@
             "chunk_ids": [
               "761dbb1c7d990cec",
               "423abca20860947d",
-              "3b06757d55a6bc3e",
-              "fd7d8b6b4c8c1d75"
+              "fd7d8b6b4c8c1d75",
+              "c842c5c3ff118e9d"
             ],
             "outcome": "no_base",
             "discard_reasons": {}
@@ -731,9 +813,9 @@
           {
             "chunk_ids": [
               "251d2bd2edd9f88c",
-              "c842c5c3ff118e9d",
               "c87e3b75d926cb4e",
-              "5e6b7d305b7d0861"
+              "5e6b7d305b7d0861",
+              "f3225c92d3723dc8"
             ],
             "outcome": "no_base",
             "discard_reasons": {}
@@ -744,33 +826,121 @@
     "samara-martins": {
       "candidate_name": "Samara Martins",
       "party": "UP",
-      "covered": true,
-      "status": "covered",
-      "status_message": null,
-      "statements": [
-        {
-          "candidate": "samara-martins",
-          "text": "Samara Martins se compromete a aumentar de 100% o salário mínimo no primeiro momento de governo.",
-          "citations": [
-            {
-              "chunk_id": "f43f5e274e9a3b03",
-              "literal_excerpt": "Elevação Imediata dos salários e Aumento de 100% do Salário Mínimo"
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "f43f5e274e9a3b03",
-          "page": 9,
-          "end_page": 9,
-          "section": "PROGRAMA DA UNIDADE POPULAR PELO SOCIALISMO",
-          "text": "de trabalho, são duas coisas completamente distintas, como a ração consumida por um cavalo e o tempo em que este pode carregar o cavaleiro.”\n\n**Mas ao longo da história este mínimo necessário para sobreviver muda de acordo com a força que a burguesia tem de impor menores salários frente à capacidade de pressão da classe trabalhadora por maiores valores, esta contradição é o início da luta de classes na sociedade capitalista. No Brasil de 2026, aproximadamente 35 milhões de trabalhadores e trabalhadoras recebem até um salário mínimo de R$ 1621,00 (IBGE 2025). Esse valor está longe de garantir a subsistência básica da classe dos assalariados.**\n\n**Segundo dados da Pesquisa Nacional de Cesta Básica de Alimentos Conab/Dieese de julho de 2026, a cesta básica para uma família nas maiores capitais varia entre R$ 855,00 e R$ 915,00, com grande parte das famílias vivendo com aluguéis que chegam a mais de R$ 1.000,00 em bairros periféricos. Somente nestes dois itens de custos de vida temos um acumulado maior que todo o valor do salário mínimo, como sabemos que para sobreviver em uma cidade são necessários custos com transporte, vestuário, saúde, educação, lazer etc.**\n\n**Não por acaso, o Dieese estima em quase R$ 8 mil o salário mínimo necessário para uma família sobreviver com dignidade.**\n\n**Por isso, a Unidade Popular apresenta como proposta emergencial o aumento de 100% do salário mínimo, proposta que será executada no primeiro momento de governo, que marcará o início da elevação geral dos salários e mudanças sobre o controle da economia por meio do controle popular e planejamento socialista. Para isso é necessário garantir: • Elevação Imediata dos salários e Aumento de 100% do Salário Mínimo. Reajuste imediato para cobrir os custos reais da cesta básica e da vida familiar (rumo ao valor calculado pelo DIEESE), acompanhado de valorização permanente acima da inflação.**\n\n**• F i m d o A r c a b o u ç o F i s c a l garantindo o reajuste nos benefícios de aposentadoria e assistência social.**"
-        }
-      ],
+      "covered": false,
+      "status": "model_found_no_basis",
+      "status_message": "Nenhuma proposta sobre este eixo foi encontrada no plano.",
+      "statements": [],
+      "sources": [],
       "discard_reasons": {},
-      "attempts": 1,
-      "best_rerank_score": 0.0778
+      "attempts": 2,
+      "best_rerank_score": 0.0778,
+      "diagnostics": {
+        "pool_size": 37,
+        "retrieved": [
+          {
+            "chunk_id": "9e205d0087539380",
+            "page": 7,
+            "rerank_score": 0.0778
+          },
+          {
+            "chunk_id": "44806154797dd07f",
+            "page": 34,
+            "rerank_score": 0.0335
+          },
+          {
+            "chunk_id": "827fa788b32f344d",
+            "page": 11,
+            "rerank_score": 0.0314
+          },
+          {
+            "chunk_id": "426841441f5fac0c",
+            "page": 48,
+            "rerank_score": 0.0258
+          },
+          {
+            "chunk_id": "06b0c5053c2e5f3c",
+            "page": 2,
+            "rerank_score": 0.0234
+          },
+          {
+            "chunk_id": "0c32d4ee99f046bf",
+            "page": 27,
+            "rerank_score": 0.0208
+          },
+          {
+            "chunk_id": "a796bb23763bce9e",
+            "page": 6,
+            "rerank_score": 0.0154
+          },
+          {
+            "chunk_id": "c7e7c4cae45561d4",
+            "page": 15,
+            "rerank_score": 0.0107
+          },
+          {
+            "chunk_id": "8c7c02fbb169eedf",
+            "page": 15,
+            "rerank_score": 0.0101
+          },
+          {
+            "chunk_id": "59e28854455797b8",
+            "page": 10,
+            "rerank_score": 0.009
+          },
+          {
+            "chunk_id": "e79af8da55f51ddd",
+            "page": 45,
+            "rerank_score": 0.0089
+          },
+          {
+            "chunk_id": "fe03893dcb4e720f",
+            "page": 30,
+            "rerank_score": 0.0082
+          },
+          {
+            "chunk_id": "320ac9819586353b",
+            "page": 45,
+            "rerank_score": 0.0078
+          },
+          {
+            "chunk_id": "1d76c86b4aee7980",
+            "page": 5,
+            "rerank_score": 0.0071
+          },
+          {
+            "chunk_id": "27e74ebd9ebdda65",
+            "page": 32,
+            "rerank_score": 0.007
+          },
+          {
+            "chunk_id": "a53c126bd9fd41f7",
+            "page": 44,
+            "rerank_score": 0.0066
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "9e205d0087539380",
+              "44806154797dd07f",
+              "827fa788b32f344d",
+              "426841441f5fac0c"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          },
+          {
+            "chunk_ids": [
+              "06b0c5053c2e5f3c",
+              "0c32d4ee99f046bf",
+              "e79af8da55f51ddd",
+              "1d76c86b4aee7980"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "wilson-grassi": {
       "candidate_name": "Veterinário Wilson Grassi",
@@ -784,7 +954,7 @@
       "attempts": 2,
       "best_rerank_score": 0.0327,
       "diagnostics": {
-        "pool_size": 39,
+        "pool_size": 40,
         "retrieved": [
           {
             "chunk_id": "befbcc4ccb9f623f",
@@ -792,14 +962,14 @@
             "rerank_score": 0.0327
           },
           {
-            "chunk_id": "74322b754bd0602b",
-            "page": 35,
-            "rerank_score": 0.0232
-          },
-          {
             "chunk_id": "2f36abdf14084215",
             "page": 33,
-            "rerank_score": 0.0168
+            "rerank_score": 0.0169
+          },
+          {
+            "chunk_id": "fb8d0fd6cb91c0ed",
+            "page": 35,
+            "rerank_score": 0.012
           },
           {
             "chunk_id": "6e3243023c4560fe",
@@ -819,7 +989,7 @@
           {
             "chunk_id": "f1389321dcbd59bc",
             "page": 12,
-            "rerank_score": 0.0067
+            "rerank_score": 0.0066
           },
           {
             "chunk_id": "c70608c1926ebd71",
@@ -827,9 +997,9 @@
             "rerank_score": 0.0062
           },
           {
-            "chunk_id": "1b1735aa139aec15",
+            "chunk_id": "e0e1b2c3295ac6da",
             "page": 18,
-            "rerank_score": 0.0058
+            "rerank_score": 0.0055
           },
           {
             "chunk_id": "509d2d3c23cab183",
@@ -837,19 +1007,14 @@
             "rerank_score": 0.0044
           },
           {
-            "chunk_id": "8c64ccdaa2595585",
-            "page": 20,
-            "rerank_score": 0.004
-          },
-          {
             "chunk_id": "775faf81150cf282",
             "page": 16,
             "rerank_score": 0.0034
           },
           {
-            "chunk_id": "20e2e9b6fd3b11df",
-            "page": 37,
-            "rerank_score": 0.0034
+            "chunk_id": "5f98d789531edba1",
+            "page": 20,
+            "rerank_score": 0.0032
           },
           {
             "chunk_id": "139866c937331334",
@@ -857,22 +1022,27 @@
             "rerank_score": 0.0031
           },
           {
-            "chunk_id": "e36d92414b005340",
+            "chunk_id": "065e3c9a50859279",
             "page": 43,
-            "rerank_score": 0.0029
+            "rerank_score": 0.0025
           },
           {
             "chunk_id": "b09ad696d69f9079",
             "page": 41,
             "rerank_score": 0.0015
+          },
+          {
+            "chunk_id": "af92e071c091e5f4",
+            "page": 33,
+            "rerank_score": 0.0014
           }
         ],
         "attempts": [
           {
             "chunk_ids": [
               "befbcc4ccb9f623f",
-              "74322b754bd0602b",
               "2f36abdf14084215",
+              "fb8d0fd6cb91c0ed",
               "6e3243023c4560fe"
             ],
             "outcome": "no_base",
@@ -900,27 +1070,30 @@
       "statements": [
         {
           "candidate": "augusto-cury",
-          "text": "Escritor Augusto Cury propõe a criação do Banco Mundial do Empreendedor para financiar pequenos negócios, permitindo que milhões de pessoas deixem a condição de dependência para assumir o protagonismo de sua própria história.",
+          "text": "Escritor Augusto Cury defende a criação do Banco Mundial do Empreendedor, oferecendo microcrédito, capacitação e apoio técnico para pequenos empreendedores.",
           "citations": [
             {
-              "chunk_id": "348cfd7df5457b18",
-              "literal_excerpt": "propomos a criação do Banco Mundial do Empreendedor , destinado a financiar pequenos negócios, agricultura, comércio, serviços e inovação, permitindo que milhões de pessoas deixem a condição de dependência para assumir o protagonismo de sua própria história"
+              "chunk_id": "a160f63cdedc5c66",
+              "literal_excerpt": "10% destinados à criação do Banco Mundial do Empreendedor, oferecendo microcrédito, capacitação e apoio técnico para milhões de pequenos empreendedores, transformando assistência em autonomia econômica"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "348cfd7df5457b18",
+          "chunk_id": "a160f63cdedc5c66",
           "page": 158,
-          "end_page": 159,
-          "section": "**PROJETO 11 - EMBAIXADAS EMPREENDEDORAS: PEE** > **5. DO ASSISTENCIALISMO AO PROTAGONISMO**",
-          "text": "**5. DO ASSISTENCIALISMO AO PROTAGONISMO**\nAlimentar quem tem fome é uma obrigação ética.\n\nMas oferecer oportunidades para produzir renda é construir dignidade.\n\nPor isso, propomos a criação do **Banco Mundial do Empreendedor** , destinado a financiar pequenos negócios, agricultura, comércio, serviços e inovação, permitindo que milhões de pessoas deixem a condição de dependência para assumir o protagonismo de sua própria história.\n\n**6. UMA GOVERNANÇA GLOBAL BASEADA NA COOPERAÇÃO**\n\nEsse fundo deverá ser administrado com transparência e responsabilidade, reunindo organismos internacionais como a ONU, a FAO, o Programa Mundial de Alimentos, o Banco Mundial e os países do G20.\n\nA gestão será baseada em metas, auditorias independentes e mecanismos permanentes de prestação de contas, garantindo que cada recurso chegue efetivamente às populações que mais necessitam."
+          "end_page": 158,
+          "section": "**PROJETO 11 - EMBAIXADAS EMPREENDEDORAS: PEE** > **1. UMA QUESTÃO MORAL, NÃO ECONÔMICA**",
+          "text": "- **10%** destinados à criação do **Banco Mundial do Empreendedor** , oferecendo microcrédito, capacitação e apoio técnico para milhões de pequenos empreendedores, transformando assistência em autonomia econômica.\n\n**4. AGRICULTURA FAMILIAR: A BASE DA SEGURANÇA ALIMENTAR**\n\nA agricultura familiar produz grande parte dos alimentos consumidos no mundo. Fortalecer esses produtores significa combater a fome de maneira permanente. Nossa proposta é apoiar milhões de agricultores familiares com tecnologia, assistência técnica, sementes adaptadas, sistemas de irrigação e inovação agrícola, aumentando a produtividade, promovendo segurança alimentar e fortalecendo as economias locais."
         }
       ],
-      "discard_reasons": {},
-      "attempts": 1,
-      "best_rerank_score": 0.4221
+      "discard_reasons": {
+        "unsupported_statement": 1
+      },
+      "attempts": 2,
+      "best_rerank_score": 0.4221,
+      "off_theme_dropped": 1
     }
   }
 }

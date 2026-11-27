@@ -2,12 +2,12 @@
   "theme": "culture_sports",
   "theme_name": "Cultura e Esporte",
   "description": "Fomento à produção cultural, patrimônio histórico, economia criativa, incentivo ao esporte de base e de alto rendimento e lazer.",
-  "generated_at": "2026-11-19T00:24:45",
+  "generated_at": "2026-11-27T01:09:36",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "2.1.0",
   "gate_threshold": null,
-  "index_fingerprint": "ea37da457b96",
-  "build_key": "329540b3b3de",
+  "index_fingerprint": "4b4303b9e350",
+  "build_key": "b120774c8e32",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -16,16 +16,6 @@
       "status": "covered",
       "status_message": null,
       "statements": [
-        {
-          "candidate": "lula",
-          "text": "Lula se compromete a implementar a Universidade do Esporte.",
-          "citations": [
-            {
-              "chunk_id": "3fa679a3aefc8059",
-              "literal_excerpt": "instituiremos a rede nacional de pesquisa, inovação e tecnologia do esporte"
-            }
-          ]
-        },
         {
           "candidate": "lula",
           "text": "Lula propõe avançar na desconcentração regional e para todas as formas de manifestação cultural.",
@@ -39,13 +29,6 @@
       ],
       "sources": [
         {
-          "chunk_id": "3fa679a3aefc8059",
-          "page": 43,
-          "end_page": 44,
-          "section": "**Esporte**",
-          "text": "**Esporte**\nO atual governo Lula reconstruiu o papel do Estado nas políticas de esporte. Além da recriação do Ministério, com capacidade para formular e implementar políticas públicas eficazes, retomou políticas e reorganizou a legislação do setor, com a aprovação da Nova Lei de Incentivo ao Esporte e a Lei Geral do Esporte.\n\nO Bolsa Atleta teve o valor das bolsas reajustado pela primeira vez desde sua criação e alcançou o maior número de atletas da história – 11 mil contemplados em 2026. Vamos continuar ampliando e fortalecendo o programa, além de manter o patrocínio das empresas estatais para assegurar que no próximo ciclo olímpico e paralímpico avancemos ainda mais na conquista de bons resultados e medalhas. O esporte de alto rendimento continuará sendo apoiado no próximo mandato de Lula.\n\nNo próximo mandato, realizaremos a Copa do Mundo de Futebol Feminino, que ocorrerá pela primeira vez na América do Sul. Continuaremos trabalhando para o sucesso do evento, que ocorrerá em 8 capitais brasileiras, e que tem o potencial de promover ainda mais o Brasil no exterior, estimulando também a atividade turística. Sediar o evento terá também o efeito de estimular ainda mais a prática do futebol feminino no Brasil.\n\nA Universidade do Esporte foi aprovada pelo Congresso Nacional. No próximo mandato, temos a tarefa de implementar a universidade, para formar quadros técnicos e democratizar o acesso ao esporte e instituiremos a rede nacional de pesquisa, inovação e tecnologia do esporte.\n\nNo atual mandato, começamos a implantação de Arenas Brasil em todos os estados com o Novo PAC, apoiamos 500 unidades por todo o Brasil. Ampliaremos este apoio no novo mandato, para assegurar acesso às práticas esportivas em todo o território nacional.\n\nQueremos um país que reconheça a cultura, a economia criativa, e o esporte como forças estratégicas do desenvolvimento nacional, capazes de gerar trabalho, renda, inovação, pertencimento, qualidade de vida e desenvolvimento em todos os territórios brasileiros."
-        },
-        {
           "chunk_id": "90831b27b6d6b7c7",
           "page": 40,
           "end_page": 41,
@@ -53,7 +36,9 @@
           "text": "**Cultura**\nA cultura é uma dimensão estratégica da nossa luta pela democracia, pela soberania, pela justiça social e pela sustentabilidade ambiental. A cultura é o campo privilegiado da disputa de valores, visões de mundo e o lócus onde fermentarão as condições necessárias para a consolidação de um projeto de nação que considere todos os brasileiros e brasileiras e que seja sustentável em relação à natureza.\n\nO governo Lula reposicionou a cultura, restabelecendo o diálogo com a sociedade e fortalecendo a cooperação federativa. A recriação do Ministério da Cultura foi um dos passos fundamentais para reafirmar a cultura como um direito fundamental e vetor do desenvolvimento econômico e social. Aprovamos a Lei do Sistema Nacional de Cultura e modernizamos todos os instrumentos de fomento. Os recursos para financiar as atividades culturais nunca foram tão expressivos.\n\nNo quarto mandato do presidente Lula, vamos dar sequência à revolução na política de fomento à cultura brasileira. Os principais instrumentos de fomento – Lei Aldir Blanc e Lei Rouanet – serão aperfeiçoados e implementados de forma\n\ntransparente e democrática, para apoiar todas as artes. Vamos avançar ainda mais na desconcentração regional e para todas as formas de manifestação cultural, fortalecendo nossa diversidade cultural. Para isto, serão ainda mais fortalecidas as instâncias de participação social na elaboração, desenvolvimento e acompanhamento das políticas culturais, como o Conselho Nacional de Política Cultural e os Comitês de Cultura Estaduais.\n\nVamos seguir preservando e difundindo os saberes, as memórias e os patrimônios culturais do Brasil, fortalecendo instituições responsáveis por essas atividades. E vamos cuidar de quem guarda esse patrimônio: mestras e mestres das culturas populares e tradicionais terão políticas de salvaguarda e valorização, com regras claras de direito autoral sobre os saberes que eles mantêm vivos."
         }
       ],
-      "discard_reasons": {},
+      "discard_reasons": {
+        "unsupported_statement": 1
+      },
       "attempts": 1,
       "best_rerank_score": 0.614
     },
@@ -189,43 +174,127 @@
     "renan-santos": {
       "candidate_name": "Renan Santos",
       "party": "MISSÃO",
-      "covered": true,
-      "status": "covered",
-      "status_message": null,
-      "statements": [
-        {
-          "candidate": "renan-santos",
-          "text": "Renan Santos propõe implementação de critérios objetivos publicizados para avaliação de projetos culturais.",
-          "citations": [
-            {
-              "chunk_id": "7bd70aefbd8eef94",
-              "literal_excerpt": "Implementação de critérios objetivos publicizados para avaliação de projetos, definidos em regulamentos a partir de indicadores claros e mensuráveis"
+      "covered": false,
+      "status": "no_verified_statements",
+      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
+      "statements": [],
+      "sources": [],
+      "discard_reasons": {
+        "unverified_citation": 1
+      },
+      "attempts": 2,
+      "best_rerank_score": 0.1206,
+      "off_theme_dropped": 2,
+      "uncovered_reason": "off_theme_excerpt",
+      "diagnostics": {
+        "pool_size": 42,
+        "retrieved": [
+          {
+            "chunk_id": "dcff65e1d3622465",
+            "page": 27,
+            "rerank_score": 0.1206
+          },
+          {
+            "chunk_id": "0020a620d899842c",
+            "page": 27,
+            "rerank_score": 0.0076
+          },
+          {
+            "chunk_id": "7bd70aefbd8eef94",
+            "page": 28,
+            "rerank_score": 0.0071
+          },
+          {
+            "chunk_id": "68fc7e3b14939fd1",
+            "page": 26,
+            "rerank_score": 0.0058
+          },
+          {
+            "chunk_id": "fbb9be150a47a50f",
+            "page": 6,
+            "rerank_score": 0.0026
+          },
+          {
+            "chunk_id": "68918ab033759b6e",
+            "page": 27,
+            "rerank_score": 0.0021
+          },
+          {
+            "chunk_id": "c6ac3adc0f7bad37",
+            "page": 14,
+            "rerank_score": 0.0018
+          },
+          {
+            "chunk_id": "7ef44598714f4116",
+            "page": 17,
+            "rerank_score": 0.0017
+          },
+          {
+            "chunk_id": "13138d7bd2392a67",
+            "page": 7,
+            "rerank_score": 0.0016
+          },
+          {
+            "chunk_id": "98cf2268216892f8",
+            "page": 28,
+            "rerank_score": 0.0015
+          },
+          {
+            "chunk_id": "25af4c8a8148b4b9",
+            "page": 6,
+            "rerank_score": 0.0013
+          },
+          {
+            "chunk_id": "7c115dab4615f1fe",
+            "page": 41,
+            "rerank_score": 0.001
+          },
+          {
+            "chunk_id": "803adaa2943b8446",
+            "page": 19,
+            "rerank_score": 0.001
+          },
+          {
+            "chunk_id": "e252c3eaf9f32935",
+            "page": 24,
+            "rerank_score": 0.0008
+          },
+          {
+            "chunk_id": "24a8cef1fa5f55e1",
+            "page": 30,
+            "rerank_score": 0.0006
+          },
+          {
+            "chunk_id": "be09623006e965a0",
+            "page": 28,
+            "rerank_score": 0.0006
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "dcff65e1d3622465",
+              "0020a620d899842c",
+              "7bd70aefbd8eef94",
+              "68fc7e3b14939fd1"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {}
+          },
+          {
+            "chunk_ids": [
+              "be09623006e965a0",
+              "fbb9be150a47a50f",
+              "68918ab033759b6e",
+              "7ef44598714f4116"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {
+              "unverified_citation": 1
             }
-          ]
-        },
-        {
-          "candidate": "renan-santos",
-          "text": "Renan Santos propõe modernização da legislação que estabelece os instrumentos de tombamento do patrimônio histórico.",
-          "citations": [
-            {
-              "chunk_id": "7bd70aefbd8eef94",
-              "literal_excerpt": "Modernização da legislação que estabelece os instrumentos de tombamento, registro, inventário e que rege o funcionamento do IPHAN"
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "7bd70aefbd8eef94",
-          "page": 28,
-          "end_page": 28,
-          "section": "**REFORMAS DE BASE** > **PROPOSTAS E SOLUÇÕES DA MISSÃO**",
-          "text": "**PROPOSTAS E SOLUÇÕES DA MISSÃO**\nOs desafios existentes na área de imprensa e cultura no Brasil são de dois tipos: desafios políticos, que envolvem o profundo viés ideológico existente nestas áreas.\n\nPor outro lado, temos problemas de gestão. O sistema de museus no Brasil, organizado e mantido pelo Instituto Brasileiro de Museus (IBRAM), apresenta graves deficiências, tanto no que se refere à cultura de visitação de museus, bastante fraca no Brasil, quanto ao equilíbrio orçamentário do órgão. O mesmo se passa com o Instituto do Patrimônio Histórico e Artístico Nacional (IPHAN) e com sua política excessivamente generosa de tombamentos. Procuramos nos basear nas ideias do plano de governo da candidatura Arthur do Val à prefeitura de São Paulo em 2020, que criticou duramente os tombamentos excessivos motivados por razões políticas. Alterações na governança do IPHAN e mudanças substanciais na sua política de tombamentos devem orientar o capítulo.\n\nNão obstante, o foco principal é, sem dúvida, a alteração da Lei Rouanet (Lei no 8.313/1991), haja vista a profunda insatisfação da população brasileira com o modo como tem sido realizado o fomento à cultura no país. Tendo em vista estas observações, o Partido Missão avança as seguintes propostas:\n\n- **1** Implementação de critérios objetivos publicizados para avaliação de projetos, definidos em regulamentos a partir de indicadores claros e mensuráveis; publicação detalhada dos pareceres técnicos, garantindo transparência integral e objetividade na avaliação dos projetos; teto progressivo de captação para artistas e produtoras com alto faturamento; categorias específicas para artistas iniciais e projetos de pequeno porte, com editais e linhas de incentivo próprias para esse perfil e uma reserva obrigatória de percentual mínimo do orçamento para novos talentos e projetos de primeira obra.\n\n- **2** Modernização da legislação que estabelece os instrumentos de tombamento, registro, inventário e que rege o funcionamento do IPHAN. Conjugado a isso, propomos melhorias na gestão do instituto.\n\n- **3** Reforma no IBRAM, responsável pela manutenção e gestão do sistema de museus no Brasil, com destaque para descontingenciamento de folha e parcerias com OSs."
-        }
-      ],
-      "discard_reasons": {},
-      "attempts": 1,
-      "best_rerank_score": 0.1206
+          }
+        ]
+      }
     },
     "pablo-marcal": {
       "candidate_name": "Pablo Marçal",
@@ -269,14 +338,14 @@
             "rerank_score": 0.0021
           },
           {
+            "chunk_id": "a3c5b7d876ba3005",
+            "page": 17,
+            "rerank_score": 0.0018
+          },
+          {
             "chunk_id": "c2eef028f4e9d92d",
             "page": 10,
             "rerank_score": 0.0017
-          },
-          {
-            "chunk_id": "c50cb02578852124",
-            "page": 17,
-            "rerank_score": 0.0016
           },
           {
             "chunk_id": "bd3f0caf1a60d8d1",
@@ -284,9 +353,9 @@
             "rerank_score": 0.0016
           },
           {
-            "chunk_id": "0241d0b0a9ee52ec",
-            "page": 17,
-            "rerank_score": 0.0006
+            "chunk_id": "6e18479bfcd8bf7a",
+            "page": 12,
+            "rerank_score": 0.0005
           },
           {
             "chunk_id": "317e78d26ab371b5",
@@ -309,11 +378,6 @@
             "rerank_score": 0.0003
           },
           {
-            "chunk_id": "28346f7222093e03",
-            "page": 27,
-            "rerank_score": 0.0002
-          },
-          {
             "chunk_id": "8bd87c4cf5643df4",
             "page": 6,
             "rerank_score": 0.0002
@@ -322,6 +386,11 @@
             "chunk_id": "3a437c4bba54b0a1",
             "page": 10,
             "rerank_score": 0.0002
+          },
+          {
+            "chunk_id": "97671e28226f97e3",
+            "page": 19,
+            "rerank_score": 0.0001
           }
         ],
         "attempts": [
@@ -362,7 +431,7 @@
       "attempts": 2,
       "best_rerank_score": 0.0046,
       "diagnostics": {
-        "pool_size": 36,
+        "pool_size": 37,
         "retrieved": [
           {
             "chunk_id": "16c812c78b291225",
@@ -478,11 +547,21 @@
       "statements": [
         {
           "candidate": "clariana-barao",
-          "text": "Clariana Barão se compromete a implementar programas comunitários de movimento e uso ampliado de espaços escolares e públicos.",
+          "text": "Clariana Barão propõe programas comunitários de movimento.",
           "citations": [
             {
               "chunk_id": "6d98ad0963af85f8",
-              "literal_excerpt": "Programas comunitários de movimento - Uso ampliado de espaços escolares e públicos"
+              "literal_excerpt": "Programas comunitários de movimento"
+            }
+          ]
+        },
+        {
+          "candidate": "clariana-barao",
+          "text": "Clariana Barão se compromete a usar amplamente os espaços escolares e públicos para atividades físicas.",
+          "citations": [
+            {
+              "chunk_id": "6d98ad0963af85f8",
+              "literal_excerpt": "Uso ampliado de espaços escolares e públicos"
             }
           ]
         }
@@ -543,17 +622,12 @@
       "attempts": 2,
       "best_rerank_score": 0.0008,
       "diagnostics": {
-        "pool_size": 35,
+        "pool_size": 34,
         "retrieved": [
           {
             "chunk_id": "d160442f9536f9a5",
             "page": 4,
             "rerank_score": 0.0008
-          },
-          {
-            "chunk_id": "2724be94c862e021",
-            "page": 1,
-            "rerank_score": 0.0006
           },
           {
             "chunk_id": "f4cdcd46846aa330",
@@ -624,15 +698,20 @@
             "chunk_id": "7f0fead81bd28563",
             "page": 7,
             "rerank_score": 0.0001
+          },
+          {
+            "chunk_id": "09645593fe625039",
+            "page": 22,
+            "rerank_score": 0.0001
           }
         ],
         "attempts": [
           {
             "chunk_ids": [
               "d160442f9536f9a5",
-              "2724be94c862e021",
               "f4cdcd46846aa330",
-              "a8f184032ebd802b"
+              "a8f184032ebd802b",
+              "61fb5450e066a7e2"
             ],
             "outcome": "no_base",
             "discard_reasons": {}
@@ -657,6 +736,16 @@
       "status": "covered",
       "status_message": null,
       "statements": [
+        {
+          "candidate": "rui-costa-pimenta",
+          "text": "Rui Costa Pimenta propõe garantir os recursos públicos necessários para o acesso à cultura e ao esporte, pondo fim aos monopólios do setor.",
+          "citations": [
+            {
+              "chunk_id": "85c85e63f8aceb8d",
+              "literal_excerpt": "garantir os recursos públicos necessários para o acesso à cultura e ao esporte, pondo fim aos monopólios do setor"
+            }
+          ]
+        },
         {
           "candidate": "rui-costa-pimenta",
           "text": "Rui Costa Pimenta propõe pesados investimentos na cultura popular, patrocínio público das festas populares, sob o controle das organizações populares e dos trabalhadores do setor.",
@@ -731,35 +820,27 @@
       "statements": [
         {
           "candidate": "wilson-grassi",
-          "text": "Veterinário Wilson Grassi propõe revisão da estrutura de valores da bolsa atleta, tomando como referência o custo real de treinamento e de calendário competitivo da modalidade.",
+          "text": "Veterinário Wilson Grassi propõe padronização nacional mínima de carga horária, espaço e material para educação física na escola, com cofinanciamento federal condicionado ao cumprimento verificado.",
           "citations": [
             {
-              "chunk_id": "6c393a33dfcb6a5f",
-              "literal_excerpt": "Revisão da estrutura de valores por categoria, tomando como referência o custo real de treinamento e de calendário competitivo da modalidade, apurado em estudo técnico publicado antes da fixação"
-            }
-          ]
-        },
-        {
-          "candidate": "wilson-grassi",
-          "text": "Veterinário Wilson Grassi se compromete a garantir cobertura previdenciária e seguro de acidente para o atleta bolsista de alto rendimento.",
-          "citations": [
-            {
-              "chunk_id": "6c393a33dfcb6a5f",
-              "literal_excerpt": "Cobertura previdenciária e seguro de acidente para o atleta bolsista de alto rendimento, que hoje se machuca em serviço do país e fica sem nada"
+              "chunk_id": "008a7de779b9620d",
+              "literal_excerpt": "Padrão nacional mínimo de carga horária, espaço e material para educação física, com cofinanciamento federal condicionado ao cumprimento verificado"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "6c393a33dfcb6a5f",
-          "page": 39,
-          "end_page": 39,
+          "chunk_id": "008a7de779b9620d",
+          "page": 38,
+          "end_page": 38,
           "section": "**Eixo 9 — Esporte: formar atleta, não só premiar medalha**",
-          "text": "- Inscrição individual e direta do atleta e do paratleta na plataforma federal, sem exigência de indicação, anuência ou intermediação de federação ou confederação.\n\n- Comprovação por resultado oficial verificável em competição reconhecida, extraído de base pública. Se o resultado existe e é auditável, a entidade não precisa carimbar nada.\n\n- Contrato direto entre o atleta e a União, com pagamento em conta do próprio atleta e sem repasse por terceiro.\n\n- Metas objetivas de manutenção, avaliadas periodicamente: participação em competição, evolução de marca ou de ranking e cumprimento do plano de treinamento apresentado. Quem não cumpre, sai. Quem cumpre, renova sem depender de simpatia.\n\n- Recurso administrativo com prazo e resposta fundamentada para quem for indeferido, e publicação da lista completa de contemplados, valores e critérios aplicados.\n\n**9.3 Bolsa que cobre o custo real de competir**\n\nBolsa que não paga treinador, equipamento e viagem não forma atleta de ponta. Forma atleta que sobrevive.\n\n- Revisão da estrutura de valores por categoria, tomando como referência o custo real de treinamento e de calendário competitivo da modalidade, apurado em estudo técnico publicado antes da fixação.\n\n- Componente adicional destinado a equipe técnica, equipamento e deslocamento, prestado com comprovação simples, para não transformar o atleta em departamento de contabilidade.\n\n- Paridade de tratamento entre atleta e paratleta, com reconhecimento do custo adicional de acessibilidade, equipamento adaptado e acompanhamento especializado.\n\n- Cobertura previdenciária e seguro de acidente para o atleta bolsista de alto rendimento, que hoje se machuca em serviço do país e fica sem nada.\n\n- Prioridade orçamentária para modalidades não olímpicas de rendimento e para modalidades com base instalada e sem patrocínio privado, que são exatamente as que o mercado não financia."
+          "text": "**Eixo 9 — Esporte: formar atleta, não só premiar medalha**\nO Brasil trata esporte como festa de quatro em quatro anos. Aplaude o pódio, esquece o processo e depois estranha que um país de duzentos milhões de pessoas dispute medalha em meia dúzia de modalidades.\n\nQuem convive com atleta de alto rendimento fora do futebol sabe do que estou falando. O sujeito treina em dois turnos, disputa campeonato nacional, representa o país lá fora e paga o próprio treinador. Com paratleta é pior. E o modelo de incentivo premia principalmente quem já chegou, o que é uma forma cara de não formar ninguém.\n\n**9.1 Educação física de verdade na escola**\n\nEducação física é componente curricular obrigatório na educação básica desde a Lei de Diretrizes e Bases. Na prática, em parte relevante da rede, virou aula vaga com bola no pátio. Não se descobre talento assim, e não se forma criança saudável assim.\n\n- Padrão nacional mínimo de carga horária, espaço e material para educação física, com cofinanciamento federal condicionado ao cumprimento verificado.\n\n- Professor de educação física com formação específica em todas as etapas, inclusive nos anos iniciais, onde hoje a lacuna é maior.\n\n- Avaliação periódica de aptidão física e motora dos escolares, com dado agregado publicado. Quem não mede não descobre talento nem detecta sedentarismo infantil.\n\n- Jogos escolares estruturados em calendário nacional permanente, com etapa municipal obrigatória para a rede que recebe recurso federal, porque é na etapa municipal que o talento aparece.\n\n**9.2 A bolsa vai ser do atleta, e o contrato é com a União**\n\nAqui está a mudança de fundo. O Programa Bolsa Atleta existe desde 2004 e paga valores que vão de algumas centenas a alguns milhares de reais por mês, conforme a categoria. O problema estrutural não é o valor apenas: é o caminho.\n\nNa arquitetura atual, o acesso passa por comprovação junto às entidades de administração do desporto. Quem não está bem com a federação da sua modalidade encontra dificuldade para juntar o documento que o edital exige, e o atleta acaba dependendo de uma relação política que nada tem a ver com o desempenho dele. Não vou acusar entidade nenhuma neste documento; vou consertar o desenho."
         }
       ],
-      "discard_reasons": {},
+      "discard_reasons": {
+        "unverified_citation": 1
+      },
       "attempts": 1,
       "best_rerank_score": 0.1011
     },
@@ -772,25 +853,27 @@
       "statements": [
         {
           "candidate": "augusto-cury",
-          "text": "Escritor Augusto Cury propõe fomentar a economia criativa como setor estratégico de geração de empregos, inovação e exportação de conteúdo cultural brasileiro.",
+          "text": "Escritor Augusto Cury se compromete a preservar o patrimônio histórico",
           "citations": [
             {
-              "chunk_id": "ab6d4f2b3a16e773",
-              "literal_excerpt": "A economia criativa será impulsionada como setor estratégico de geração de empregos, inovação e exportação de conteúdo cultural brasileiro"
+              "chunk_id": "3f9a7c36079eb1db",
+              "literal_excerpt": "O patrimônio histórico e cultural será protegido e restaurado, garantindo a preservação da memória nacional e o fortalecimento da identidade brasileira"
             }
           ]
         }
       ],
       "sources": [
         {
-          "chunk_id": "ab6d4f2b3a16e773",
-          "page": 62,
-          "end_page": 62,
-          "section": "**INTRODUÇÃO** > **b) Economia criativa**",
-          "text": "**b) Economia criativa**\nA economia criativa será impulsionada como setor estratégico de geração de empregos, inovação e exportação de conteúdo cultural brasileiro."
+          "chunk_id": "3f9a7c36079eb1db",
+          "page": 63,
+          "end_page": 63,
+          "section": "**INTRODUÇÃO** > **c) Preservação do patrimônio histórico**",
+          "text": "**c) Preservação do patrimônio histórico**\nO patrimônio histórico e cultural será protegido e restaurado, garantindo a preservação da memória nacional e o fortalecimento da identidade brasileira.\n\n**d) Cultura de paz e coesão social**\n\nO Brasil está dramaticamente dividido e radicalmente polarizado, onde as famílias não conversam mais sobre política sem se digladiar. Promoveremos valores de respeito, diálogo, tolerância e convivência democrática entre partidos conservadores e progressistas, fortalecendo a coesão social e reduzindo conflitos.\n\n**20. VISÃO DE FUTURO E PROJETO DE NAÇÃO**\n\n**a) Brasil como potência global do século XXI**\n\nO objetivo central deste projeto é transformar o Brasil em uma potência global baseada em conhecimento, inovação, sustentabilidade e justiça social."
         }
       ],
-      "discard_reasons": {},
+      "discard_reasons": {
+        "unsupported_statement": 1
+      },
       "attempts": 1,
       "best_rerank_score": 0.0713
     }

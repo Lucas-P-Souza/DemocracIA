@@ -2,12 +2,12 @@
   "theme": "infrastructure_transport",
   "theme_name": "Infraestrutura e Transporte",
   "description": "Rodovias, ferrovias, portos, aeroportos, mobilidade urbana, logística e obras de infraestrutura energética e de comunicações.",
-  "generated_at": "2026-11-19T00:14:48",
+  "generated_at": "2026-11-27T01:00:21",
   "model": "qwen2.5:7b-instruct",
   "prompt_version": "2.1.0",
   "gate_threshold": null,
-  "index_fingerprint": "ea37da457b96",
-  "build_key": "daccaa8cffdf",
+  "index_fingerprint": "4b4303b9e350",
+  "build_key": "3d8bd10129b4",
   "candidates": {
     "lula": {
       "candidate_name": "Lula",
@@ -80,7 +80,7 @@
           "citations": [
             {
               "chunk_id": "5d485664772679c9",
-              "literal_excerpt": "destravar a Ferrogrão ; adotar o trem de cargas que ligará"
+              "literal_excerpt": "destravar a Ferrogrão; adotar o trem de cargas que ligará"
             },
             {
               "chunk_id": "5d485664772679c9",
@@ -164,7 +164,7 @@
         },
         {
           "candidate": "ronaldo-caiado",
-          "text": "Ronaldo Caiado propõe rebalancear a matriz de transportes, priorizando ferrovias, hidrovias, cabotagem e terminais intermodais, conectando regiões produtoras aos portos e reduzindo o custo logístico do país.",
+          "text": "Ronaldo Caiado propõe rebalancear a matriz de transportes, priorizando ferrovias, hidrovias, cabotagem e terminais intermodais, com a finalidade de reduzir o custo logístico do país.",
           "citations": [
             {
               "chunk_id": "b0f348a1267383be",
@@ -233,31 +233,11 @@
       "statements": [
         {
           "candidate": "pablo-marcal",
-          "text": "Pablo Marçal se compromete a modernizar modelo de concessão de infraestrutura.",
-          "citations": [
-            {
-              "chunk_id": "b72f4d524dc8e631",
-              "literal_excerpt": "Modernizar modelo de concessão"
-            }
-          ]
-        },
-        {
-          "candidate": "pablo-marcal",
           "text": "Pablo Marçal propõe lançar o Plano Nacional de Garantir segurança energética.",
           "citations": [
             {
               "chunk_id": "b72f4d524dc8e631",
               "literal_excerpt": "Lançar o Plano Nacional de Garantir segurança energética"
-            }
-          ]
-        },
-        {
-          "candidate": "pablo-marcal",
-          "text": "Pablo Marçal se compromete a finalizar mais de 20 mil obras públicas federais.",
-          "citations": [
-            {
-              "chunk_id": "b72f4d524dc8e631",
-              "literal_excerpt": "Promover a finalização das mais de 20 mil obras públicas federais"
             }
           ]
         }
@@ -273,40 +253,133 @@
       ],
       "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.3518
+      "best_rerank_score": 0.3518,
+      "off_theme_dropped": 1
     },
     "leonardo-avalanche": {
       "candidate_name": "Leonardo Avalanche",
       "party": "PRTB",
-      "covered": true,
-      "status": "covered",
-      "status_message": null,
-      "statements": [
-        {
-          "candidate": "leonardo-avalanche",
-          "text": "Leonardo Avalanche se compromete a acelerar a implementação do Marco Legal das Ferrovias já existente.",
-          "citations": [
-            {
-              "chunk_id": "58a7ac1788d089b7",
-              "literal_excerpt": "Nosso governo vai acelerar a implementação dessa legislação já existente"
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "chunk_id": "58a7ac1788d089b7",
-          "page": 26,
-          "end_page": 27,
-          "section": "**IPVA de R$ 50 por Mês** > **Infraestrutura Pesada: Rodovias, Hidrovias e Ferrovias**",
-          "text": "**Na prática:** plano nacional de investimento em rodovia, hidrovia e, principalmente, ferrovia, com o objetivo de reduzir a dependência do modal rodoviário para transporte de carga pesada em longa distância, liberando a rodovia para o que ela faz com mais eficiência: transporte de curta e média distância, com entrega direta e maior capilaridade.\n\n**Ferrovia:** o Marco Legal das Ferrovias, em vigor desde 2021, permite a operadores privados construir e operar trechos ferroviários de menor porte (as chamadas \"shortlines\"), num modelo baseado na desregulamentação do setor ferroviário adotada nos Estados Unidos em 1980. Nesse país, o resultado acumulado em quatro décadas foi: frete 48% mais barato em termos reais, volume transportado 80% maior, produtividade do setor 150% maior, e participação da ferrovia na matriz de transporte subindo de 30% para 43%. No Brasil, o mesmo marco legal já existe, mas sua aplicação segue lenta, travada em excesso de burocracia regulatória. **Nosso governo vai acelerar a implementação dessa legislação já existente** , com meta de ampliação da malha ferroviária operada pelo setor privado.\n\n**Hidrovia:** o Brasil tem a 3a maior extensão de hidrovias navegáveis do mundo. Mesmo assim, a infraestrutura portuária fluvial é mínima: só na Hidrovia Paraguai-Paraná, o Brasil opera 11 portos e terminais, contra 48 na Argentina e 44 no Paraguai — países de território muito menor. Há apenas 17 obras de infraestrutura hidroviária planejadas no Brasil até 2030, contra 54 na Argentina. Como comparação internacional de escala, os Estados Unidos operam 41 mil km de hidrovia interior, com 608 barragens e 257 eclusas, sistema que responde por 43% da movimentação dos 400 maiores portos americanos — com destaque para grão, oleaginosa e fertilizante. **Nosso governo vai investir em porto,**\n\n**terminal e dragagem** para viabilizar uso comercial de trechos hoje subutilizados do sistema hidroviário nacional."
-        }
-      ],
+      "covered": false,
+      "status": "no_verified_statements",
+      "status_message": "Não foi possível extrair propostas verificáveis do plano para este eixo.",
+      "statements": [],
+      "sources": [],
       "discard_reasons": {
-        "unverified_citation": 1
+        "unverified_citation": 1,
+        "unsupported_statement": 1
       },
-      "attempts": 1,
-      "best_rerank_score": 0.708
+      "attempts": 2,
+      "best_rerank_score": 0.708,
+      "diagnostics": {
+        "pool_size": 30,
+        "retrieved": [
+          {
+            "chunk_id": "87b0e261d5f7408d",
+            "page": 26,
+            "rerank_score": 0.708
+          },
+          {
+            "chunk_id": "472409083658926e",
+            "page": 27,
+            "rerank_score": 0.6989
+          },
+          {
+            "chunk_id": "58a7ac1788d089b7",
+            "page": 26,
+            "rerank_score": 0.6917
+          },
+          {
+            "chunk_id": "34bf8352653e07d9",
+            "page": 46,
+            "rerank_score": 0.0247
+          },
+          {
+            "chunk_id": "840f37fad363e239",
+            "page": 30,
+            "rerank_score": 0.0099
+          },
+          {
+            "chunk_id": "1763fb0713dd2997",
+            "page": 4,
+            "rerank_score": 0.009
+          },
+          {
+            "chunk_id": "23b0bed8f9b1e27f",
+            "page": 18,
+            "rerank_score": 0.0086
+          },
+          {
+            "chunk_id": "1626ef5d7791f532",
+            "page": 29,
+            "rerank_score": 0.0044
+          },
+          {
+            "chunk_id": "fc2b1e8c1ec5fef1",
+            "page": 31,
+            "rerank_score": 0.0043
+          },
+          {
+            "chunk_id": "6e99ad69bc48ec89",
+            "page": 1,
+            "rerank_score": 0.004
+          },
+          {
+            "chunk_id": "4c37b097975ad2ba",
+            "page": 4,
+            "rerank_score": 0.0033
+          },
+          {
+            "chunk_id": "0f9ae09dc8c06d25",
+            "page": 46,
+            "rerank_score": 0.0029
+          },
+          {
+            "chunk_id": "cb1abf5a22bfee37",
+            "page": 45,
+            "rerank_score": 0.0027
+          },
+          {
+            "chunk_id": "257f9d3b658bb9b6",
+            "page": 21,
+            "rerank_score": 0.0026
+          },
+          {
+            "chunk_id": "eb97006b72c8f87e",
+            "page": 18,
+            "rerank_score": 0.0025
+          },
+          {
+            "chunk_id": "dadb64ffa6dccbb4",
+            "page": 45,
+            "rerank_score": 0.0025
+          }
+        ],
+        "attempts": [
+          {
+            "chunk_ids": [
+              "87b0e261d5f7408d",
+              "472409083658926e",
+              "58a7ac1788d089b7",
+              "34bf8352653e07d9"
+            ],
+            "outcome": "statements",
+            "discard_reasons": {
+              "unverified_citation": 1,
+              "unsupported_statement": 1
+            }
+          },
+          {
+            "chunk_ids": [
+              "840f37fad363e239",
+              "23b0bed8f9b1e27f",
+              "0f9ae09dc8c06d25",
+              "eb97006b72c8f87e"
+            ],
+            "outcome": "no_base",
+            "discard_reasons": {}
+          }
+        ]
+      }
     },
     "clariana-barao": {
       "candidate_name": "Clariana Barão",
@@ -324,16 +397,6 @@
               "literal_excerpt": "Rodovias e manutenção baseada em desempenho"
             }
           ]
-        },
-        {
-          "candidate": "clariana-barao",
-          "text": "Clariana Barão se compromete a implantar painéis de indicadores e pilotos no primeiro ano de governo.",
-          "citations": [
-            {
-              "chunk_id": "c2dc52a48e94b41c",
-              "literal_excerpt": "Horizonte: Ano 1; Prioridade de gestão: Implantação dos painéis de indicadores; pilotos"
-            }
-          ]
         }
       ],
       "sources": [
@@ -343,18 +406,12 @@
           "end_page": 5,
           "section": "**PLANO DE GOVERNO** > **2. Economia - prosperidade que protege** > **2.3 Infraestrutura e logística**",
           "text": "**2.3 Infraestrutura e logística**\n- Rodovias e manutenção baseada em desempenho\n\n- Ferrovias, hidrovias, portos e cabotagem\n\n- Concessões, PPPs e planejamento de longo prazo\n\nIndicadores sugeridos: custo logístico; tempo de transporte; investimento contratado; qualidade da infraestrutura."
-        },
-        {
-          "chunk_id": "c2dc52a48e94b41c",
-          "page": 15,
-          "end_page": 15,
-          "section": "**PLANO DE GOVERNO** > **Matriz de implementação**",
-          "text": "|Horizonte||Prioridade de gestão|\n|---|---|---|\n|Primeiros<br>dias|100|Diagnóstico de linha de base; desenho de governança; revisão de programas<br>existentes; seleção de entregas rápidas; pactos federativos iniciais.|\n|Ano 1||Implantação dos painéis de indicadores; pilotos; ajustes regulatórios;<br>primeiras contratações e integrações; avaliação trimestral.|\n|Anos 2-3||Escala nacional dos programas com evidência de resultado; correções de<br>desenho; expansão de infraestrutura e formação.|\n|Ano 4||Consolidação, avaliação independente, publicação de resultados e plano de<br>continuidade.|"
         }
       ],
       "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.6242
+      "best_rerank_score": 0.6241,
+      "off_theme_dropped": 1
     },
     "edmilson-costa": {
       "candidate_name": "Edmilson Costa",
@@ -368,7 +425,7 @@
           "text": "Edmilson Costa propõe estatização completa do sistema de transportes em grande escala, sob o controle de Conselhos Populares.",
           "citations": [
             {
-              "chunk_id": "6511164e280d25fd",
+              "chunk_id": "d11dd67d42b004bf",
               "literal_excerpt": "Estatização completa do sistema de transportes em grande escala, sob o controle de Conselhos Populares"
             }
           ]
@@ -378,7 +435,7 @@
           "text": "Edmilson Costa se compromete a modernização e ampliação da malha ferroviária e hidroviária nacional, reduzindo o custo do transporte das mercadorias e racionalizando os fluxos comerciais no interior do país.",
           "citations": [
             {
-              "chunk_id": "6511164e280d25fd",
+              "chunk_id": "d11dd67d42b004bf",
               "literal_excerpt": "Modernização e ampliação da malha ferroviária e hidroviária nacional, reduzindo o custo do transporte das mercadorias e racionalizando os fluxos comerciais no interior do país"
             }
           ]
@@ -386,16 +443,16 @@
       ],
       "sources": [
         {
-          "chunk_id": "6511164e280d25fd",
+          "chunk_id": "d11dd67d42b004bf",
           "page": 11,
           "end_page": 11,
-          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **<mark>8 – Transportes públicos para todas e todos</mark>**",
-          "text": "**<mark>8 – Transportes públicos para todas e todos</mark>**\n<mark>Estatização completa do sistema de transportes em grande escala, sob o controle de Conselhos Populares: serão reestatizados portos, aeroportos, ferrovias e rodovias. Modernização e ampliação da malha ferroviária e hidroviária nacional, reduzindo o custo do transporte das mercadorias e racionalizando os fluxos comerciais no interior do país. Estímulo à encampação pública pelos municípios de todo o transporte de passageiros nas cidades, centralizando e renovando a estrutura de transporte, com a modernização e ampliação da frota de ônibus, a produção de veículos leves sobre trilhos, ampliação dos metrôs, trens e barcas, especialmente nas grandes metrópoles, de forma a garantir a tarifa zero para toda a população.</mark>"
+          "section": "**21 pontos da Plataforma Anticapitalista e Anti-imperialista** > **8 – Transportes públicos para todas e todos**",
+          "text": "**8 – Transportes públicos para todas e todos**\nEstatização completa do sistema de transportes em grande escala, sob o controle de Conselhos Populares: serão reestatizados portos, aeroportos, ferrovias e rodovias. Modernização e ampliação da malha ferroviária e hidroviária nacional, reduzindo o custo do transporte das mercadorias e racionalizando os fluxos comerciais no interior do país. Estímulo à encampação pública pelos municípios de todo o transporte de passageiros nas cidades, centralizando e renovando a estrutura de transporte, com a modernização e ampliação da frota de ônibus, a produção de veículos leves sobre trilhos, ampliação dos metrôs, trens e barcas, especialmente nas grandes metrópoles, de forma a garantir a tarifa zero para toda a população."
         }
       ],
       "discard_reasons": {},
       "attempts": 1,
-      "best_rerank_score": 0.5415
+      "best_rerank_score": 0.5378
     },
     "hertz-dias": {
       "candidate_name": "Hertz Dias",
@@ -406,7 +463,7 @@
       "statements": [
         {
           "candidate": "hertz-dias",
-          "text": "Hertz Dias propõe estatização dos sistemas de transporte urbano e reversão das concessões privadas.",
+          "text": "Hertz Dias propõe estatização dos sistemas de transporte urbano e reversão das concessões privadas",
           "citations": [
             {
               "chunk_id": "6b0a214634535d4b",
@@ -440,7 +497,7 @@
       "attempts": 2,
       "best_rerank_score": 0.0136,
       "diagnostics": {
-        "pool_size": 18,
+        "pool_size": 17,
         "retrieved": [
           {
             "chunk_id": "04f4ff9a626cbef5",
@@ -451,6 +508,11 @@
             "chunk_id": "5e6b7d305b7d0861",
             "page": 4,
             "rerank_score": 0.0031
+          },
+          {
+            "chunk_id": "a18d55247364b438",
+            "page": 1,
+            "rerank_score": 0.0022
           },
           {
             "chunk_id": "761dbb1c7d990cec",
@@ -476,16 +538,6 @@
             "chunk_id": "fd7d8b6b4c8c1d75",
             "page": 7,
             "rerank_score": 0.001
-          },
-          {
-            "chunk_id": "6333db4cc848e22a",
-            "page": 1,
-            "rerank_score": 0.001
-          },
-          {
-            "chunk_id": "3b06757d55a6bc3e",
-            "page": 1,
-            "rerank_score": 0.0008
           },
           {
             "chunk_id": "251d2bd2edd9f88c",
@@ -521,6 +573,11 @@
             "chunk_id": "e77084d5fcc12f42",
             "page": 6,
             "rerank_score": 0.0003
+          },
+          {
+            "chunk_id": "1b0936f33f8f465d",
+            "page": 4,
+            "rerank_score": 0.0002
           }
         ],
         "attempts": [
@@ -528,18 +585,18 @@
             "chunk_ids": [
               "04f4ff9a626cbef5",
               "5e6b7d305b7d0861",
-              "761dbb1c7d990cec",
-              "f62d1af39f4eaa0b"
+              "a18d55247364b438",
+              "761dbb1c7d990cec"
             ],
             "outcome": "no_base",
             "discard_reasons": {}
           },
           {
             "chunk_ids": [
+              "f62d1af39f4eaa0b",
               "c842c5c3ff118e9d",
               "423abca20860947d",
-              "fd7d8b6b4c8c1d75",
-              "6333db4cc848e22a"
+              "fd7d8b6b4c8c1d75"
             ],
             "outcome": "no_base",
             "discard_reasons": {}
@@ -556,33 +613,16 @@
       "statements": [
         {
           "candidate": "samara-martins",
-          "text": "Samara Martins propõe reestatização das Empresas Estratégicas: Estatização imediata da Eletrobras, da Petrobrás (com controle 100% estatal e integração das refinarias), da Vale, das malhas ferroviárias, das companhias de saneamento e de telecomunicações.",
-          "citations": [
-            {
-              "chunk_id": "08edb89008fa84b5",
-              "literal_excerpt": "Reestatização das Empresas Estratégicas: Estatização imediata da Eletrobras, da Petrobrás (com controle 100% estatal e integração das refinarias), da Vale, das malhas ferroviárias, das companhias de saneamento e de telecomunicações"
-            }
-          ]
-        },
-        {
-          "candidate": "samara-martins",
-          "text": "Samara Martins propõe reestatização integral das unidades da CBTU (Companhia Brasileira de Trens Urbanos), reestatizando todas as linhas e empresas de metrôs e trens privatizadas.",
+          "text": "Samara Martins propõe estatização das empresas de transporte coletivo.",
           "citations": [
             {
               "chunk_id": "3a7d1cd25f3f1104",
-              "literal_excerpt": "Fortalecimento e reestatização integral das unidades da CBTU (Companhia Brasileira de Trens Urbanos), reestatizando todas as linhas e empresas de metrôs e trens privatizadas"
+              "literal_excerpt": "Estatização das Empresas de Transporte Coletivo: Fim das concessões e dos cartéis privados de ônibus. Criação de empresas públicas municipais e estaduais para operar frotas estatizadas"
             }
           ]
         }
       ],
       "sources": [
-        {
-          "chunk_id": "08edb89008fa84b5",
-          "page": 60,
-          "end_page": 60,
-          "section": "**SOBERANIA NACIONAL E FIM DAS PRIVATIZAÇÕES** > FIM DA ESPOLIAÇÃO IMPERIALISTA SOBRE A ECONOMIA NACIONAL",
-          "text": "**• Reestatização das Empresas Estratégicas: Estatização imediata da Eletrobras, da Petrobrás (com controle 100% estatal e integração das refinarias), da Vale, das malhas ferroviárias, das companhias de saneamento e de telecomunicações;**\n\n**• Monopólio público em áreas estratégicas como geração de energia, mineração, produção e distribuição de combustíveis, indústria de defesa.**"
-        },
         {
           "chunk_id": "3a7d1cd25f3f1104",
           "page": 51,
@@ -592,8 +632,9 @@
         }
       ],
       "discard_reasons": {},
-      "attempts": 1,
-      "best_rerank_score": 0.394
+      "attempts": 2,
+      "best_rerank_score": 0.394,
+      "off_theme_dropped": 1
     },
     "wilson-grassi": {
       "candidate_name": "Veterinário Wilson Grassi",
@@ -609,7 +650,7 @@
       "attempts": 2,
       "best_rerank_score": 0.3437,
       "diagnostics": {
-        "pool_size": 31,
+        "pool_size": 32,
         "retrieved": [
           {
             "chunk_id": "d90cb87d45cb0713",
@@ -622,14 +663,14 @@
             "rerank_score": 0.286
           },
           {
-            "chunk_id": "2375e028f802d2c0",
+            "chunk_id": "8b795f422c53fb4f",
             "page": 48,
-            "rerank_score": 0.2852
+            "rerank_score": 0.2256
           },
           {
-            "chunk_id": "2a3089c04aafbd1d",
+            "chunk_id": "3df014d4c7a9f71f",
             "page": 57,
-            "rerank_score": 0.0527
+            "rerank_score": 0.028
           },
           {
             "chunk_id": "a74a89566dc1f4c9",
@@ -637,9 +678,9 @@
             "rerank_score": 0.024
           },
           {
-            "chunk_id": "74322b754bd0602b",
+            "chunk_id": "fb8d0fd6cb91c0ed",
             "page": 35,
-            "rerank_score": 0.0123
+            "rerank_score": 0.009
           },
           {
             "chunk_id": "509d2d3c23cab183",
@@ -667,11 +708,6 @@
             "rerank_score": 0.0036
           },
           {
-            "chunk_id": "ffe041ad80cf2559",
-            "page": 55,
-            "rerank_score": 0.0025
-          },
-          {
             "chunk_id": "d8bcd377f5720e33",
             "page": 8,
             "rerank_score": 0.0021
@@ -690,6 +726,11 @@
             "chunk_id": "a9548b4722e9e802",
             "page": 14,
             "rerank_score": 0.0015
+          },
+          {
+            "chunk_id": "af92e071c091e5f4",
+            "page": 33,
+            "rerank_score": 0.0014
           }
         ],
         "attempts": [
@@ -697,8 +738,8 @@
             "chunk_ids": [
               "d90cb87d45cb0713",
               "963ab04ca0f8e34c",
-              "2375e028f802d2c0",
-              "2a3089c04aafbd1d"
+              "8b795f422c53fb4f",
+              "3df014d4c7a9f71f"
             ],
             "outcome": "statements",
             "discard_reasons": {
