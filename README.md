@@ -330,3 +330,10 @@ and the evaluation runs only locally.
 - Candidate status: Pablo Marçal's registration was rejected by the TSE on 11/09/2026, and
   Leonardo Avalanche withdrew on 30/09/2026. Their plans remain in the corpus because they were
   filed with the TSE, and the interfaces show their status next to their content.
+
+## License
+
+The source code is released under the [MIT License](LICENSE). The license does not cover the
+government plans, which belong to their authors, including the excerpts stored in `data/`.
+Dependencies keep their own licenses; in particular, PDF extraction uses PyMuPDF, which is
+distributed under the AGPL-3.0 or a commercial license.
